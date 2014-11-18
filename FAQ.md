@@ -22,3 +22,5 @@ Use a launch clamp. It'll keep your charge fresh until launch.
 4. Right-click the base and tweak as desired. Set top diameter to the diameter of your stage, set base diameter to the diameter of the stage you will be building below, set height as desired. If attached to the bottom of the engine, set extra height so the engine is covered
 5. Add fairing sides
 6. Move the staging order as desired, noting that if you're not using KJR the decoupler built into the base does nothing, the thing will only decouple when all fairings have.
+
+Note that it's the *fairings themselves* which are holding the upper stage in place. When you decouple them, the joints disappear, and everything separates as intended.
