@@ -2,6 +2,5 @@
 - fuel systems: make "staged combustion"
 - electrics: link from sci tech only, make adv FC child of this.
 - orbital surveys, move to child of sci tech
-- LEM goes in field science
 - prec engineering gets old Construction line
 - Construction line becomes hydrolox line
