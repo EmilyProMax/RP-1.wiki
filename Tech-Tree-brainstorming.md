@@ -3,4 +3,5 @@
 - electrics: link from sci tech only, make adv FC child of this.
 - orbital surveys, move to child of sci tech
 - prec engineering gets old Construction line
+- adv landing requires Space Exp as well as landing
 - Construction line becomes hydrolox line
