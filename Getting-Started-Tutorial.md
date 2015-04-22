@@ -34,7 +34,7 @@ Building the rocket:
 * The nose section is completed; now add a procedural tank and place it under the avionics core. Make it, too, 0.3m wide, but rather long (try 2 meters). Change the type from Structural to Fuselage.
 * Attach an Aerobee Sustainer engine to the bottom of the tank, then right-click the tank and choose to autofill it with propellants for the engine (IRFNA and Aniline).
 * Now add some fins to the base of the rocket, if you're using B9 proc wings you can't quite make them small enough, but they'll serve.
-* Examine your TWR. If it's less than 2.5 at sea level (MechJeb->Delta V stats window, click All Stats, SLT column; KER->atmospheric mode, min TWR) then shorten your procedural tank.
+* Examine your TWR. If it's less than 2.75 at sea level (MechJeb->Delta V stats window, click All Stats, SLT column; KER->atmospheric mode, min TWR) then shorten your procedural tank.
 * Now click on the avionics core and hit Shift-D, then click again to place it back. That should give you a 5 degree tilt East.
 * Add a launch clamp. That's your last part. Right-click on the clamp, and click "Enable Pump" to keep your rocket topped off until launches (it's not a problem now, but later when you start using cryogenic fuels some fuel will boil off before you launch; the pumps in the clamps keep everything topped off).
 * Finally, check out the staging list on the lower right. You want the engine and clamp to be in the same stage, and the fairing base and sides in a higher stage. Note that that higher stage will never actually be fired, only the first (lowest) stage.
@@ -50,3 +50,22 @@ Due to TestFlight, engine reliability is simulated. The Aerobee sustainer is a v
 
 ## Higher, Faster
 Once you complete your altitude record, go back to Mission Control and select another, higher, sounding rocket record. Repeat the Go For Launch process again, noting that you won't be able to get science again until you hit 50 kilometers apogee. Once you start being unable to reach the record, it's time to build a full-on sounding rocket, i.e. a booster and a lower-TWR sustainer. We're going to model it off the WAC Corporal / Aerobee (just as our one-stage one was modeled off a shorter version of the WAC sustainer).
+
+## Building the WAC
+Go to the VAB and load your sounding rocket. We're going to lengthen it and add a kick stage.
+The steps:
+* Detach the launch clamp
+* Click the avionics core to pick it up, then hit space. That will reset orientation.
+* Extend the procedural tank until the sea level TWR of the rocket is down to 2.0. If the fins don't stay at the bottom of the tank, move them down.
+* From the structural tab, grab a procedural decoupler and place it under the engine. Resize it to 0.3m
+* From the engines tab, grab the Tiny Tim kick stage, and place that under the decoupler.
+* Click the buttons in the lower left to show Center of Mass and Center of Pressure (KSP calls the latter "center of lift").
+* Now add some fins to the Tiny Tim stage, making sure that they are large enough to have the blue CoL icon below the yellow/black CoM icon.
+* Finally rotate the whole craft again, then add the clamp back, and lastly reconfigure staging. The clamp and the solid booster should be in the first stage (from the bottom), the engine and the procedural decoupler should be in the second, and then the procedural fairing base decoupler and the fairing sides should be in the highest stage.
+
+Save the vessel under a new name, then go through the above process to get it to the pad.
+
+## Go for Launch 2.0
+With this sounding rocket, you should easily be able to clear 60km, and perhaps get rather higher. The launch procedure is slightly more complicated: first stage to light the booster (and detach the clamp), then *immediately* stage to decouple the now-spent booster and light the sustainer (the booster only burns for 0.6 seconds). Then ride the rocket up, remembering to do a new set of experiments once you get over 50km in altitude.
+
+With a rocket this powerful, you can also tilt it right (in the VAB) rather more than 5 degrees, and try to get water biome science. Note that due to KSP limitations, KSP won't realize you're over water until you're about 20km out to see. Try launching at about a 40 degree tilt, that should be enough to get you out over the water.
