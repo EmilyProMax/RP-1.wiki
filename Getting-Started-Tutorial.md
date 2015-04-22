@@ -23,7 +23,8 @@ Now it's time to go to Mission Control and grab yourself some contracts, so clic
 
 ## My First Rocket
 Enter the VAB, let's build our first sounding rocket! Dismiss the tip and then look to the left; you'll note that a fair few parts are marked "Non-RP0." This means that they are not properly placed or costed by RP-0. Some parts say "RP0 nocost"; these are parts in the correct tech node but don't have correct cost. If you want the full RP-0 experience, please don't use those parts.
-We're going to build a small sounding rocket. The first thing to note about this rocket is that it will be unguided. You'll be able to stage (and shut off the engine if you wish) but you won't be able to make it pitch, yaw, or roll. For that reason, you'll need a very high off-the-pad thrust to weight ratio, but happily such a thing is very possible.
+We're going to build a small sounding rocket. The first thing to note about this rocket is that it will be unguided. You'll be able to stage (and shut off the engine if you wish) but you won't be able to make it pitch, yaw, or roll. For that reason, you'll need a very high off-the-pad thrust to weight ratio, but happily such a thing is very possible. There will be a warning dialog in the VAB throughout construction letting you know that the rocket is uncontrollable (it'll say insufficient avionics mass, but you don't have any parts unlocked that will increase avionics mass--the sounding rocket avionics core will never allow control).
+
 Building the rocket:
 * Give your vessel a name.
 * Put down a sounding rocket avionics package
