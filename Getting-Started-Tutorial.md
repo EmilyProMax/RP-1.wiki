@@ -1,5 +1,5 @@
 ## Introduction
-This tutorial will get you up and running in RP-0. We'll cover a couple of the easily-missed bits during installation, then dive right into gameplay.
+This tutorial will get you up and running in RP-0. We'll cover a couple of the easily-missed bits during installation, then dive right into gameplay. At the end of this tutorial you should have breached the Earth's atmosphere and have enough science to unlock the Early Orbital Rocketry node.
 
 ## Installation
 We suggest you install RP-0 via the CKAN.
@@ -69,4 +69,14 @@ Save the vessel under a new name, then go through the above process to get it to
 ## Go for Launch 2.0
 With this sounding rocket, you should easily be able to clear 60km, and perhaps get rather higher. The launch procedure is slightly more complicated: first stage to light the booster (and detach the clamp), then *immediately* stage to decouple the now-spent booster and light the sustainer (the booster only burns for 0.6 seconds). Then ride the rocket up, remembering to do a new set of experiments once you get over 50km in altitude.
 
-With a rocket this powerful, you can also tilt it right (in the VAB) rather more than 5 degrees, and try to get water biome science. Note that due to KSP limitations, KSP won't realize you're over water until you're about 20km out to see. Try launching at about a 40 degree tilt, that should be enough to get you out over the water.
+With a rocket this powerful, you can also tilt it right (in the VAB) rather more than 5 degrees, and try to get water biome science. Note that due to KSP limitations, KSP won't realize you're over water until you're about 20km out to sea. Try launching at about a 40 degree tilt, that should be enough to get you out over the water.
+
+## Slipping the Surly Bonds of Earth('s atmosphere)
+Once you reach 100km or so, it's time to try to exit the atmosphere. At the Mission Control building, accept the Reach Space contract. Now go to the VAB and stretch your upper stage even more, such that your sea level TWR is no more than 1.5. That should be plenty to blow past 130km and reach space.
+
+Once you've reached space, remember to run all your experiments again. You should now have enough science to unlock the Early Orbital Rocketry node. Exit back to the space center once you successfully transmit that science.
+
+## Moving On
+Back at the space center, go to the R&D building and click on the Early Orbital Rocketry node. You should have enough science to unlock it now; if for some reason you do not, try launching your large sounding rocket out over the sea, you should be able to get Flying High science with it. If that's still not enough, you'll need to stretch the upper stage even more and then try to get Space Low science from over the water.
+
+At any rate, with the Early Orbital Rocketry node selected, you can click to unlock it. Once you do, you can exit the R&D screen and go back to the space center. Now, you need to wait for your scientists to finish researching the technology. You can either launch some more sounding rockets in the mean time (say, trying for Space Low over the water), or warp straight to completion. Either way you'll need to warp, because it will take a long time to unlock that node (6 years if you put no points into science unlock rate and all points into VAB build rate, as this tutorial suggested). Click the KCT button, go to the science tab, and warp to completion. Now you're ready for the next step, reaching orbit!
