@@ -4,8 +4,7 @@ This tutorial will get you up and running in RP-0. We'll cover a couple of the e
 ## Installation
 We suggest you install RP-0 via the CKAN.
 * Texture pack: Unless you are running KSP on Linux x64, you will not be able to use the 8192 DDS texture pack for RSS. Get the 4096 or 2048 DDS pack instead. However, you can manually download the 8192 DDS pack and swap in, say, the Earth textures from it--that should work.
-* Recommended mods: Please download all the mods that RO and RP-0 recommend (it's a tab on CKAN). That will get you the full experience.
-** Beware! Some mods make things harder. Check [here](http://forum.kerbalspaceprogram.com/threads/99966) for more info, and make sure you are ok with the changes they make before installing them!
+* Recommended mods: Please download all the mods that RO and RP-0 recommend (it's a tab on CKAN). That will get you the full experience. *Note that some of the recommended mods make things harder. Check [here](http://forum.kerbalspaceprogram.com/threads/99966) for more info, and make sure you are ok with the changes they make before installing them!*
 * Procedural Parts: Make sure you get Procedural Fairings, Procedural Parts, and a procedural wings mod (either Procedural Wings or B9 Procedural Parts [preferred] ).
 * Info mods: It's highly recommended you grab either MechJeb or KER; you'll want some way to show delta V values. RCS Build Aid is also very useful.
 * Part packs: Note, however, that RP-0 doesn't support all the part packs that Realism Overhaul does. FASA is decently well supported and if you want more than RP-0's base parts you can install that too.
