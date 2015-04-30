@@ -73,7 +73,7 @@ With this sounding rocket, you should easily be able to clear 60km, and perhaps 
 With a rocket this powerful, you can also tilt it right (in the VAB) rather more than 5 degrees, and try to get water biome science. Note that due to KSP limitations, KSP won't realize you're over water until you're about 20km out to sea. Try launching at about a 40 degree tilt, that should be enough to get you out over the water.
 
 ## Slipping the Surly Bonds of Earth('s atmosphere)
-Once you reach 100km or so, it's time to try to exit the atmosphere. At the Mission Control building, accept the Reach Space contract. Now go to the VAB and stretch your upper stage even more, such that your sea level TWR is no more than 1.5. That should be plenty to blow past 130km and reach space.
+Once you reach 100km or so, it's time to try to exit the atmosphere. At the Mission Control building, accept the "Escape the atmosphere" contract. Now go to the VAB and stretch your upper stage even more, such that your sea level TWR is no more than 1.5. That should be plenty to blow past 130km and reach space.
 
 Once you've reached space, remember to run all your experiments again. You should now have enough science to unlock the Early Orbital Rocketry node. Exit back to the space center once you successfully transmit that science.
 
