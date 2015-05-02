@@ -17,7 +17,27 @@ We suggest you install RP-0 via the CKAN.
 Now it's time to start playing RP-0! Note that if Active Texture Management is installed, first start will take a very long time. Even if it's not, however, Module Manager will take a while to build its patch cache. Go make a cup of tea or something. When you return, and KSP finishes loading, you should see a "Real Solar System done" dialog and the planet in the background will be Earth. Close the dialog and click Start. Now choose to start a new game, pick your name and title, and then select Moderate difficulty. Click to start the game and away you go!
 
 ## At The Cape
-You find yourself at Cape Caneveral in the early evening of December 31st, 1950; it's January 1st 1951 over in Greenwich, England. The first thing you're going to want to do is dismiss the tip window. Now you need to deal with the settings windows: Choose Enable, then Community Tech Tree in the Treeloader window; click close on the TAC Life Support window (accepting defaults), and click ok on the Kerbal Construction Time window (accepting defaults). Next we'll apply our first upgrades in KCT. Click the KCT icon on the upper right, and choose the spend points option. Sink all your points into the first VAB rate.
+You find yourself at what looks like Cape Caneveral in the early evening of December 31st, 1950; it's January 1st 1951 over in Greenwich, England. The first thing you're going to want to do is dismiss the tip window. Now you need to deal with the settings windows: Choose Enable, then Community Tech Tree in the Treeloader window; click close on the TAC Life Support window (accepting defaults), and click ok on the Kerbal Construction Time window (accepting defaults).
+
+![](https://i.imgur.com/JWWdali.png)
+
+The Space Center that greeted you, however, isn't *actually* the Cape; we're going to need to tell KSP that we want to be building and launching our rockets there. Head on over to the Tracking Center. You'll see Earth, with rocket icons sprinkled around. These are the various launch sites you can pick from. Spin the globe east until you find the icon labeled "US - Cape Canaveral":
+
+![](https://i.imgur.com/Shmvh5N.png)
+
+Click it:
+
+![](https://i.imgur.com/MKOvW6r.png)
+
+Welcome to Cape Canaveral!
+
+Next we'll apply our first upgrades in KCT. Click the KCT icon on the upper right, and choose the spend points option. Sink all your points into the first VAB rate.
+
+![](https://i.imgur.com/unEHszI.png)
+
+Your upgrade window should look something like this now:
+
+![](https://i.imgur.com/r2mjZZa.png)
 
 ## Mission 1
 Now it's time to go to Mission Control and grab yourself some contracts, so click to enter the Mission Control building. If it's hard to see, don't be afraid to warp until morning; you have plenty of time. Once you enter Mission Control, you'll see a bunch of contracts. While you can also start a flight-based career in RP-0, this tutorial will assume you'll be flying rockets, so we'll leave aside the "5000m Altitude Record" contract--that one requires a crewed vessel (say, a Beech Bonanza). Instead, select the 'Launch a New Vessel" contract and the "Sounding Rocket Record" contract. Now exit the building.
@@ -31,10 +51,14 @@ Building the rocket:
 * Put down a sounding rocket avionics package
 * Attach a procedural fairing base to its top and resize the base to 0.3m
 * Attach the thermometer and barometer to the top of the base, balancing each other.
+![](https://i.imgur.com/8AnmRTN.png)
 * Go to Action Group mode and add action groups for the "Perform experiment" option on the two instruments and your avionics core. If you don't have Action Group mode unlocked, see the Installation section.
-* Now attach some fairing sides to the fairing base.
-* The nose section is completed; now add a procedural tank and place it under the avionics core. Make it, too, 0.3m wide, but rather long (try 2 meters). Change the type from Structural to Fuselage.
+![](https://i.imgur.com/LPpAZS8.png)
+* Now attach some fuselage fairing sides to the fairing base. Note that there are two types of fairings: "regular" fairings, which can be jettisoned; and fuselage fairings, which are a permanent part of the rocket and cannot be jettisoned. Regular fairings are located in the Aerodynamics tab, and fuselage fairings are located in the Structural tab. Notice the lack of staging icons for the fuselage fairings.
+![](https://i.imgur.com/zrT1PR3.png)
+* The nose section is completed; now add a procedural tank and place it under the avionics core. Make it, too, 0.3m wide, but rather long (try 2 meters). Change the type from Structural to Fuselage. Don't worry about the 86% utilization; for this type of tank, it's the approximate amount of the cylinder volume that's actually used by the capsule tank(s) inside.
 * Attach an Aerobee Sustainer engine to the bottom of the tank, then right-click the tank and choose to autofill it with propellants for the engine (IRFNA and Aniline).
+![](https://i.imgur.com/pSbmwSb.png)
 * Now add some fins to the base of the rocket, if you're using B9 proc wings you can't quite make them small enough, but they'll serve.
 * Examine your TWR. If it's less than 2.75 at sea level (MechJeb->Delta V stats window, click All Stats, SLT column; KER->atmospheric mode, min TWR) then shorten your procedural tank.
 * Now click on the avionics core and hit Shift-D, then click again to place it back. That should give you a 5 degree tilt East.
