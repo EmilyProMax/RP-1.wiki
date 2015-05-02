@@ -55,7 +55,7 @@ Building the rocket:
 * Go to Action Group mode and add action groups for the "Perform experiment" option on the two instruments and your avionics core. If you don't have Action Group mode unlocked, see the Installation section.
 ![](https://i.imgur.com/LPpAZS8.png)
 * Now attach some fuselage fairing sides to the fairing base. Note that there are two types of fairings: "regular" fairings, which can be jettisoned; and fuselage fairings, which are a permanent part of the rocket and cannot be jettisoned. Regular fairings are located in the Aerodynamics tab, and fuselage fairings are located in the Structural tab. Notice the lack of staging icons for the fuselage fairings.
-![](https://i.imgur.com/zrT1PR3.png)
+![](https://i.imgur.com/UuxdCVN.png)
 * The nose section is completed; now add a procedural tank and place it under the avionics core. Make it, too, 0.3m wide, but rather long (try 2 meters). Change the type from Structural to Fuselage. Don't worry about the 86% utilization; for this type of tank, it's the approximate amount of the cylinder volume that's actually used by the capsule tank(s) inside.
 * Attach an Aerobee Sustainer engine to the bottom of the tank, then right-click the tank and choose to autofill it with propellants for the engine (IRFNA and Aniline).
 ![](https://i.imgur.com/pSbmwSb.png)
