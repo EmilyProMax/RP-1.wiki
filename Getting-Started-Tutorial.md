@@ -56,14 +56,18 @@ Building the rocket:
 ![](https://i.imgur.com/LPpAZS8.png)
 * Now attach some fuselage fairing sides to the fairing base. Note that there are two types of fairings: "regular" fairings, which can be jettisoned; and fuselage fairings, which are a permanent part of the rocket and cannot be jettisoned. Regular fairings are located in the Aerodynamics tab, and fuselage fairings are located in the Structural tab. Notice the lack of staging icons for the fuselage fairings.
 ![](https://i.imgur.com/UuxdCVN.png)
-* The nose section is completed; now add a procedural tank and place it under the avionics core. Make it, too, 0.3m wide, but rather long (try 2 meters). Change the type from Structural to Fuselage. Don't worry about the 86% utilization; for this type of tank, it's the approximate amount of the cylinder volume that's actually used by the capsule tank(s) inside.
+* The nose section is completed; now add a procedural tank and place it under the avionics core. Make it, too, 0.3m wide, but relatively long (~1.25m). Change the type from Structural to Fuselage. Don't worry about the 86% utilization; for this type of tank, it's the approximate amount of the cylinder volume that's actually used by the capsule tank(s) inside.
 * Attach an Aerobee Sustainer engine to the bottom of the tank, then right-click the tank and choose to autofill it with propellants for the engine (IRFNA and Aniline).
-![](https://i.imgur.com/pSbmwSb.png)
+![](https://i.imgur.com/U8tuTp7.png)
 * Now add some fins to the base of the rocket, if you're using B9 proc wings you can't quite make them small enough, but they'll serve.
-* Examine your TWR. If it's less than 2.75 at sea level (MechJeb->Delta V stats window, click All Stats, SLT column; KER->atmospheric mode, min TWR) then shorten your procedural tank.
-* Now click on the avionics core and hit Shift-D, then click again to place it back. That should give you a 5 degree tilt East.
+![](https://i.imgur.com/0TJD4lD.png)
+* Examine your TWR. If it's less than ~2.75 at sea level (MechJeb->Delta V stats window, click All Stats, SLT column; KER->atmospheric mode, min TWR) then shorten your procedural tank. The high SLT is needed here so the rocket can quickly reach a speed where the fins can stabilize the rocket.
+![](https://i.imgur.com/yMCVpD7.png)
+* Now go to rotate mode, then click on the avionics core. Turn off angle snap, then click the blue ring and tilt the rocket *slightly* towards the opening of the VAB. This gives the rocket a slight eastward lean, to let it cover some distance (and to try to keep it away from the rest of the KSC in case something goes wrong). 
+![](https://i.imgur.com/Dxv93i2.gif)
 * Add a launch clamp. That's your last part. Right-click on the clamp, and click "Enable Pump" to keep your rocket topped off until launches (it's not a problem now, but later when you start using cryogenic fuels some fuel will boil off before you launch; the pumps in the clamps keep everything topped off).
-* Finally, check out the staging list on the lower right. You want the engine and clamp to be in the same stage, and the fairing base and sides in a higher stage. Note that that higher stage will never actually be fired, only the first (lowest) stage.
+![](https://i.imgur.com/uUZHKo0.png)
+* Finally, check out the staging list on the lower right. You want your engine only in the first stage, then the launch clamp, then the fairing base and sides (if you didn't use fuselage fairings) at the top. Firing the engines before releasing the rocket makes sure that the engine ignites properly, and helps get through the initial firing period where engines have a higher failure rate. You don't need to worry about consuming fuel because the pump keeps the tank topped off. If your engine fails to ignite (use the F3 log to check), you can right-click the engine and manually activate it.
 
 With the rocket done, click the "Save" button, then the "Launch" button. If you have KCT installed (as you should) it will bring up a dialog. Choose to build the rocket, then exit the VAB, otherwise skip to Go For Launch. Now, click the KCT icon and it will show you a list of building vessels; click the warp-to button to warp to completion of the rocket. Once it's done, click the rollout button, then warp to completion of rollout. Finally, click the Launch button next to the vessel.
 
