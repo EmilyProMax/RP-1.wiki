@@ -43,6 +43,7 @@ Now it's time to go to Mission Control and grab yourself some contracts, so clic
 
 ## My First Rocket
 Enter the VAB, let's build our first sounding rocket! Dismiss the tip and then look to the left; you'll note that a fair few parts are marked "Non-RP0." This means that they are not properly placed or costed by RP-0. Some parts say "RP0 nocost"; these are parts in the correct tech node but don't have correct cost. If you want the full RP-0 experience, please don't use either of those sets of parts.
+
 We're going to build a small sounding rocket. The first thing to note about this rocket is that it will be unguided. You'll be able to stage (and shut off the engine if you wish) but you won't be able to make it pitch, yaw, or roll. For that reason, you'll need a very high off-the-pad thrust to weight ratio, but happily such a thing is very possible. There will be a warning dialog in the VAB throughout construction letting you know that the rocket is uncontrollable (it'll say insufficient avionics mass, but that's fine--the sounding rocket avionics core will never allow control).
 
 Building the rocket:
@@ -68,6 +69,7 @@ With the rocket done, click the "Save" button, then the "Launch" button. If you 
 
 ## Go for Launch!
 With your bird on the pad, it's time for launch! Once everything stabilizes, hit space (or whatever you bound stage to) and your engine will ignite. Hit space again to decouple the clamp and off you go! Make sure to do all your experiments once you're flying, and choose to transmit them all (pure-data experiments have no transmission penalty, and all experiments return full value the first time--no more grind). Note that there is no data from experiments done on Earth's surface, so don't expect to get anything from before launch (or later when landed or splashed, for recoverable vessels).
+
 If you break 50km and/or the biome you're over changes, take another set of readings.
 Now watch as your rocket makes a gentle arc and then impacts the ground (or the water, if you're far enough out).
 
@@ -88,7 +90,8 @@ The steps:
 * Click the buttons in the lower left to show Center of Mass and Center of Pressure (KSP calls the latter "center of lift").
 * Now add some fins to the Tiny Tim stage, making sure that they are large enough to have the blue CoL icon below the yellow/black CoM icon.
 * Finally rotate the whole craft again, then add the clamp back, and lastly reconfigure staging. The clamp and the solid booster and the liquid engine should be in the first stage (from the bottom), and the procedural decoupler should be in the next stage. We need to light the liquid engine at the same time as the solid engine to be sure it lights correctly; if we try to light it only at decouple, the drag the rocket's suffering may lead to the tank vapor being at the bottom of the tank rather than the top, and that can cause the engine to fail to ignite, reporting vapor in the feed lines.
-Save the vessel under a new name, then go through the process you went through for your first rocket to get this one to the pad. Choose "Recover Flight and Proceed" to recover any clamps or other debris on the pad; KCT needs a clean pad to launch.
+
+Save the vessel under a new name, then go through the process you went through for your first rocket to get this one to the pad. When prompted choose "Recover Flight and Proceed" to recover any clamps or other debris on the pad; KCT needs a clean pad to launch.
 
 ## Go for Launch 2.0
 With this sounding rocket, you should easily be able to clear 60km, and perhaps get rather higher. You might even reach the Karman line at 100km altitude! (if you do, see the next section for details on how to handle that). The launch procedure for this rocket is slightly more complicated: first stage to light the booster and sustainer and detach the clamp, then *immediately* stage again to decouple the now-spent booster (the booster only burns for 0.6 seconds). Then ride the rocket up, remembering to do a new set of experiments once you get over 50km in altitude, if you haven't yet, and if you reach a new biome.
@@ -102,8 +105,11 @@ Once you've reached space, remember to run all your experiments again and transm
 
 ## Moving On To New Things
 Back at the space center, go to the R&D building. We've got science to spend! After flying all the above missions, you should have plenty of science--on Hard settings, a minimum of 30 science. First, we're going to unlock Early Orbital Rocketry. That will get us some new engines and a new solid motor. Next, unlock Early Avionics. That will get us some 1950s-era guidance units and some new science cores--in particular, some cores that are lighter than the sounding rocket core. It will also get us two new science instruments. Finally, unlock Early Construction. That will give us the ability to build tanks and fairing bases 3.05m (10ft) in diameter, and it will unlock a new, lighter tank type (Default) which is a lighter version of Structural. Exit the R&D center.
+
 Good things take time however, and technology is no exception. Click the KCT icon to bring it up if it isn't showing, and click the Tech tab. Note that only one technology is being researched at a time, and that it (Early Orbital Rocketry) will take about two years to research at the current research rate. However, we can do something about that! Click the Upgrades button. You have a lot of cash on hand, so let's buy a couple points of upgrades (you probably also got a free point from Science). Now go to the R&D tab of the Upgrades window and sink that into the Development rate. At 8 science a year rather than 5 science a year, Early Orbital Rocketry will only take a year and a quarter to research. If you've got more funds, feel free to increase the R&D rate further.
 
 Now you have some choices. You can just warp until all three nodes are done researching and go directly to the next tutorial (Reaching Orbit), or you can continue to fly sounding rocket missions while you're waiting. Indeed, once Early Orbital Rocketry unlocks, you can upgrade your Aerobee Sustainer--load up an existing sounding rocket craft file, go to Action Groups, click on the engine, and then purchase and switch to one of the new configurations. That should let you stretch your sustainer stage, but remember to remove its existing propellants and autofill for the new engine's propellant ratios! You can also make multiple-stage sounding rockets using the Baby Sergeant as a final kick motor and a wide-body fuselage with the top a fairing inside which is the sounding rocket core, the instruments, and the Baby Sergeant. The upgraded sustainer engine will give you enough thrust to do the stage widening. You'll need to make some of those changes (engine swap, stage stretch, wide-body stage, multiple stages) if you want to take on the Sounding Rocket (Medium) contracts which have much higher required altitudes.
+
 Finally, if you have the cash, you can think about upgrading a building, say the launch pad or the tracking station, both of which you'll want at level 2 before very long.
+
 Once you've got all three nodes unlocked, proceed to the next tutorial, Reaching Orbit!
