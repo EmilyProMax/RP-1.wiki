@@ -1,5 +1,5 @@
 ## Introduction
-This tutorial will get you up and running in RP-0. We'll cover a couple of the easily-missed bits during installation, then dive right into gameplay. At the end of this tutorial you should have breached the Earth's atmosphere and have enough science to unlock the Early Orbital Rocketry node.
+This tutorial will get you up and running in RP-0. We'll cover a couple of the easily-missed bits during installation, then dive right into gameplay. At the end of this tutorial you should have breached the Earth's atmosphere and have enough science to unlock tech nodes required for orbital launches.
 
 ## Installation
 We suggest you install RP-0 via the CKAN.
