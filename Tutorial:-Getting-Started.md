@@ -16,9 +16,13 @@ We suggest you install RP-0 via the CKAN.
 Now it's time to start playing RP-0! Note that the first start will take a while to build the ModuleManager patch cache. When KSP finishes loading, the planet in the background will be Earth. Click Start. If you haven't yet, go into Settings and select Earth Time (rather than Kerbin time). Now choose to start a new game, pick your name and title, and then select your difficulty level. We recommend Moderate or Hard, but no matter what you choose change "Funds Penalties" to 100% since that controls building upgrade costs. When done, click accept and then click to start the game and away you go!
 
 ## At The Cape
-You find yourself at what looks like Cape Caneveral in the early evening of December 31st, 1950; it's January 1st 1951 over in Greenwich, England. The first thing you're going to want to do is dismiss the tip window. Now you need to deal with the settings windows: click close on the TAC Life Support window (accepting defaults), and click "Select Preset" on the Kerbal Construction Time window. Select the RP0 preset, and click save. Now click "Spend Upgrades" and then "Close" (we'll come back to this).
+You find yourself at what looks like Cape Caneveral in the early evening of December 31st, 1950; it's January 1st 1951 over in Greenwich, England.
 
-![](https://i.imgur.com/JWWdali.png)
+[![](http://i.imgur.com/S4i2q4el.jpg)](http://i.imgur.com/S4i2q4e.jpg)
+
+The first thing you're going to want to do is dismiss the tip window. Now you need to deal with the settings windows: click close on the TAC Life Support window (accepting defaults), and click "Select Preset" on the Kerbal Construction Time window. Select the RP0 preset, and click save. Now click "Spend Upgrades" and then "Close" (we'll come back to this).
+
+[![](http://i.imgur.com/T4MpJvhl.jpg)](http://i.imgur.com/T4MpJvh.jpg)
 
 The Space Center that greeted you, however, isn't *actually* the Cape; we're going to need to tell KSP that we want to be building and launching our rockets there. Head on over to the Tracking Center. You'll see Earth, with rocket icons sprinkled around. These are the various launch sites you can pick from. Spin the globe east until you find the icon labeled "US - Cape Canaveral":
 
@@ -32,7 +36,7 @@ Welcome to Cape Canaveral!
 
 Next we'll apply our first upgrades in KCT. Click the KCT icon on the upper right, and choose the Upgrades option. Sink all your points into the first VAB rate--we'll be building rockets to start with. Then click Close.
 
-![](https://i.imgur.com/unEHszI.png)
+[![](http://i.imgur.com/GEjjku8l.jpg)](http://i.imgur.com/GEjjku8.jpg)
 
 Your upgrade window should look something like this now:
 
@@ -52,9 +56,10 @@ Building the rocket:
 * Attach the thermometer and barometer to the top of the avionics ring, balancing each other.
 * Go to Action Group mode and add action groups for the "Perform experiment" option on the two instruments and your avionics core (the "Analyze Telemetry" option).
 * Now attach a Procedural Nosecone to the top of the avionics ring, and change the diameter to 0.3m and the length to whatever looks fairly streamlined (0.6m is probably good). Give it whatever texture you like.
+[![](http://i.imgur.com/QZDjldSl.jpg)](http://i.imgur.com/QZDjldS.jpg)
 * The nose section is completed; now add a procedural tank and place it under the avionics core. Make it, too, 0.3m wide, but relatively long (~1.6m). Change the type from Structural to Fuselage (if it's not already on Fuselage). Don't worry about the 86% utilization; for this type of tank, it's the approximate amount of the cylinder volume that's actually used by the capsule tank(s) inside, and 86% is about right for the two propellant tanks.
 * Attach an Aerobee Sustainer engine to the bottom of the tank, then right-click the tank and choose to autofill it with propellants for the engine (IRFNA and Aniline/Furfuryl Alchohol).
-![](https://i.imgur.com/U8tuTp7.png)
+[![](http://i.imgur.com/vTSXnS8l.jpg)](http://i.imgur.com/vTSXnS8.jpg)
 * Now add some fins to the base of the rocket, if you're using B9 proc wings you will need to use right-click drag on the sliders to get fine enough control. Once you've added the fins, right-click and set their strength to 0.3 to save mass (they'll be edge-on to the wind, so not much strength is needed).
 ![](https://i.imgur.com/0TJD4lD.png)
 * Examine your TWR. If it's less than ~2.75 at sea level (MechJeb->Delta V stats window, click All Stats, SLT column; KER->atmospheric mode, min TWR) then shorten your procedural tank. The high SLT is needed here so the rocket can quickly reach a speed where the fins can stabilize the rocket.
