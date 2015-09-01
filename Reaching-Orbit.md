@@ -35,5 +35,9 @@ With the engine attached, right-click on the first stage tank and autofill with 
 
 INSERTPIC
 
+With the LV complete, it's time to add some launch clamps. Add a few clamps and set them to have their pumps enabled. Finally, double-check and fix the staging. Place the decoupler for the interstage at the bottom of the craft in the top stage (you'll never want to decouple it). Place the interstage that joins the first and second stages in the same stage as the AJ10. Then the clamps in the next stage, and finally the RD-103. This will ensure that your main engine will ignite and have enough time to build up thrust before you release the clamps. For first-second stage separation and ignition, you then stage when there's less than a second of lower-stage burn left: that will ensure the upper stage is under positive acceleration at engine light, avoiding ullage issues. Above that point, the staging should be the same as was discussed above. See the following picture.
+
+INSERTPIC
+
 ### Sim Tests
-With the LV done, it's time to try it out in the simulator. Click the launch button, and this time choose Simulate. Accept the defaults. Once on the pad, try flying the craft; if you explode or otherwise suffer a mishap, or just want to try again, click the KCT icon and choose Restart Simulation.
+With the LV done, it's time to try it out in the simulator. Click the launch button, and this time choose Simulate. Accept the defaults. Once on the pad, try flying the craft; if you explode or otherwise suffer a mishap, or just want to try again, click the KCT icon and choose Restart Simulation. You should pitch over at about 90m/s and follow prograde until about 5 degrees pitch, passing 45 degrees pitch at about 900m/s. At second stage burnout, coast to apogee and use RCS to keep aligned with 90 degrees heading, 0 degrees pitch. At T-10 seconds to apogee, fire the spin rockets, stage, and fire the kick stages in succession. Orbit! It will probably be something like 31,000 x 400km (since your payload is so light).
