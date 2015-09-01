@@ -1,6 +1,6 @@
 ## What would you recommend as a first launch?
 
-Great question! We have a [Getting Started Tutorial](https://github.com/KSP-RO/RP-0/wiki/Tutorial-Getting-Started) that can help you get flying in no time.
+Great question! We have a [Getting Started Tutorial](https://github.com/KSP-RO/RP-0/wiki/Tutorial:-Getting-Started) that can help you get flying in no time.
 
 ## How do I rescale my parachutes?
 
