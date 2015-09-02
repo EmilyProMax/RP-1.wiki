@@ -39,9 +39,9 @@ The actual calculation is:
 
 This means that
 
-a. In the early game, you can assume that every antenna will have 100x it's nominal range. The Sputnik whip antenna is good for GEO, and the Communotron-16 (the stock starting antenna) can talk back to earth from the moon. If you lose connection, it's usually because you have no line of sight to a DSN ground station.
+* In the early game, you can assume that every antenna will have 100x it's nominal range. The Sputnik whip antenna is good for GEO, and the Communotron-16 (the stock starting antenna) can talk back to earth from the moon. If you lose connection, it's usually because you have no line of sight to a DSN ground station.
 
-b. Two equal antennae will have their ranges doubled when talking to each other, that is, two Communotron-16 can still talk to each other from 8Mm apart. They are entirely suitable to build an early comm network.
+* Two equal antennae will have their ranges doubled when talking to each other, that is, two Communotron-16 can still talk to each other from 8Mm apart. They are entirely suitable to build an early comm network.
 
 For example, a 200km sounding rocket core can talk to a 75,000km ground station (all launch sites and MSTN sites) at a maximum range of
 200 + Min(200 x 100, Sqrt(200 x 75,000))
