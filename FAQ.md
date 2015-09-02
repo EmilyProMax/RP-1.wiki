@@ -24,3 +24,30 @@ Use a launch clamp. It'll keep your charge fresh until launch.
 6. Move the staging order as desired, noting that if you're not using KJR the decoupler built into the base does nothing, the thing will only decouple when all fairings have.
 
 Note that it's the *fairings themselves* which are holding the upper stage in place. When you decouple them, the joints disappear, and everything separates as intended.
+
+## My antenna says it has a range of 200km but I can connect farther than that! Why?
+
+(Thanks to Laie/@Schnobs)
+
+RP-0 uses the so-called "root model" for antenna ranges, and allows stacking of omni antenna ranges. The Remotetech wiki has a chapter on this, but here's the basics in brief: an excellent transmitter/receiver on one end can connect to a puny whip antenna over a distance that vastly exceeds the whip's nominal range. And RO includes a lot of groundstations for Earth, with either 75,000km range (launch sites and Mercury Space Tracking Network stations) or 1,000,000,000km (Deep Space Network stations).
+
+The actual calculation is:
+1. Determine the ranges of the two nodes. If they are communicating by dish, that's merely the maximum dish ranges of the two nodes. If a node is using omni antennae, however, the range is the sum of the omni ranges (so 4x 4,000km omnis = 16,000km).
+2. Determine which of the two nodes has a smaller range.
+3. Determine the range between the nodes. That is: (the smaller range) + SQRT(range1 * range2), capped at a maximum of 100x the smaller range if at least one is an omni, or 1000x the smaller dish range.
+
+This means that
+a) In the early game, you can assume that every antenna will have 100x it's nominal range. The Sputnik whip antenna is good for GEO, and the Communotron-16 (the stock starting antenna) can talk back to earth from the moon. If you lose connection, it's usually because you have no line of sight to a DSN ground station.
+
+b) Two equal antennae will have their ranges doubled when talking to each other, that is, two Communotron-16 can still talk to each other from 8Mm apart. They are entirely suitable to build an early comm network.
+
+For example, a 200km sounding rocket core can talk to a 75,000km ground station (all launch sites and MSTN sites) at a maximum range of
+200 + Min(200 x 100, Sqrt(200 x 75,000))
+which becomes
+200 + Min(20,000, Sqrt(15,000,000))
+which becomes
+200 + Min(20,000, 3873)
+which becomes 200 + 3873
+So talking to that ground station, it has a maximum range of 4,073km.
+
+However, RO also includes three Deep Space Network stations, with ranges of 1,000,000,000km. That means that when talking to a 200km probe, the maximum range between them is 20,200km (the maximum possible for the 200km core). If you then added a Comm16 or two, you could reach the Moon.
