@@ -51,7 +51,7 @@ For example, a 200km sounding rocket core can talk to a 75,000km ground station 
 
 200 + Min(20,000, 3873) which becomes
 
-200 + 3873
+200 + 3,873
 
 So talking to that ground station, it has a maximum range of 4,073km.
 
