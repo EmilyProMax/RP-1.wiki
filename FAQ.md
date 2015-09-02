@@ -32,11 +32,13 @@ Note that it's the *fairings themselves* which are holding the upper stage in pl
 RP-0 uses the so-called "root model" for antenna ranges, and allows stacking of omni antenna ranges. The Remotetech wiki has a chapter on this, but here's the basics in brief: an excellent transmitter/receiver on one end can connect to a puny whip antenna over a distance that vastly exceeds the whip's nominal range. And RO includes a lot of groundstations for Earth, with either 75,000km range (launch sites and Mercury Space Tracking Network stations) or 1,000,000,000km (Deep Space Network stations).
 
 The actual calculation is:
+
 1. Determine the ranges of the two nodes. If they are communicating by dish, that's merely the maximum dish ranges of the two nodes. If a node is using omni antennae, however, the range is the sum of the omni ranges (so 4x 4,000km omnis = 16,000km).
 2. Determine which of the two nodes has a smaller range.
 3. Determine the range between the nodes. That is: (the smaller range) + SQRT(range1 * range2), capped at a maximum of 100x the smaller range if at least one is an omni, or 1000x the smaller dish range.
 
 This means that
+
 a) In the early game, you can assume that every antenna will have 100x it's nominal range. The Sputnik whip antenna is good for GEO, and the Communotron-16 (the stock starting antenna) can talk back to earth from the moon. If you lose connection, it's usually because you have no line of sight to a DSN ground station.
 
 b) Two equal antennae will have their ranges doubled when talking to each other, that is, two Communotron-16 can still talk to each other from 8Mm apart. They are entirely suitable to build an early comm network.
