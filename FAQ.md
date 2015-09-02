@@ -43,13 +43,16 @@ This means that
 
 * Two equal antennae will have their ranges doubled when talking to each other, that is, two Communotron-16 can still talk to each other from 8Mm apart. They are entirely suitable to build an early comm network.
 
-For example, a 200km sounding rocket core can talk to a 75,000km ground station (all launch sites and MSTN sites) at a maximum range of
-200 + Min(200 x 100, Sqrt(200 x 75,000))
-which becomes
-200 + Min(20,000, Sqrt(15,000,000))
-which becomes
-200 + Min(20,000, 3873)
-which becomes 200 + 3873
+For example, a 200km sounding rocket core can talk to a 75,000km ground station (all launch sites and MSTN sites) at a maximum range of:
+
+200 + Min(200 x 100, Sqrt(200 x 75,000)) which becomes
+
+200 + Min(20,000, Sqrt(15,000,000)) which becomes
+
+200 + Min(20,000, 3873) which becomes
+
+200 + 3873
+
 So talking to that ground station, it has a maximum range of 4,073km.
 
 However, RO also includes three Deep Space Network stations, with ranges of 1,000,000,000km. That means that when talking to a 200km probe, the maximum range between them is 20,200km (the maximum possible for the 200km core). If you then added a Comm16 or two, you could reach the Moon.
