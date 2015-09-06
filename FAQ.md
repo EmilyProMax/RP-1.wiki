@@ -29,30 +29,30 @@ Note that it's the *fairings themselves* which are holding the upper stage in pl
 
 (Thanks to Laie/@Schnobs)
 
-RP-0 uses the so-called "root model" for antenna ranges, and allows stacking of omni antenna ranges. The Remotetech wiki has a chapter on this, but here's the basics in brief: an excellent transmitter/receiver on one end can connect to a puny whip antenna over a distance that vastly exceeds the whip's nominal range. And RO includes a lot of groundstations for Earth, with either 75,000km range (launch sites and Mercury Space Tracking Network stations) or 1,000,000,000km (Deep Space Network stations).
+RP-0 uses the so-called "root model" for antenna ranges, and allows stacking of omni antenna ranges. The Remotetech wiki has a chapter on this, but here's the basics in brief: an excellent transmitter/receiver on one end can connect to a puny whip antenna over a distance that vastly exceeds the whip's nominal range. And RO includes a lot of groundstations for Earth, with either 75,000km range (launch sites and Mercury Space Tracking Network stations) or 500,000,000km (Deep Space Network stations).
 
 The actual calculation is:
 
 1. Determine the ranges of the two nodes. If they are communicating by dish, that's merely the maximum dish ranges of the two nodes. If a node is using omni antennae, however, the range is the sum of the omni ranges (so 4x 4,000km omnis = 16,000km).
 2. Determine which of the two nodes has a smaller range.
-3. Determine the range between the nodes. That is: (the smaller range) + SQRT(range1 * range2), capped at a maximum of 100x the smaller range if at least one is an omni, or 1000x the smaller dish range.
+3. Determine the range between the nodes. That is: (the smaller range) + SQRT(range1 * range2), capped at a maximum of 100x the smaller omni range, or 1000x the smaller dish range.
 
 This means that
 
-* In the early game, you can assume that every antenna will have 100x it's nominal range. The Sputnik whip antenna is good for GEO, and the Communotron-16 (the stock starting antenna) can talk back to earth from the moon. If you lose connection, it's usually because you have no line of sight to a DSN ground station.
+* In the early game, you can assume that every antenna will have 100x it's nominal range. The Sputnik whip antenna is good for geostationary, and the Communotron-16 (the stock starting antenna) can talk back to earth from the moon. If you lose connection during ascent or in low earth orbit, it's usually not due to a lack of antenna range, but because all ground stations are behind the horizon. 
 
 * Two equal antennae will have their ranges doubled when talking to each other, that is, two Communotron-16 can still talk to each other from 8Mm apart. They are entirely suitable to build an early comm network.
 
 For example, a 200km sounding rocket core can talk to a 75,000km ground station (all launch sites and MSTN sites) at a maximum range of:
 
-200 + Min(200 x 100, Sqrt(200 x 75,000)) which becomes
+Min(200 ; 75,000) + Sqrt(200 x 75,000) which becomes
 
-200 + Min(20,000, Sqrt(15,000,000)) which becomes
-
-200 + Min(20,000, 3873) which becomes
+200 + Sqrt(15,000,000)) which becomes
 
 200 + 3,873
 
 So talking to that ground station, it has a maximum range of 4,073km.
 
-However, RO also includes three Deep Space Network stations, with ranges of 1,000,000,000km. That means that when talking to a 200km probe, the maximum range between them is 20,200km (the maximum possible for the 200km core). If you then added a Comm16 or two, you could reach the Moon.
+However, RO also includes three Deep Space Network stations, with ranges of 500,000,000km. When talking to a 200km probe, the maximum range between them is 20,000km (the formula resolves to 10000200km, but omnis are limited to 100x their nominal range). A Comm16 (4000km nominal) can reach the Moon, ~370,000km from Earth.
+
+Incidentally, the three DSN stations are placed in such a fashion that once you're more than 10-20,000km from Earth and anywhere between +-55° of Earth's equator, you will always be in view of at least one of them. The only times when your Comm16-equipped lunar probe will have no link are (possibly) in low earth orbit, and (certainly) when it is behind the Moon.
