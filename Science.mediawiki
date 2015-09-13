@@ -1,0 +1,10 @@
+# Science boundary for bodies
+
+* Venus flying high: >22km, space high: > 200km 
+* Earth flying high: >50km, space high: > 35786km
+* Moon >7km, >200km. 
+
+* Mars flying high: >12km, space high: > 2000km
+
+
+This can be found in GameData/RealSolarSystem/RSSKopernicus.cfg.
