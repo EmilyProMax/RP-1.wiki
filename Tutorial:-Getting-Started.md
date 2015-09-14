@@ -117,4 +117,4 @@ Now you have some choices. You can just warp until all three nodes are done rese
 
 Finally, if you have the cash, you can think about upgrading a building, say the launch pad or the tracking station, both of which you'll want at level 2 before very long.
 
-Once you've got all three nodes unlocked, proceed to the next tutorial, Reaching Orbit!
+Once you've got all three nodes unlocked, proceed to the next tutorial, **[[Reaching Orbit|Tutorial: Reaching Orbit]]**!
