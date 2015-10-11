@@ -7,4 +7,5 @@ flying low/high info can be found on GameData/RealSolarSystem/RSSKopernicus.cfg.
 and in 
 [GameData/RP-0/Science/BodyScienceParams.cfg] (https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodyScienceParams.cfg)  
 
+# Science values for various situations
 
