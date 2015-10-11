@@ -1,10 +1,17 @@
 # Science boundary for bodies
 
+can be found on [RSS wiki] (https://github.com/NathanKell/RealSolarSystem/wiki/InSpaceHigh-and-InSpaceLow) 
+
+flying low/high info can be found on GameData/RealSolarSystem/RSSKopernicus.cfg. 
+
+and in 
+[GameData/RP-0/Science/BodyScienceParams.cfg] (https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodyScienceParams.cfg)  
+
+
+
 * Venus flying high: >22km, space high: > 200km 
 * Earth flying high: >50km, space high: > 35786km
 * Moon >7km, >200km. 
-
 * Mars flying high: >12km, space high: > 2000km
-
 
 This can be found in GameData/RealSolarSystem/RSSKopernicus.cfg.
