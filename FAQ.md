@@ -57,3 +57,7 @@ Min(200 ; 75,000) + Sqrt(200 x 75,000) which becomes
 So talking to that ground station, it has a maximum range of 4,073km.
 
 However, RO also includes three Deep Space Network stations, with ranges of 114,000,000,000km. The comm range between a DSN station and a 200km probe core is 20,000km: the formula resolves to a much larger number, but omnis are limited to 100x their nominal range (actually, the DSN so far overpowers all omnis in the game that you can always assume the 100x value for omnis *when talking to earth* -- communication between vessels is another matter, of course).
+
+## Why can't my Kerbal plant a flag when our Astronaut Complex is level 2 and clearly says "Kerbals can place Flags"?
+
+Due to a stock bug RP-0 doesn't allow this until level 3.  Sorry kids.
