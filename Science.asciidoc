@@ -1,11 +1,11 @@
 # Science boundary for bodies
 
-can be found on [RSS wiki] (https://github.com/NathanKell/RealSolarSystem/wiki/InSpaceHigh-and-InSpaceLow) 
+can be found on https://github.com/NathanKell/RealSolarSystem/wiki/InSpaceHigh-and-InSpaceLow[RSS wiki]
 
-flying low/high info can be found on GameData/RealSolarSystem/RSSKopernicus.cfg. 
+flying low/high info can be found on https://github.com/NathanKell/RealSolarSystem/blob/master/RealSolarSystem/RealSolarSystem.cfg[GameData/RealSolarSystem/RealSolarSystem.cfg].
 
 and in 
-[GameData/RP-0/Science/BodyScienceParams.cfg] (https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodyScienceParams.cfg)  
+https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodyScienceParams.cfg[GameData/RP-0/Science/BodyScienceParams.cfg]
 
 # Science values for various situations (as of RP-0 V0.39)
 
