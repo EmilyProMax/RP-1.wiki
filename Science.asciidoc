@@ -1,7 +1,7 @@
 ### Science values for various situations
 
 |=====
-| *Body*  | *landed* | *flyLow* | *boundary* | *flyHigh* | *Spacelow* | *boundary* | *SpaceHigh* |*recovery*
+| *Body*  | *landed* | *flyLow* | *Border* | *flyHigh* | *Spclow* | *Border* | *SpcHigh* |*recovery*
 | *Earth* |  0.00001 |     0.25 | 50000      | 0.5       | 0.75       | 35786000   | 1.0           |1.0 
 | Moon |  4.0      |            |          |              | 1.75     | 150000     | 1.5           |2.5 
 | *Mars* |  10.0     | 7.0      | 12000    |   6.0      | 5.0        | 2000000    | 4.0           |3.0
