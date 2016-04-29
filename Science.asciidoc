@@ -1,40 +1,34 @@
-# Science boundary for bodies
-
-can be found on https://github.com/NathanKell/RealSolarSystem/wiki/InSpaceHigh-and-InSpaceLow[RSS wiki]
-
-flying low/high info can be found on https://github.com/NathanKell/RealSolarSystem/blob/master/RealSolarSystem/RealSolarSystem.cfg[GameData/RealSolarSystem/RealSolarSystem.cfg].
-
-and in 
-https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodyScienceParams.cfg[GameData/RP-0/Science/BodyScienceParams.cfg]
-
-# Science values for various situations (as of RP-0 V0.39)
+### Science values for various situations
 
 |=====
-| *Body*  | *landed* | *splash* | *flyLow* | *flyHigh* | *Spacelow* | *SpaceHigh* |*recovery*
-| *Earth* |  0.00001 |   0.00001   |  0.25       | 0.5          | 0.75         | 1.0           |1.0 
-| Moon |  4.0      |             |             |              | 1.75         | 1.5           |2.5 
-| *Mars* |  10.0     |             |    7.0      |   6.0        | 5.0          | 4.0           |5.0
-| Deimos |  7.0    |             |             |              | 4.0          | 4.0           |4.0 
-| Phobos |  7.0    |             |             |              | 4.0          | 4.0           |4.0 
-| *Venus* |  20.0    |             |    12.0     |   7.0        | 5.0          | 4.0           |5.0
-|=====
+| *Body*  | *landed* | *flyLow* | *boundary* | *flyHigh* | *Spacelow* | *boundary* | *SpaceHigh* |*recovery*
+| *Earth* |  0.00001 |     0.25 | 50000      | 0.5       | 0.75       | 35786000   | 1.0           |1.0 
+| Moon |  4.0      |            |          |              | 1.75     | 150000     | 1.5           |2.5 
+| *Mars* |  10.0     | 7.0      | 12000    |   6.0      | 5.0        | 2000000    | 4.0           |3.0
+| Deimos |  7.0    |            |          |              | 4.0      | 5000       | 4.0           |3.0 
+| Phobos |  7.0    |            |          |              | 4.0      | 5000       | 4.0           |3.0 
+| *Venus* |  20.0    |    12.0  | 22000    |   7.0        | 5.0      | 2000000    | 4.0           |3.0
+| *Jupiter* | 40.0  |    24.0  | 186000   |  15.0        | 10.0     | 40000000   | 6.0           |6.0 
+| *Mercury* |  40.0 |    29.0   | 27000    | 21.0          | 9.0     | 2000000    | 5.0           | 4.5
+| Io        | 30.0    |   24.0  | 18000    |  15.0        | 15.0     | 500000     | 8.0           |6.0 
+| Europa    | 30.0    |   24.0  | 10000    |  15.0        | 15.0     | 500000     | 8.0           |6.0 
+| Ganymede  | 30.0    |   24.0  | 18000    |  15.0        | 15.0     | 500000     | 8.0           |6.0 
+| Callisto  | 30.0    |   24.0  | 18000    |  15.0        | 15.0     | 500000     | 8.0           |6.0 
+| *Saturn*  | 40.0   |    26.0  | 410000   |  17.0        | 12.0     | 30000000   | 8.0           |8.0 
+| Titan    |  35.0   |    26.0  | 80000    |  17          | 15.0     | 500000     | 10.0          |8.0
+| Dione    |  35.0   |    26.0  | 5000     |  17          | 15.0     | 50000      | 10.0          |8.0
+| Encedalus | 35.0   |    26.0  | 2000     |  17          | 15.0     | 14000      | 10.0          |8.0
+| Iapetus  |  35.0   |    26.0  | 2500     |  17          | 15.0     | 10000      | 10.0          |8.0
+| Mimas    |  35.0   |    26.0  | 1000     |  17          | 15.0     | 7000       | 10.0          |8.0
+| Rhea     |  35.0   |    26.0  | 5000     |  17          | 15.0     | 50000      | 10.0          |8.0
+| Tethys   |  35.0   |    26.0  | 5000     |  17          | 15.0     | 50000      | 10.0          |8.0
+| *Uranus* |  40.0   |    28.0  | 191000   |  20          | 18.0     | 30000000   | 13.0           |10.0 
+| *Neptune* |  40.0   |    29.0  | 191000   |  21.0        | 20.0     | 30000000   | 15.0           |11.0
+| Triton   |  40.0   |    29.0  | 7000     |  21.0        | 23.0     | 80000      | 18.0          |11.0 
+| *Pluto*  |  50.0    |    29.0  | 18000    |  21.0        | 30.0     | 10000      | 25.0          | 12.0
+| Charon   |  50.0    |    29.0  | 1000    |  21.0        | 30.0     | 5000       | 25.0          | 12.0
 
-# proposed Science values (not yet implemented)
-|=====
-| *Body*  | *landed* | *splash* | *flyLow* | *flyHigh* | *Spacelow* | *SpaceHigh* |*recovery*
-| *Jupiter* |       |             |    24        |  15          | 10.0          | 6.0           |8.0 
-| Io        | 30    |             |         |            | 15.0          | 8.0           |10.0 
-| Europa   |  30    |             |         |            | 15.0          | 8.0           |10.0 
-| Ganymede |  30    |             |         |            | 15.0          | 8.0           |10.0 
-| Callisto |  30     |             |        |            | 15.0          | 8.0           |10.0 
-| *Saturn* |       |             |    26        |  17          | 12.0          | 8.0           |10.0 
-| Titan    |  35   |             |    26        |  17          | 15.0          | 10.0           |15.0
-| *Uranus* |       |             |    28        |  20          | 14.0          | 10.0           |12.0 
-| *Neptun* |       |             |    29        |  21          | 15.0          | 11.0           |13.0 
-| Pluto   |  40    |             |         |            | 18.0          | 14.0           |20.0 
-| Mercury   |  40    |             |         |            | 18.0          | 14.0           |20.0 
 |=====
 
 
-
-
+Sources: https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodyScienceParams.cfg[BodyScienceParams.cfg] as of RP-0 v0.47 for science values and RSS v10.6.2 configs for boundaries
