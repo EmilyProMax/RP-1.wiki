@@ -66,4 +66,4 @@ Due to a stock bug RP-0 doesn't allow this until level 3.  Sorry kids.
 
 Create a folder in GameData called NoNonRp0.  There are hooks in the RP0 ModuleManager config that will see that directory and assign the parts to an invalid node in the tech tree.  See the code [here](https://github.com/KSP-RO/RP-0/blob/2c6d0c75dc3a7bae297ca6d956b1a183b2ca9f25/GameData/RP-0/NonRP0.cfg#L34-L35)
 
-Note that this will still load the parts, but they will be inaccessible via the techtree and removed from the editor menu.
+Note that this will still load the parts, but they will be inaccessible via the tech tree and removed from the editor menu.
