@@ -1,3 +1,5 @@
+[RP-0 Kerbal Forum Thread](http://forum.kerbalspaceprogram.com/index.php?/topic/162117-122-realistic-progression-zero-rp-0-lightweight-realismoverhaul-career-v054-june-15/)
+
 ## What would you recommend as a first launch?
 
 Great question! We have a [Getting Started Tutorial](https://github.com/KSP-RO/RP-0/wiki/Tutorial:-Getting-Started) that can help you get flying in no time.
