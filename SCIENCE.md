@@ -3,7 +3,7 @@ In RP-1, science operations are different than in stock KSP and in older version
 The experiments are broken up into different science disciplines. Some of these experiments only have one tier, and they will provide the full amount of science available for that experiment. Other experiments will have multiple tiers of parts that can gather only a percentage of the full science available.
 
 # SCIENCE EXPERIMENTS
-## Biological Sample
+## Biological Sample(#bio-sample)
 The Biological Sample represents the many different types of organisms that have been sent to space to study.
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
@@ -441,7 +441,7 @@ Total Science Possible: 25% (5.0)
 
 **Tier 3**  
 Name: Improved TV Camera  
-Tech: Deep Space Science Experiments
+Tech: Deep Space Science Experiments  
 Transmission Capability: 100%  
 Total Science Possible: 50% (10.0)  
 
