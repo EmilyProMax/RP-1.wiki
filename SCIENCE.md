@@ -3,7 +3,7 @@ In RP-1, science operations are different than in stock KSP and in older version
 The experiments are broken up into different science disciplines. Some of these experiments only have one tier, and they will provide the full amount of science available for that experiment. Other experiments will have multiple tiers of parts that can gather only a percentage of the full science available.
 
 # SCIENCE EXPERIMENTS
-## Biological Sample(#bio-sample)
+## [Biological Sample](#bio-sample)
 The Biological Sample represents the many different types of organisms that have been sent to space to study.
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
