@@ -3,7 +3,13 @@ In RP-1, science operations are different than in stock KSP and in older version
 The experiments are broken up into different science disciplines. Some of these experiments only have one tier, and they will provide the full amount of science available for that experiment. Other experiments will have multiple tiers of parts that can gather only a percentage of the full science available.
 
 # SCIENCE EXPERIMENTS
-## [Biological Sample](#bio-sample)
+
+|    [Bio Sample](#biological-sample)    |    [Cosmic Ray](#cosmic-ray-science)    |              [Crew Report](#crew-report)              |                 [EVA Report](#eva-report)                | [Imaging Spectrometry](#imaging-spectrometry) | [Infrared Radiometry](#infrared-radiometry) |
+|:--------------------------------------:|:---------------------------------------:|:-----------------------------------------------------:|:--------------------------------------------------------:|:---------------------------------------------:|:-------------------------------------------:|
+|     [Magnetic Scan](#magnetic-scan)    | [Mass Spectrometry](#mass-spectrometry) | [Micrometeorite Detection](#micrometeorite-detection) | [Orbital Perturbation](#orbital-perturbation-experiment) |          [Photography](#photography)          |       [Pressure Scan](#pressure-scan)       |
+| [RPWS](#radio-and-plasma-wave-science) | [SIGINT](#signals-intelligence-sigint)  | [Surface Sample](#surface-sample)                     | [Telemetry Analysis](#telemetry-analysis)                | [Temperature Scan](#temperature-scan)         | [Visible Imaging](#visible-imaging)         |
+
+## Biological Sample
 The Biological Sample represents the many different types of organisms that have been sent to space to study.
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
@@ -330,7 +336,7 @@ Transmission Capability: 100%
 Total Science Possible: 100% (10.0)  
 
 
-## Signals Intelligence (SIGINT)
+## Signals Intelligence SIGINT
 SIGINT satellites are designed to use very large communications dishes in order to listen into transmissions on Earth.
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
