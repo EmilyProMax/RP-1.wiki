@@ -132,12 +132,12 @@ Total Science Possible: 50% (5.0)
 
 **Tier 3**  
 Name: Two-Channel Infrared Radiometer  
-Tech: Deep Space Science Experiments
+Tech: Deep Space Science Experiments  
 Transmission Capability: 100%  
 Total Science Possible: 75% (7.5)  
 
 **Tier 4**  
-Name: Pressure Modulated Infrared Radiometer (PMIRR)
+Name: Pressure Modulated Infrared Radiometer (PMIRR)  
 Tech: Sample Return Science  
 Transmission Capability: 100%  
 Total Science Possible: 100% (10)  
@@ -198,13 +198,13 @@ Total Science Possible: 50% (5.0)
 
 **Tier 3**  
 Name: Quadropole Mass Spectrometer  
-Tech: Lunar Exploration Era Science
+Tech: Lunar Exploration Era Science  
 Transmission Capability: 100%  
 Total Science Possible: 75% (7.5)  
 
 **Tier 4**  
-Name: Gas-Chromatograph-Mass Spectrometer (GC/MS)
-Tech: Deep Space Science Experiments
+Name: Gas-Chromatograph-Mass Spectrometer (GC/MS)  
+Tech: Deep Space Science Experiments  
 Transmission Capability: 100%  
 Total Science Possible: 100% (10) 
 
@@ -239,10 +239,10 @@ Total Science: 5
 Tiers: 1  
 
 ### PART INFORMATION
-Name: Orbital Perturbation Experiment
+Name: Orbital Perturbation Experiment  
 Tech: Satellite Era Science  
 Transmission Capability: 100%  
-Total Science Possible: 100% (5.0)
+Total Science Possible: 100% (5.0)  
 
 
 ## Photography  
@@ -276,7 +276,7 @@ Total Science Possible: 100% (10.0)
 
 **Tier 4**  
 Name: Ultra Resolution Digital Imaging Camera  
-Tech: Deep Space Science Experiments
+Tech: Deep Space Science Experiments  
 Transmission Capability: 100%  
 Total Science Possible: 100% (10) 
 
@@ -358,3 +358,101 @@ Name: Advanced SIGINT Satellite
 Tech: Sample Return Science  
 Transmission Capability: 100%  
 Total Science Possible: 100% (300.0)  
+
+
+## Surface Sample
+The Surface Sample is completed by any crew and also by one part. It represents the samples that are analyzed on site, or returned to Earth from other planetary bodies.
+
+| Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
+|:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
+|       Biome      |          —         |       —      |       —       |      —      |       —      |
+
+Total Science: 40  
+Tiers: 1  
+
+### PART INFORMATION
+Name: All Crew  
+Tech: Reasearch & Development Upgrade  
+Transmission Capability: 25%  
+Total Science Possible: 100%  
+
+Name: Soil Mechanics Surface Sampler  
+Tech: Interplanetary Era Science  
+Transmission Capability: 25%  
+Total Science Possible: 50%  
+
+
+## Telemetry Analysis
+The Telemetry Analysis is available on all craft that can be controlled. It represents the signals sent to and from spacecraft to determine location, health and other parameters.
+
+| Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
+|:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
+|       Biome      |        Biome       |     Biome    |     Biome     |    Biome    |    Global    |
+
+Total Science: 3  
+Tiers: 1  
+
+### PART INFORMATION
+Name: All Craft  
+Tech: Start  
+Transmission Capability: 100%  
+Total Science Possible: 100%  
+
+
+## Temperature Scan
+The Temperature Scan is a very simple experiment that returns the temperature of the location where the spacecraft is.
+
+| Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
+|:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
+|       Biome      |        Biome       |     Biome    |     Biome     |    Global   |    Global    |
+
+Total Science: 5  
+Tiers: 1  
+
+### PART INFORMATION
+Name: Thermometer  
+Tech: Start  
+Transmission Capability: 100%  
+Total Science Possible: 100%  
+
+
+## Visible Imaging
+Almost all of the iconic images we have of space were taken by visible imaging devices. These devices range from the earliest images sent back from Luna 3 up to the high quality images received from Juno.
+
+| Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
+|:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
+|       Biome      |          —         |       —      |       —       |    Biome    |     Biome    |
+
+Total Science: 20  
+Tiers: 5  
+
+### PART INFORMATION
+**Tier 1**  
+Name: Early Television Camera  
+Tech: Satellite Era Science  
+Transmission Capability: 100%  
+Total Science Possible: 10% (2.0)  
+
+**Tier 2**  
+Name: Basic TV Camera  
+Tech: Interplanetary Era Science  
+Transmission Capability: 100%  
+Total Science Possible: 25% (5.0)  
+
+**Tier 3**  
+Name: Improved TV Camera  
+Tech: Deep Space Science Experiments
+Transmission Capability: 100%  
+Total Science Possible: 50% (10.0)  
+
+**Tier 4**  
+Name: Advanced Visible Imaging Device  
+Tech: Exploration Era Science  
+Transmission Capability: 100%  
+Total Science Possible: 75% (15) 
+
+**Tier 5**  
+Name: High Resolution Imaging Device  
+Tech: Advanced Science Experiments    
+Transmission Capability: 100%  
+Total Science Possible: 100% (20) 
