@@ -57,7 +57,6 @@ Total Science Possible: 100%
 **Suborbital,** solar flux not detected but 1d data set maps local magnetic field and trapped pockets of charged particles
 **Flyby,** long enough to detect some solar flux, detects outer bands and partially characterizes shape of belts or their lack.
 
-
 Map trapped charged particles in magnetic fields and basic cosmic ray data(rate), detect radioisotopes in atmospheres and surface elements
 
 
@@ -69,7 +68,8 @@ The Crew Report is available on all crewed vessels and represents the informatio
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |     Biome    |     Biome     |    Biome    |    Global    |
 
-
+**Suborbital,**  understand impact on health and pilot performance during ascent descent of craft, relay details not otherwise gathered by animals and instruments
+**Flyby,** Catches transient events and manages to time important information gathering and correct for delayed communications effects
 
 Total Science: 5  
 Tiers: 1  
@@ -81,6 +81,7 @@ Transmission Capability: 100%
 Total Science Possible: 100%  
 
 
+
 ## EVA Report
 [Top](#science-experiments)  
 The EVA Report is completed by any crew. It represents the Extra Vehicular activities that take space outside of the spacecraft.
@@ -88,6 +89,9 @@ The EVA Report is completed by any crew. It represents the Extra Vehicular activ
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |       —      |       —       |    Global   |    Global    |
+
+**Suborbital,**  understand impact on health and pilot performance during EVA, relay details not otherwise gathered by animals and instruments
+**Flyby,** 
 
 Understand eva kinematics, get naked eye observations of planet and features like geology, detect transient events outside instrumentation.
 
@@ -108,6 +112,9 @@ Imaging Spectrometry is a discipline that takes images in the non-visible light 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |         —        |          —         |       —      |       —       |     Biome   |     Biome    |
+
+**Suborbital,**  Limited observing time and path
+**Flyby,** singel pass limits area of observation, observation must be adjusted based on distance and further measurement gather wider field but lower resolution data. (fuzzy side of Pluto)
 
 detect various elements and chemical compounds by spectral lines
 Might want to add landed since some lander instruments are based on IR/UV spectroscopy or ignore and assume built into sample experiments
@@ -149,6 +156,9 @@ Infrared Radiometry measures the thermal emissions and temperatures.
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |         —        |          —         |       —      |       —       |     Biome   |     Biome    |
 
+**Suborbital,**  Limited observing time and path
+**Flyby,** singel pass limits area of observation, observation must be adjusted based on distance and further measurement gather wider field but lower resolution data. 
+
 Total Science: 10  
 Tiers: 4  
 
@@ -185,6 +195,9 @@ Magnetic Scanning is used to understand the magnetic fields that exist around pl
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |                    |       —      |       —       |    Biome    |    Global    |
+
+**Suborbital,**  Limited observing time and path but good altitude 1d data set
+**Flyby,** single pass limits area of observation, shape is characterized but not fully.  Important flyby https://saturn.jpl.nasa.gov/magnetometer/ lead to doing repeated flybys.
 
 Flying magnetometers are very common instruments as are towed surface ship ones. obviously most of the work on them is military in nature. however https://en.wikipedia.org/wiki/Aeromagnetic_survey
 
@@ -257,6 +270,9 @@ Micrometeorite Detection is used to understand the speed, composition and freque
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |      Global*     |          —         |       —      |       —       |    Global   |    Global    |
 
+**Suborbital,**  Limited observing time and path if not timely very few or zero events, little time for instrument to clear rocket vibrations.  Good at observing acoustics in rocket ascent and stress noises.
+**Flyby,** limited by time period versus transient events, good at characterizing local median risk unless during transient.
+
 *Can only be run on the surface in a vacuum
 
 Total Science: 7  
@@ -276,6 +292,9 @@ Orbital Perturbation effects the orbits of spacecrafts, planets and even stars.
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |         —        |          —         |       —      |       —       |    Biome    |    Biome     |
+
+**Suborbital,**  Limited observing time and path low amount of data as it is heavily dependant on time and surface features
+**Flyby,** single pass limits area of observation, shape is partially characterized, may detect substructure
 
 Total Science: 5  
 Tiers: 1  
