@@ -14,6 +14,9 @@ The Biological Sample represents the many different types of organisms that have
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |    Global    |     Global    |    Global   |    Global    |
 
+**Sub Orbital,** limited data to survival and health impact.
+**Flyby,** data is limited to period of flyby and may not be long enough for growth study/life cycle impact
+
 Total Science: 10  
 Tiers: 1  
 
@@ -32,12 +35,15 @@ Cosmic Ray Science is based on gathering information on radiation. This experime
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |     Biome    |     Biome     |    Biome    |    Global    |
 
+**Suborbital,** extends 1d data set for locality but limited number of events restricts to lower energy spectrum. Returned emulsion and materials give information on base particle.
+**Flyby,** gives lowest altitude to infinty data along path, most of data found by orbit is collected but limited time period restricts to lower/mid spectrum events. Understanding of damage rates from Galactic Cosmic rays but not sources.
+
 Cosmic rays are measured in terms of energy content and primary particle
 Atmospheres and Magnetic fields affect them. 
 Planets with atmosphere measure them using secondary particle measurements and from cherenkov effect (particle exceeding speed of light in medium).
 Planets with strong magnetic fields deflect weaker energy spectrum CR's like solar ones.
 Weak energy spectrum CR's can vary greatly in amount based on solar maximum/minimum and coronal mass ejections.
-Only reason Biome specific is important would be to get an understanding of the direction that they come from and how they are affected by atmosphere/magnetic fields. The highest spectrum events are not measureable by spacecraft because their frequency drops below reasonable rate per area of detector (terrestrial detectors are hundreds of km across now)
+Only reason Biome specific is important would be to get an understanding of the direction that they come from and how they are affected by atmosphere/magnetic fields. The highest spectrum events are not measurable by spacecraft because their frequency drops below reasonable rate per area of detector (terrestrial detectors are hundreds of km across now)
 
 Total Science: 7  
 Tiers: 1  
@@ -47,6 +53,10 @@ Name: Geiger-Muller Counter
 Tech: Early Science  
 Transmission Capability: 100%  
 Total Science Possible: 100%  
+
+**Suborbital,** solar flux not detected but 1d data set maps local magnetic field and trapped pockets of charged particles
+**Flyby,** long enough to detect some solar flux, detects outer bands and partially characterizes shape of belts or their lack.
+
 
 Map trapped charged particles in magnetic fields and basic cosmic ray data(rate), detect radioisotopes in atmospheres and surface elements
 
@@ -100,6 +110,7 @@ Imaging Spectrometry is a discipline that takes images in the non-visible light 
 |         —        |          —         |       —      |       —       |     Biome   |     Biome    |
 
 detect various elements and chemical compounds by spectral lines
+Might want to add landed since some lander instruments are based on IR/UV spectroscopy or ignore and assume built into sample experiments
 
 Total Science: 10  
 Tiers: 4  
@@ -174,6 +185,9 @@ Magnetic Scanning is used to understand the magnetic fields that exist around pl
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |                    |       —      |       —       |    Biome    |    Global    |
+
+Flying magnetometers are very common instruments as are towed surface ship ones. obviously most of the work on them is military in nature. however https://en.wikipedia.org/wiki/Aeromagnetic_survey
+
 
 Total Science: 10  
 Tiers: 3  
