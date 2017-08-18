@@ -557,3 +557,17 @@ Name: High Resolution Imaging Device
 Tech: Advanced Science Experiments    
 Transmission Capability: 100%  
 Total Science Possible: 100% (20) 
+
+Example orbital instrumentation (Sputnik 3) 
+1.	Fluxgate Magnetometer		Attitude, Field Magnitude	** Magnetometer **
+2.	NaI Scintillator		Primary Cosmic Rays	        ** Cosmic Ray Detector **
+3.	Gas-Discharge Counters		Primary Cosmic Rays  	        ** Cosmic Ray Detector ** 
+4.	ZnS Fluoroscope			Low-Energy Electrons		** Ion Detector **
+5.	Ionization Densitometer		Rarified Air Pressure		** Pressure Detector **
+6.	Magnetic Pressure Gauge		Rarified Air Pressure		** Pressure Detector **
+7.	Spherical Ion Traps		Low-Energy Solar Plasma		** Ion Detector **
+8.	R.F. Mass Spectrometer		Composition of Ionosphere	** Spectrometer **
+9.	Electrometer			Spacecraft's Electric Charge	** Telemetry **
+10.	Piezoelectric Microphone	Micrometeorites			** Micrometeorite Detector **
+11.	Cherenkov Detector		Heavy-Nuclei Cosmic Rays        ** Cosmic Ray Detector **
+12.	Solar-Powered Beacon	        Radio Occultations		** Telemetry **
