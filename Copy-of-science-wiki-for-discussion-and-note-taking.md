@@ -233,6 +233,11 @@ Mass Spectrometry is an analytical technique that ionizes chemical species and s
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |          —         |     Biome    |     Biome     |    Biome    |    Global    |
 
+**Suborbital,** 
+**Flyby,** 
+
+This requires material to sample (atmoshpere, trapped ions, material samples)  maybe need to filter by part
+
 Total Science: 10  
 Tiers: 4  
 
@@ -314,6 +319,9 @@ Film Cameras have been used since the first days of spaceflight to get images of
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |          —         |     Biome    |     Biome     |    Biome    |       —      |
 
+**Suborbital,** Limited to time of flight and path
+**Flyby,**  single pass limits area of observation, observation must be adjusted based on distance and further measurement gather wider field but lower resolution data. 
+
 Total Science: 10  
 Tiers: 4  
 
@@ -351,6 +359,11 @@ The Pressure Scan measures the air pressure.
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |     Biome    |     Biome     |    Global   |    Global    |
 
+**Suborbital,** Limited to time of flight and path good at characterizing 1d data but not change over time
+**Flyby,** characterized 1d data from infinity likely full useful data.
+
+Different instruments are needed for extremes of pressure such as Ionization Densitometers or Magnetic Pressure Gauges
+
 Total Science: 5  
 Tiers: 1  
 
@@ -368,6 +381,10 @@ Radio and Plasma Wave Science instruments measure the electrostatic and electrom
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |      Global*     |          —         |       —      |       —       |    Global   |    Global    |
+
+**Suborbital,** Limited to time of flight and path time varying data is important so data set is limited.
+**Flyby,** characterized 1d data from infinity doesn't gather longer term variations.
+
 
 *Can only be run on the surface in a vacuum  
 
@@ -402,6 +419,9 @@ SIGINT satellites are designed to use very large communications dishes in order 
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |         —        |          —         |       —      |       —       |    Global   |    Global    |
 
+**Suborbital,** Limited to time of flight and path, likely of limited value unless timed to events.
+**Flyby,** limited time mean transient source likely to be undetected. 
+
 Total Science: 300  
 Tiers: 3  
 
@@ -433,6 +453,9 @@ The Surface Sample is completed by any crew and also by one part. It represents 
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |          —         |       —      |       —       |      —      |       —      |
 
+**Suborbital,** no data 
+**Flyby,** no data
+
 Total Science: 40  
 Tiers: 1  
 
@@ -456,6 +479,9 @@ The Telemetry Analysis is available on all craft that can be controlled. It repr
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |     Biome    |     Biome     |    Biome    |    Global    |
 
+**Suborbital,** Gathers important data during critical ascent and decent times
+**Flyby,** characterized 1d data from infinity likely full useful data.
+
 Total Science: 3  
 Tiers: 1  
 
@@ -474,6 +500,9 @@ The Temperature Scan is a very simple experiment that returns the temperature of
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |     Biome    |     Biome     |    Global   |    Global    |
 
+**Suborbital,** Limited to time of flight and path, gives good 1d Data but lacks seasonal and transient data
+**Flyby,** characterized 1d data from infinity doesn't gather longer term variations.
+
 Total Science: 5  
 Tiers: 1  
 
@@ -491,6 +520,9 @@ Almost all of the iconic images we have of space were taken by visible imaging d
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |          —         |       —      |       —       |    Biome    |     Biome    |
+
+**Suborbital,** Limited to time of flight and path 
+**Flyby,** single pass limits area of observation, observation must be adjusted based on distance and further measurement gather wider field but lower resolution data. 
 
 Total Science: 20  
 Tiers: 5  
