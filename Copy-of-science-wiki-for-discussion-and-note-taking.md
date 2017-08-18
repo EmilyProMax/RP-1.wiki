@@ -32,6 +32,13 @@ Cosmic Ray Science is based on gathering information on radiation. This experime
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |     Biome    |     Biome     |    Biome    |    Global    |
 
+Cosmic rays are measured in terms of energy content and primary particle
+Atmospheres and Magnetic fields affect them. 
+Planets with atmosphere measure them using secondary particle measurements and from cherenkov effect (particle exceeding speed of light in medium).
+Planets with strong magnetic fields deflect weaker energy spectrum CR's like solar ones.
+Weak energy spectrum CR's can vary greatly in amount based on solar maximum/minimum and coronal mass ejections.
+Only reason Biome specific is important would be to get an understanding of the direction that they come from and how they are affected by atmosphere/magnetic fields. The highest spectrum events are not measureable by spacecraft because their frequency drops below reasonable rate per area of detector (terrestrial detectors are hundreds of km across now)
+
 Total Science: 7  
 Tiers: 1  
 
@@ -41,6 +48,8 @@ Tech: Early Science
 Transmission Capability: 100%  
 Total Science Possible: 100%  
 
+Map trapped charged particles in magnetic fields and basic cosmic ray data(rate), detect radioisotopes in atmospheres and surface elements
+
 
 ## Crew Report
 [Top](#science-experiments)  
@@ -49,6 +58,8 @@ The Crew Report is available on all crewed vessels and represents the informatio
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |     Biome    |     Biome     |    Biome    |    Global    |
+
+
 
 Total Science: 5  
 Tiers: 1  
@@ -68,6 +79,8 @@ The EVA Report is completed by any crew. It represents the Extra Vehicular activ
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |       —      |       —       |    Global   |    Global    |
 
+Understand eva kinematics, get naked eye observations of planet and features like geology, detect transient events outside instrumentation.
+
 Total Science: 40  
 Tiers: 1  
 
@@ -85,6 +98,8 @@ Imaging Spectrometry is a discipline that takes images in the non-visible light 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |         —        |          —         |       —      |       —       |     Biome   |     Biome    |
+
+detect various elements and chemical compounds by spectral lines
 
 Total Science: 10  
 Tiers: 4  
