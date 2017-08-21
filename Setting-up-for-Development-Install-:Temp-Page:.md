@@ -1,3 +1,5 @@
+Install normal dependencies for RO & RP-0.  Then Install DEV branch of RO and development Branch of RP-0
+
 Get the last release of DMagic Orbital Science for 1.2, that is, not the 1.3 versions
 
 You also need to replace your existing RSS. Get the master branch of https://github.com/KSP-RO/RealSolarSystem/ and then replace the Kopernicus and MFI with the 1.2-backports release of Kopernicus. Then use the RSS textures from https://github.com/pap1723/ScaledRSS-Textures
