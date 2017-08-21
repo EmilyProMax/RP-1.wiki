@@ -1,4 +1,9 @@
-Install normal dependencies for RO & RP-0.  Then Install DEV branch of RO and development Branch of RP-0
+Install normal dependencies for RO & RP-0.  
+
+Then Install DEV branch of RO https://github.com/KSP-RO/RealismOverhaul/tree/dev
+
+and
+development Branch of RP-0 https://github.com/KSP-RO/RP-0/tree/Developmental
 
 Get the last release of DMagic Orbital Science for 1.2, that is, not the 1.3 versions
 
