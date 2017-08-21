@@ -10,3 +10,5 @@ Get the last release of DMagic Orbital Science for 1.2, that is, not the 1.3 ver
 You also need to replace your existing RSS. Get the master branch of https://github.com/KSP-RO/RealSolarSystem/ and then replace the Kopernicus and MFI with the 1.2-backports release of Kopernicus. Then use the RSS textures from https://github.com/pap1723/ScaledRSS-Textures
 
 Replace the .dll's for KCT and Real Fuels https://github.com/KSP-RO/RP-0/issues/749
+
+https://github.com/KSP-RO/RealismOverhaul/wiki/RO-RP-0-DEVELOPMENT-CHANGES-(Training,-Tooling,-Maintenance-Costs-and-Facilities)
