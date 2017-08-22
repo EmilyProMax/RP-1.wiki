@@ -12,3 +12,5 @@ You also need to replace your existing RSS. Get the master branch of https://git
 Replace the .dll's for KCT and Real Fuels https://github.com/KSP-RO/RP-0/issues/749
 
 https://github.com/KSP-RO/RealismOverhaul/wiki/RO-RP-0-DEVELOPMENT-CHANGES-(Training,-Tooling,-Maintenance-Costs-and-Facilities)
+
+See Science page for major science overhaul
