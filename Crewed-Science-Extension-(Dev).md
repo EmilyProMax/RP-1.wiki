@@ -1,0 +1,23 @@
+As a development additon detailed crew science is added to the various tiers of orbital rated pods.
+These are intended to give a scaled reason for using the more extensive resources of the larger pods.
+
+***
+Currently only basic capsules are set up.
+
+Installation::
+Install the https://github.com/KSP-RO/RP-0/tree/Crew-Science Branch  
+MUST HAVE WILDBLUE TOOLS VERSION 1.19 https://github.com/Angel-125/WildBlueTools/releases/tag/v1.19
+
+
+***
+
+* Uses 0.1 EC per second to create the resource CrewTime (6 per minute)
+* All current experiments require CrewTime. CrewTime is generated at 1.0 units per minute by using 6.0 Electric Charge)
+* To start generating CrewTime, the player uses the provided Interface of WildBlue Tools to start experiments
+* If you are working on 2 experiments at a time, each one gains 0.5 CrewTime per second. If you are working on 3 experiments, they receive 0.3334 CrewTime per second.
+* Once the experiment is completed, the science dialog screen will pop up and the shipment can be transmitted for 25%, or carried back for full amount
+* Most experiments can be completed more than once
+* You "load" experiments into the Capsule for the crew to work on. Some of them have mass.
+* Current supported pods are Stock 1 Man Capsule, FASA Mercury Pod and IronCretin Vostok pod
+* Current config has 720 EC (enough for 120 minutes of Experiments)
+* While running the CrewTime generation, each "cycle" lasts one hour. During each "cycle", there is a 20% chance of generating 0.25 science
