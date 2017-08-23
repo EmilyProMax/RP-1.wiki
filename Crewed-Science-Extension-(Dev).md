@@ -12,32 +12,38 @@ MUST HAVE WILDBLUE TOOLS VERSION 1.19 https://github.com/Angel-125/WildBlueTools
 
 ***
 Select part and open its UI
-Click the "Manage Operations" Buttion
+Click the "Manage Operations" Button
+
 ![part ui mk1 pod](http://i.imgur.com/mDdg1pO.png)
+
 Select Experiment Lab and load the slots with experiments to taste.
+
 ![Eperiment Lab UI](http://i.imgur.com/3Ke43FB.png)
+
 Loading the experiment (click Load button on available slot)
+
 ![clicky the experiment](http://i.imgur.com/SAR1P5j.png)
 
 Loading experiments will add no KCT build time and can be edited into a stored craft with no delay allowing the craft to be in que up without experiments.
+
 ![KCT no time build](http://i.imgur.com/AVbRH3c.png)
 
 ***
 When in orbit ready to experiment open the manage operations UI again and select the lab
+
 ![begin experiments](http://i.imgur.com/iFjhHNg.png)
 ![ui in orbit](http://i.imgur.com/5kVlDaB.png)
 
 
 ![earth photo review](http://i.imgur.com/ju9eW3S.png)
-![result Earth photo](http://i.imgur.com/4drw1UC.png)
-
-![Liquids result](http://i.imgur.com/TIJ78sl.png)
 ![liquids review](http://i.imgur.com/UAzX428.png)
-
 ![flight control review](http://i.imgur.com/F4oI7j4.png)
-![flight control result](http://i.imgur.com/Gwj1Qx0.png)
+
 
 ![result/contracts/alerts](http://i.imgur.com/kZ2t6K2.png)
+![result Earth photo](http://i.imgur.com/4drw1UC.png)
+![flight control result](http://i.imgur.com/Gwj1Qx0.png)
+![Liquids result](http://i.imgur.com/TIJ78sl.png)
 
 Experiments mostly are best physically returned with landing pod, but can be transmitted at reduced levels.
 ![return science](http://i.imgur.com/V9jfojs.png)
