@@ -7,7 +7,6 @@ Currently only basic capsules are set up.
 * Current supported pods are Stock 1 Man Capsule, FASA Mercury Pod and IronCretin Vostok pod
 
 Installation::
-Install the https://github.com/KSP-RO/RP-0/tree/Crew-Science Branch  
 MUST HAVE WILDBLUE TOOLS VERSION 1.19 https://github.com/Angel-125/WildBlueTools/releases/tag/v1.19
 
 ***
