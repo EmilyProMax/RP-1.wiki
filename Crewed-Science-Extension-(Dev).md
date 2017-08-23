@@ -1,6 +1,7 @@
 As a development additon detailed crew science is added to the various tiers of orbital rated pods.
 These are intended to give a scaled reason for using the more extensive resources of the larger pods.
 
+![Button](http://i.imgur.com/vOZ9W6j.png)
 ***
 Currently only basic capsules are set up.
 * Current supported pods are Stock 1 Man Capsule, FASA Mercury Pod and IronCretin Vostok pod
@@ -9,6 +10,10 @@ Installation::
 Install the https://github.com/KSP-RO/RP-0/tree/Crew-Science Branch  
 MUST HAVE WILDBLUE TOOLS VERSION 1.19 https://github.com/Angel-125/WildBlueTools/releases/tag/v1.19
 
+***
+
+Loading the experiment (click Load button on available slot)
+![clicky the experiment](http://i.imgur.com/SAR1P5j.png)
 
 ***
 
