@@ -45,6 +45,7 @@ When in orbit ready to experiment open the manage operations UI again and select
 ![Liquids result](http://i.imgur.com/TIJ78sl.png)
 
 Experiments mostly are best physically returned with landing pod, but can be transmitted at reduced levels.
+
 ![return science](http://i.imgur.com/V9jfojs.png)
 
 * Uses 100W (0.1EC/s) to create the resource CrewTime (6 per minute) 1EC/s = 1kW, 1EC = 1kJ.
