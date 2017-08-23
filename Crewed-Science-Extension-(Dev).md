@@ -46,7 +46,7 @@ When in orbit ready to experiment open the manage operations UI again and select
 
 Experiments mostly are best physically returned with landing pod, but can be transmitted at reduced levels.
 
-![return science](http://i.imgur.com/V9jfojs.png)
+![return science](http://i.imgur.com/V9jfojs.png|80px)
 
 * Uses 100W (0.1EC/s) to create the resource CrewTime (6 per minute) 1EC/s = 1kW, 1EC = 1kJ.
 * All current experiments require CrewTime. CrewTime is generated at 1.0 units per minute by using 6.0kJ (6EC)
