@@ -1,5 +1,7 @@
 Install normal dependencies for RO & RP-0.  
 
+New difficulty level config should have correct reward levels by default.
+
 Then Install DEV branch of RO https://github.com/KSP-RO/RealismOverhaul/tree/dev
 
 and
