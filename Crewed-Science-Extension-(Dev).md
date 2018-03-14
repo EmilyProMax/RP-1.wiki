@@ -7,8 +7,8 @@ Currently only basic capsules are set up.
 * Current supported pods are Stock 1 Man Capsule, FASA Mercury Pod and IronCretin Vostok pod
 
 Installation::
-MUST HAVE WILDBLUE TOOLS VERSION 1.19 https://github.com/Angel-125/WildBlueTools/releases/tag/v1.19
-
+KSP 1.2.2 MUST HAVE WILDBLUE TOOLS VERSION 1.19 https://github.com/Angel-125/WildBlueTools/releases/tag/v1.19
+KSP 1.3.1 MUST HAVE WILDBLUE TOOLS VERSION 1.41 https://github.com/Angel-125/WildBlueTools/releases/
 ***
 Select part and open its UI
 Click the "Manage Operations" Button
