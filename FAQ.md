@@ -3,7 +3,7 @@
 ## How does the training program for Kerbals work? 
 Great question! - I don't know really. Looks like you have to train your Kerbals for Mercury capsules, also for Otter adn conic, but not for Ke111. They have to run a proficiency course first and then a mission course. Otherwise, you cannot select them in the launch menu. 
 
-**Can someone(tm) please fill in here?**
+**Can someone(tm) please fill in here?** - More info on https://github.com/KSP-RO/RealismOverhaul/wiki/RO-RP-0-DEVELOPMENT-CHANGES-(Training,-Tooling,-Maintenance-Costs-and-Facilities) 
 
 
 ## What would you recommend as a first launch?
