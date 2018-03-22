@@ -1,5 +1,11 @@
 [RP-0 Kerbal Forum Thread](http://forum.kerbalspaceprogram.com/index.php?/topic/162117-122-realistic-progression-zero-rp-0-lightweight-realismoverhaul-career-v054-june-15/)
 
+## How does the training program for Kerbals work? 
+Great question! - I don't know really. Looks like you have to train your Kerbals for Mercury capsules, also for Otter adn conic, but not for Ke111. They have to run a proficiency course first and then a mission course. Otherwise, you cannot select them in the launch menu. 
+
+**Can someone(tm) please fill in here? **
+
+
 ## What would you recommend as a first launch?
 
 Great question! We have a [Getting Started Tutorial](https://github.com/KSP-RO/RP-0/wiki/Tutorial:-Getting-Started) that can help you get flying in no time.
