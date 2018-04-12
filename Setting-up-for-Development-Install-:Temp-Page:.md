@@ -19,20 +19,27 @@ https://github.com/KSP-RO/RealismOverhaul/wiki/RO-RP-0-DEVELOPMENT-CHANGES-(Trai
 See Science page for major science overhaul
 
 
-**1.3.1>>>>**
-Install normal dependencies for RO & RP-0.  
+**1.3.1>>>> new as of 12-Apr-2018**
+
+1. start with a clean KSP 1.3.1
+2. install RSS (CKAN)
+3. install RO (CKAN)
+4. the remaining dependencies which are available through CKAN:
+* CommunityCategoryKit
+* ContractConfigurator
+* CustomBarnKit
+5. manual install of the un-CKAN'ed mods: 
+* RP-0 (Developmental)
+* TestFlight (dev)
+* KerbalRenamer
+* B9 ProcWings
+
+6. Finally, replace some DLLs:
+KRASH to ignore tooling and TestFlight for sims: https://www.dropbox.com/s/ew6i18x6vg4dd5t/KRASH.dll?dl=0
+RemoteTech and ContractConfigurator incompatibility: https://www.dropbox.com/s/1qcko5e8a8wq0ds/CC_RemoteTech.dll?dl=1
+[X] Science anti-stutter DLL: https://www.dropbox.com/s/cad7tc9wvcrx6dp/%5Bx%5D%20Science%21.dll?dl=0
 
 New difficulty level config should have correct reward levels by default.
-
-Then Install Master branch of RO https://github.com/KSP-RO/RealismOverhaul/
-
-and
-development Branch of RP-0 https://github.com/KSP-RO/RP-0/tree/Developmental
-
-Get the master branch of https://github.com/KSP-RO/RealSolarSystem/ 
-Then use the RSS textures from https://github.com/pap1723/ScaledRSS-Textures
-
-Replace the .dll's for KCT and Real Fuels https://github.com/KSP-RO/RP-0/issues/749
 
 https://github.com/KSP-RO/RealismOverhaul/wiki/RO-RP-0-DEVELOPMENT-CHANGES-(Training,-Tooling,-Maintenance-Costs-and-Facilities)
 
