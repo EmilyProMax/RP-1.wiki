@@ -28,10 +28,10 @@ See Science page for major science overhaul
 * CommunityCategoryKit
 * ContractConfigurator
 * CustomBarnKit
+* KerbalRenamer
 5. manual install of the un-CKAN'ed mods: 
 * RP-0 (Developmental)
 * TestFlight (dev)
-* KerbalRenamer
 * B9 ProcWings
 
 6. Finally, replace some DLLs:
