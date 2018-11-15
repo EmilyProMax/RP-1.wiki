@@ -18,7 +18,7 @@
 * RemoteTech and ContractConfigurator incompatibility: https://www.dropbox.com/s/1qcko5e8a8wq0ds/CC_RemoteTech.dll?dl=1
 * `[X]` Science anti-stutter DLL: https://drive.google.com/file/d/1kyNOp-4ZeOuM1pipNiqUqLIS4xP9JxCa/view
 
-# 1.4.X
+# KSP 1.4.X
 See the [Mk 4 Golden Spreadsheet](https://docs.google.com/spreadsheets/d/1jqFjaHCo0gdIj5mX61V8D02Ma6v1WfH2Zuv0ddXgG5M/edit#gid=0)
 
 New difficulty level config should have correct reward levels by default.
