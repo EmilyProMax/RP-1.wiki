@@ -10,6 +10,7 @@ Great question! - I don't know really. Looks like you have to train your Kerbals
 
 Great question! We have a [Getting Started Tutorial](https://github.com/KSP-RO/RP-0/wiki/Tutorial:-Getting-Started) that can help you get flying in no time.
 
+![](https://i.imgur.com/RR27cUC.png)
 ## How do I rescale my parachutes?
 
 Go to the action groups screen, select the parachute, and choose "next/prev size".
