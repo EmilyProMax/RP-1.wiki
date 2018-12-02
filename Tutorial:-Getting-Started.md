@@ -3,20 +3,20 @@ This tutorial will get you up and running in RP-0. We'll cover a couple of the e
 
 ## Installation
 We suggest you install RP-0 via the CKAN.
-* Texture pack: Unless you are running KSP on Linux x64, you will not be able to use the 8192 DDS texture pack for RSS. Get the 4096 or 2048 DDS pack instead. However, you can manually download the 8192 DDS pack and swap in, say, the Earth textures from it--that should work.
+* Texture pack: Unless you are running KSP on x64, you will not be able to use the 8192 texture pack for RSS. Get the 4096 or 2048 pack instead. However, you can manually download the 8192 pack and swap in, say, the Earth textures from it--that should work.
 * Recommended mods: Please download all the mods that RO and RP-0 recommend (it's a tab on CKAN). That will get you the full experience. *Note that some of the recommended mods make things harder. Check [here](http://forum.kerbalspaceprogram.com/threads/99966) for more info, and make sure you are ok with the changes they make before installing them!*
 * Procedurals: Make sure you get Procedural Fairings, Procedural Parts, and a procedural wings mod (either Procedural Wings or [preferred] B9 Procedural Parts).
 * Info mods: It's highly recommended you grab either MechJeb or KER; you'll want some way to show delta V values. RCS Build Aid is also very useful.
 * Part packs: Note, however, that RP-0 doesn't support all the part packs that Realism Overhaul does. FASA is decently supported and if you want more than RP-0's base parts you can install that too. However, it's *perfectly possible* to play RP-0 with only the required mods, so don't feel you have to add part packs.
-* Extra bits: *Note that RealSolarSsytem may not be selected by default.* Make sure you add it or you will be playing in the Kerbin system and RP-0's contracts will fail.
-* RAM issues: Since RP-0 doesn't need that many part packs, your RAM issues will be lighter than with a full RO install. However, if you're on Windows we highly recommend running KSP in OpenGL mode (you will also need to run it in windowed mode, although KSP does support borderless windowed mode that looks the same as full screen). With OpenGL mode, you will be safe using the 4096 pack, perhaps even with some 8192s. OS X has a lower RAM limit and thus you must be more careful, and Linux has x64 support so you needn't worry at all. However, note that **if you run OpenGL mode on Windows, or Linux x64, you don't need Active Texture Management** though converting all your part textures to DDS will lower load times considerably (you can do that with an independent tool, you don't need ATM to do it).
+* Extra bits: *Note that RealSolarSystem may not be selected by default.* Make sure you add it or you will be playing in the Kerbin system and RP-0's contracts will fail.
+* RAM issues: Since RP-0 doesn't need that many part packs, your RAM issues will be lighter than with a full RO install. However, if you're on Windows we highly recommend running KSP in OpenGL mode.
 * Depending on how you installed RP-0 and RSS, you may need to install "SmokeScreen" to be able to see flames and smoke.
 
 ## Starting
 Now it's time to start playing RP-0! Note that the first start will take a while to build the ModuleManager patch cache. When KSP finishes loading, the planet in the background will be Earth. Click Start. If you haven't yet, go into Settings and select Earth Time (rather than Kerbin time). Now choose to start a new game, pick your name and title, and then select your difficulty level. We recommend Moderate or Hard, but no matter what you choose change "Funds Penalties" to 100% since that controls building upgrade costs. When done, click accept and then click to start the game and away you go!
 
 ## At The Cape
-You find yourself at what looks like Cape Caneveral in the early evening of December 31st, 1950; it's January 1st 1951 over in Greenwich, England.
+You find yourself at what looks like Cape Canaveral in the early evening of December 31st, 1950; it's January 1st 1951 over in Greenwich, England.
 
 [![](http://i.imgur.com/S4i2q4el.jpg)](http://i.imgur.com/S4i2q4e.jpg)
 
