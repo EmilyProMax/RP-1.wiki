@@ -1,3 +1,5 @@
+REMOVED UNTIL FIXING HAPPENS AFTER RELEASE
+
 As a development additon detailed crew science is added to the various tiers of orbital rated pods.
 These are intended to give a scaled reason for using the more extensive resources of the larger pods.
 
