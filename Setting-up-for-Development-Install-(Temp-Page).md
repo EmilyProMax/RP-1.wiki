@@ -1,7 +1,7 @@
 # New Features
 * List of new features: https://github.com/KSP-RO/RealismOverhaul/wiki/RO-RP-0-DEVELOPMENT-CHANGES-(Training,-Tooling,-Maintenance-Costs-and-Facilities)
 * Science Overhaul: https://github.com/KSP-RO/RP-0/wiki/Science
-* Crew Science: https://github.com/KSP-RO/RP-0/wiki/Crewed-Science-Extension-(Dev)
+
 
 # Install on KSP 1.3.1
 
