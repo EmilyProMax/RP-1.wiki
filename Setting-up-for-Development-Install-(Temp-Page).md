@@ -8,15 +8,8 @@
 1. Start with a clean KSP 1.3.1
 2. Install RSS (CKAN)
 3. Install RO (CKAN)
-4. The remaining dependencies which are available through CKAN:
-    * CommunityCategoryKit
-    * ContractConfigurator
-    * CustomBarnKit
-    * KerbalRenamer
-
-5. Manual install of mods not updated on CKAN: 
-    * RP-0 (https://github.com/KSP-RO/RP-0/tree/Developmental)
-    * TestFlight (dev)
+4. Install RP-1 (CKAN)
+anything else compatible after this.
 
 
 # Install on KSP 1.4.X
