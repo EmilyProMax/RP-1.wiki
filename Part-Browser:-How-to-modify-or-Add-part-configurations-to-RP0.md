@@ -6,4 +6,6 @@ After installing and loading up the [http://localhost:5000/dashboard](http://loc
 
 ![In browser (chrome)](https://cdn.discordapp.com/attachments/329685702247841792/528956010375675914/unknown.png)
 
+Warning selecting a large number of part fields from the selection dropdown ![view number drop down](https://cdn.discordapp.com/attachments/329685702247841792/528956941104578563/unknown.png) will slow the page to a crawl and at ~500 setting will make it appear to be locked up for a while.
+
 ![add part](https://media.discordapp.net/attachments/329685702247841792/528943592979562506/unknown.png?width=382&height=563)
