@@ -2,5 +2,8 @@ Part Browser is included in the source of the project and is a browser based JSO
 
 It can automatically create the full set of RP-0 configs for all things related to TREE, ECM and costs.
 
+After installing and loading up the [http://localhost:5000/dashboard](http://localhost:5000/dashboard)  you can sort and find the part you want to modify or add a new part.  Select either the "Edit" on the part or the "Add New Part" UI buttons.
+
+![In browser (chrome)](https://cdn.discordapp.com/attachments/329685702247841792/528956010375675914/unknown.png)
 
 ![add part](https://media.discordapp.net/attachments/329685702247841792/528943592979562506/unknown.png?width=382&height=563)
