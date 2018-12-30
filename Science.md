@@ -5,7 +5,7 @@ The experiments are broken up into different science disciplines. Some of these 
 
 # SCIENCE EXPERIMENTS
 
-[Bio Sample](#biological-sample) | [Cosmic Ray](#cosmic-ray-science) | [Crew Report](#crew-report) | [EVA Report](#eva-report) | [Imaging Spectrometry](#imaging-spectrometry) | [IR Radiometry](#infrared-radiometry) | [Magnetic Scan](#magnetic-scan) | [Mass Spectrometry](#mass-spectrometry) | [Micrometeorite Detection](#micrometeorite-detection) | [Orbital Perturbation](#orbital-perturbation-experiment) | [Photography](#photography) | [Pressure Scan](#pressure-scan) | [RPWS](#radio-and-plasma-wave-science) | [SIGINT](#signals-intelligence-sigint) | [Surface Sample](#surface-sample) | [Telemetry Analysis](#telemetry-analysis) | [Temperature Scan](#temperature-scan) | [Visible Imaging](#visible-imaging)  
+[Bio Sample](#biological-sample) | [Cosmic Ray](#cosmic-ray-science) | [Crew Report](#crew-report) | [EVA Report](#eva-report) | [Imaging Spectrometry](#imaging-spectrometry) | [IR Radiometry](#infrared-radiometry) | [Magnetic Scan](#magnetic-scan) | [Mass Spectrometry](#mass-spectrometry) | [Micrometeorite Detection](#micrometeorite-detection) | [Orbital Perturbation](#orbital-perturbation-experiment) | [Photography](#photography) | [Pressure Scan](#pressure-scan) | [RPWS](#radio-and-plasma-wave-science) | [Surface Sample](#surface-sample) | [Telemetry Analysis](#telemetry-analysis) | [Temperature Scan](#temperature-scan) | [Visible Imaging](#visible-imaging)  
 
 ## Biological Sample
 [Top](#science-experiments)  
@@ -345,37 +345,6 @@ Name: Radio and Plasma Wave Science (RPWS)
 Tech: Sample Return Science  
 Transmission Capability: 100%  
 Total Science Possible: 100% (10.0)  
-
-
-## Signals Intelligence SIGINT
-[Top](#science-experiments)  
-SIGINT satellites are designed to use very large communications dishes in order to listen into transmissions on Earth.
-
-| Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
-|:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
-|         —        |          —         |       —      |       —       |    Global   |    Global    |
-
-Total Science: 300  
-Tiers: 3  
-
-### PART INFORMATION
-**Tier 1**  
-Name: Early SIGINT Satellite  
-Tech: Lunar Exploration Era Science  
-Transmission Capability: 100%  
-Total Science Possible: 40% (120.0)  
-
-**Tier 2**  
-Name: Improved SIGINT Satellite  
-Tech: Deep Space Science Experiments  
-Transmission Capability: 100%  
-Total Science Possible: 70% (210.0)  
-
-**Tier 3**  
-Name: Advanced SIGINT Satellite  
-Tech: Sample Return Science  
-Transmission Capability: 100%  
-Total Science Possible: 100% (300.0)  
 
 
 ## Surface Sample
