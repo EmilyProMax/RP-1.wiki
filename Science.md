@@ -25,7 +25,7 @@ Name: Biological Sample Capsule
 Tech: Start  
 Transmission Capability: 25%  
 Total Science Possible: 100%  
-
+![](https://cdn.discordapp.com/attachments/329685702247841792/529717827939336202/unknown.png)
 
 ## Cosmic Ray Science
 [Top](#science-experiments)  
