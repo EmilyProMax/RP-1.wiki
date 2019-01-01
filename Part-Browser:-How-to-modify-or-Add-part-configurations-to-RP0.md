@@ -48,13 +48,21 @@ Converted from sheet to JSON files per mod
 I originally read all the data in from the PartSheet.csv (generated from Pap's database) in /original_sheet_data.
 Then I converted it to JSON files per mod, which are now in the /data directory.
 Created a Part Browser/Editor that you can run locally as a webapp using Python 3
+
 Browser
 The Part Browser allows you to view all of the currently known parts in RP-0. Some of these parts have been configured, but by no means all of them. Some are partially configured. Some are 'orphaned' which is kind of a Work in Progress flag.
 The browser allows for filtering by any of the columns.
 Easy way to visualize and inspect the currently known parts.
+
 Editor
 The far right column contains an edit button that pops up a form for that part to be edited.
-The button at the bottom 'queue changes' will add any changes you make to a 'currently queued changes' list that shows up at the bottom of th page.
+The button at the bottom 'queue changes' will add any changes you make to a 'currently queued changes' list that shows up at the bottom of the page.
+
+http://localhost:5000/ecm-tree
+
+![](https://cdn.discordapp.com/attachments/512556346869284864/529712112717791242/unknown.png)
+
 When changes have been made, there will be a button at the bottom that says 'commit changes'. This button will actively make your changes in the JSON files in the /data directory, making them 'permanent'. It's then up to you to create a pull request to have them changes in the git repository.
+
 Config Generation
 The button at the top of the page will take the current data in the app (including any queued changes that have been committed), and regenerate the config files into the /output folder.
