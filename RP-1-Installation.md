@@ -1,5 +1,3 @@
-[TODO add hyperlinks, specific versions where appropriate]
-
 - install KSP 1.3.1
 - [Install CKAN](https://github.com/KSP-CKAN/CKAN/releases), point it at the ksp1.3.1 install
 - install rp1 and its dependencies via ckan
