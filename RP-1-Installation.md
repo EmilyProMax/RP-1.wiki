@@ -1,3 +1,4 @@
+## Mod installation:
 - install KSP 1.3.1
 - [Install CKAN](https://github.com/KSP-CKAN/CKAN/releases), point it at the ksp1.3.1 install
 - install rp1 and its dependencies via ckan
@@ -7,6 +8,10 @@
 - Proc Fairings For Everything isn't on ckan, [install from github](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases/tag/v0.2.0)
 - Kerbal Renamer isn't on ckan, [install from github](https://github.com/KSP-RO/KerbalRenamer/releases/tag/0.8)
 
-TBD:
+### TBD:
 - contract configurator might need [a non-CKAN backport](https://github.com/KvaNTy/ContractConfigurator-Backports/releases/tag/1.25.0-BP1.3.1) for best results; investigation is ongoing
 - and this might depend on [a particular remotetech version](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.13.131)
+
+## KRASH Config
+RP-1's KRASH preset [isn't installed automatically](https://github.com/KSP-RO/RP-0/issues/936).
+Copy the contents of [the cfg](https://github.com/KSP-RO/RP-0/blob/44ad20864f83f8263092d7ce20f8510d8bc47784/GameData/RP-0/KRASH_Settings.cfg#L1) and add it to `GameData/KRASH/PluginData/KRASHCustom.cfg`, then in-game, open Krash's UI to select the preset.
