@@ -3,7 +3,7 @@
 - [Install CKAN](https://github.com/KSP-CKAN/CKAN/releases), point it at the ksp1.3.1 install
 - install rp1 and its dependencies via ckan
 - tell ckan to accept 1.3.0-specifc mods. select b9-procwings-fork, NOT b9-procwings-modified
-- override ckan's Advanced Jet Engines version with v2.10.0 (the default one is broken)
+- override ckan's Advanced Jet Engines version with v2.10.0, last 1.3.1-compatible version (bad metadata causes a 1.4.x version to get used)
 - if you want RSSVE, do NOT install it via ckan. [Follow its installation instructions](https://github.com/PhineasFreak/RSSVE/wiki/Installation)
 - Proc Fairings For Everything isn't on ckan, [install from github](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases/tag/v0.2.0)
 - Kerbal Renamer isn't on ckan, [install from github](https://github.com/KSP-RO/KerbalRenamer/releases/tag/0.8)
