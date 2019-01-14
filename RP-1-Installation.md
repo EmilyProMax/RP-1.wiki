@@ -7,7 +7,6 @@
 - if you want RSSVE, do NOT install it via ckan. [Follow its installation instructions](https://github.com/PhineasFreak/RSSVE/wiki/Installation)
 - Proc Fairings For Everything isn't on ckan, [install from github](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases/tag/v0.2.0)
 - Kerbal Renamer isn't on ckan, [install from github](https://github.com/KSP-RO/KerbalRenamer/releases/tag/0.8)
-- [Optional] CKAN has outdated version of RealFuels, [install from github](https://github.com/NathanKell/ModularFuelSystem/releases/tag/rf-v12.7.3.1-backport)
 
 ### TBD:
 - contract configurator might need [a non-CKAN backport](https://github.com/KvaNTy/ContractConfigurator-Backports/releases/tag/1.25.0-BP1.3.1) for best results; investigation is ongoing
