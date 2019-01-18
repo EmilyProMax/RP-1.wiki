@@ -5,6 +5,7 @@
 - tell ckan to accept 1.3.0-specifc mods. select b9-procwings-fork, NOT b9-procwings-modified
 
 ![](https://cdn.discordapp.com/attachments/319857228905447436/535630692101652504/unknown.png)
+
 ![](https://cdn.discordapp.com/attachments/319857228905447436/535630334897946634/unknown.png)
 
 - override ckan's Advanced Jet Engines version with v2.10.0, last 1.3.1-compatible version (bad metadata causes a 1.4.x version to get used)
