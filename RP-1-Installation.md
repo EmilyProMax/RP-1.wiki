@@ -8,6 +8,9 @@
 ![](https://cdn.discordapp.com/attachments/319857228905447436/535630334897946634/unknown.png)
 
 - override ckan's Advanced Jet Engines version with v2.10.0, last 1.3.1-compatible version (bad metadata causes a 1.4.x version to get used)
+
+![](https://cdn.discordapp.com/attachments/319857228905447436/535632152826609665/unknown.png)
+
 - if you want RSSVE, do NOT install it via ckan. [Follow its installation instructions](https://github.com/PhineasFreak/RSSVE/wiki/Installation)
 - Proc Fairings For Everything isn't on ckan, [install from github](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases/tag/v0.2.0)
 - Kerbal Renamer isn't on ckan, [install from github](https://github.com/KSP-RO/KerbalRenamer/releases/tag/0.8)
