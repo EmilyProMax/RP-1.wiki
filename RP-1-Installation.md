@@ -23,3 +23,7 @@
 ## KRASH Config
 RP-1's KRASH preset [isn't installed automatically](https://github.com/KSP-RO/RP-0/issues/936).
 Copy the contents of [the cfg](https://github.com/KSP-RO/RP-0/blob/44ad20864f83f8263092d7ce20f8510d8bc47784/GameData/RP-0/KRASH_Settings.cfg#L1) and add it to `GameData/KRASH/PluginData/KRASHCustom.cfg`, then in-game, open Krash's UI to select the preset.
+
+Also if you don't want to play with Retirements and or Training reduce your payouts a bit and see the difficulty options in game [ESC]--->
+
+![RP0 Diff options](https://cdn.discordapp.com/attachments/329685702247841792/538731359523569666/unknown.png)
