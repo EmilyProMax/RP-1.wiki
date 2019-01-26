@@ -23,6 +23,12 @@ Because it's night, and the sun is occluded by Earth. Either warp forward ~8 hrs
 
 Use a launch clamp. It'll keep your charge fresh until launch.
 
+## What is this red message in some contracts.
+
+![destroy](https://cdn.discordapp.com/attachments/329685702247841792/538868422487048193/unknown.png)
+
+Some payloads are removed from play after completing the contract because it would be used not by the agency but by the paying customer. 
+
 ## How do I get those sweet interstages like NathanKell?
 
 1. Build stage
