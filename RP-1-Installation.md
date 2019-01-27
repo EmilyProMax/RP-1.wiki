@@ -28,7 +28,7 @@ Copy the contents of [the cfg](https://github.com/KSP-RO/RP-0/blob/44ad20864f83f
 [ModuleManager-RO](https://ksp.sarbian.com/jenkins/job/ModuleManager-RO/lastSuccessfulBuild/artifact/ModuleManager-4.0.1.zip)
 
 ## Real Fuels Backports
-[See 1.3.1](https://github.com/NathanKell/ModularFuelSystem/releases), requires [MechJeb #855 or newer](https://ksp.sarbian.com/jenkins/job/MechJeb2-Dev/lastSuccessfulBuild/artifact/) for ullage to work properly
+[See 1.3.1](https://github.com/NathanKell/ModularFuelSystem/releases), requires [MechJeb #855 or newer](https://github.com/lamont-granquist/PrimerVectorMechJeb/releases/tag/858-132) for ullage to work properly
 
 Also if you don't want to play with Retirements and or Training reduce your payouts a bit and see the difficulty options in game [ESC]--->
 
