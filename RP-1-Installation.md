@@ -30,6 +30,9 @@ Copy the contents of [the cfg](https://github.com/KSP-RO/RP-0/blob/44ad20864f83f
 ## Real Fuels Backports
 [See 1.3.1](https://github.com/NathanKell/ModularFuelSystem/releases), requires [MechJeb #855 or newer](https://github.com/lamont-granquist/PrimerVectorMechJeb/releases/tag/858-132) for ullage to work properly
 
+[MJ PVG 859-132](https://github.com/lamont-granquist/PrimerVectorMechJeb/releases/tag/859-132)
+
+
 ## Backports and Masters NEEDED for MASTER RP1 AS OF 2/2/2019
 
 [Custom Barn Kit - Backport to 1.3.1](https://ksp.sarbian.com/jenkins/job/CustomBarnKit-RO/lastSuccessfulBuild/artifact/CustomBarnKit-RO-1.1.19.0.zip)
