@@ -30,6 +30,14 @@ Copy the contents of [the cfg](https://github.com/KSP-RO/RP-0/blob/44ad20864f83f
 ## Real Fuels Backports
 [See 1.3.1](https://github.com/NathanKell/ModularFuelSystem/releases), requires [MechJeb #855 or newer](https://github.com/lamont-granquist/PrimerVectorMechJeb/releases/tag/858-132) for ullage to work properly
 
+## Backports and Masters NEEDED for MASTER RP1 AS OF 2/2/2019
+
+[https://ksp.sarbian.com/jenkins/job/CustomBarnKit-RO/lastSuccessfulBuild/artifact/CustomBarnKit-RO-1.1.19.0.zip](custom barn kit)
+
+and
+
+https://github.com/KSP-RO/KCT
+
 Also if you don't want to play with Retirements and or Training reduce your payouts a bit and see the difficulty options in game [ESC]--->
 
 ![RP0 Diff options](https://cdn.discordapp.com/attachments/329685702247841792/538731359523569666/unknown.png)
