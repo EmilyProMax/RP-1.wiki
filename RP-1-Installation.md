@@ -38,6 +38,9 @@ and
 
 https://github.com/KSP-RO/KCT
 
+
+## CUSTOM SETTINGS IN MENU
+
 Also if you don't want to play with Retirements and or Training reduce your payouts a bit and see the difficulty options in game [ESC]--->
 
 ![RP0 Diff options](https://cdn.discordapp.com/attachments/329685702247841792/538731359523569666/unknown.png)
