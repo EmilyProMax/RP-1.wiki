@@ -32,7 +32,7 @@ Copy the contents of [the cfg](https://github.com/KSP-RO/RP-0/blob/44ad20864f83f
 
 ## Backports and Masters NEEDED for MASTER RP1 AS OF 2/2/2019
 
-[https://ksp.sarbian.com/jenkins/job/CustomBarnKit-RO/lastSuccessfulBuild/artifact/CustomBarnKit-RO-1.1.19.0.zip](custom barn kit)
+[Custom Barn Kit - Backport to 1.3.1](https://ksp.sarbian.com/jenkins/job/CustomBarnKit-RO/lastSuccessfulBuild/artifact/CustomBarnKit-RO-1.1.19.0.zip)
 
 and
 
