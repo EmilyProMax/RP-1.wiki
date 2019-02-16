@@ -2,6 +2,9 @@
 - install KSP 1.3.1
 - [Install CKAN](https://github.com/KSP-CKAN/CKAN/releases), point it at the ksp1.3.1 install
 - install rp1 and its dependencies via ckan
+
+![](https://cdn.discordapp.com/attachments/329685702247841792/546330328747212820/unknown.png)
+
 - tell ckan to accept 1.3.0-specifc mods. select b9-procwings-fork, NOT b9-procwings-modified
 
 ![](https://cdn.discordapp.com/attachments/319857228905447436/535630692101652504/unknown.png)
