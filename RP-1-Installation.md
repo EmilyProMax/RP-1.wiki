@@ -47,7 +47,7 @@ https://github.com/KSP-RO/KCT
 
 ## Master or  Beta Release mods with fixes or features likely for next release
 
-Polygon parts added to proc tanks and better handling of Textures. May Break saves.
+Polygon parts added to proc tanks and better handling of Textures.
 [Proc tanks Polygons](https://github.com/MikeOnTea/ProceduralParts/releases/tag/polygonBeta2)
 
 Test flight master has additional information and tuning
