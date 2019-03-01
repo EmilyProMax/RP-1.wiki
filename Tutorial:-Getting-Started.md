@@ -5,11 +5,11 @@ This tutorial will get you up and running in RP-0. We'll cover a couple of the e
 We suggest you install RP-0 via the CKAN.
 * Texture pack: Unless you are running KSP on x64, you will not be able to use the 8192 texture pack for RSS. Get the 4096 or 2048 pack instead. However, you can manually download the 8192 pack and swap in, say, the Earth textures from it--that should work.
 * Recommended mods: Please download all the mods that RO and RP-0 recommend (it's a tab on CKAN). That will get you the full experience. *Note that some of the recommended mods make things harder. Check [here](http://forum.kerbalspaceprogram.com/threads/99966) for more info, and make sure you are ok with the changes they make before installing them!*
-* Procedurals: Make sure you get Procedural Fairings, Procedural Parts, and a procedural wings mod (either Procedural Wings or [preferred] B9 Procedural Parts).
+* Procedurals: Make sure you get Procedural Fairings, Procedural Parts, and a procedural wings mod (either Procedural Wings or [preferred] [B9 Procedural Parts](https://github.com/Rafterman82/B9-Pwings-Fork-Backport/releases/tag/0.1.0)).
 * Info mods: It's highly recommended you grab either MechJeb or KER; you'll want some way to show delta V values. RCS Build Aid is also very useful.
 * Part packs: Note, however, that RP-0 doesn't support all the part packs that Realism Overhaul does. FASA is decently supported and if you want more than RP-0's base parts you can install that too. However, it's *perfectly possible* to play RP-0 with only the required mods, so don't feel you have to add part packs.
 * Extra bits: *Note that RealSolarSystem may not be selected by default.* Make sure you add it or you will be playing in the Kerbin system and RP-0's contracts will fail.
-* RAM issues: Since RP-0 doesn't need that many part packs, your RAM issues will be lighter than with a full RO install. However, if you're on Windows we highly recommend running KSP in OpenGL mode.
+* RAM issues: Since RP-0 doesn't need that many part packs, your RAM issues will be lighter than with a full RO install. However, if you're on Windows we highly recommend running KSP in DirectX11 mode.
 * Depending on how you installed RP-0 and RSS, you may need to install "SmokeScreen" to be able to see flames and smoke.
 
 ## Starting
@@ -20,21 +20,11 @@ You find yourself at what looks like Cape Canaveral in the early evening of Dece
 
 [![](http://i.imgur.com/S4i2q4el.jpg)](http://i.imgur.com/S4i2q4e.jpg)
 
-The first thing you're going to want to do is dismiss the tip window. Now you need to deal with the settings windows: click close on the TAC Life Support window (accepting defaults), and click "Select Preset" on the Kerbal Construction Time window. Select the RP0 preset, and click save. Now click "Spend Upgrades" and then "Close" (we'll come back to this).
+The first thing you're going to want to do is dismiss the tip window. Now you need to deal with the settings windows: click close on the TAC Life Support window (accepting defaults), and click "Select Preset" on the Kerbal Construction Time window. Select the RP0 preset, and click save.
 
 [![](http://i.imgur.com/T4MpJvhl.jpg)](http://i.imgur.com/T4MpJvh.jpg)
 
-The Space Center that greeted you, however, isn't *actually* the Cape; we're going to need to tell KSP that we want to be building and launching our rockets there. Head on over to the Tracking Center. You'll see Earth, with rocket icons sprinkled around. These are the various launch sites you can pick from. Spin the globe east until you find the icon labeled "US - Cape Canaveral":
-
-![](https://i.imgur.com/Shmvh5N.png)
-
-Click it:
-
-![](https://i.imgur.com/MKOvW6r.png)
-
-Welcome to Cape Canaveral!
-
-Next we'll apply our first upgrades in KCT. Click the KCT icon on the upper right, and choose the Upgrades option. Sink all your points into the first VAB rate--we'll be building rockets to start with. Then click Close.
+Next we'll apply our first upgrades in KCT. Now click "Spend Upgrades" and choose the Upgrades option. Sink all your points into the first VAB rate--we'll be building rockets to start with. Then click Close.
 
 [![](http://i.imgur.com/GEjjku8l.jpg)](http://i.imgur.com/GEjjku8.jpg)
 
@@ -43,7 +33,7 @@ Your upgrade window should look something like this now:
 ![](https://i.imgur.com/r2mjZZa.png)
 
 ## Mission 1
-Now it's time to go to Mission Control and grab yourself some contracts, so click to enter the Mission Control building. If it's hard to see, don't be afraid to warp until morning; you have plenty of time. Once you enter Mission Control, you'll see some contracts. Accept the First Flight contract, and note it's from the Fédération Aéronautique Internationale (the international aerospace records body). Also accept the Pass the Karman Line contract, you'll do that before long. Now exit the building.
+Now it's time to go to Mission Control and check assigned contracts, so click to enter the Mission Control building. If it's hard to see, don't be afraid to warp until morning; you have plenty of time. Once you enter Mission Control, you'll see some contracts. Some contracts are already active. Don't accept first available contract as it will expire in 1 day and if you have KCT mod you won't be able to finish it in time. Focus on those that are already active.
 
 ## My First Rocket
 Enter the VAB, let's build our first sounding rocket! Dismiss the tip and then look to the left; you'll note that a fair few parts are marked "Non-RP0." This means that they are not properly placed or costed by RP-0. Some parts say "RP0 nocost"; these are parts in the correct tech node but don't have correct cost. If you want the full RP-0 experience, please don't use either of those sets of parts.
