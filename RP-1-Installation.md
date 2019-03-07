@@ -25,7 +25,7 @@ Copy the RP-0 settings group of [the cfg](https://github.com/KSP-RO/RP-0/blob/44
 In-game, open Krash's UI to select the preset.
 
 ## Module Manager Backports
-[ModuleManager-RO](https://ksp.sarbian.com/jenkins/job/ModuleManager-RO/lastSuccessfulBuild/artifact/ModuleManager-4.0.1.zip)
+[ModuleManager-RO](https://ksp.sarbian.com/jenkins/job/ModuleManager-RO/lastSuccessfulBuild/artifact/ModuleManager-4.0.2.zip)
 
 ## Real Fuels Backports
 [See 1.3.1](https://github.com/NathanKell/ModularFuelSystem/releases), requires MechJeb #855 or newer for ullage to work properly
