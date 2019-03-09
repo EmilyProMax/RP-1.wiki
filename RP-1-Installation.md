@@ -30,7 +30,7 @@ In-game, open Krash's UI to select the preset.
 ## Real Fuels Backports
 [See 1.3.1](https://github.com/NathanKell/ModularFuelSystem/releases), requires MechJeb #855 or newer for ullage to work properly
 
-[MechJeb PVG 871-132](https://github.com/lamont-granquist/PrimerVectorMechJeb/releases/tag/871-132)
+[MechJeb PVG 872-132](https://github.com/lamont-granquist/PrimerVectorMechJeb/releases/tag/872-132)
 
 
 ## Backports and Masters NEEDED for MASTER RP1 AS OF 2/2/2019
