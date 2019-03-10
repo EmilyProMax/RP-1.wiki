@@ -82,3 +82,16 @@ Due to a stock bug RP-0 doesn't allow this until level 3.  Sorry kids.
 Create a folder in GameData called NoNonRp0.  Delete your GameData/ModuleManager.ConfigCache file and then restart KSP.  There are hooks in the RP0 ModuleManager config that will see that directory and assign the parts to an invalid node in the tech tree.  See the code [here](https://github.com/KSP-RO/RP-0/blob/2c6d0c75dc3a7bae297ca6d956b1a183b2ca9f25/GameData/RP-0/NonRP0.cfg#L34-L35)
 
 Note that this will still load the parts, but they will be inaccessible via the tech tree and removed from the editor menu.
+
+## How can I add costs for New Parts?
+You will have to use the JSON files or the Parts Browser which is detailed in a different post. See the sidebar for the link.
+
+TLDR: There are no specific rules, come up with good pricing, placement and reasons, and be prepared to defend those reasons and sometimes admit they might be too far fetched and have at it!
+
+There is not a consensus on how things should be. However, my opinion (and others may disagree), is that mostly everything after Apollo can be adjusted based on gameplay and alternate possibilities.
+
+We still want things to have realism as the core focus. So while it "might" have been possible to have a Mars mission in 1975, it is incredibly unlikely and something in the 80's makes a lot more sense. If the US decided not to pursue the Shuttle, things would have been very different. A lot of what has been looked at is based on the FANTASTIC alternate history Eyes Turned Skyward: https://www.alternatehistory.com/wiki/doku.php?id=timelines:eyes_turned_skyward_spacecraft_and_launch_vehicle_technical_data
+
+This is a very plausible way of how things could have happened in an alternate reality. These are the types of decisions and setups that we not only encourage, but love. If you can come up with the reasons why you have chosen to put specific parts in nodes and come up with sensible costs based on what has come before, what could have happened, and what came afterwards, it would be fantastic.
+
+RP-1 is a great mod, right up until you land people on the Moon. Then you can build a large space station, but it is rather linear in how things were done historically. Some stuff like Real ISRU attempt to bridge some of that gap, but there are not a lot of options. If you could develop some alternate reasons for parts to be put into an interesting place during the time frame of like 1975 to 2000, it would be phenomenal.
