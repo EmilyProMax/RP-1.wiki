@@ -2,12 +2,36 @@ In RP-1, science operations are different than in stock KSP and in older version
 
 ![Early orbital tech advances](https://cdn.discordapp.com/attachments/329685702247841792/529716190894096394/unknown.png)
 
-The experiments are broken up into different science disciplines. Some of these experiments only have one tier, and they will provide the full amount of science available for that experiment. Other experiments will have multiple tiers of parts that can gather only a percentage of the full science available.
+Experiments can be divided up into tiers of different science disciplines. Some experiments have only one tier where a single part will provide the full amount of science available for that experiment. Others will have multiple tiers in which different parts can gather only a percentage of the full science for that experiment. That percentage is listed below as '**Science Possible**'. Of that, the percentage that can be transmitted is listed as '**Transmission Capability**'.  
+
+For example, the experiment '**Cosmic Ray Science**' has 3 science total, and there are two tiers. Tier 1 is performed with the part '_Geiger-Muller Counter_' and can gain only 37.5% of 3, or 1.125 science, which can all be transmitted. Tier 2 is performed with the part '_Scintillation Counter Cosmic Ray Telescope_', and can gain the full 100%, or 3 Science, which can all be transmitted.  
 # REMEMBER ALL SURFACE EXPERIMENTS ON EARTH ARE ~0 SCIENCE
 
-# SCIENCE EXPERIMENTS (OUT OF DATE AS OF 2/26/19 MASTER)
+# SCIENCE EXPERIMENTS
+**(THIS LIST IS OUT OF DATE AS OF 2/26/19 MASTER)**  
+* **Biome** means the experiment may be performed in each Biome for that Situation.
+* **Global** means it may be performed only once in that Situation.
+* **—** means it cannot be performed in that Situation.
 
-[Bio Sample](#biological-sample) | [Cosmic Ray](#cosmic-ray-science) | [Crew Report](#crew-report) | [EVA Report](#eva-report) | [Imaging Spectrometry](#imaging-spectrometry) | [IR Radiometry](#infrared-radiometry) | [Magnetic Scan](#magnetic-scan) | [Mass Spectrometry](#mass-spectrometry) | [Micrometeorite Detection](#micrometeorite-detection) | [Orbital Perturbation](#orbital-perturbation-experiment) | [Photography](#photography) | [Pressure Scan](#pressure-scan) | [RPWS](#radio-and-plasma-wave-science) | [Surface Sample](#surface-sample) | [Telemetry Analysis](#telemetry-analysis) | [Temperature Scan](#temperature-scan) | [Visible Imaging](#visible-imaging)  
+[Astronaut Report](#astronaut-report) | [Bio Sample](#biological-sample) | [Cosmic Ray](#cosmic-ray-science) | [Crew Report](#crew-report) | [EVA Report](#eva-report) | [Imaging Spectrometry](#imaging-spectrometry) | [IR Radiometry](#infrared-radiometry) | [Magnetic Scan](#magnetic-scan) | [Mass Spectrometry](#mass-spectrometry) | [Micrometeorite Detection](#micrometeorite-detection) | [Orbital Perturbation](#orbital-perturbation-experiment) | [Photography](#photography) | [Pressure Scan](#pressure-scan) | [RPWS](#radio-and-plasma-wave-science) | [Surface Sample](#surface-sample) | [Telemetry Analysis](#telemetry-analysis) | [Temperature Scan](#temperature-scan) | [Visible Imaging](#visible-imaging)  
+
+## Astronaut Report
+[Top](#science-experiments)  
+The Astronaut Report is available on all legitimate crewed space **capsules** (NB not aircraft _cockpits_)  and represents information relayed by the crew to the ground.
+
+| Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
+|:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
+|       Biome      |        Biome       |       —      |       —       |    Biome    |    Global    |
+
+Total Science: 10  
+Tiers: 1  
+
+**Part Information**  
+Name: All Crewed Capsules  
+Tech: Start  
+Science Possible: 100%  
+Transmission Capability: 100%  
+  
 
 ## Biological Sample
 [Top](#science-experiments)  
@@ -20,30 +44,36 @@ The Biological Sample represents the many different types of organisms that have
 Total Science: 10  
 Tiers:  1  
 
-### PART INFORMATION
+**Part Information**  
 Name: Biological Sample Capsule  
 Tech: Start  
+Science Possible: 100%  
 Transmission Capability: 25%  
-Total Science Possible: 100%  
+  
 ![](https://cdn.discordapp.com/attachments/329685702247841792/529717827939336202/unknown.png)
 
 ## Cosmic Ray Science
 [Top](#science-experiments)  
-Cosmic Ray Science is based on gathering information on radiation. This experiment will be expanded upon in the future to include more tiers.
+Cosmic Ray Science is based on gathering information about radiation. This experiment has two tiers (as of 2019-Mar-16) and will be expanded upon in the future to include more tiers.
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
-|       Biome      |        Biome       |     Biome    |     Biome     |    Biome    |    Global    |
+|       Biome      |          —         |       —      |     Biome     |    Biome    |    Global    |
 
-Total Science: 7  
-Tiers: 1  
+Total Science: 3  
+Tiers: 2  
 
-### PART INFORMATION
+**Part Information - Tier 1**  
 Name: Geiger-Muller Counter  
 Tech: Early Science  
+Science Possible: 37.5% (0.375)  
 Transmission Capability: 100%  
-Total Science Possible: 100%  
 
+**Part Information - Tier 2**  
+Name: Scintillation Counter Cosmic Ray Telescope  
+Tech: Early Science  
+Science Possible: 100%  
+Transmission Capability: 100%  
 
 ## Crew Report
 [Top](#science-experiments)  
