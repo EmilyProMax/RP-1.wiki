@@ -17,7 +17,7 @@ The Biological Sample represents the many different types of organisms that have
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Global     |          —         |       —      |     Global    |    Global   |    Global    |
 
-Total Science: 10
+Total Science: 10  
 Tiers:  1  
 
 ### PART INFORMATION
