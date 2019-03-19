@@ -11,14 +11,14 @@ The experiments are broken up into different science disciplines. Some of these 
 
 ## Biological Sample
 [Top](#science-experiments)  
-The Biological Sample represents the many different types of organisms that have been sent to space to study.
+The Biological Sample represents the many different types of organisms that have been sent to space to be studied.
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
-|       Biome      |        Biome       |    Global    |     Global    |    Global   |    Global    |
+|       Global     |          —         |       —      |     Global    |    Global   |    Global    |
 
-Total Science: 10  
-Tiers: 1  
+Total Science: 10
+        Tiers:  1  
 
 ### PART INFORMATION
 Name: Biological Sample Capsule  
