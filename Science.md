@@ -28,8 +28,8 @@ Tiers: 1
 
 **Part Information**  
 Name: All Crewed Capsules  
-Tech: Start  
-Science Possible: 100%  
+Tech: Starting Parts  
+Science Possible: 100% (10)  
 Transmission Capability: 100%  
   
 
@@ -46,8 +46,8 @@ Tiers:  1
 
 **Part Information**  
 Name: Biological Sample Capsule  
-Tech: Start  
-Science Possible: 100%  
+Tech: Starting Parts  
+Science Possible: 100% (10)  
 Transmission Capability: 25%  
   
 ![](https://cdn.discordapp.com/attachments/329685702247841792/529717827939336202/unknown.png)
@@ -65,14 +65,14 @@ Tiers: 2
 
 **Part Information - Tier 1**  
 Name: Geiger-Muller Counter  
-Tech: Early Science  
-Science Possible: 37.5% (0.375)  
+Tech: Satellite Era Science  
+Science Possible: 37.5% (1.125)  
 Transmission Capability: 100%  
 
 **Part Information - Tier 2**  
 Name: Scintillation Counter Cosmic Ray Telescope  
-Tech: Early Science  
-Science Possible: 100%  
+Tech: Interplanetary Era Science  
+Science Possible: 100% (3)  
 Transmission Capability: 100%  
 
 ## Crew Report
@@ -83,14 +83,14 @@ The Crew Report is available on all crewed vessels and represents the informatio
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |     Biome    |     Biome     |    Biome    |    Global    |
 
-Total Science: 5  
+Total Science: 3  
 Tiers: 1  
 
-### PART INFORMATION
+**Part Information**  
 Name: All Crewed Capsules  
-Tech: Start  
+Tech: Starting Parts  
+Science Possible: 100% (3)  
 Transmission Capability: 100%  
-Total Science Possible: 100%  
 
 
 ## EVA Report
@@ -101,14 +101,14 @@ The EVA Report is completed by any crew. It represents the Extra Vehicular activ
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |       —      |       —       |    Global   |    Global    |
 
-Total Science: 40  
+Total Science: 24  
 Tiers: 1  
 
-### PART INFORMATION
+**Part Information**  
 Name: All Crew  
-Tech: First Astronaut Complex Upgrade  
+Tech:   
+Science Possible: 100% (24)   
 Transmission Capability: 100%  
-Total Science Possible: 100%   
 
 
 ## Imaging Spectrometry
@@ -119,33 +119,34 @@ Imaging Spectrometry is a discipline that takes images in the non-visible light 
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |         —        |          —         |       —      |       —       |     Biome   |     Biome    |
 
-Total Science: 10  
+Total Science: 6  
 Tiers: 4  
 
-### PART INFORMATION
-**Tier 1**  
+**Part Information - Tier 1**  
 Name: Infrared Interferometer Spectrometer (IRIS)  
 Tech: Interplanetary Era Science  
+Science Possible: 25% (1.25)  
 Transmission Capability: 100%  
-Total Science Possible: 25% (2.5)  
 
-**Tier 2**  
+
+**Part Information - Tier 2**  
 Name: Ultraviolet Spectrometer  
 Tech: Deep Space Science Experiments  
+Science Possible: 50% (3)  
 Transmission Capability: 100%  
-Total Science Possible: 50% (5.0)  
 
-**Tier 3**  
+**Part Information - Tier 3**  
 Name: Near Infrared Mapping Spectrometer (NIMS)  
 Tech: Exploration Era Science  
+Science Possible: 75% (4.5)  
 Transmission Capability: 100%  
-Total Science Possible: 75% (7.5)  
 
-**Tier 4**  
+**Part Information - Tier 4**  
 Name: Advanced Infrared Mapping Spectrometer (AIMS)  
-Tech: Sample Return Science  
+Tech: Sample Return Science Experiments  
+Science Possible: 100% (6)  
 Transmission Capability: 100%  
-Total Science Possible: 100% (10)  
+
 
 
 ## Infrared Radiometry
@@ -156,33 +157,32 @@ Infrared Radiometry measures the thermal emissions and temperatures.
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |         —        |          —         |       —      |       —       |     Biome   |     Biome    |
 
-Total Science: 10  
+Total Science: 6  
 Tiers: 4  
 
-### PART INFORMATION
-**Tier 1**  
+**Part Information - Tier 1**  
 Name: Infrared Radiometer  
 Tech: Early Human Spaceflight Era Science  
+Science Possible: 25% (1.25)  
 Transmission Capability: 100%  
-Total Science Possible: 25% (2.5)  
 
-**Tier 2**  
+**Part Information - Tier 2**  
 Name: High-Resolution Infrared Radiometer  
 Tech: Interplanetary Era Science  
+Science Possible: 50% (3)  
 Transmission Capability: 100%  
-Total Science Possible: 50% (5.0)  
 
-**Tier 3**  
+**Part Information - Tier 3**  
 Name: Two-Channel Infrared Radiometer  
 Tech: Deep Space Science Experiments  
+Science Possible: 75% (4.5)  
 Transmission Capability: 100%  
-Total Science Possible: 75% (7.5)  
 
-**Tier 4**  
+**Part Information - Tier 4**  
 Name: Pressure Modulated Infrared Radiometer (PMIRR)  
-Tech: Sample Return Science  
+Tech: Sample Return Science Experiments  
+Science Possible: 100% (6)  
 Transmission Capability: 100%  
-Total Science Possible: 100% (10)  
 
 
 ## Magnetic Scan
@@ -191,29 +191,28 @@ Magnetic Scanning is used to understand the magnetic fields that exist around pl
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
-|       Biome      |                    |       —      |       —       |    Biome    |    Global    |
+|       Biome      |         —          |       —      |       —       |    Biome    |    Global    |
 
-Total Science: 10  
+Total Science: 5  
 Tiers: 3  
 
-### PART INFORMATION
-**Tier 1**  
+**Part Information - Tier 1**  
 Name: Early Magnetometer Boom  
 Tech: Satellite Era Science  
+Science Possible: 30% (1.5)  
 Transmission Capability: 100%  
-Total Science Possible: 30% (3.0)  
 
-**Tier 2**  
+**Part Information - Tier 2**  
 Name: Helium Magnetometer Boom  
 Tech: Interplanetary Era Science  
+Science Possible: 60% (3)  
 Transmission Capability: 100%  
-Total Science Possible: 60% (6.0)  
 
-**Tier 3**  
+**Part Information - Tier 3**  
 Name: Fluxgate Magnetometer Boom  
 Tech: Deep Space Science Experiments  
+Science Possible: 100% (5)  
 Transmission Capability: 100%  
-Total Science Possible: 100% (10.0)  
 
 
 ## Mass Spectrometry
@@ -222,36 +221,35 @@ Mass Spectrometry is an analytical technique that ionizes chemical species and s
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
-|       Biome      |          —         |     Biome    |     Biome     |    Biome    |    Global    |
+|       Biome      |          —         |       —      |     Biome     |    Biome    |    Global    |
 
-Total Science: 10  
+Total Science: 6  
 Tiers: 4  
 
-### PART INFORMATION
-**Tier 1**  
+**Part Information - Tier 1**  
 Name: Ion Mass Spectrometer  
-Tech: Post-War Avionics  
+Tech: Early Science  
+Science Possible: 25% (1.5)  
 Transmission Capability: 0% (Must return, based on Sounding Rocket Technology)  
-Total Science Possible: 25% (2.5)  
 
-**Tier 2**  
+
+**Part Information - Tier 2**  
 Name: Magnetic Ion-Mass Spectrometer  
 Tech: Interplanetary Era Science  
+Science Possible: 50% (3.0)  
 Transmission Capability: 100%  
-Total Science Possible: 50% (5.0)  
 
-**Tier 3**  
+**Part Information - Tier 3**  
 Name: Quadropole Mass Spectrometer  
 Tech: Lunar Exploration Era Science  
+Science Possible: 75% (4.5)  
 Transmission Capability: 100%  
-Total Science Possible: 75% (7.5)  
 
-**Tier 4**  
+**Part Information - Tier 4**  
 Name: Gas-Chromatograph-Mass Spectrometer (GC/MS)  
 Tech: Deep Space Science Experiments  
+Science Possible: 100% (6)  
 Transmission Capability: 100%  
-Total Science Possible: 100% (10) 
-
 
 ## Micrometeorite Detection
 [Top](#science-experiments)  
@@ -266,12 +264,11 @@ Micrometeorite Detection is used to understand the speed, composition and freque
 Total Science: 7  
 Tiers: 1  
 
-### PART INFORMATION
+**Part Information**  
 Name: Micrometeorite Detector  
 Tech: Satellite Era Science  
+Science Possible: 100% (7.0)  
 Transmission Capability: 100%  
-Total Science Possible: 100% (7.0)  
-
 
 ## Orbital Perturbation Experiment
 [Top](#science-experiments)  
