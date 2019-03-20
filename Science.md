@@ -5,19 +5,21 @@ In RP-1, science operations are different than in stock KSP and in older version
 Experiments can be divided up into tiers of different science disciplines. Some experiments have only one tier where a single part will provide the full amount of science available for that experiment. Others will have multiple tiers in which different parts can gather only a percentage of the full science for that experiment. That percentage is listed below as '**Science Possible**'. Of that, the percentage that can be transmitted is listed as '**Transmission Capability**'.  
 
 For example, the experiment '**Cosmic Ray Science**' has 3 science total, and there are two tiers. Tier 1 is performed with the part '_Geiger-Muller Counter_' and can gain only 37.5% of 3, or 1.125 science, which can all be transmitted. Tier 2 is performed with the part '_Scintillation Counter Cosmic Ray Telescope_', and can gain the full 100%, or 3 Science, which can all be transmitted.  
-# REMEMBER ALL SURFACE EXPERIMENTS ON EARTH ARE ~0 SCIENCE
+
 
 # SCIENCE EXPERIMENTS
-**(THIS LIST IS OUT OF DATE AS OF 2/26/19 MASTER)**  
+**THIS LIST IS UP TO DATE AS OF 2019-Mar-16 MASTER**  
+**REMEMBER: ALL SURFACE EXPERIMENTS ON EARTH ARE ~0 SCIENCE**  
+
 * **Biome** means the experiment may be performed in each Biome for that Situation.
 * **Global** means it may be performed only once in that Situation.
 * **—** means it cannot be performed in that Situation.
 
-[Astronaut Report](#astronaut-report) | [Bio Sample](#biological-sample) | [Cosmic Ray](#cosmic-ray-science) | [Crew Report](#crew-report) | [EVA Report](#eva-report) | [Imaging Spectrometry](#imaging-spectrometry) | [IR Radiometry](#infrared-radiometry) | [Magnetic Scan](#magnetic-scan) | [Mass Spectrometry](#mass-spectrometry) | [Micrometeorite Detection](#micrometeorite-detection) | [Orbital Perturbation](#orbital-perturbation-experiment) | [Photography](#photography) | [Pressure Scan](#pressure-scan) | [RPWS](#radio-and-plasma-wave-science) | [Surface Sample](#surface-sample) | [Telemetry Analysis](#telemetry-analysis) | [Temperature Scan](#temperature-scan) | [Visible Imaging](#visible-imaging)  
+[Astronaut Report](#astronaut-report) | [Bio Sample](#biological-sample) | [Cosmic Ray](#cosmic-ray-science) | [Crew Report](#crew-report) | [EVA Report](#eva-report) | [Imaging Spectrometry](#imaging-spectrometry) | [IR Radiometry](#infrared-radiometry) | [Magnetic Scan](#magnetic-scan) | [Mass Spectrometry](#mass-spectrometry) | [Micrometeorite Detection](#micrometeorite-detection) | [Orbital Perturbation](#orbital-perturbation-experiment) | [Photography](#photography) | [Pressure Scan](#pressure-scan) | [RPWS](#radio-and-plasma-wave-science) | [SCANSat](#scansat) | [Station Science (Early](#station-science-early) | [Surface Sample](#surface-sample) | [Telemetry Analysis](#telemetry-analysis) | [Temperature Scan](#temperature-scan) | [Visible Imaging](#visible-imaging)  
 
 ## Astronaut Report
 [Top](#science-experiments)  
-The Astronaut Report is available on all legitimate crewed space **capsules** (NB not aircraft _cockpits_)  and represents information relayed by the crew to the ground.
+The Astronaut Report is available on all legitimate crewed **space capsules** (NB not aircraft _cabins/cockpits_)  and represents information relayed by the crew to the ground.
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
@@ -278,15 +280,14 @@ Orbital Perturbation effects the orbits of spacecrafts, planets and even stars.
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |         —        |          —         |       —      |       —       |    Biome    |    Biome     |
 
-Total Science: 5  
+Total Science: 3  
 Tiers: 1  
 
-### PART INFORMATION
+**Part Information**  
 Name: Orbital Perturbation Experiment  
-Tech: Satellite Era Science  
+Tech: Early Human Spacefliht Era Science  
+Science Possible: 100% (3.0)  
 Transmission Capability: 100%  
-Total Science Possible: 100% (5.0)  
-
 
 ## Photography  
 [Top](#science-experiments)  
@@ -296,34 +297,32 @@ Film Cameras have been used since the first days of spaceflight to get images of
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |          —         |     Biome    |     Biome     |    Biome    |       —      |
 
-Total Science: 10  
+Total Science: 20  
 Tiers: 4  
 
-### PART INFORMATION
-**Tier 1**  
+**Part Information - Tier 1**  
 Name: Early Film Camera  
-Tech: Start  
+Tech: Starting Parts  
+Science Possible: 20% (4.0)  
 Transmission Capability: 0% (Must return, based on Sounding Rocket Technology)  
-Total Science Possible: 20% (2.0)  
 
-**Tier 2**  
+**Part Information - Tier 2**  
 Name: Improved Film Camera  
 Tech: Satellite Era Science  
-Transmission Capability: 12.5% (of total Photography science)  
-Total Science Possible: 50% (5.0)  
+Science Possible: 37.5% (7.5)  
+Transmission Capability: 12.5% (0.9375)  
 
-**Tier 3**  
+**Part Information - Tier 3**  
 Name: High Resolution Film Camera  
 Tech: Surface Science  
-Transmission Capability: 50%  
-Total Science Possible: 100% (10.0)  
+Science Possible: 75% (15.0)  
+Transmission Capability: 50% (7.5)  
 
-**Tier 4**  
+**Part Information - Tier 4**  
 Name: Ultra Resolution Digital Imaging Camera  
 Tech: Deep Space Science Experiments  
-Transmission Capability: 100%  
-Total Science Possible: 100% (10) 
-
+Science Possible: 100% (20)  
+Transmission Capability: 50% (20)  
 
 ## Pressure Scan
 [Top](#science-experiments)  
@@ -331,17 +330,16 @@ The Pressure Scan measures the air pressure.
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
-|       Biome      |        Biome       |     Biome    |     Biome     |    Global   |    Global    |
+|       Biome      |          —         |     Biome    |     Global    |    Global   |    Global    |
 
-Total Science: 5  
+Total Science: 3  
 Tiers: 1  
 
-### PART INFORMATION
+**Part Information**  
 Name: Barometer  
-Tech: Start  
+Tech: Starting Parts  
+Science Possible: 100% (3.0)  
 Transmission Capability: 100%  
-Total Science Possible: 100% (5.0)
-
 
 ## Radio and Plasma Wave Science
 [Top](#science-experiments)  
@@ -353,28 +351,51 @@ Radio and Plasma Wave Science instruments measure the electrostatic and electrom
 
 *Can only be run on the surface in a vacuum  
 
-Total Science: 10  
+Total Science: 50  
 Tiers: 3  
 
-### PART INFORMATION
-**Tier 1**  
+**Part Information - Tier 1**  
 Name: Plasma Wave Detector  
 Tech: Lunar Exploration Era Science  
+Science Possible: 37.5% (18.75)  
 Transmission Capability: 100%  
-Total Science Possible: 30% (3.0)  
 
-**Tier 2**  
+**Part Information - Tier 2**  
 Name: Solar Wind Plasma Analyzer  
 Tech: Deep Space Science Experiments  
+Science Possible: 62.5% (31.25)  
 Transmission Capability: 100%  
-Total Science Possible: 60% (6.0)  
 
-**Tier 3**  
+**Part Information - Tier 3**  
 Name: Radio and Plasma Wave Science (RPWS)  
-Tech: Sample Return Science  
+Tech: Sample Return Science Experiments  
+Science Possible: 100% (50.0)  
 Transmission Capability: 100%  
-Total Science Possible: 100% (10.0)  
 
+## SCANsat
+[Top](#science-experiments)  
+The following SCANsat experiments have increased Science values:  
+
+Altimetry LoRes, Total Science: 24  
+Altimetry HiRes, Total Science: 48  
+Biome Anomaly, Total Science: 48  
+
+## Station Science (Early)
+[Top](#science-experiments)  
+The early space station has a lab in which experiments can be performed.
+
+| Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
+|:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
+|       Biome      |        Biome       |       —      |       —       |     Biome   |     Biome    |
+
+Total Science: 30  
+Tiers: 1  
+
+**Part Information**  
+Name: Station Science Module (Early)  
+Tech: Space Station Prototypes  
+Science Possible: 100%  
+Transmission Capability: 100%  
 
 ## Surface Sample
 [Top](#science-experiments)  
@@ -384,20 +405,19 @@ The Surface Sample is completed by any crew and also by one part. It represents 
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |          —         |       —      |       —       |      —      |       —      |
 
-Total Science: 40  
+Total Science: 24  
 Tiers: 1  
 
-### PART INFORMATION
+**Part Information**  
 Name: All Crew  
-Tech: Reasearch & Development Upgrade  
-Transmission Capability: 25%  
-Total Science Possible: 100%  
+Tech:    
+Science Possible: 100%  
+Transmission Capability: 25% (6.0)  
 
 Name: Soil Mechanics Surface Sampler  
 Tech: Interplanetary Era Science  
-Transmission Capability: 25%  
-Total Science Possible: 50%  
-
+Science Possible: 100% (24.0)  
+Transmission Capability: 25% (6.0)  
 
 ## Telemetry Analysis
 [Top](#science-experiments)  
@@ -407,15 +427,14 @@ The Telemetry Analysis is available on all craft that can be controlled. It repr
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |     Biome    |     Biome     |    Biome    |    Global    |
 
-Total Science: 3  
+Total Science: 2  
 Tiers: 1  
 
-### PART INFORMATION
+**Part Information**  
 Name: All Craft  
-Tech: Start  
+Tech: Starting Parts  
+Science Possible: 100%  
 Transmission Capability: 100%  
-Total Science Possible: 100%  
-
 
 ## Temperature Scan
 [Top](#science-experiments)  
@@ -425,15 +444,14 @@ The Temperature Scan is a very simple experiment that returns the temperature of
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
 |       Biome      |        Biome       |     Biome    |     Biome     |    Global   |    Global    |
 
-Total Science: 5  
+Total Science: 3  
 Tiers: 1  
 
-### PART INFORMATION
+**Part Information**  
 Name: Thermometer  
-Tech: Start  
+Tech: Starting Parts  
 Transmission Capability: 100%  
 Total Science Possible: 100%  
-
 
 ## Visible Imaging
 [Top](#science-experiments)  
@@ -441,38 +459,38 @@ Almost all of the iconic images we have of space were taken by visible imaging d
 
 | Surface (Landed) | Surface (Splashed) | Flying (Low) | Flying (High) | Space (Low) | Space (High) |
 |:----------------:|:------------------:|:------------:|:-------------:|:-----------:|:------------:|
-|       Biome      |          —         |       —      |       —       |    Biome    |     Biome    |
+|      Biome       |          —         |       —      |     Biome     |    Biome    |    Global    |
 
-Total Science: 20  
+Total Science: 12  
 Tiers: 5  
 
-### PART INFORMATION
-**Tier 1**  
+**Part Information - Tier 1**  
 Name: Early Television Camera  
 Tech: Satellite Era Science  
+Science Possible: 10% (1.2)  
 Transmission Capability: 100%  
-Total Science Possible: 10% (2.0)  
 
-**Tier 2**  
+**Part Information - Tier 2**  
 Name: Basic TV Camera  
 Tech: Interplanetary Era Science  
+Science Possible: 25% (3.0)  
 Transmission Capability: 100%  
-Total Science Possible: 25% (5.0)  
 
-**Tier 3**  
+**Part Information - Tier 3**  
 Name: Improved TV Camera  
 Tech: Deep Space Science Experiments  
+Science Possible: 50% (6.0)  
 Transmission Capability: 100%  
-Total Science Possible: 50% (10.0)  
 
-**Tier 4**  
+**Part Information - Tier 4**  
 Name: Advanced Visible Imaging Device  
 Tech: Exploration Era Science  
+Science Possible: 75% (9.0)  
 Transmission Capability: 100%  
-Total Science Possible: 75% (15) 
 
-**Tier 5**  
+**Part Information - Tier 5**  
 Name: High Resolution Imaging Device  
 Tech: Advanced Science Experiments    
+Science Possible: 100% (12.0)  
 Transmission Capability: 100%  
-Total Science Possible: 100% (20) 
+
