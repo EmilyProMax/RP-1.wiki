@@ -303,7 +303,7 @@ Tiers: 4
 **Part Information - Tier 1**  
 Name: Early Film Camera  
 Tech: Starting Parts  
-Science Possible: 20% (4.0)  
+Science Possible: 25% (5.0)  
 Transmission Capability: 0% (Must return, based on Sounding Rocket Technology)  
 
 **Part Information - Tier 2**  
