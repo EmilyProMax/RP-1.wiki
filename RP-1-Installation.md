@@ -39,7 +39,7 @@ In-game, open Krash's UI to select the preset.
 
 and
 
-https://github.com/KSP-RO/KCT
+[Kerbal Construction Time - RO](https://github.com/KSP-RO/KCT/archive/master.zip)
 
 ## Master or  Beta Release mods with fixes or features likely for next release
 
