@@ -28,7 +28,7 @@ In-game, open Krash's UI to select the preset.
 [ModuleManager-RO](https://ksp.sarbian.com/jenkins/job/ModuleManager-RO/lastSuccessfulBuild/artifact/ModuleManager-4.0.2.zip)
 
 ## Real Fuels Backports
-[See 1.3.1](https://github.com/NathanKell/ModularFuelSystem/releases), requires MechJeb #855 or newer for ullage to work properly
+[See 1.3.1](https://github.com/NathanKell/ModularFuelSystem/releases/tag/rf-v12.7.3.1-backport), requires MechJeb #855 or newer for ullage to work properly
 
 [MechJeb PVG 880-132](https://github.com/lamont-granquist/PrimerVectorMechJeb/releases/tag/880-132)
 
