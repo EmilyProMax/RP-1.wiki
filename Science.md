@@ -232,8 +232,7 @@ Tiers: 4
 Name: Ion Mass Spectrometer  
 Tech: Early Science  
 Science Possible: 25% (1.5)  
-Transmission Capability: 0% (Must return, based on Sounding Rocket Technology)  
-
+Transmission Capability: 100% 
 
 **Part Information - Tier 2**  
 Name: Magnetic Ion-Mass Spectrometer  
