@@ -13,7 +13,7 @@ Entry cost modifiers go in the ENTRYCOSTMODIFIERS node. They are set per part, u
 
 [Example 1, the LR89](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/EntryCostModifiers.cfg#L73-L97)
 
-**The link doesn't work anymore [maybe this one at least points to the correct file](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Tree/EntryCostModifiers.cfg) 
+**The link doesn't work anymore [maybe this one at least points to the correct file](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Tree/EntryCostModifiers.cfg)** 
 
 First thing to note: There's one PART per actual ingame part. Each PART names what part it covers, and then has both a subtractors node and a multipliers node.
 
