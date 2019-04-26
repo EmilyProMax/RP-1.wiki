@@ -31,6 +31,8 @@ In-game, open Krash's UI to select the preset.
 
 [MechJeb PVG 880-132](https://github.com/lamont-granquist/PrimerVectorMechJeb/releases/tag/880-132)
 
+## Get the master version of RP-1
+[RP-1 Master Version](https://github.com/KSP-RO/RP-0)
 
 ## Backports and Masters NEEDED for MASTER RP1 AS OF 2/2/2019
 
