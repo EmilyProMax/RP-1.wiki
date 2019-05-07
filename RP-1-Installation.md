@@ -49,9 +49,6 @@ and
 Polygon parts added to proc tanks and better handling of Textures.
 [Proc tanks Polygons](https://github.com/MikeOnTea/ProceduralParts/releases/tag/polygonBeta2)
 
-Test flight master has additional information and tuning
-[Test FLight MASTER](https://github.com/KSP-RO/TestFlight)
-
 [x science!](https://github.com/siimav/KSP-X-Science/releases/tag/5.17-RP1v2) fix for the new science system. Also solves older version of this mod lag.
 
 
