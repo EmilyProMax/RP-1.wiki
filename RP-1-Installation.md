@@ -15,6 +15,9 @@
 - Proc Fairings For Everything isn't on ckan, [install from github](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases/tag/v0.2.0)
 - Kerbal Renamer isn't on ckan, [install from github](https://github.com/KSP-RO/KerbalRenamer/releases/tag/0.8)
 
+# FOR ALL BACKPORTS
+_**YOU MUST DELETE THE OLD VERSION YOU HAVE INSTALLED BEFORE COPYING OVER THE NEW ONES!!!**_
+
 ### Contract Configurator:
 - Get the updated Contract Configurator Backport version 1.27.2 RP-1 (https://github.com/pap1723/ContractConfigurator/releases/tag/1.27.2)
 
