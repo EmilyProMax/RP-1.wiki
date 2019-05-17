@@ -21,12 +21,11 @@ With KSP having moved past 1.3.1 quite a while ago, there have been some mods th
 4. Install updated Real Fuels Backport -> [Real Fuels v.12.7.3](https://github.com/NathanKell/ModularFuelSystem/releases/tag/rf-v12.7.3.1-backport)
 5. Install updated CustomBarnKit -> [CustomBarnKit RO-1.1.19.0](https://ksp.sarbian.com/jenkins/job/CustomBarnKit-RO/lastSuccessfulBuild/artifact/CustomBarnKit-RO-1.1.19.0.zip)
 6. Install updated Kerbal Construction Time -> [Kerbal Construction Time - RP-1 Version](https://github.com/KSP-RO/KCT/archive/master.zip)
-7. Install updated Procedural Parts -> [Procedural Parts with Polygons](https://github.com/MikeOnTea/ProceduralParts/releases/tag/polygonBeta2)
-8. Install updated X-Science -> [[X] Science Update 5.17-RP1v2](https://github.com/siimav/KSP-X-Science/releases/tag/5.17-RP1v2)
-9. **Did you follow the instructions #1-8? If you did not, we will not provide support.**
-10. See above.
-11. Check out #9.
-12. No. Seriously. Read #9.
+7. Install updated X-Science -> [[X] Science Update 5.17-RP1v2](https://github.com/siimav/KSP-X-Science/releases/tag/5.17-RP1v2)
+8. **Did you follow the instructions #1-7? If you did not, we will not provide support.**
+9. See above.
+10. Check out #8.
+11. No. Seriously. Read #8.
 
 ## Additional Options
 These are just some additional mods that you can install. Here are the links to them:
