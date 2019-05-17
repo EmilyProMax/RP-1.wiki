@@ -18,7 +18,7 @@ With KSP having moved past 1.3.1 quite a while ago, there have been some mods th
 1. **_DELETE THE FOLDER OF THE OLD VERSION OUT OF YOUR GAMEDATA FOLDER. DO NOT OVERWRITE_**
 2. **BE VERY CAREFUL** if you go back into CKAN as it might try to overwrite these backports and patches. **DO NOT LET IT**
 3. Install updated Contract Configurator -> [Contract Configurator version 1.27.2 RP-1](https://github.com/pap1723/ContractConfigurator/releases/tag/1.27.2)
-4. Install updated Real Fuels Backport -> [https://github.com/NathanKell/ModularFuelSystem/releases/tag/rf-v12.7.3.1-backport](Real Fuels v.12.7.3)
+4. Install updated Real Fuels Backport -> [Real Fuels v.12.7.3](https://github.com/NathanKell/ModularFuelSystem/releases/tag/rf-v12.7.3.1-backport)
 5. Install updated CustomBarnKit -> [CustomBarnKit RO-1.1.19.0](https://ksp.sarbian.com/jenkins/job/CustomBarnKit-RO/lastSuccessfulBuild/artifact/CustomBarnKit-RO-1.1.19.0.zip)
 6. Install updated Kerbal Construction Time -> [Kerbal Construction Time - RP-1 Version](https://github.com/KSP-RO/KCT/archive/master.zip)
 7. Install updated Procedural Parts -> [Procedural Parts with Polygons](https://github.com/MikeOnTea/ProceduralParts/releases/tag/polygonBeta2)
