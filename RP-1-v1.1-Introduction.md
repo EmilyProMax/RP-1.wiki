@@ -28,7 +28,7 @@ Tooling is available for most procedural parts, and represents setting up a fact
 
 RP-1 uses a highly customized tech tree which which is far more complex than stock, and contains none of the stock tech tree nodes.  Parts are placed in the tech tree via whitelist only – that is, all parts are excluded unless someone has specifically configured it to work with RP-1.  The tech tree also contains “Blue Sky” nodes which represent significant advances in materials science and electronics.  Many desirable and advanced technologies are gated behind these Blue Sky nodes, which frequently require that the R&D Complex be upgraded in order to unlock them.  And some parts (such as the Apollo capsule) are incredibly expensive to unlock.  
 
-_Side discussion: Earlier tech tree nodes have generally received more more attention than nodes at the end of the tree.  Populating the latter half of the tech tree with balanced implementations of interesting and useful parts from compatible mods with RO/RP-1 configs is an ongoing effort. _  
+_Side discussion: Earlier tech tree nodes have generally received more more attention than nodes at the end of the tree.  Populating the latter half of the tech tree with balanced implementations of interesting and useful parts from compatible mods with RO/RP-1 configs is an ongoing effort._  
 
 ### 6. Maintenance
 
