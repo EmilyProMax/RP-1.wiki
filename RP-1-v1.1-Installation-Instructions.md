@@ -6,11 +6,12 @@ If you do not follow these instructions, you will not have a working game. Pleas
     * ![Settings](https://camo.githubusercontent.com/30fe35af11109d24c53925c2b84e887060cca4dc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3331393835373232383930353434373433362f3533353633303639323130313635323530342f756e6b6e6f776e2e706e67)  ![1.3 Compatibility](https://camo.githubusercontent.com/5b229f6273766b666906c2b82c85a7194e0a8fdb/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3331393835373232383930353434373433362f3533353633303333343839373934363633342f756e6b6e6f776e2e706e67)
 4. Via CKAN, install Realism Overhaul and its dependencies
 5. Via CKAN, install RP-1 and its dependencies
-6. Load KSP and be sure it is working
-7. Install Backports and Patches (see below)
-8. Load KSP and be sure it is working
-9. Add Part Mods, RSSVE, anything else you want.
-10. Enjoy
+6. Via CKAN, install DMModuleScienceAnimateGeneric
+7. Load KSP and be sure it is working
+8. Install Backports and Patches (see below)
+9. Load KSP and be sure it is working
+10. Add Part Mods, RSSVE, anything else you want.
+11. Enjoy
 
 ## Backports and Patches
 With KSP having moved past 1.3.1 quite a while ago, there have been some mods that we have had to modify in order to keep things in working order for RP-1. These backports **ARE REQUIRED** for your game to operate properly.
