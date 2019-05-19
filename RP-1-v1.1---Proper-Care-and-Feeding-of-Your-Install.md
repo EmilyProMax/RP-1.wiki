@@ -1,4 +1,4 @@
-# Getting RP-1 Up and Running
+# Proper Care and Feeding of Your Install
 
 RP-1 is a complex and glorious creation.  It's also delicate, being highly sensitive to different versions of mods and plugins, many of which don't play nicely within this highly customized KSP environment.  One incorrect version of a mod, a single DLL compiled against the wrong version of KSP, or an unsupported minor QoL mod that you've used in other careers and brought into the RP-1 install... each one of these can cause RP-1 to throw errors, bork your install, and wreak havoc on a career in progress.
 
