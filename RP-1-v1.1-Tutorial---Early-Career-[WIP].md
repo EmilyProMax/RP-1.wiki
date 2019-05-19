@@ -1,4 +1,4 @@
-# Early Career Tutorial
+# Tutorial - Early Career
 
 The following tutorial is offered merely as one way of progressing at a healthy pace when starting a new RP-1 career.  Many will have different ideas, and that's great!  There are many roads to success!  
 
