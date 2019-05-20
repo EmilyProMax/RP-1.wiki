@@ -10,7 +10,7 @@ If you do not follow these instructions, you will not have a working game. Pleas
 
 
 4. Via CKAN, install RSS and its dependencies (Load TEST!)
-(https://cdn.discordapp.com/attachments/329685702247841792/579822184915009553/unknown.png)
+![RSS Req's](https://cdn.discordapp.com/attachments/329685702247841792/579822184915009553/unknown.png)
 5. Via CKAN, install Realism Overhaul and its dependencies (Load TEST!)
    OPTIONALLY THEN DELETE (realism overhaul) folder and replace with RO Master
 6. Via CKAN, install Master RP-0 and DMModuleScienceAnimateGeneric
