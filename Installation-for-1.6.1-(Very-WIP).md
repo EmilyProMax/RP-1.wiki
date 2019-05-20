@@ -24,6 +24,7 @@ If you do not follow these instructions, you will not have a working game. Pleas
 
 6. Via CKAN, install Master RP-0 and DMModuleScienceAnimateGeneric
 
+![RP-1 Req's](https://cdn.discordapp.com/attachments/329685702247841792/579825832650997766/unknown.png)
 
 7. Load KSP and be sure it is working
 
