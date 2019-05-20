@@ -15,7 +15,11 @@ If you do not follow these instructions, you will not have a working game. Pleas
 4. Via CKAN, install RSS and its dependencies (Load TEST!)
 
 ![RSS Req's](https://cdn.discordapp.com/attachments/329685702247841792/579822184915009553/unknown.png)
+
 5. Via CKAN, install Realism Overhaul and its dependencies (Load TEST!)
+
+![RO Req's](https://cdn.discordapp.com/attachments/329685702247841792/579823699059015709/unknown.png)
+
    OPTIONALLY THEN DELETE (realism overhaul) folder and replace with RO Master
 6. Via CKAN, install Master RP-0 and DMModuleScienceAnimateGeneric
 7. Load KSP and be sure it is working
