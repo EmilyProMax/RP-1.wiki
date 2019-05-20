@@ -21,11 +21,18 @@ If you do not follow these instructions, you will not have a working game. Pleas
 ![RO Req's](https://cdn.discordapp.com/attachments/329685702247841792/579823699059015709/unknown.png)
 
    OPTIONALLY THEN DELETE (realism overhaul) folder and replace with RO Master
+
 6. Via CKAN, install Master RP-0 and DMModuleScienceAnimateGeneric
+
+
 7. Load KSP and be sure it is working
+
 8. Install Backports and Patches (see below)
+
 9. Load KSP and be sure it is working
+
 10. Add Part Mods, RSSVE, anything else you want.
+
 11. Enjoy
 
 ## Backports and Patches
