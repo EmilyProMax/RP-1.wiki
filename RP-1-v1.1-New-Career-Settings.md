@@ -18,7 +18,7 @@ In the TestFlight screen, make sure that pre-ignition launch failures and the pe
 
 ### Final Steps
 
-Accept the settings, select an appropriate flag and career name, and then start. Once you're in the space center scene, there will be a number of popup windows.  Choose the RP-1 preset in Kerbal Construction Time, then close that window.  Read and then dismiss the note about the retirement dates of your starting astronauts.  Go into KRASH and copy over the settings from the RP-1 config into a new custom setting, since those still won't automatically copy over for most players.  Lastly, enter Mission Control briefly then exit back to the Space Center scene.  (This will cause auto-acceptance and completion of a contract which unlocks all of your starting parts.)
+Accept the settings, select an appropriate flag and career name, and then start. Once you're in the space center scene, there will be a number of popup windows.  Choose the RP-1 preset in Kerbal Construction Time, then close that window.  Read and then dismiss the note about the retirement dates of your starting astronauts.  Go into KRASH and copy over the settings from the [RP-1 config](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg) into a new custom setting, since those still won't automatically copy over for most players.  Lastly, enter Mission Control briefly then exit back to the Space Center scene.  (This will cause auto-acceptance and completion of a contract which unlocks all of your starting parts.)
 
 Familiarize yourself briefly with the various App icons, particularly the ones for KCT and for RP-1.  Much of the management of your space program will be through the windows accessed by these two icons.
 
