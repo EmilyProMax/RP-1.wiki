@@ -37,19 +37,9 @@ If you do not follow these instructions, you will not have a working game. Pleas
 11. Enjoy
 
 ## Backports and Patches
-With KSP having moved past 1.3.1 quite a while ago, there have been some mods that we have had to modify in order to keep things in working order for RP-1. These backports **ARE REQUIRED** for your game to operate properly.
-
 1. **_DELETE THE FOLDER OF THE OLD VERSION OUT OF YOUR GAMEDATA FOLDER. DO NOT OVERWRITE_**
 2. **BE VERY CAREFUL** if you go back into CKAN as it might try to overwrite these backports and patches. **DO NOT LET IT**
-3. Install updated Contract Configurator ->
-4. Install updated Real Fuels Backport ->
-5. Install updated CustomBarnKit ->
-6. Install updated RO Kerbal Construction Time -> 
-7. Install updated X-Science ->
-8. **Did you follow the instructions #1-7? If you did not, we will not provide support.**
-9. See above.
-10. Check out #8.
-11. No. Seriously. Read #8.
+3. Install TestFlight -> https://cdn.discordapp.com/attachments/512556137380315139/574731754900946984/TF-GameData.zip
 
 ## Additional Options
 These are just some additional mods that you can install. Here are the links to them:
