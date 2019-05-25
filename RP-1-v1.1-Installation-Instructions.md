@@ -16,7 +16,7 @@ If you do not follow these instructions, you will not have a working game. Pleas
 ## Backports and Patches
 With KSP having moved past 1.3.1 quite a while ago, there have been some mods that we have had to modify in order to keep things in working order for RP-1. These backports **ARE REQUIRED** for your game to operate properly.
 
-1. **_DELETE THE FOLDER OF THE OLD VERSION OUT OF YOUR GAMEDATA FOLDER. DO NOT OVERWRITE_**
+1. **_WHEN UPGRADING A MOD, DELETE THE FOLDER OF THE OLD VERSION OUT OF YOUR GAMEDATA FOLDER. DO NOT OVERWRITE_**
 2. **BE VERY CAREFUL** if you go back into CKAN as it might try to overwrite these backports and patches. **DO NOT LET IT**
 3. Install updated Contract Configurator -> [Contract Configurator version 1.27.2 RP-1](https://github.com/pap1723/ContractConfigurator/releases/download/1.27.2/ContractConfigurator.1.3.1.1.27.2.RP1.zip)
 4. Install updated Real Fuels Backport -> [Real Fuels v.12.7.3](https://github.com/NathanKell/ModularFuelSystem/releases/download/rf-v12.7.3.1-backport/RealFuels_v12.7.3.1.zip)
