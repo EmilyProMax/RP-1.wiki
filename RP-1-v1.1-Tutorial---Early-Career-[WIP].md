@@ -50,7 +50,7 @@ We're almost done.  The rocket should look something like this:
 
 ![](https://i.imgur.com/yRarZ43.jpg)
 
-This image also shows the tooling, discussed below.
+This image also shows the tooling, discussed below, but we're not going to tool anything quite yet.
 
 ### Science
 
