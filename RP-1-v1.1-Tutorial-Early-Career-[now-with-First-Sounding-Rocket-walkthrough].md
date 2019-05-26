@@ -88,7 +88,7 @@ Double check your staging, throttle up, take a screenshot or two for posterity, 
 
 ![](https://i.imgur.com/D3CywaH.jpg)  
 
-Gather and transmit all the science you can.  You'll see a number of notifications blinking in the corner; most of these are the auto-accepted contracts and milestones we mentioned earlier.  You'll be blowing through these, collecting lots of funds and setting many new records for height and speed during this launch.  If the angle is correct, you'll hit the three Shores biomes (flying low, flying high, and space low above) on the way up, and the three Forest biomes on the way down.  Your nosecone and fins may burn off and explode as you enter the lower atmosphere, but the probe core should last long enough to transmit all the science
+Gather and transmit all the science you can.  You'll see a number of notifications blinking in the corner; most of these are the auto-accepted contracts and milestones we mentioned earlier.  You'll be blowing through these, collecting lots of funds and setting many new records for height and speed during this launch.  If the angle is correct, you'll hit the three Shores biomes (flying low, flying high, and space low above) on the way up, and the three Forest biomes on the way down.  Your nosecone and fins may burn off and explode as you enter the lower atmosphere, but the probe core should last long enough to transmit all the science.
 
 Congratulations!  Your first flight is complete!  You're on your way! 
 
