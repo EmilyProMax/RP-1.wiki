@@ -1,6 +1,6 @@
 Welcome to the RP-0 wiki!
 
-![RP1](https://github.com/KSP-RO/RP-0/blob/master/Source/RP-1%20Logo.png?v=4&s=200)
+![RP1](https://github.com/KSP-RO/RP-0/blob/master/Source/RP-1%20Logo.png?v=4&s=50)
 
 Go read our [[FAQ]].
 
