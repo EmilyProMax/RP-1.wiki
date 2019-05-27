@@ -96,7 +96,7 @@ Congratulations!  Your first flight is complete!  You're on your way!
 
 ### To Rush or Not To Rush
 
-Rushing a rocket can be useful to speed up the build time, at the cost of increasing the rocket's cost by 500%.  As applied to this first sounding rocket, rushing it five times will only cost 400 additional funds, and result in a launch that is a week sooner compared to buying an upgrade point for 20,000 (48 days for rushing vs. 55 days for upgrading the VAB).
+Rushing a rocket can be useful to speed up the build time, reducing the build time by 40% at the cost of increasing the rocket's cost by 500%.  As applied to this first sounding rocket, rushing it five times will only cost 400 additional funds, and result in a launch that is a week sooner compared to buying an upgrade point for 20,000 (48 days for rushing vs. 55 days for upgrading the VAB).
 
 Either is a valid strategy at this point in a career.  However, long term rushing should be minimized, particularly as the rocket costs begin to rise.  Investing in the VAB build rate will not only speed up all future rockets, but it will also speed up the rate of integration and rollout, as well as the construction speed for KSC upgrades.  As an example using this first rocket, integration and rollout is 1 day 18 hours if the rocket is rushed and the VAB is not upgraded, compared to 1 day 4 hours if the VAB is upgraded.
 
