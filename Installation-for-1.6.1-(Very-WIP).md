@@ -22,7 +22,7 @@ If you do not follow these instructions, you will not have a working game. Pleas
 
    OPTIONALLY THEN DELETE (realism overhaul) folder and replace with RO Master
 
-6. Via CKAN, install Master RP-0 and DMModuleScienceAnimateGeneric
+6. NOT! Via CKAN, install Master RP-0 and DMModuleScienceAnimateGeneric and any missing req's
 
 ![RP-1 Req's](https://cdn.discordapp.com/attachments/329685702247841792/579825832650997766/unknown.png)
 
