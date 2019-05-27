@@ -92,4 +92,22 @@ Gather and transmit all the science you can.  You'll see a number of notificatio
 
 Congratulations!  Your first flight is complete!  You're on your way! 
 
+## Additional Thoughts
+
+### To Rush or Not To Rush
+
+Rushing a rocket can be useful to speed up the build time, at the cost of increasing the rocket's cost by 500%.  As applied to this first sounding rocket, rushing it five times will only cost 400 additional funds, and result in a launch that is a week sooner compared to buying an upgrade point for 20,000 (48 days for rushing vs. 55 days for upgrading the VAB).
+
+Either is a valid strategy at this point in a career.  However, long term rushing should be minimized, particularly as the rocket costs begin to rise.  Investing in the VAB build rate will not only speed up all future rockets, but it will also speed up the rate of integration and rollout, as well as the construction speed for KSC upgrades.  As an example using this first rocket, integration and rollout is 1 day 18 hours if the rocket is rushed and the VAB is not upgraded, compared to 1 day 4 hours if the VAB is upgraded.
+
+My own personal rule of thumb (outside of a Race Into Space competition) is to not rush more than 10% of the total value of the contract that the rocket is designed for.  Using the second mission “Karman Line” contract as an example, the total payout is 28,800 funds.  Rushing the second sounding rocket the maximum of 5 times clearly makes sense in this instance, since the total rushing cost is only 400 funds.
+
+Of course, the absolute fastest way is to do both.  If you're careful with what parts you unlock, and fire the engineer and scientist at the beginning of your career (which is a whole separate topic) it's possible to buy the upgrade point AND rush that first rocket 3 or 4 times.
+
+### Stacking Tanks and Overburning
+
+Stacking tanks isn't the most realistic way of building rockets.  Ideally all tanks should be monolithic for whatever size is needed.  If you don't like the idea of stacking multiple tanks beneath the probe core, simply tool a single tank 1.4 m in length, placing a cone version on top of the sounding core and one beneath it.  This will also reduce the overburning of the engine from 17 seconds down to to 11 seconds or so, since some may not feel comfortable overburning the rocket engine quite as much as originally recommended.  These changes will reduce the rocket's maximum height to less than 160 km (compared to over 180 km for the original) and therefore miss one or two additional milestones that otherwise would have been reached, but it's a safer and more conservative design.  Here's a screenshot of what this alternate rocket design looks like:  
+
+![](https://i.imgur.com/N4E9tJe.png)
+
 [MORE TO FOLLOW]
