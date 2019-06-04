@@ -45,6 +45,5 @@ If you do not follow these instructions, you will not have a working game. Pleas
 These are just some additional mods that you can install. Here are the links to them:
 * RSSVE: https://github.com/PhineasFreak/RSSVE/wiki/Installation
 * Procedural Fairings for Everything: CKAN
-* Restock: CKAN
-* Ven's Stock Part Revamp: https://github.com/PhineasFreak/DocBin/blob/master/DocBin/VenStockRevamp_v2.0.0.zip?raw=true
+* Restock: CKAN. Requires using a [modified version of Ven's Stock Part Revamp](https://github.com/PhineasFreak/DocBin/blob/master/DocBin/VenStockRevamp_v2.0.0.zip?raw=true).
 * Kerbal Renamer: https://github.com/KSP-RO/KerbalRenamer/releases/tag/0.8
