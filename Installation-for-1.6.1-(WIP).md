@@ -28,6 +28,8 @@ Note: to see RP-1 in CKAN as below you will need to add KSP v1.3 back in CKAN se
 
 ![RP-1 Req's](https://cdn.discordapp.com/attachments/329685702247841792/579825832650997766/unknown.png)
 
+6.1 TextureReplacerReplaced is not working in KSP 1.6. Delete that folder from Gamedata, and replace it with v3.7 of TextureReplacer, foudn here: https://github.com/ducakar/TextureReplacer/releases/download/v3.7/TextureReplacer-3.7.zip
+
 7. Load KSP and be sure it is working
 
 8. Install Backports and Patches (see below)
