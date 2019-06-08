@@ -24,6 +24,8 @@ If you do not follow these instructions, you will not have a working game. Pleas
 
 6. NOT! Via CKAN, install Master RP-0 and DMModuleScienceAnimateGeneric and any missing req's
 
+Note: to see RP-1 in CKAN as below you will need to add KSP v1.3 back in CKAN settings. CKAN will still install the correct (most recent versions) of the dependencies and recommended
+
 ![RP-1 Req's](https://cdn.discordapp.com/attachments/329685702247841792/579825832650997766/unknown.png)
 
 7. Load KSP and be sure it is working
