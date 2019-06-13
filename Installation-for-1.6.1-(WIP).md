@@ -1,5 +1,3 @@
-NOT READY FOR HUMAN CONSUMPTION!
-
 If you do not follow these instructions, you will not have a working game. Please read through them, it is not difficult to install properly.
 
 1. Install a new copy of KSP 1.6.1
@@ -24,7 +22,7 @@ If you do not follow these instructions, you will not have a working game. Pleas
 
 6. NOT! Via CKAN, install Master RP-0 and DMModuleScienceAnimateGeneric and any missing req's
 
-Note: to see RP-1 in CKAN as below you will need to add KSP v1.3 back in CKAN settings. CKAN will still install the correct (most recent versions) of the dependencies and recommended
+Note: to see RP-1 in CKAN as below you will need to add KSP v1.3 as compatible in CKAN settings. CKAN will still install the correct (most recent versions) dependencies and recommended
 
 ![RP-1 Req's](https://cdn.discordapp.com/attachments/329685702247841792/579825832650997766/unknown.png)
 
@@ -43,7 +41,7 @@ Note: to see RP-1 in CKAN as below you will need to add KSP v1.3 back in CKAN se
 ## Backports and Patches
 1. **_DELETE THE FOLDER OF THE OLD VERSION OUT OF YOUR GAMEDATA FOLDER. DO NOT OVERWRITE_**
 2. **BE VERY CAREFUL** if you go back into CKAN as it might try to overwrite these backports and patches. **DO NOT LET IT**
-3. Install TestFlight -> https://cdn.discordapp.com/attachments/512556137380315139/574731754900946984/TF-GameData.zip
+3. 
 
 ## Additional Options
 These are just some additional mods that you can install. Here are the links to them:
