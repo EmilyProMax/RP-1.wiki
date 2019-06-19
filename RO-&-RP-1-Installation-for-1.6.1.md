@@ -12,6 +12,7 @@ If you want to play career mode and use RP-1, follow these steps:
 7. Tell CKAN to allow Compatible KSP Versions of 1.6, 1.5, 1.4, and 1.3
 8. Via CKAN, install Realistic Progression One (RP-1) and its dependencies
     * Be sure to select the Custom Barn Kit - RO Build
+    * **NOTE**: This will tell you to install Texture Replacer Replaced. **DO NOT DO THAT!!** It does not work for 1.6.1. Get regular Texture Replacer.
 9. Delete the RP-0 folder out of your GameData folder
 10. Download the Master Branch of RP-1 from here: https://github.com/KSP-RO/RP-0
 11. Inside the downloaded zip, navigate to the GameData folder and copy the RP-0 folder into your installed GameData folder.
