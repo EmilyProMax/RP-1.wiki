@@ -4,7 +4,8 @@
 3. Tell CKAN to allow Compatible KSP Versions of 1.6, 1.5 and 1.4
 4. Via CKAN, install Realism Overhaul and its dependencies
 5. Via CKAN, install Real Solar System and its dependencies
-6. Load KSP and Test to make sure you have a working version.
+6. Via CKAN, revert SmokeScreen version to v2.8.1. The version that gets installed automatically doesn't work correctly.
+7. Load KSP and Test to make sure you have a working version.
 
 ## OPTIONAL: Realistic Progression One (RP-1) Installation
 If you want to play career mode and use RP-1, follow these steps:
