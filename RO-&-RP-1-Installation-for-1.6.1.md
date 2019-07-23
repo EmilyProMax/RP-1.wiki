@@ -38,4 +38,4 @@ If you want some additional mods and pretty graphics you can follow these steps:
     * Note: ROTanks is currently incompatible with SSTU for 1.6.1 so choose one
 21. Inside the downloaded zip, navigate to the GameData folder and copy the ROTanks folder into your installed GameData folder.
 22. ReStock: Install through CKAN (requires a modified version of Ven's Stock Revamp to work): https://github.com/PhineasFreak/DocBin/blob/master/DocBin/VenStockRevamp_v2.0.0.zip?raw=true
-23. Kerbal Renamer: https://github.com/KSP-RO/KerbalRenamer/releases/tag/0.8
+23. Kerbal Renamer: https://github.com/KSP-RO/KerbalRenamer/releases/latest
