@@ -1,7 +1,7 @@
 ## Realism Overhaul Installation
 1. Install a new copy of KSP 1.6.1
 2. Install CKAN -> Point it at your new KSP 1.6.1 Install
-3. Tell CKAN to allow Compatible KSP Versions of 1.6, 1.5 and 1.4
+3. Tell CKAN to allow Compatible KSP Versions of 1.6, 1.5 and 1.4 [(screenshot)](https://camo.githubusercontent.com/30fe35af11109d24c53925c2b84e887060cca4dc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3331393835373232383930353434373433362f3533353633303639323130313635323530342f756e6b6e6f776e2e706e67)
 4. Via CKAN, install Realism Overhaul and its dependencies
 5. Via CKAN, install Real Solar System and its dependencies
 6. Via CKAN, revert SmokeScreen version to v2.8.1. The version that gets installed automatically doesn't work correctly.
