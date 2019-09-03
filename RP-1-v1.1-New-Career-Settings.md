@@ -2,11 +2,13 @@
 
 So you have a stable install of RP-1, and want to start a new career.  What settings should you use to experience RP-1 as it was intended by the devs?  
 
-### Select “Moderate” Difficulty
+### Select the Correct Difficulty
 
-In contrast to older versions of RP-0 and RP-1, the current version is balanced around Moderate difficulty, so that's what is recommended for most players.  If you're truly having trouble after reading more of the wiki and asking for help on the discord, or if your space program goes bankrupt, consider downgrading to Normal difficulty.  Easy should be used by those who either went bankrupt on Normal, or want to have an ahistorically easier experience.  Hard is only recommended for masochists and those who have been near the top of the leaderboard in one of the Race Into Space competitions.  (NathanKell and Maxsimal, I'm looking at you.)
+In contrast to older versions of RP-0 and RP-1, the current version is balanced around Moderate difficulty, so that's what is recommended for experienced players. However, new players (including those who have not played RP-0 or RP-1) in a while are recommended to start on Easy or Normal due to a combination of the complexity of RP-1 and difficulties in properly managing spending (_e.g._ deciding whether to spend on rate upgrades, new facilities, tooling/unlocks, _etc._)
 
-_Side discussion: If you're a veteran of RP-0 or older versions of RP-1, this new version will seem to progress much more slowly.  This is a deliberate design choice, as it was possible in previous versions to advance far faster than happened historically, such as making orbit before the end of 1951.  While it's still possible to beat many historical milestones, it will be by smaller margins.  A well managed career may not reach orbit until 1953 or later._
+Hard is only recommended for masochists and those who have been near the top of the leaderboard in one of the Race Into Space competitions.  (NathanKell and Maxsimal, I'm looking at you.)
+
+_Side discussion: If you're a veteran of RP-0 or older versions of RP-1, this new version will seem to progress much more slowly.  This is a deliberate design choice, as it was possible in previous versions to advance far faster than happened historically, such as making orbit before the end of 1951.  While it's still possible to beat many historical milestones, it will be by smaller margins.  A well managed career may not reach orbit until 1957 or later, especially if one chooses to wait for access to the historically accurate parts (e.g. 1956-1957 orbital rocketry, Tank II-Tank III)._
 
 ### Disable All Other Contracts
 
