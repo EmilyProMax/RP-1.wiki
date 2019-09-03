@@ -29,17 +29,19 @@ There are many mission reports and videos which show how others are playing RP-1
 
 ## Avoid These Things
 
-### 1. Don't – Keep a large funds balance.  
+### 1. Don't - Jump into Moderate difficulty
+RP-1 can be very complicated and has numerous mechanics, some of them poorly documented. On top of that, beyond simply rocket construction, the KCT part of RP-1 has its own share of "learn from failure". To avoid frustration, I strongly recommend starting with Easy or Normal. You can be superb at playing stock or stock-like KSP, but still be very frustrated in RP-1 because of all the added mechanics.
+### 2. Don't – Keep a large funds balance.  
 Think like a business or an investor – money in the bank isn't doing any work for you.  Deploy that capital!  Unless you're specifically saving up for a part unlock or KSC building upgrade, buy KCT upgrade points and use them to improve your program.  Maintain a reserve to allow you to recover from Agathorn's wrath, but keep it small.
-### 2. Don't – Use unneeded expensive parts in the early game.  
+### 3. Don't – Use unneeded expensive parts in the early game.  
 If you're launching a simple sounding rocket (even if it has an RD-100), there's no need for a controllable probe core – add fins and make it passively stable instead.  Fairings are an expensive luxury in the early game and should be avoided. If there's no more science to be had where your rocket is going, remove all the expensive science gear (such as bio sample containers and cameras).
-### 3. Don't – Cluster early engines.  
+### 4. Don't – Cluster early engines.  
 Avoid the temptation to build larger rockets with early technology.  The engines are unreliable, and many of them become even more unreliable when clustered.  The exception to this might be for the second stage of a first satellite launch if you're really pushing forward quickly, which some players will equip with 3 XASR engines.  If you do choose to cluster, make sure that the rocket engines are angled in slightly and the stage is spin-stabilized to minimize the impacts of an engine-out scenario.
-### 4. Don't – Rush rockets later in career. 
+### 5. Don't – Rush rockets later in career. 
 As rockets get more expensive and complex, the cost of rushing the builds goes up significantly.  Unless you're trying to beat a fast-approaching deadline for a contract, rushing should be minimized.  You're better off in the long term investing in KCT upgrade points, and spending them on VAB build rate.
-### 5. Don't – Bite off more than you can chew.  
+### 6. Don't – Bite off more than you can chew.  
 Some contracts are difficult to complete, and require very specific technologies to be unlocked.  For example, the First Science Satellite contract has a very tempting advance (over 400K funds) but also requires that a Geiger Muller counter be placed on the satellite.  That part is gated behind multiple expensive science nodes, which all need to be unlocked first.  If you're not sure you can do it, there's no shame in completing other contracts for six months or a year while you keep investing in your program and wait for other technologies to unlock.  Once you do finally commit to that contract, spend the majority of the advance on KCT upgrade points, and really pump up your science research rate so you can meet the two-year contract deadline.
-### 6. Don't – Build big rockets or larger launch pads earlier than you need.  
+### 7. Don't – Build big rockets or larger launch pads earlier than you need.  
 With proper design, it should be possible to get at least as far as lunar flyby / impact with a 60-ton rocket.  Keep your rocket sizes small, and delay building the expensive larger pads until you've accepted a contract which truly needs the larger size (and which will likely have a large advance to help pay for it).
 
 I hope that these tips will allow you to enjoy RP-1 more.  Best wishes on your career!
