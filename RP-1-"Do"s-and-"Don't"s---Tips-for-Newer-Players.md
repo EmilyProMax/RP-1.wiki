@@ -29,7 +29,7 @@ There are many mission reports and videos which show how others are playing RP-1
 
 ## Avoid These Things
 
-### 1. Don't - Jump into Moderate difficulty
+### 1. Don't - Jump into Moderate difficulty.
 RP-1 can be very complicated and has numerous mechanics, some of them poorly documented. On top of that, beyond simply rocket construction, the KCT part of RP-1 has its own share of "learn from failure". To avoid frustration, I strongly recommend starting with Easy or Normal. You can be superb at playing stock or stock-like KSP, but still be very frustrated in RP-1 because of all the added mechanics.
 ### 2. Don't – Keep a large funds balance.  
 Think like a business or an investor – money in the bank isn't doing any work for you.  Deploy that capital!  Unless you're specifically saving up for a part unlock or KSC building upgrade, buy KCT upgrade points and use them to improve your program.  Maintain a reserve to allow you to recover from Agathorn's wrath, but keep it small.
