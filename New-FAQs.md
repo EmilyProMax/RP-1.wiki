@@ -18,7 +18,7 @@ Your rocket was put into the KCT build queue, which you can see by clicking on t
 ### I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?
 Use a launch clamp that has a generator and fuel pump. It'll keep your charge fresh until launch, and it'll keep your [cryogenics](https://en.wikipedia.org/wiki/Cryogenic_fuel) topped off from boiloff on the pad.
 
-# Building Rockets
+## Building Rockets
 ### Why is my tiny rocket so expensive and take so long to build?
 You probably didn't [tool your parts](https://github.com/KSP-RO/RP-0/wiki/What-is-tooling%3F). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).
 
@@ -43,7 +43,7 @@ Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sur
 ### Why are my rollout costs so high and/or taking so long?
 Bigger pads have bigger overhead for setup and cleanup after a launch, and thus rollout costs more and takes longer on them. If you're launching 20 ton rockets from a 300 ton pad, you're wasting a lot of money. It's a good idea to keep a number of differently-sized pads around to run the most efficient launch program.
 
-# Completing Contracts
+## Completing Contracts
 ### How do I add the payload I need for a contract?
 Some Contracts now require payloads. Sounding Rockets, Weather Satellites and Communications Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure Tank I, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
 
@@ -60,7 +60,7 @@ Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account f
 
 Other things that can help is not having to always push heavy avionics around. Using an unguided kick stage (a kick stage is a high-thrust, quick burning stage, such as an Aerobee or vacuum-optimized solid motor) can help you get a lot more dV out of your top stage of your rocket. After your last guided stage burns out, you will coast to a few seconds (~20/30) before apogee. Then, you will point your rocket at the horizon using RCS. To keep the kick stage pointing in the right direction, you will need to spin it up, just like space organizations did historically. Use RCS or small solid motors to spin your whole rocket before igniting your kick stage and releasing it. Hopefully, that will be enough to put your payload into orbit! [This graphic](https://i.redd.it/o1w2wdrde3e31.png) might also help you.
 
-# KCT Recovery and Editing
+## KCT Recovery and Editing
 ### How do I recover a plane so I can fly it again?
 Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB.
 
