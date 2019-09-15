@@ -16,7 +16,7 @@ You will be using CKAN as a tool to help install RP-1. While you're installing r
 1. Launch KSP and make sure everything works.
 
 ### STOP!
-All those mods you wrote down? All the extra ones on CKAN? Yeah, go ahead and install them now.
+All those mods you wrote down? All the extra ones on CKAN? Yeah, go ahead and install them now. This is also a good time to browse the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) and see if anything catches your eye. Make sure you install all mods from CKAN **FIRST** and **THEN** install non-CKAN mods after that.
 
 ### OPTIONAL STEPS
 If you want to have the most up to date changes for Realism Overhaul, then follow these steps:
