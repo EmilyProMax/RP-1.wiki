@@ -28,11 +28,13 @@ Do NOT install both mods. Choose one.
 * [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases): Extends the stock comms system with a realistic model that is much more flexible. Documentation a WIP.
 
 ## Very Strongly Recommended Parts Mods
-* ROTanks: Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
+* [ROTanks](https://github.com/KSP-RO/ROTanks): Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
+    * Note: ROTanks is currently incompatible with SSTU for 1.6.1, so choose one.
 
-* ROCapsules: Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
+* [ROCapsules](https://github.com/KSP-RO/ROCapsules): Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
 
-* ROEngines: Uses PatchManager to replace duplicate engines with one part using the best available model. 
+* [ROEngines](https://github.com/KSP-RO/ROEngines): Uses PatchManager to replace duplicate engines with one part using the best available model. 
+    * Note: you will need B9PartSwitch and Patch Manager, it is easiest to install them via CKAN.
 
 * B9 Proc Wings Fork: Procedural wings. Very important for building good sounding rockets. Right-click on slider buttons for finer control.
 
@@ -40,6 +42,26 @@ Do NOT install both mods. Choose one.
 
 * Procedural Parts: Procedural tanks, decouplers, and structures. Very important, even with ROTanks. Good texture packs include MainSailor's complete, Ven's Revamp Style, Saturn/Nova pack, Hazard Tanks, Freedom Textures, and Basic Procedural Textures (most available from CKAN).
 
+* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases): Remodels all stock-derived parts, looks way better. Use the 1.1.3 release version.
+    * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/blob/master/DocBin/VenStockRevamp_v2.0.0.zip?raw=true) to work. Make sure you replace VSR after installing Restock from github.
 
+## Pretty Graphics Mods:
+* [Scatterer + RSSVE](https://github.com/PhineasFreak/RSSVE/wiki/Installation): Makes everything beautiful. Make sure you follow the linked instructions to install.
+
+* PlanetShine: Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
+
+* [KSP-EngineLight](https://github.com/tatjam/KSP-EngineLight/releases): Makes engines light up nearby surfaces when firing. Don't use Engine Lighting Relit, it produces terrible log spam.
+
+* [KS3P](https://spacedock.info/mod/1618/KS3P): Beautiful, lightweight post-processing. Press Alt+3 to access the in-depth options menu.
+
+* Distant Object Enhancement, RSS Conf: Makes ships and distant planets look better.
+
+* CollisionFX-Updated: Sparks and stuff when you bash into things. Can be a source of log spam.
+
+* Oinker's Skybox: Makes the sky dark and the stars pretty.
+
+* [Audio Muffler](https://github.com/SerTheGreat/Audio-Muffler-Redux): Makes audio fade out as you enter vacumn. Can be very CPU-intensive.
+
+* [Rocket Sound Enhancement](https://github.com/Gordon-Dry/RocketSoundEnhancement/tree/fix_for_Realism_Overhaul): Improves audio effects of rocket engines.
 
 
