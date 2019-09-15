@@ -1,4 +1,6 @@
-* [Home](https://github.com/KSP-RO/RP-0/wiki)
+### About
+
+* [RP-1 Wiki Home](https://github.com/KSP-RO/RP-0/wiki)
 * [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki)
 
 ### Setup
