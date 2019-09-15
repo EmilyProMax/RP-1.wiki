@@ -2,6 +2,7 @@
 
 * [RP-1 Wiki Home](https://github.com/KSP-RO/RP-0/wiki)
 * [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki)
+* [Introduction](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction)
 
 ### Setup
 * [Main Installation](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.6.1)
@@ -17,7 +18,6 @@
 * [New Player Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
 ### 1.3.1 RP-1
 * [Installation](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Installation-Instructions)
-* [Introduction](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction)
 * [Old FAQs](https://github.com/KSP-RO/RP-0/wiki/FAQ)
 ### Development Notes
 * [Part Browser](https://github.com/KSP-RO/RP-0/wiki/Part-Browser:-How-to-edit-part-configurations-to-RP1)
