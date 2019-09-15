@@ -1,4 +1,4 @@
-You will be using CKAN as a tool to help install RP-1. While you're installing really important stuff (RSS/RO/RP-1) CKAN will suggest extra mods for you to install along with them. Do not let it install those mods yet! Write down which ones look interesting, we'll come back to them later.
+You will be using CKAN as a tool to help install RP-1. While you're installing really important stuff (RSS/RO/RP-1) CKAN will suggest extra mods for you to install along with them. Do **NOT** let it install those mods yet! Write down which ones look interesting, we'll come back to them later.
 
 ## Realism Overhaul Installation
 1. Install a new copy of KSP 1.6.1
@@ -21,9 +21,10 @@ All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to 
 1. Write down a list of all mods that can be installed through CKAN.
 1. Use CKAN to install all those mods.
 1. Launch KSP and make sure everything works.
-1. Install all the non-CKAN mods. Don't know how to I install a mod from Github? 
+1. Install all the non-CKAN mods. Don't know how to install a mod from Github? 
     * Press the green "Clone or Download" button and download the zip file.
     * In the downloaded zip, navigate to the GameData folder and copy the contents into your installed GameData folder.
+1. Launch KSP and make sure everything works.
 
 ### OPTIONAL STEPS
 If you want to have the most up to date changes for Realism Overhaul, then follow these steps:
