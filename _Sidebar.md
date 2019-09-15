@@ -23,7 +23,7 @@
 * ROKerbalism Science
 * Troubleshooting Mechjeb PVG
 * [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
-* [kOS Documentation](http://ksp-kos.github.io/KOS_DOC/)
+* [kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)
 * Using SCANsat
 
 ### 1.3.1 RP-1
