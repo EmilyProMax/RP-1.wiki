@@ -36,6 +36,7 @@ Do NOT install both mods. Choose one.
 * [ROCapsules](https://github.com/KSP-RO/ROCapsules) - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
 * [ROEngines](https://github.com/KSP-RO/ROEngines) - Uses PatchManager to replace duplicate engines with one part using the best available model. 
     * Note: you will need B9PartSwitch and Patch Manager, it is easiest to install them via CKAN.
+    * Wait, [I don't want to remove all my engines](https://github.com/KSP-RO/ROEngines#where-are-my-parts)!
 * B9 Proc Wings Fork - Procedural wings. Very important for building good sounding rockets. Right-click on slider buttons for finer control.
 * Procedural Fairings & Procedural Fairings for Everything - Two mods, both virtually required. Fairing shapes can be fully customized and now you can configure fairing colors and textures just as you could in ROTanks.
 * Procedural Parts - Procedural tanks, decouplers, and structures. Very important, even with ROTanks. Good texture packs include MainSailor's complete, Ven's Revamp Style, Saturn/Nova pack, Hazard Tanks, Freedom Textures, and Basic Procedural Textures (most available from CKAN).
