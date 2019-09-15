@@ -4,6 +4,9 @@ Because it's night. You can warp a few hours ahead to the next morning.
 ## How do I hide all non-RO/RP0 parts?
 Create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
 
+## Wait, where are my parts?
+They are unlocked in a separate node from the Starting Node. When you enter Mission Control (Contracts) building for the first time and exit, a contract will auto complete and it will unlock the node for you. You can then decide which parts you want to unlock. This helps to keep your parts list more uncluttered than it might normally be.
+
 ## Why is my tiny rocket so expensive and take so long to build?
 You probably didn't [tool your parts](https://github.com/KSP-RO/RP-0/wiki/What-is-tooling%3F). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).
 
@@ -18,6 +21,9 @@ If you're not using full avionics (you shouldn't be, they're incredibly heavy an
 If you're doing this but getting vapor-in-the-fuel-line issues, you're suffering from ullage problems. Ullage is the bubble of vapor in the top of a tank of fluid. If you start accelerating backwards (as can happen from drag), your fuel will slosh to the top of your tank and the ullage will move backwards. If that ullage gets fed into your fuel lines, your engine will no longer be lit and you will have a problem. If you're building an Aerobee-esque rocket with a solid kick stage underneath it, as recommended in the [first launch guide](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D), then there is a brief window after the solid rocket burns out when you can light your liquid fuel motor without having an ullage problem. 
 
 If this period is too brief for you to reliably light your rocket, you can a) use a kOS script to do it for you b) reduce your drag so it doesn't slow down as fast. Ways to reduce your drag include lengthening your nosecone, making your fins smaller and thinner, and reducing the diameter of your whole rocket (typically from 380 mm to 300 mm). As a bonus, doing any/all of these will also improve how high your rocket will fly. A simple Tiny Tim + Aerobee WAC rocket should be able to breach the Karman line if designed properly. While less important for orbital launch vehicles, drag is the most important design consideration for sounding rockets.
+
+## How do I add the payload I need for a contract?
+Some Contracts now require payloads. Sounding Rockets, Weather Satellites and Communications Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure Tank I, but the rest require a Service Module tank. It is used to simulate the different sizes and requirements of satellites. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB>
 
 ## How do I recover a plane so I can fly it again?
 Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB.
@@ -48,5 +54,10 @@ Use a launch clamp that has a generator and fuel pump. It'll keep your charge fr
 ## I'm using ROEngines and my Aerobee engine looks like a copper can. Is this right?
 Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github. Don't use CKAN, it probably did this to you in the first place.
 
-# Why are my rollout costs so high and/or taking so long?
+## Why are my rollout costs so high and/or taking so long?
 Bigger pads have bigger overhead for setup and cleanup after a launch, and thus rollout costs more and takes longer on them. If you're launching 20 ton rockets from a 300 ton pad, you're wasting a lot of money. It's a good idea to keep a number of differently-sized pads around to run the most efficient launch program.
+
+## Why is it so hard to get into orbit?
+Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account for drag and gravity losses during ascent. One thing that can help a lot is better and lighter tanks. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (Tank I) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. Upgrading from Tank I to Tank II will massively improve your dV. 
+
+Other things that can help is not having to always push heavy avionics around. Using an unguided kick stage (a kick stage is a high-thrust, quick burning stage, such as an Aerobee or vacuum-optimized solid motor) can help you get a lot more dV out of your top stage of your rocket. After your last guided stage burns out, you will coast to a few seconds (~20/30) before apogee. Then, you will point your rocket at the horizon using RCS. To keep the kick stage pointing in the right direction, you will need to spin it up, just like space organizations did historically. Use RCS or small solid motors to spin your whole rocket before igniting your kick stage and releasing it. Hopefully, that will be enough to put your payload into orbit! [This graphic](https://i.redd.it/o1w2wdrde3e31.png) might also help you.
