@@ -22,3 +22,4 @@
 ### Development Notes
 * [Part Browser](https://github.com/KSP-RO/RP-0/wiki/Part-Browser:-How-to-edit-part-configurations-to-RP1)
 * [Entry Cost Modifiers](https://github.com/KSP-RO/RP-0/wiki/Entry-Cost-Modifiers)
+* [Procedural Avionics](https://github.com/KSP-RO/RP-0/wiki/Procedural-Avionics)
