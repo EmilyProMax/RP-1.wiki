@@ -8,7 +8,7 @@
 * [Recommended Extra Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods)
 * [New Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings)
 * [Proper Care and Feeding of Your Install](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install)
-### Tutorials
+### Getting Started
 * [FAQs](https://github.com/KSP-RO/RP-0/wiki/New-FAQs)
 * [Your First Launch](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D)
 * [What is Tooling?](https://github.com/KSP-RO/RP-0/wiki/What-is-tooling%3F)
