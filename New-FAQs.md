@@ -80,6 +80,9 @@ Bigger pads have bigger overhead for setup and cleanup after a launch, and thus 
 ### Why can't I put any astronauts in a capsule?
 Make sure you've trained them first. You'll need to do proficiency training first (can take a **very** long time, but never expires) and then mission training before each flight. Some very early parts like the first plane cockpits do not require training.
 
+### What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?
+That's Waypoint Manager. It's useless with Principia and not super useful anyways. Removing it will get rid of the spam and likely bump up your FPS a good deal too.
+
 ### Is the admin building good for anything in RP-1?
 Nope.
 
