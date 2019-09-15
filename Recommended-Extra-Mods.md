@@ -74,12 +74,12 @@ Do NOT install both mods. Choose one.
 * InternalRCS
 * Universal Storage II
 * Tokamak Industries
-* Modular Launch Pads
 * FASA
 * Bluedog Design Bureau
 
 ### Various Other Recommended Mods: 
 * Kerbal Renamer
+* Stage Recovery
 * KSC Switcher
 * RCS Build Aid
 * Semi-Saturable Reaction Wheels
