@@ -13,7 +13,8 @@ If no link is provided for a mod, it is available via CKAN. Remember, when setti
 
 * Mechjeb - Mechjeb's PVG (Primer Vector Guidance), developed for RSSRO/RP-1, is an extremely powerful tool for optimally guiding your rockets into orbit. It's not perfect, but close to it. You can ask it to do a lot of things that can't be done, and it will respond weirdly. There's an article on the sidebar to help you not do this.
 
-* [KRASH](https://github.com/linuxgurugamer/KRASH/releases/tag/0.5.30.1) - Test fly your rockets without using precious time and money to build them. KRASH lets you simulate your designs from the VAB. Default simulation prices are far too expensive for RP-1 balance. Either set them to free or copy over the [RP-1 recommendations](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).
+* [KRASH](https://github.com/linuxgurugamer/KRASH/releases/tag/0.5.30.1) - Test fly your rockets without using precious time and money to build them. KRASH lets you simulate your designs from the VAB. 
+  * Note: Default simulation prices are far too expensive for RP-1 balance. Either set them to free or copy over the [RP-1 recommendations](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).
 
 ## Major Gameplay Overhauls/Additions
 _Note: while Principia may be too big of a departure from the simple stock system for some to stomach, it is STRONGLY recommended that you decide on mods to handle communications, engine reliability, and life support. Playing without these restrictions is an entirely different game than is intended for RP-1._
