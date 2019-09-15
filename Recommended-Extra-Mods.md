@@ -46,7 +46,7 @@ Do NOT install both mods. Choose one.
     * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/blob/master/DocBin/VenStockRevamp_v2.0.0.zip?raw=true) to work. Make sure you replace VSR after installing Restock from github.
 
 ## Pretty Graphics Mods:
-* [Scatterer + RSSVE](https://github.com/PhineasFreak/RSSVE/wiki/Installation): Makes everything beautiful. Make sure you follow the linked instructions to install.
+* [Scatterer + RSSVE](https://github.com/PhineasFreak/RSSVE/wiki/Installation): Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. Make sure you follow the linked instructions to install.
 
 * PlanetShine: Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
 
