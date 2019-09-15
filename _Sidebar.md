@@ -2,7 +2,7 @@
 
 * [RP-1 Wiki Home](https://github.com/KSP-RO/RP-0/wiki)
 * [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki)
-* [Introduction](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction)
+* [Introduction and Overview](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction)
 
 ### Setup
 * [Main Installation](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.6.1)
