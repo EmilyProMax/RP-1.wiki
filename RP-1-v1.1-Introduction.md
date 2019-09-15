@@ -6,6 +6,10 @@ Welcome to Realistic Progression One (RP-1), one of the most challenging and rew
 
 Do you enjoy learning about real spaceflight history and hardware?  Do you enjoy sifting through a lot of data to select the best parts for a particular design?  Do you find stock career mode lacking because you can launch a capsule multiple times on day one of a new career?  Do you wish for greater realism with things like challenging objectives, tight budgets, engine failures, and astronauts who retire earlier if you never launch them into space?  If these sorts of questions have you nodding your head, then RP-1 is probably right up your alley.
 
+## Returning RP-0 Players
+
+The first thing to understand is that RP-1 is a very different experience from RP-0. This is the reason we decided on the name change, it is basically the equivalent of a sequel. There are new game mechanics that you will have to learn all over again, so please RTFM and learn what is new. This is a very simple overview, look at the detailed sections on each new mechanic.
+
 ## What are some of the major features of RP-1?
 
 ### 1. Time
