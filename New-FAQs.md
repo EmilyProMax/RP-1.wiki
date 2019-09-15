@@ -47,3 +47,6 @@ Use a launch clamp that has a generator and fuel pump. It'll keep your charge fr
 
 ## I'm using ROEngines and my Aerobee engine looks like a copper can. Is this right?
 Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github. Don't use CKAN, it probably did this to you in the first place.
+
+# Why are my rollout costs so high and/or taking so long?
+Bigger pads have bigger overhead for setup and cleanup after a launch, and thus rollout costs more and takes longer on them. If you're launching 20 ton rockets from a 300 ton pad, you're wasting a lot of money. It's a good idea to keep a number of differently-sized pads around to run the most efficient launch program.
