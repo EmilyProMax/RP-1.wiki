@@ -41,3 +41,11 @@ The contracts in RP-1 are all customized, and progress in a carefully thought ou
 ### 8. Science
 
 The science system has been completely redone, with lower tier instruments frequently gathering only a small portion of the total science available for a particular experiment in that situation.  There's motivation to revisit locations after unlocking new, more advanced science instruments.  And some science experiments (such as early film cameras) can't be transmitted at all, and must be recovered intact on Earth to have any value.
+
+### 9. Engine Variants
+
+Many engine variants are available and purchased via the Engine GUI, accessible from the PAW of each engine part in the VAB. These variants represent the evolution of a family of engines over time, and each variant has its own reliability, thrust, and specific impulse ratings. These variant upgrades will be unlocked through the tech tree.
+
+### 10. Part Tags
+
+Rollout and launch costs are significantly affected by the types of systems on the craft. For instance, toxic hypergolic fuels require special handling and disposal. So while a solid rocket motor driven craft may at first glance seem more expensive, it may indeed be less costly due to reduced launch costs. These part tags that modify launch costs are indicated in the parts menu in the VAB.
