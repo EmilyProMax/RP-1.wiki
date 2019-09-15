@@ -15,7 +15,8 @@ You will be using CKAN as a tool to help install RP-1. While you're installing r
 1. Inside the downloaded zip, navigate to the GameData folder and copy the RP-0 folder into your installed GameData folder.
 1. Launch KSP and make sure everything works.
 
-STOP! All those mods you wrote down? All the extra ones on CKAN? Yeah, go ahead and install them now.
+### STOP!
+All those mods you wrote down? All the extra ones on CKAN? Yeah, go ahead and install them now.
 
 ### OPTIONAL STEPS
 If you want to have the most up to date changes for Realism Overhaul, then follow these steps:
