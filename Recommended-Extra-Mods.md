@@ -43,7 +43,7 @@ Do NOT install both mods. Choose one.
 * Procedural Parts: Procedural tanks, decouplers, and structures. Very important, even with ROTanks. Good texture packs include MainSailor's complete, Ven's Revamp Style, Saturn/Nova pack, Hazard Tanks, Freedom Textures, and Basic Procedural Textures (most available from CKAN).
 
 * [Restock](https://github.com/PorktoberRevolution/ReStocked/releases): Remodels all stock-derived parts, looks way better. Use the 1.1.3 release version.
-    * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/blob/master/DocBin/VenStockRevamp_v2.0.0.zip?raw=true) to work. Make sure you replace VSR after installing Restock from github.
+    * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/blob/3ebbf63caf0462663deef6ddc315a981ef7f31a1/DocBin/VenStockRevamp_v2.0.0.zip) to work. Make sure you replace VSR after installing Restock from github.
 
 ## Pretty Graphics Mods:
 * [Scatterer + RSSVE](https://github.com/PhineasFreak/RSSVE/wiki/Installation): Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. Make sure you follow the linked instructions to install.
