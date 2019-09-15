@@ -60,6 +60,9 @@ Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account f
 
 Other things that can help is not having to always push heavy avionics around. Using an unguided kick stage (a kick stage is a high-thrust, quick burning stage, such as an Aerobee or vacuum-optimized solid motor) can help you get a lot more dV out of your top stage of your rocket. After your last guided stage burns out, you will coast to a few seconds (~20/30) before apogee. Then, you will point your rocket at the horizon using RCS. To keep the kick stage pointing in the right direction, you will need to spin it up, just like space organizations did historically. Use RCS or small solid motors to spin your whole rocket before igniting your kick stage and releasing it. Hopefully, that will be enough to put your payload into orbit! [This graphic](https://i.redd.it/o1w2wdrde3e31.png) might also help you.
 
+### How on earth do I afford everything I need to build an orbital rocket?
+After you _accept_ the first orbit milestone, several orbital milestones become available that can be completed at the same time. One of these, the First Scientific Satellite milestone, has a very large advance. You should accept this contract (be aware of the deadline!) and use the advance money to fund your orbital attempts. With a more capable rocket, you can even complete first orbit (FO) and first scientific orbit (FSO) at the same time!
+
 ## KCT Recovery and Editing
 ### How do I recover a plane so I can fly it again?
 Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB.
@@ -70,7 +73,7 @@ Sometimes this happens when using parachutes. Use the edit function of KCT (in t
 ### Why does KCT edit say I've made expensive changes when I haven't touched anything?
 You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SPH to check what they are. Tooling all parts will make sure that a 0% edited vehicle is considered 0% edited. This is not intended behavior, and fixing this is on the to-do list.
 
-# Advanced Questions
+## Advanced Questions
 ### How do I build another pad at the same VAB?
 At the bottom of the KCT menu there's an indicator that tells you what launch pad you're on. Press the new button next to it to build another. There is a long-standing visual-only bug where it estimates the time to build a new pad in _years_ instead of _days_. Ignore this, it won't take a century to build a new launch pad.
 
