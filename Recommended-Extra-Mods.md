@@ -2,35 +2,40 @@ _This page was written for the 1.6.1 version of RP-1._
 
 If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
 
-## Required addons
+## Virtually Required Add-ons
 * RSS DateTime Formatter - Displays dates as properly-formatted dates, e.g. "4 October, 1957". Without this, dates will be displayed in the stock "Day 23 Year 3" format.
 
 * [RSSRunwayFix](https://github.com/whale2/RSSRunwayFix) - Smooths over the plane-eating gaps and bumps in the RSS runway. Aircraft are nearly impossible without this mod.
 
-* [TestLite](https://github.com/ec429/TestLite
-)/TestFlight - Two mods which both track rated engine burn times and enable engine failures. Engine reliability improves as you accumulate flight data (du). As you fly more engines and especially if they suffer failures, you gather flight data. TestFlight is older, somewhat more complex, and tends to be a greater source of lag. To gather additional data on engines you may hire research teams in the VAB. TestLite is newer and more lightweight. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
+* Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
 
-Do NOT install both mods. Choose one.
+* Connected Living Space - Improves the way that living areas for astronauts are calculated.
+
+* Mechjeb - Mechjeb's PVG (Primer Vector Guidance), developed for RSSRO/RP-1, is an extremely powerful tool for optimally guiding your rockets into orbit. It's not perfect, but close to it. You can ask it to do a lot of things that can't be done, and it will respond weirdly. There's an article on the sidebar to help you not do this.
 
 * [KRASH](https://github.com/linuxgurugamer/KRASH/releases/tag/0.5.30.1) - Test fly your rockets without using precious time and money to build them. KRASH lets you simulate your designs from the VAB. Default simulation prices are far too expensive for RP-1 balance. Either set them to free or copy over the [RP-1 recommendations](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).
 
-* Mechjeb - Mechjeb's PVG (Primer Vector Guidance), developed for RSSRO/RP-1, is an extremely powerful tool for optimally guiding your rockets into orbit.
-
-* Kerbal Alarm Clock - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
-
 ## Major Gameplay Overhauls/Additions
+_Note: while Principia may be too big of a departure from the simple stock system for some to stomach, it is STRONGLY recommended that you decide on mods to handle communications, engine reliability, and life support. Playing without these restrictions is an entirely different game than is intended for RP-1._
+
 * [Principia](https://github.com/mockingbirdnest/Principia) - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, syn-synchronous orbits, and perturbation due to mascons. Reading the Principia wiki (linked in the sidebar) is highly recommended.
-* TAC Life Support - As in Real Life, astronauts need oxygen, water, food and other necessities to stay alive.
-* [ROKerbalism](https://github.com/Standecco/ROKerbalism) - Provides realistic configurations for Kerbalism. Kerbalism makes science experiments ongoing processes that take time to complete, models power draw on unloaded vessels, and provides robust life-support framework that rivals that of TACLS. Do not install ROKerbalism and TAC Life Support together. More information about the changes to science can be found in the sidebar.
-* kOS: A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
-* RemoteTech - The comms system that is the best balanced and structured for RP-1. A major source of lag, especially if you have any amount of debris.
-* [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases) - Extends the stock comms system with a realistic model that is much more flexible and less laggy than RemoteTech. However, without NewComms (a branch of RP-1, found in TEST branch right now), it only supplies configurations for stock antennas (no Sputnik antennas). Documentation can be found in the sidebar. Do not install RemoteTech and RealAntennas together. 
+
+* Communications: RemoteTech/[RealAntennas](https://github.com/DRVeyl/RealAntennas/releases) - RemoteTech has historically been the comms system that is the best balanced and structured for RP-1. However, it is a _major_ source of lag, especially if you have any amount of debris. RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. However, without NewComms (a branch of RP-1, found in TEST branch right now), it only supplies configurations for stock antennas (no Sputnik antennas). Documentation can be found in the sidebar. 
+  * Do NOT install RemoteTech and RealAntennas together. 
+
+* Engine Reliability: TestFlight/[TestLite](https://github.com/ec429/TestLite
+) - Both mods track rated engine burn times and enable engine failures. Engine reliability improves as you accumulate flight data (du). As you fly more engines and especially if they suffer failures, you gather flight data. TestFlight is older, somewhat more complex, and tends to be a greater source of lag. To gather additional data on engines you may hire research teams in the VAB. TestLite is newer and more lightweight. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
+  * Do not install both mods. Choose one.
+
+* Life Support: TAC Life Support/[ROKerbalism](https://github.com/Standecco/ROKerbalism) - Both life support mods. As in Real Life, astronauts need oxygen, water, food and other necessities to stay alive. TACLS is a dedicated life support mod, and is recommended if that's all you want. ROK provides realistic configurations for Kerbalism, a much broader mod than TACLS. Kerbalism converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. More information about ROK's changes to science can be found in the sidebar.
+  * It goes without saying that ROKerbalism and TAC Life Support are incompatible.
+
 * SCANsat - Create maps for the planetary bodies to find biomes and see height maps. More information can be found in the sidebar.
   * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
-* Connected Living Space - Changes the way that living areas for astronauts is calculated.
-* Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
 
-## Very Strongly Recommended Parts Mods
+* kOS: A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
+
+## Essential Parts Mods
 * [ROTanks](https://github.com/KSP-RO/ROTanks) - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
     * Note: ROTanks is currently incompatible with SSTU for 1.6.1, so choose one.
 * [ROCapsules](https://github.com/KSP-RO/ROCapsules) - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
@@ -80,6 +85,7 @@ Do NOT install both mods. Choose one.
 
 ## Quality-of-Life Mods: 
 * Extended information about scientific experiments in VAB - Does exactly what it says on the tin. Since RP-1 rebalances science collection, this might come in useful so you don't add useless experiments to your probe.
+* Kerbal Alarm Clock - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
 * Kerbal Engineer Redux - Get all of the important readouts on your vessel. dV calculations are not as trustworthy as MechJeb, but KER adds a number of useful overlays to the VAB. 
 * Kerbal Renamer - Rename the Kerbals to more human sounding names.
 * Hangar Extender - In order to make the size rockets you will need for some larger missions, this is a must
