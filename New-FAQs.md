@@ -40,9 +40,6 @@ Go to the action groups screen, select the parachute, and choose "next/prev size
 ### I'm using ROEngines and my Aerobee engine looks like a copper can. Is this right?
 Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github. Don't use CKAN, it probably did this to you in the first place.
 
-### Why are my rollout costs so high and/or taking so long?
-Bigger pads have bigger overhead for setup and cleanup after a launch, and thus rollout costs more and takes longer on them. If you're launching 20 ton rockets from a 300 ton pad, you're wasting a lot of money. It's a good idea to keep a number of differently-sized pads around to run the most efficient launch program.
-
 ## Completing Contracts
 ### How do I add the payload I need for a contract?
 Some Contracts now require payloads. Sounding Rockets, Weather Satellites and Communications Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure Tank I, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
@@ -76,6 +73,9 @@ You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SP
 ## Advanced Questions
 ### How do I build another pad at the same VAB?
 At the bottom of the KCT menu there's an indicator that tells you what launch pad you're on. Press the new button next to it to build another. There is a long-standing visual-only bug where it estimates the time to build a new pad in _years_ instead of _days_. Ignore this, it won't take a century to build a new launch pad.
+
+### Why are my rollout costs so high and/or taking so long?
+Bigger pads have bigger overhead for setup and cleanup after a launch, and thus rollout costs more and takes longer on them. If you're launching 20 ton rockets from a 300 ton pad, you're wasting a lot of money. It's a good idea to keep a number of differently-sized pads around to run the most efficient launch program.
 
 ### Why can't I put any astronauts in a capsule?
 Make sure you've trained them first. You'll need to do proficiency training first (can take a **very** long time, but never expires) and then mission training before each flight. Some very early parts like the first plane cockpits do not require training.
