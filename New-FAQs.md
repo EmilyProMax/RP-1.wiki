@@ -60,6 +60,13 @@ Other things that can help is not having to always push heavy avionics around. U
 ### How on earth do I afford everything I need to build an orbital rocket?
 After you _accept_ the first orbit milestone, several orbital milestones become available that can be completed at the same time. One of these, the First Scientific Satellite milestone, has a very large advance. You should accept this contract (be aware of the deadline!) and use the advance money to fund your orbital attempts. With a more capable rocket, you can even complete first orbit (FO) and first scientific orbit (FSO) at the same time!
 
+### Can I complete lunar flyby and impactor contracts with the same probe?
+Yes, this is intended. If you miss the moon (like many historical impactors did), you'll get the consolation prize of a flyby.
+
+### I hit the moon with 40 kg of probe and the contract didn't complete. Why?
+Because of how ContractConfigurator updates, this contract in particular can be buggy. Use the Alt+F12 contracts menu to force it to complete. 
+
+
 ## KCT Recovery and Editing
 ### How do I recover a plane so I can fly it again?
 Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB.
@@ -82,6 +89,9 @@ Make sure you've trained them first. You'll need to do proficiency training firs
 
 ### What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?
 That's Waypoint Manager. It's useless with Principia and not super useful anyways. Removing it will get rid of the spam and likely bump up your FPS a good deal too.
+
+### How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.
+You can empty the fuel tanks to reduce its mass so you can simulate it in KRASH and then wait for the simulated fuel clamps to fill it back up again. Note that doing this outside of KRASH to get around pad mass limits _**is an exploit**_. At the end of the day, nobody but you is watching to make sure you don't cheat, but if you wanted things to be easy, why would you be playing RP-1?
 
 ### Is the admin building good for anything in RP-1?
 Nope.
