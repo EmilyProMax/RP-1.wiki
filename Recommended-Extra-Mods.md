@@ -64,4 +64,29 @@ Do NOT install both mods. Choose one.
 
 * [Rocket Sound Enhancement](https://github.com/Gordon-Dry/RocketSoundEnhancement/tree/fix_for_Realism_Overhaul): Improves audio effects of rocket engines.
 
+### Other High-Quality Parts Mods
+* Taerobee
+* Real Scale Boosters
+* RaiderNicks's Mods: (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.)
+* Near Future Construction (Not the other ones)
+* Coatl Areospace, aka ProbesPlus!
+* Hullcam
+* InternalRCS
+* Universal Storage II
+* Tokamak Industries
+* Modular Launch Pads
+* FASA
+* Bluedog Design Bureau
 
+### Various Other Recommended Mods: 
+* Kerbal Renamer
+* KSC Switcher
+* RCS Build Aid
+* Semi-Saturable Reaction Wheels
+* SCANSat
+* Extended information about scientific experiments in VAB
+* Ship Manifest
+* Hanger Extender
+* Connected Living Space
+* Editor Extensions
+* Camera Tools
