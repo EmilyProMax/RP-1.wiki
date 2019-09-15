@@ -21,8 +21,7 @@ All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to 
 1. Write down a list of all mods that can be installed through CKAN.
 1. Use CKAN to install all those mods.
 1. Launch KSP and make sure everything works.
-1. Install all the non-CKAN mods. 
-    * How do I install a mod from Github? 
+1. Install all the non-CKAN mods. Don't know how to I install a mod from Github? 
     * Press the green "Clone or Download" button and download the zip file.
     * In the downloaded zip, navigate to the GameData folder and copy the contents into your installed GameData folder.
 
