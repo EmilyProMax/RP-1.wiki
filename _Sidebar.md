@@ -16,10 +16,21 @@
 * [Tech Research Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Researching-Technologies)
 * [Upgrading the VAB and R&D Complex](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
 * [New Player Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
+
+### Additional Guides
+* [RealAntennas Information](https://github.com/KSP-RO/RP-0/wiki/RealAntennas-Information)
+* TestFlight vs. TestLite
+* ROKerbalism Science
+* Troubleshooting Mechjeb PVG
+* [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
+* [kOS Documentation](http://ksp-kos.github.io/KOS_DOC/)
+* Using SCANsat
+
 ### 1.3.1 RP-1
 * [Installation](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Installation-Instructions)
 * [Old FAQs](https://github.com/KSP-RO/RP-0/wiki/FAQ)
-### Development Notes
+
+### Contribution and Development Notes
 * [Part Browser](https://github.com/KSP-RO/RP-0/wiki/Part-Browser:-How-to-edit-part-configurations-to-RP1)
 * [Entry Cost Modifiers](https://github.com/KSP-RO/RP-0/wiki/Entry-Cost-Modifiers)
 * [Procedural Avionics](https://github.com/KSP-RO/RP-0/wiki/Procedural-Avionics)
