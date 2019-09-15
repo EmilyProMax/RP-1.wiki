@@ -6,6 +6,7 @@
 * FAQs
 * Tutorials
   * [Your First Launch](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D)
+  * [What is Tooling?](https://github.com/KSP-RO/RP-0/wiki/What-is-tooling%3F)
   * [Tech Research Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Researching-Technologies)
   * [Upgrading the VAB and R&D Complex](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
   * [New Player Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
