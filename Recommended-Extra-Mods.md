@@ -19,13 +19,13 @@ Do NOT install both mods. Choose one.
 * Kerbal Alarm Clock - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
 
 ## Major Gameplay Overhauls/Additions
-* [Principia](https://github.com/mockingbirdnest/Principia) - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, syn-synchronous orbits, and perturbation due to mascons. Reading the Principia wiki is highly recommended.
+* [Principia](https://github.com/mockingbirdnest/Principia) - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, syn-synchronous orbits, and perturbation due to mascons. Reading the Principia wiki (linked in the sidebar) is highly recommended.
 * TAC Life Support - As in Real Life, astronauts need oxygen, water, food and other necessities to stay alive.
-* [ROKerbalism](https://github.com/Standecco/ROKerbalism) - Provides realistic configurations for Kerbalism. Kerbalism makes science experiments ongoing processes that take time to complete, models power draw on unloaded vessels, and provides robust life-support framework that rivals that of TACLS. Do not install ROKerbalism and TAC Life Support together.
-* kOS: A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation and a very helpful Discord server.
+* [ROKerbalism](https://github.com/Standecco/ROKerbalism) - Provides realistic configurations for Kerbalism. Kerbalism makes science experiments ongoing processes that take time to complete, models power draw on unloaded vessels, and provides robust life-support framework that rivals that of TACLS. Do not install ROKerbalism and TAC Life Support together. More information about the changes to science can be found in the sidebar.
+* kOS: A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 * RemoteTech - The comms system that is the best balanced and structured for RP-1. A major source of lag, especially if you have any amount of debris.
-* [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases) - Extends the stock comms system with a realistic model that is much more flexible and less laggy than RemoteTech. However, without NewComms (a branch of RP-1, found in TEST branch right now), it only supplies configurations for stock antennas (no Sputnik antennas). Documentation is a WIP. Do not install RemoteTech and RealAntennas together.
-* SCANsat - Create maps for the planetary bodies to find biomes and see height maps.
+* [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases) - Extends the stock comms system with a realistic model that is much more flexible and less laggy than RemoteTech. However, without NewComms (a branch of RP-1, found in TEST branch right now), it only supplies configurations for stock antennas (no Sputnik antennas). Documentation can be found in the sidebar. Do not install RemoteTech and RealAntennas together. 
+* SCANsat - Create maps for the planetary bodies to find biomes and see height maps. More information can be found in the sidebar.
   * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
 * Connected Living Space - Changes the way that living areas for astronauts is calculated.
 * Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
