@@ -1,6 +1,6 @@
 _This page was written for the 1.6.1 version of RP-1._
 
-If no link is provided for a mod, it is available via CKAN.
+If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
 
 ## Required addons
 * RSS DateTime Formatter: Displays dates as properly-formatted dates, e.g. "4 October, 1957". Without this, dates will be displayed in the stock "Day 23 Year 3" format.
