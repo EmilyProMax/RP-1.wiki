@@ -1,63 +1,83 @@
-## Why is it so dark?
+# Frequently Asked Questions
+
+_Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction) first._
+
+## First questions
+### Why is it so dark?
 Because it's night. You can warp a few hours ahead to the next morning.
 
-## How do I hide all non-RO/RP0 parts?
+### How do I hide all non-RO/RP0 parts?
 Create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
 
-## Wait, where are my parts?
+### Wait, where are my parts?
 They are unlocked in a separate node from the Starting Node. When you enter Mission Control (Contracts) building for the first time and exit, a contract will auto complete and it will unlock the node for you. You can then decide which parts you want to unlock. This helps to keep your parts list more uncluttered than it might normally be.
 
-## Why is my tiny rocket so expensive and take so long to build?
+### Why am I still in the VAB when I try to launch a rocket?
+Your rocket was put into the KCT build queue, which you can see by clicking on the KCT button on the toolbar in the space center or by clicking on the launchpad. It will take some time to build--you can warp ahead to when it is finished. After build is complete, you'll need to roll your rocket out to the pad and then you can launch it.
+
+### I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?
+Use a launch clamp that has a generator and fuel pump. It'll keep your charge fresh until launch, and it'll keep your [cryogenics](https://en.wikipedia.org/wiki/Cryogenic_fuel) topped off from boiloff on the pad.
+
+# Building Rockets
+### Why is my tiny rocket so expensive and take so long to build?
 You probably didn't [tool your parts](https://github.com/KSP-RO/RP-0/wiki/What-is-tooling%3F). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).
 
-## Why are these parts so costly to unlock?
+### Why are these parts so costly to unlock?
 Entry costs are paid to unlock items for use in the VAB. Entry costs are modified by other items, for example, if you unlock a procedural Tank I, Tank II will be cheaper. This is true for many parts, especially for engines that were historically used together. Unlocking the RD108 will make the RD107 far far cheaper (180,000 funds down to 10,000), and vice-versa. Unlocking the LR-89 will make the LR-105 free. Sometimes, there is shared technology between multiple parts. the Nike, GCRC, and Castor solid rocket boosters all share an entry cost modifier for being hollow solid motors. Unlocking any one of those reduces the cost of the others.
 
 Entry Cost Modifiers (ECMs) are not currently displayed anywhere in game. We are working on trying to display this. They can be viewed in the code [here](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Tree/ECM-Engines.cfg).
 
-## Why won't my sounding rocket engine light?
+### Why won't my sounding rocket engine light?
 If you're not using full avionics (you shouldn't be, they're incredibly heavy and unneeded if you're just trying to go straight up), then you cannot alter your throttle once in flight (besides turning it on/off with "X" and "Z"). Make sure you turn your throttle to max while you're still on the ground and have control.
 
 If you're doing this but getting vapor-in-the-fuel-line issues, you're suffering from ullage problems. Ullage is the bubble of vapor in the top of a tank of fluid. If you start accelerating backwards (as can happen from drag), your fuel will slosh to the top of your tank and the ullage will move backwards. If that ullage gets fed into your fuel lines, your engine will no longer be lit and you will have a problem. If you're building an Aerobee-esque rocket with a solid kick stage underneath it, as recommended in the [first launch guide](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D), then there is a brief window after the solid rocket burns out when you can light your liquid fuel motor without having an ullage problem. 
 
-If this period is too brief for you to reliably light your rocket, you can a) use a kOS script to do it for you b) reduce your drag so it doesn't slow down as fast. Ways to reduce your drag include lengthening your nosecone, making your fins smaller and thinner, and reducing the diameter of your whole rocket (typically from 380 mm to 300 mm). As a bonus, doing any/all of these will also improve how high your rocket will fly. A simple Tiny Tim + Aerobee WAC rocket should be able to breach the Karman line if designed properly. While less important for orbital launch vehicles, drag is the most important design consideration for sounding rockets.
+This period may be too brief for you to reliably light your rocket. To work around this, you can either a) use a kOS script to time staging it right for you or b) reduce your drag so it doesn't slow down as fast. Ways to reduce your drag include lengthening your nosecone, making your fins smaller and thinner, and reducing the diameter of your whole rocket (typically from 380 mm to 300 mm). As a bonus, doing any/all of these will also improve how high your rocket will fly. A simple Tiny Tim + Aerobee WAC rocket should be able to breach the Karman line if designed properly. While less important for orbital launch vehicles, drag is the most important design consideration for sounding rockets.
 
-## How do I add the payload I need for a contract?
+### How do I rescale my parachutes?
+Go to the action groups screen, select the parachute, and choose "next/prev size".
+
+### I'm using ROEngines and my Aerobee engine looks like a copper can. Is this right?
+Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github. Don't use CKAN, it probably did this to you in the first place.
+
+### Why are my rollout costs so high and/or taking so long?
+Bigger pads have bigger overhead for setup and cleanup after a launch, and thus rollout costs more and takes longer on them. If you're launching 20 ton rockets from a 300 ton pad, you're wasting a lot of money. It's a good idea to keep a number of differently-sized pads around to run the most efficient launch program.
+
+# Completing Contracts
+### How do I add the payload I need for a contract?
 Some Contracts now require payloads. Sounding Rockets, Weather Satellites and Communications Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure Tank I, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
 
-## How do I recover a plane so I can fly it again?
-Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB.
-
-## I recovered my plane but it says it's too big to fly again?
-Sometimes this happens when using parachutes. Use the edit function of KCT (in the * menu next to that vehicle) and press "B" to move it back down. If your plane's pointing up, rotate it back to horizontal. Make sure to extend your landing gear if they're closed!
-
-## Why does KCT edit say I've made expensive changes when I haven't touched anything?
-You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SPH to check what they are. Tooling all parts will make sure that a 0% edited vehicle is considered 0% edited. This is not intended behavior, and fixing this is on the to-do list.
-
-## How do I complete the 3000 km downrange contract?
+### How do I complete the 3000 km downrange contract?
 You need about 6000 m/s dV to complete this one. You can manually fly it (remember, 45 degrees is the optimal trajectory for range on a flat plane, around 40-30 is better when considering the curvature of the earth), use Mechjeb's classic (not PVG) ascent control, or use a spin-stabilized unguided gravity turn. Because it does not require heavy avionics, the latter is often preferred. 
 
 To do this, _slightly_ angle your fins to give your rocket spin. Too much and it'll spin itself apart or horizontal--recall that long, thin spinning things like to become short, wide spinning things. Then, angle your rocket 2-4 degrees on the pad; there are several mods that can help you get this angle right. The heavier and larger your rocket, the more you'll need to tilt it. If you do this right, a humble RD101+Aerobee XASR two-stage [bumper](https://en.wikipedia.org/wiki/RTV-G-4_Bumper) can reach around 3300 km downrange.
 
-## How do I see how far downrange I am without accepting the contract?
+### How do I see how far downrange I am without accepting the contract?
 Open the Mechjeb menu in flight and turn on the Flight Recorder window--it'll say in there.
 
-## How do I rescale my parachutes?
-Go to the action groups screen, select the parachute, and choose "next/prev size".
-
-## Why can't I put any astronauts in a capsule?
-Make sure you've trained them first. You'll need to do proficiency training first (can take a **very** long time, but never expires) and then mission training before each flight. Some very early parts like the first plane cockpits do not require training.
-
-## I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?
-Use a launch clamp that has a generator and fuel pump. It'll keep your charge fresh until launch, and it'll keep your cryogenic fuels topped off from boiloff on the pad.
-
-## I'm using ROEngines and my Aerobee engine looks like a copper can. Is this right?
-Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github. Don't use CKAN, it probably did this to you in the first place.
-
-## Why are my rollout costs so high and/or taking so long?
-Bigger pads have bigger overhead for setup and cleanup after a launch, and thus rollout costs more and takes longer on them. If you're launching 20 ton rockets from a 300 ton pad, you're wasting a lot of money. It's a good idea to keep a number of differently-sized pads around to run the most efficient launch program.
-
-## Why is it so hard to get into orbit?
+### Why is it so hard to get into orbit?
 Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account for drag and gravity losses during ascent. One thing that can help a lot is better and lighter tanks. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (Tank I) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. Upgrading from Tank I to Tank II will massively improve your dV. 
 
 Other things that can help is not having to always push heavy avionics around. Using an unguided kick stage (a kick stage is a high-thrust, quick burning stage, such as an Aerobee or vacuum-optimized solid motor) can help you get a lot more dV out of your top stage of your rocket. After your last guided stage burns out, you will coast to a few seconds (~20/30) before apogee. Then, you will point your rocket at the horizon using RCS. To keep the kick stage pointing in the right direction, you will need to spin it up, just like space organizations did historically. Use RCS or small solid motors to spin your whole rocket before igniting your kick stage and releasing it. Hopefully, that will be enough to put your payload into orbit! [This graphic](https://i.redd.it/o1w2wdrde3e31.png) might also help you.
+
+# KCT Recovery and Editing
+### How do I recover a plane so I can fly it again?
+Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB.
+
+### I recovered my plane but it says it's too big to fly again?
+Sometimes this happens when using parachutes. Use the edit function of KCT (in the * menu next to that vehicle) and press "B" to move it back down. If your plane's pointing up, rotate it back to horizontal. Make sure to extend your landing gear if they're closed!
+
+### Why does KCT edit say I've made expensive changes when I haven't touched anything?
+You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SPH to check what they are. Tooling all parts will make sure that a 0% edited vehicle is considered 0% edited. This is not intended behavior, and fixing this is on the to-do list.
+
+# Advanced Questions
+### How do I build another pad at the same VAB?
+At the bottom of the KCT menu there's an indicator that tells you what launch pad you're on. Press the new button next to it to build another. There is a long-standing visual-only bug where it estimates the time to build a new pad in _years_ instead of _days_. Ignore this, it won't take a century to build a new launch pad.
+
+### Why can't I put any astronauts in a capsule?
+Make sure you've trained them first. You'll need to do proficiency training first (can take a **very** long time, but never expires) and then mission training before each flight. Some very early parts like the first plane cockpits do not require training.
+
+### Is the admin building good for anything in RP-1?
+Nope.
+
+_Got more questions? Head over the [RP-1 discord server](https://discord.gg/F9xNZFY) and ask them there._
