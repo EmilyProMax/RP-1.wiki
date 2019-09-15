@@ -13,8 +13,9 @@ You will be using CKAN as a tool to help install RP-1. While you're installing r
 1. Delete the RP-0 folder out of your GameData folder
 1. Download the Master Branch of RP-1 from here: https://github.com/KSP-RO/RP-0
 1. Inside the downloaded zip, navigate to the GameData folder and copy the RP-0 folder into your installed GameData folder.
+1. Launch KSP and make sure everything works.
 
-STOP! 
+STOP! All those mods you wrote down? All the extra ones on CKAN? Yeah, go ahead and install them now.
 
 ### OPTIONAL STEPS
 If you want to have the most up to date changes for Realism Overhaul, then follow these steps:
@@ -24,7 +25,7 @@ If you want to have the most up to date changes for Realism Overhaul, then follo
 
 ### OPTIONAL STEPS PART 2
 If you want to try the in-development build of RP-1, then follow these steps and know that you're voiding your warranty:
-1. Delete the KerbalConstructionTime folder from your GameDat folder
+1. Delete the KerbalConstructionTime folder from your GameData folder
 1. Download the SepIntegration-Merge branch of KCT from here: https://github.com/KSP-RO/KCT/tree/SepIntegration-Merge
 1. Inside the downloaded zip, navigate to the GameData folder and copy the KerbalConstructionTime folder into your installed GameData folder.
 1. Delete the RP-1 folder from your GameData folder
