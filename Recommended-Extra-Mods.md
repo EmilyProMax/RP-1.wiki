@@ -2,8 +2,7 @@ _This page was written for the 1.6.1 version of RP-1._
 
 If no link is provided for a mod, it is available via CKAN.
 
-# Required addons:
-
+# Required addons
 * RSS DateTime Formatter: Displays dates as properly-formatted dates, e.g. "4 October, 1957". Without this, dates will be displayed in the stock "Day 23 Year 3" format.
 
 * [RSSRunwayFix](https://github.com/whale2/RSSRunwayFix): Smooths over the plane-eating gaps and bumps in the RSS runway. Aircraft are nearly impossible without this mod.
@@ -28,7 +27,7 @@ Do NOT install both mods. Choose one.
 
 * [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases): Extends the stock comms system with a realistic model that is much more flexible. Documentation a WIP.
 
-# Very Strongly Recommended Parts Mods:
+# Very Strongly Recommended Parts Mods
 * ROTanks: Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
 
 * ROCapsules: Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
