@@ -35,7 +35,7 @@ If you want to have the most up to date changes for Realism Overhaul, then follo
  20. Inside the downloaded zip, navigate to the GameData folder and copy the RealismOverhaul folder into your installed GameData folder.
 
 ### OPTIONAL STEPS PART 2
-If you want to try the in-development build of RP-1, then follow these steps and know that you're voiding your warranty:
+If you want to try the extra-in-development build of RP-1, then follow these steps and know that you're voiding your warranty:
 
  21. Delete the KerbalConstructionTime folder from your GameData folder
  22. Download the SepIntegration-Merge branch of KCT from here: https://github.com/KSP-RO/KCT/tree/SepIntegration-Merge
