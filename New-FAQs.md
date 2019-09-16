@@ -93,6 +93,9 @@ That's Waypoint Manager. It's useless with Principia and not super useful anyway
 ### How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.
 You can empty the fuel tanks to reduce its mass so you can simulate it in KRASH and then wait for the simulated fuel clamps to fill it back up again. Note that doing this outside of KRASH to get around pad mass limits _**is an exploit**_. At the end of the day, nobody but you is watching to make sure you don't cheat, but if you wanted things to be easy, why would you be playing RP-1?
 
+### Why does KSP freeze and/or crash when I try to reroot parts in the VAB?
+Never reroot radially attached procedural parts!
+
 ### Is the admin building good for anything in RP-1?
 Nope.
 
