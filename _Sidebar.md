@@ -19,7 +19,7 @@
 
 ### Additional Guides
 * [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
-* TestFlight vs. TestLite
+* [TestFlight vs. TestLite](https://github.com/KSP-RO/RP-0/wiki/TestLiteVsTestFlight)
 * [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * Troubleshooting Mechjeb PVG
 * [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
