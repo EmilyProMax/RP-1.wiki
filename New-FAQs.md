@@ -6,6 +6,11 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 ### Why is it so dark?
 Because it's night. You can warp a few hours ahead to the next morning.
 
+### There's a ton of duplicate engines. How can I clean this up?
+Install [ROEngines](https://github.com/KSP-RO/ROEngines). It's in the mod list.
+
+Conversely, if you're wondering where your favorite engines went, ROEngines might have cleaned them up for you. [Here's](https://github.com/KSP-RO/ROEngines#where-are-my-parts) how you can get them back.
+
 ### How do I hide all non-RO/RP0 parts?
 Create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
 
