@@ -24,7 +24,7 @@ Your rocket was put into the KCT build queue, which you can see by clicking on t
 Use a launch clamp that has a generator and fuel pump. It'll keep your charge fresh until launch, and it'll keep your [cryogenics](https://en.wikipedia.org/wiki/Cryogenic_fuel) topped off from boiloff on the pad.
 
 ## Building Rockets
-### Why is my tiny rocket so expensive and take so long to build?
+### Why is my tiny rocket so expensive and takes so long to build?
 You probably didn't [tool your parts](https://github.com/KSP-RO/RP-0/wiki/What-is-tooling%3F). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).
 
 ### Why are these parts so costly to unlock?
