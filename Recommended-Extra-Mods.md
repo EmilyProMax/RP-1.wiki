@@ -9,7 +9,7 @@ If no link is provided for a mod, it is available via CKAN. Remember, when setti
 
 * Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
 
-* Connected Living Space - Improves the way that living areas for astronauts are calculated.
+* Connected Living Space - Improves the way that living areas for astronauts are calculated. The version installed by CKAN has a long standing bug that prevents crew transfer after docking. Consider using the [fixed version by taniwha](https://forum.kerbalspaceprogram.com/index.php?/topic/109972-14x-connected-living-space-v1262-13-jun-2018/&do=findComment&comment=3531968)
 
 * Mechjeb - Mechjeb's PVG (Primer Vector Guidance), developed for RSSRO/RP-1, is an extremely powerful tool for optimally guiding your rockets into orbit. It's not perfect, but close to it. You can ask it to do a lot of things that can't be done, and it will respond weirdly. There's an article on the sidebar to help you not do this.
 
