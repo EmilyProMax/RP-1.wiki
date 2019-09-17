@@ -16,7 +16,7 @@ If you wish to play RP-1, the career mod for RSSRO, follow these steps.
 If you wish to play RO without RP-1, ignore steps 9-13 and jump to step 14. 
  
  9. Via CKAN, install Realistic Progression One (RP-1) and its dependencies. Do NOT allow it to install recommendations/suggestions.
-    * Be sure to select the Custom Barn Kit - RO Build
+    * Be sure to select the Custom Barn Kit - RO Build.
     * **NOTE**: This will tell you to install Texture Replacer Replaced. **DO NOT DO THAT!!** It does not work for 1.6.1. Get regular Texture Replacer.
  10. Delete the RP-0 folder out of your GameData folder
  11. Download the Master Branch of RP-1 from here: https://github.com/KSP-RO/RP-0
@@ -25,29 +25,29 @@ If you wish to play RO without RP-1, ignore steps 9-13 and jump to step 14.
 
 ### STOP!
 All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. This is also a good time to browse the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) and see if anything catches your eye. 
+  
+**NOTE**: SSTU does not work in KSP 1.6.1. You can get SSTU tanks using ROTanks and some of the engines with ROEngines. (read the above mod list). Also, Community Tech Tree is not only incompatible with RP-1, it's completely useless, as RP-1 uses its own historical tech tree.
 
  14. Write down a list of all mods that can be installed through CKAN.
  15. Use CKAN to install all those mods.
  16. Launch KSP and make sure everything works.
- 17. Install all the non-CKAN mods. Don't know how to install a mod from Github? 
-    * Press the green "Clone or Download" button and download the zip file.
-    * In the downloaded zip, navigate to the GameData folder and copy the contents into your installed GameData folder.
+ 17. Install all the non-CKAN mods. (Don't know how to install a mod from Github? [Here's how.](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github))
  18. Launch KSP and make sure everything works.
 
 ## OPTIONAL STEPS
 If you want to have the most up to date changes for Realism Overhaul, then follow these steps:
 
- 19. Delete the RealismOverhaul folder from your GameData folder
+ 19. Delete the RealismOverhaul folder from your GameData folder.
  20. Download the Master Branch of RO from here: https://github.com/KSP-RO/RealismOverhaul
  21. Inside the downloaded zip, navigate to the GameData folder and copy the RealismOverhaul folder into your installed GameData folder.
 
 ### OPTIONAL STEPS PART 2
 If you want to try the extra-in-development build of RP-1, then follow these steps and know that you're voiding your warranty:
 
- 22. Delete the KerbalConstructionTime folder from your GameData folder
+ 22. Delete the KerbalConstructionTime folder from your GameData folder.
  23. Download the SepIntegration-Merge branch of KCT from here: https://github.com/KSP-RO/KCT/tree/SepIntegration-Merge
  24. Inside the downloaded zip, navigate to the GameData folder and copy the KerbalConstructionTime folder into your installed GameData folder.
- 25. Delete the RP-1 folder from your GameData folder
+ 25. Delete the RP-1 folder from your GameData folder.
  26. Download the TEST Branch of RP-1 from here: https://github.com/KSP-RO/RP-0/tree/TEST
  27. Inside the downloaded zip, navigate to the GameData folder and copy the RP-1 folder into your installed GameData folder.
 
