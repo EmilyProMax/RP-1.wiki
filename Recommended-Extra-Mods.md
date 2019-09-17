@@ -89,9 +89,13 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Kerbal Alarm Clock - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
 * Kerbal Engineer Redux - Get all of the important readouts on your vessel. dV calculations are not as trustworthy as MechJeb, but KER adds a number of useful overlays to the VAB. 
 * Kerbal Renamer - Rename the Kerbals to more human sounding names.
-* Hangar Extender - In order to make the size rockets you will need for some larger missions, this is a must
+* Hangar Extender - In order to make the size rockets you will need for some larger missions, this is a must.
+* [Historian](https://github.com/Aelfhe1m/Historian-Expanded) - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
 * Janitors Closet - RO and RP-1 have a LOT of parts when you have the parts mods. Use this to clean up your VAB and SPH to make building your crafts easier. Use Alt+click to hide specific parts, such as hiding all propeller engines in the VAB.
 * KSC Switcher - Allows you to change your launch site from the default (Kennedy Space Center).
+* Kronal Vessel Viewer - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right.
+* NEBULA Decals - A nice decal mod. Requires only a little bit of configuration to add custom decals. You'll need Tweakscale to make full use of it. Tweakscale isn't generally recommended for use with RO, but if you're cautious about what you tweak you should be fine.
+* Project Manager - Automatically numbers your missions and renames vessels to match.
 * RCS Build Aid - Balance of thrusters is even more important at this scale. RCS Build Aid helps visualize the forces and torques your RCS and engines exert on your rocket.
 * Science Situation Info - Very useful mod that tells you the different places the science parts can be used. With the new science system in RP-1, this is very useful. Not required if you're using Kerbalism, science parts will automatically collect science where it is available.
 * Stage Recovery - Get some money back for saving your stages.
