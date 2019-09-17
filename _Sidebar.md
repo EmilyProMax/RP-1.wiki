@@ -18,7 +18,7 @@
 * [New Player Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
 
 ### Additional Guides
-* [RealAntennas Information](https://github.com/KSP-RO/RP-0/wiki/RealAntennas-Information)
+* [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
 * TestFlight vs. TestLite
 * [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * Troubleshooting Mechjeb PVG
