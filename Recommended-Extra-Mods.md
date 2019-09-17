@@ -1,6 +1,8 @@
 _This page was written for the 1.6.1 version of RP-1._
 
-If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
+If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods. If you don't know how to install non-CKAN mods, [here](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) is a simple guide.
+
+**NOTE**: This mod list is intended as a menu, not a bucket list. Trying to install everything at the same time will likely cause a mess.
 
 ## Virtually Required Add-ons
 * RSS DateTime Formatter - Displays dates as properly-formatted dates, e.g. "4 October, 1957". Without this, dates will be displayed in the stock "Day 23 Year 3" format.
@@ -63,12 +65,11 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 ## Other High-Quality Parts Mods
 
 ### Engine Mods
-* RealEngines - Very good selection of high quality Russian, Ukranian and US engines
-* SSTU - Very high quality engine models (but there are a LOT of other parts, many of which are not supported)
+* RealEngines - Very good selection of high quality Russian, Ukranian and US engines.
 * FASA - US mod with many parts that cover the era from Explorer to Apollo (one of the best supported mods, has basically every part added into RP-1)
-* Bluedog Design Bureau - Updated US mod that recreates the era from Explorer to Apollo with a more stockalike approach (large number of parts, not all supported yet, but the engines are)
-* Forgotten Real Engines - Some lesser known historical engines really well done
-* Niche Parts - Very useful parts that fit niche categories
+* Bluedog Design Bureau - Updated US mod that recreates the era from Explorer to Apollo with a more stockalike approach (large number of parts, not all supported yet, but the engines are).
+* Forgotten Real Engines - Some lesser known historical engines really well done.
+* Niche Parts - Very useful smaller engines that fit niche categories.
 * Soviet Engines Pack - Old pack, but still has nice engines, might have been mostly replaced by RealEngines though
 
 ### Rocket Parts
@@ -82,7 +83,6 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Hullcam - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
 * InternalRCS - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
 * Universal Storage II - While not all parts are placed in the RP-1 tech tree yet, and almost all the functionality can be done using the more boring procedural service modules, Universal Storage II (UvSii) makes things more interesting. UvSii is a "wedge-based parts mod." UvSii service modules are built from a central core, around which you can place various resource and processor wedges and shroud it in customizable fairings and payload doors.
-* Tokamak Industries - Inflatable habitation modules and inflatable heat shields.
 
 ## Quality-of-Life Mods: 
 * Extended information about scientific experiments in VAB - Does exactly what it says on the tin. Since RP-1 rebalances science collection, this might come in useful so you don't add useless experiments to your probe.
