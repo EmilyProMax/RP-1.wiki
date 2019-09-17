@@ -1,6 +1,6 @@
 You will be using CKAN as a tool to help install RP-1. While you're installing really important stuff (RSS/RO/RP-1) CKAN will suggest extra mods for you to install along with them. Do **NOT** let it install those mods yet! Write down which ones look interesting, we'll come back to them later.
 
-## Realism Overhaul Installation
+## Realistic Progression 1 Installation
 1. Install a new copy of KSP 1.6.1
 2. Delete all _files_ out of the Ships folder and subdirectories, but leave the _folders_. This is because CKAN is dumb and we need to fix its stupid hangups about things that don't matter.
 3. Install CKAN -> Point it at your new KSP 1.6.1 Install
