@@ -38,6 +38,8 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 * kOS: A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 
+* [SPE](https://github.com/ec429/SPEngine): simple procedural engines.  Basically allows you to make bigger (and more expensive) or smaller (and cheaper) versions of about two dozen engine classes.  Helps to avoid being railroaded into the same set of rocket designs every game by the launchpad tonnage limits.  A few configs (notably the peroxide engines) go in a slightly alt-hist direction later in the tech tree.
+
 ## Essential Parts Mods
 * [ROTanks](https://github.com/KSP-RO/ROTanks) - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
     * Note: ROTanks is currently incompatible with SSTU for 1.6.1, so choose one.
