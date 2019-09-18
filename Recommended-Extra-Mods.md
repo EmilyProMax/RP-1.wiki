@@ -100,6 +100,6 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Project Manager - Automatically numbers your missions and renames vessels to match.
 * RCS Build Aid - Balance of thrusters is even more important at this scale. RCS Build Aid helps visualize the forces and torques your RCS and engines exert on your rocket.
 * Science Situation Info - Very useful mod that tells you the different places the science parts can be used. With the new science system in RP-1, this is very useful. Not required if you're using Kerbalism, science parts will automatically collect science where it is available.
-* Stage Recovery - Get some money back for saving your stages.
+* [Stage Recovery](https://github.com/linuxgurugamer/StageRecovery) - Get some money back for saving your stages.
 * Ship Manifest - This makes it easier to access the various parts of your ships and to keep track of stored science and life support resources.
 * WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
