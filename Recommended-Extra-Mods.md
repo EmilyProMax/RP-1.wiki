@@ -50,7 +50,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * B9 Proc Wings Fork - Procedural wings. Very important for building good sounding rockets. Right-click on slider buttons for finer control.
 * Procedural Fairings & Procedural Fairings for Everything - Two mods, both virtually required. Fairing shapes can be fully customized and now you can configure fairing colors and textures just as you could in ROTanks.
 * Procedural Parts - Procedural tanks, decouplers, and structures. Very important, even with ROTanks. Good texture packs include MainSailor's complete, Ven's Revamp Style, Saturn/Nova pack, Hazard Tanks, Freedom Textures, and Basic Procedural Textures (most available from CKAN).
-* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases) - Remodels all stock-derived parts, looks way better. Use the 1.1.3 release version.
+* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases) - Remodels all stock-derived parts, looks way better. Use the 0.1.3 release version.
     * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/blob/3ebbf63caf0462663deef6ddc315a981ef7f31a1/DocBin/VenStockRevamp_v2.0.0.zip) to work. Make sure you replace VSR after installing Restock from github.
 
 ## Pretty Graphics & Sound Mods:
