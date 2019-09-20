@@ -22,7 +22,7 @@ If no link is provided for a mod, it is available via CKAN. Remember, when setti
 _Note: while Principia may be too big of a departure from the simple stock system for some to stomach, it is STRONGLY recommended that you decide on mods to handle communications, engine reliability, and life support. Playing without these restrictions is an entirely different game than is intended for RP-1._
 
 * [Principia](https://github.com/mockingbirdnest/Principia#principia) - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, syn-synchronous orbits, and perturbation due to mascons. Reading the Principia wiki (linked in the sidebar) is highly recommended.
-   * **NOTE**: Because Principia is written in C++, not in C#, you can't install it like other github mods. Scroll down to the readme and follow the download instructions.
+   * Because Principia is written in C++, not in C#, you can't install it like other github mods. Scroll down to the readme and follow the download instructions.
 
 * Communications: RemoteTech/[RealAntennas](https://github.com/DRVeyl/RealAntennas/releases) - RemoteTech has historically been the comms system that is the best balanced and structured for RP-1. However, it is a _major_ source of lag, especially if you have any amount of debris. RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. Documentation can be found in the sidebar. 
   * Do NOT install RemoteTech and RealAntennas together. 
@@ -56,7 +56,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 ## Pretty Graphics & Sound Mods:
 * [Scatterer + RSSVE](https://github.com/PhineasFreak/RSSVE/wiki/Installation) - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
-   * **NOTE**: RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install.
+   * RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install.
 * PlanetShine - Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
 * [KSP-EngineLight](https://github.com/tatjam/KSP-EngineLight/releases) - Makes engines light up nearby surfaces when firing. Don't use Engine Lighting Relit, it produces terrible log spam.
 * [KS3P](https://spacedock.info/mod/1618/KS3P): Beautiful, lightweight post-processing. Press Alt+3 to access the in-depth options menu.
