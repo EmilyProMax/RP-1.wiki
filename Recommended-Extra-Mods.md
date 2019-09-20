@@ -54,7 +54,8 @@ _Note: while Principia may be too big of a departure from the simple stock syste
     * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/blob/3ebbf63caf0462663deef6ddc315a981ef7f31a1/DocBin/VenStockRevamp_v2.0.0.zip) to work. Make sure you replace VSR after installing Restock from github.
 
 ## Pretty Graphics & Sound Mods:
-* [Scatterer + RSSVE](https://github.com/PhineasFreak/RSSVE/wiki/Installation) - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. Make sure you follow the linked instructions to install.
+* [Scatterer + RSSVE](https://github.com/PhineasFreak/RSSVE/wiki/Installation) - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
+   * **NOTE**: RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install.
 * PlanetShine - Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
 * [KSP-EngineLight](https://github.com/tatjam/KSP-EngineLight/releases) - Makes engines light up nearby surfaces when firing. Don't use Engine Lighting Relit, it produces terrible log spam.
 * [KS3P](https://spacedock.info/mod/1618/KS3P): Beautiful, lightweight post-processing. Press Alt+3 to access the in-depth options menu.
