@@ -44,6 +44,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 ## Essential Parts Mods
 * [ROTanks](https://github.com/KSP-RO/ROTanks) - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
     * Note: ROTanks is currently incompatible with SSTU for 1.6.1, so choose one.
+    * If your ROTanks are invisible in the VAB, it's probably because you screwed your TexturesUnlimited installation through CKAN. Reinstall it [from the github](https://github.com/shadowmage45/TexturesUnlimited).
 * [ROCapsules](https://github.com/KSP-RO/ROCapsules) - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
 * [ROEngines](https://github.com/KSP-RO/ROEngines) - Uses PatchManager to replace duplicate engines with one part using the best available model. 
     * Note: you will need B9PartSwitch and Patch Manager, it is easiest to install them via CKAN.
