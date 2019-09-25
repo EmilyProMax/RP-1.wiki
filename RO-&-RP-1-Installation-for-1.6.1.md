@@ -55,6 +55,6 @@ If you want to try the extra-in-development build of RP-1, then follow these ste
 ### OPTIONAL STEPS PART 3
 If you want to clean up your parts list in the VAB, follow these steps:
 
- 28. Make empty folders called NoNonRO and NoNonRP0 in your GameData folder. This will hide parts not configured, respectively, for RO and RP-1 in the VAB.
+ 28. Make empty folders called NoNonRO and NoNonRP0 in your GameData folder. This will hide parts not configured, respectively, for RO and RP-1 in the VAB/SPH while in career mode. Non-configured parts will still be visible in sandbox mode.
 
 Finally, proceed to [[RP 1 v1.1 New Career Settings]] if you are playing RP-1.
