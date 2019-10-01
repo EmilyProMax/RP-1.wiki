@@ -18,7 +18,7 @@ If no link is provided for a mod, it is available via CKAN. Remember, when setti
 * [KRASH](https://github.com/linuxgurugamer/KRASH/releases/tag/0.5.30.1) - Test fly your rockets without using precious time and money to build them. KRASH lets you simulate your designs from the VAB. 
   * Note: Default simulation prices are far too expensive for RP-1 balance. Either set them to free or copy over the [RP-1 recommendations](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).
 
-## Major Gameplay Overhauls/Additions
+## Major Gameplay Overhauls
 _Note: while Principia may be too big of a departure from the simple stock system for some to stomach, it is STRONGLY recommended that you decide on mods to handle communications, engine reliability, and life support. Playing without these restrictions is an entirely different game than is intended for RP-1._
 
 ### Gravitation
@@ -45,7 +45,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 * [ROKerbalism](https://github.com/Standecco/ROKerbalism) - ROK provides realistic configurations for Kerbalism, a much broader mod than TACLS. While Kerbalism also makes your astronauts require oxygen, water, and food, Kerbalism additionally converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. More information about ROK's changes to science can be found in the sidebar.
 
-### Other Gameplay Additions
+## Major Gameplay Additions
 * SCANsat - Create maps for the planetary bodies to find biomes and see height maps. More information can be found in the sidebar.
 
   * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
