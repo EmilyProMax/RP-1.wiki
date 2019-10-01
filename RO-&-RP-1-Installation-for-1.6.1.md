@@ -25,7 +25,7 @@ If you wish to play RO without RP-1, ignore steps 9-13 and jump to step 14.
  13. Launch KSP and make sure everything works.
 
 ### STOP!
-All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. This is also a good time to browse the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) and see if anything catches your eye. 
+All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. This is also a good time to browse the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) and see if anything catches your eye. If you are playing RP-1, installing sections 1, 2, and 3 of that list is STRONGLY recommended.
   
 **NOTE**: SSTU does not work in KSP 1.6.1. You can get SSTU tanks using ROTanks and some of the engines with ROEngines. (read the above mod list). Also, Community Tech Tree is not only incompatible with RP-1, it's completely useless, as RP-1 uses its own historical tech tree.
 
