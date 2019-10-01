@@ -1,8 +1,42 @@
-# Frequently Asked Questions
-
 _Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction) first._
 
-## First questions
+### Table of Contents
+
+* [First Questions](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#first-questions)
+   * _Why is it so dark?_
+   * _There's a ton of duplicate engines. How can I clean this up?_
+   * _How do I hide all non-RO/RP0 parts?_
+   * _Wait, where are my parts?_
+   * _Why am I still in the VAB when I try to launch a rocket?_
+   * _I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?_
+* [Building Rockets](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#building-rockets)
+   * _Why is my tiny rocket so expensive and takes so long to build?_
+   * _Why are these parts so costly to unlock?_
+   * _Why won't my sounding rocket engine light?_
+   * _How do I rescale my parachutes?_
+   * _I'm using ROEngines and my Aerobee engine looks like a copper can. Is this right?_
+* [Completing Contracts](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#completing-contracts)
+   * _How do I add the payload I need for a contract?_
+   * _How do I complete the 3000 km downrange contract?_
+   * _How do I see how far downrange I am without accepting the contract?_
+   * _Why is it so hard to get into orbit?_
+   * _How on earth do I afford everything I need to build an orbital rocket?_
+   * _Can I complete lunar flyby and impactor contracts with the same probe?_
+   * _I hit the moon with 40 kg of probe and the contract didn't complete. Why?_
+* [KCT Recovery and Editing](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#kct-recovery-and-editing)
+   * _How do I recover a plane so I can fly it again?_
+   * _I recovered my plane but it says it's too big to fly again?_
+   * _Why does KCT edit say I've made expensive changes when I haven't touched anything?_
+* [Advanced Questions](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#advanced-questions)
+   * _How do I build another pad at the same VAB?_
+   * _Why are my rollout costs so high and/or taking so long?_
+   * _Why can't I put any astronauts in a capsule?_
+   * _What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?_
+   * _How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building._
+   * _Why does KSP freeze and/or crash when I try to reroot parts in the VAB?_
+   * _Is the admin building good for anything in RP-1?_
+
+## First Questions
 ### Why is it so dark?
 Because it's night. You can warp a few hours ahead to the next morning.
 
