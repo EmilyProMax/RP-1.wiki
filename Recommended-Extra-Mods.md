@@ -1,8 +1,18 @@
-_This page was written for the 1.6.1 version of RP-1._
-
 If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods. If you don't know how to install non-CKAN mods, [here](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) is a simple guide.
 
-**NOTE**: This mod list is intended as a menu, not a bucket list. While installing the mods from sections 1, 2, and 3 is _highly_ recommended, trying to install everything at the same time will likely cause a mess.
+This page was written for the 1.6.1 version of RP-1.
+
+### Table of Contents
+
+_Note: this mod list is intended as a menu, not a bucket list. While installing the mods from sections 1, 2, and 3 is _highly_ recommended, trying to install everything at the same time will likely cause a mess._
+
+1. [Essential Add-ons](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#1-essential-add-ons)
+1. [Essential Parts Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#2-essential-parts-mods)
+1. [Essential Gameplay Overhauls](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#3-essential-gameplay-overhauls)
+1. [Major Gameplay Additions](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#4-major-gameplay-additions)
+1. [Pretty Graphics & Sound Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#5-pretty-graphics--sound-mods)
+1. [Other High-Quality Parts Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#6-other-high-quality-parts-mods)
+1. [Quality-of-Life Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#7-quality-of-life-mods)
 
 ## §1: Essential Add-ons
 _Note: you really ought to install all of these if you want the full RP-1 experience as intended by the developers._
@@ -53,13 +63,13 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 * [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases) - RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. Documentation can be found in the sidebar. 
 
-### Engine Reliability: 
+### Engine Reliability
 *Do not install both mods. Choose one.*
 * TestFlight - Tracks rated engine burn times and enables engine failures. Engine reliability improves as you accumulate flight data (du). As you fly more engines and especially if they suffer failures, you gather flight data. TestFlight is older, somewhat more complex, and tends to be a greater source of lag. To gather additional data on engines you may hire research teams in the VAB. 
 
 * [TestLite](https://github.com/ec429/TestLite) - TestLite does the same things as TestFlight, but is newer and more lightweight with added features and slighly different balance. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
 
-### Life Support: 
+### Life Support
 *It goes without saying that ROKerbalism and TAC Life Support are incompatible.*
 
 * TAC Life Support - As in Real Life (tm), astronauts need oxygen, water, food and other necessities to stay alive. TACLS is a dedicated life support mod, and is recommended if that's all you want. 
@@ -74,7 +84,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * KSC Switcher - Allows you to change your launch site from the default (Kennedy Space Center).
 * [Stage Recovery](https://github.com/linuxgurugamer/StageRecovery) - Get some money back for saving your stages.
 
-## §5: Pretty Graphics & Sound Mods:
+## §5: Pretty Graphics & Sound Mods
 * [Scatterer + RSSVE](https://github.com/PhineasFreak/RSSVE/wiki/Installation) - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
    * RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install.
 * PlanetShine - Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
@@ -111,7 +121,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * InternalRCS - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
 * Universal Storage II - While not all parts are placed in the RP-1 tech tree yet, and almost all the functionality can be done using the more boring procedural service modules, Universal Storage II (UvSii) makes things more interesting. UvSii is a "wedge-based parts mod." UvSii service modules are built from a central core, around which you can place various resource and processor wedges and shroud it in customizable fairings and payload doors.
 
-## §7: Quality-of-Life Mods: 
+## §7: Quality-of-Life Mods
 * Extended information about scientific experiments in VAB - Does exactly what it says on the tin. Since RP-1 rebalances science collection, this might come in useful so you don't add useless experiments to your probe.
 * Kerbal Alarm Clock - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
 * Kerbal Engineer Redux - Get all of the important readouts on your vessel. dV calculations are not as trustworthy as MechJeb, but KER adds a number of useful overlays to the VAB. 
