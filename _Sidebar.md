@@ -1,7 +1,7 @@
 ### About
 
 * [RP-1 Wiki Home](https://github.com/KSP-RO/RP-0/wiki)
-* [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki)
+* ↱ [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki) 
 * [Introduction and Overview](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction)
 
 ### Setup
@@ -18,12 +18,12 @@
 * [New Player Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
 
 ### Additional Guides
-* [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
+* ↱ [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
 * [TestFlight vs. TestLite](https://github.com/KSP-RO/RP-0/wiki/TestLiteVsTestFlight)
-* [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
+* ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * Troubleshooting Mechjeb PVG
-* [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
-* [kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)
+* ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
+* ↱ [kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)
 * Using SCANsat
 
 ### 1.3.1 RP-1
