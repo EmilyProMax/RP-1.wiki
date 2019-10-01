@@ -21,20 +21,33 @@ If no link is provided for a mod, it is available via CKAN. Remember, when setti
 ## Major Gameplay Overhauls/Additions
 _Note: while Principia may be too big of a departure from the simple stock system for some to stomach, it is STRONGLY recommended that you decide on mods to handle communications, engine reliability, and life support. Playing without these restrictions is an entirely different game than is intended for RP-1._
 
+### Gravitation
 * [Principia](https://github.com/mockingbirdnest/Principia#principia) - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, syn-synchronous orbits, and perturbation due to mascons. Reading the Principia wiki (linked in the sidebar) is highly recommended.
    * Because Principia is written in C++, not in C#, you can't install it like other github mods. Scroll down to the readme and follow the download instructions.
 
-* Communications: RemoteTech/[RealAntennas](https://github.com/DRVeyl/RealAntennas/releases) - RemoteTech has historically been the comms system that is the best balanced and structured for RP-1. However, it is a _major_ source of lag, especially if you have any amount of debris. RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. Documentation can be found in the sidebar. 
-  * Do NOT install RemoteTech and RealAntennas together. 
+### Communications
+*Do NOT install RemoteTech and RealAntennas together.*
 
-* Engine Reliability: TestFlight/[TestLite](https://github.com/ec429/TestLite
-) - Both mods track rated engine burn times and enable engine failures. Engine reliability improves as you accumulate flight data (du). As you fly more engines and especially if they suffer failures, you gather flight data. TestFlight is older, somewhat more complex, and tends to be a greater source of lag. To gather additional data on engines you may hire research teams in the VAB. TestLite is newer and more lightweight. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
-  * Do not install both mods. Choose one.
+* RemoteTech - RemoteTech has historically been the comms system that is the best balanced and structured for RP-1. However, it is a _major_ source of lag, especially if you have any amount of debris. RemoteTech models signal delay due to the slow speed of light, something absent from RealAntennas.
 
-* Life Support: TAC Life Support/[ROKerbalism](https://github.com/Standecco/ROKerbalism) - Both life support mods. As in Real Life, astronauts need oxygen, water, food and other necessities to stay alive. TACLS is a dedicated life support mod, and is recommended if that's all you want. ROK provides realistic configurations for Kerbalism, a much broader mod than TACLS. Kerbalism converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. More information about ROK's changes to science can be found in the sidebar.
-  * It goes without saying that ROKerbalism and TAC Life Support are incompatible.
+* [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases) - RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. Documentation can be found in the sidebar. 
 
+### Engine Reliability: 
+*Do not install both mods. Choose one.*
+* TestFlight - Tracks rated engine burn times and enables engine failures. Engine reliability improves as you accumulate flight data (du). As you fly more engines and especially if they suffer failures, you gather flight data. TestFlight is older, somewhat more complex, and tends to be a greater source of lag. To gather additional data on engines you may hire research teams in the VAB. 
+
+* [TestLite](https://github.com/ec429/TestLite) - TestLite does the same things as TestFlight, but is newer and more lightweight with added features and slighly different balance. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
+
+### Life Support: 
+*It goes without saying that ROKerbalism and TAC Life Support are incompatible.*
+
+* TAC Life Support - As in Real Life (tm), astronauts need oxygen, water, food and other necessities to stay alive. TACLS is a dedicated life support mod, and is recommended if that's all you want. 
+
+* [ROKerbalism](https://github.com/Standecco/ROKerbalism) - ROK provides realistic configurations for Kerbalism, a much broader mod than TACLS. While Kerbalism also makes your astronauts require oxygen, water, and food, Kerbalism additionally converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. More information about ROK's changes to science can be found in the sidebar.
+
+### Other Gameplay Additions
 * SCANsat - Create maps for the planetary bodies to find biomes and see height maps. More information can be found in the sidebar.
+
   * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
 
 * kOS: A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
