@@ -1,5 +1,3 @@
-# “Do”s and “Don't”s – Tips for Newer RP-1 Players
-
 Are you new to RP-1 and the deep strategy layer it adds to KSP Career Mode?  Are you feeling overwhelmed with the choices, and not sure what to do?  Do you feel like you're lagging behind and not progressing as fast as you'd like in your new career?  If so, this page is for you.  
 
 I've distilled some helpful tips for newer RP-1 players into this simple list of things to do, and things to avoid.  If you keep these tips in mind, you should have a more satisfying RP-1 experience.
