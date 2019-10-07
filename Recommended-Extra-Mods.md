@@ -8,13 +8,13 @@ This page was written for the 1.6.1 version of RP-1.
 
 _Note: this mod list is intended as a menu, not a bucket list. While installing the mods from sections 1, 2, and 3 is _highly_ recommended, trying to install everything at the same time will likely cause a mess._
 
-1. [Essential Add-ons](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#1-essential-add-ons)
-1. [Essential Parts Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#2-essential-parts-mods)
-1. [Essential Gameplay Overhauls](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#3-essential-gameplay-overhauls)
-1. [Major Gameplay Additions](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#4-major-gameplay-additions)
-1. [Pretty Graphics & Sound Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#5-pretty-graphics--sound-mods)
-1. [Other High-Quality Parts Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#6-other-high-quality-parts-mods)
-1. [Quality-of-Life Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/_edit#7-quality-of-life-mods)
+1. [Essential Add-ons](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#1-essential-add-ons)
+1. [Essential Parts Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#2-essential-parts-mods)
+1. [Essential Gameplay Overhauls](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#3-essential-gameplay-overhauls)
+1. [Major Gameplay Additions](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#4-major-gameplay-additions)
+1. [Pretty Graphics & Sound Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#5-pretty-graphics--sound-mods)
+1. [Other High-Quality Parts Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#6-other-high-quality-parts-mods)
+1. [Quality-of-Life Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#7-quality-of-life-mods)
 
 ## §1: Essential Add-ons
 _Note: you really ought to install all of these if you want the full RP-1 experience as intended by the developers._
