@@ -18,6 +18,7 @@
 * [New Player Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
 
 ### Additional Guides
+* [How to Install a Mod from Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)
 * ↱ [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
 * [TestFlight vs. TestLite](https://github.com/KSP-RO/RP-0/wiki/TestLiteVsTestFlight)
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
