@@ -76,6 +76,10 @@ If you're doing this but getting vapor-in-the-fuel-line issues, you're suffering
 
 This period may be too brief for you to reliably light your rocket. To work around this, you can either a) use a kOS script to time staging it right for you b) light the Aerobee in the same stage as the solid booster or c) reduce your drag so it doesn't slow down as fast. Ways to reduce your drag include lengthening your nosecone, making your fins smaller and thinner, and reducing the diameter of your whole rocket (typically from 380 mm to 300 mm). As a bonus, doing any/all of these will also improve how high your rocket will fly. A simple Tiny Tim + Aerobee WAC rocket should be able to breach the Karman line if designed properly. While less important for orbital launch vehicles, drag is the most important design consideration for sounding rockets.
 
+Other, stupider reasons your rocket might not be working:
+* You're not using a high-pressure tank but you are using a pressure-fed engine (of which the Aerobee is one). If you don't know what this means you really really need to read the guide linked above.
+* There's no fuel in the tank. Hey, we said these were the stupid reasons.
+
 ### How do I rescale my parachutes?
 Go to the action groups screen, select the parachute, and choose "next/prev size".
 
