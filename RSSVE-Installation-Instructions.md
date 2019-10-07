@@ -1,49 +1,62 @@
-### **CKAN Users: CKAN installations are not supported by RSSVE. All required mods must be installed and managed manually.**
+**NOTE**: Do you know how to install mods from github? If not, you're going to have a bad time. [Read this first](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github). CKAN installations are not supported by RSSVE. All required mods _must_ be installed and managed manually.
 
-1. Assuming that you already have installed Real Solar System; download and install the following required mods **according to the mod version list**:
+## 1. Install Dependancies
 
-    * [**Module Manager**](https://ksp.sarbian.com/jenkins/job/ModuleManager)
-    * [**Environmental Visual Enhancements**](https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases) (**only the “EnvironmentalVisualEnhancements-X.Y.Z.W.zip” is required**)
-    * [**Scatterer**](http://spacedock.info/mod/141/scatterer)
+Assuming that you already have installed Real Solar System; download and install the following required mods _according to the mod version table_ at the bottom of this article:
+* [Module Manager](https://ksp.sarbian.com/jenkins/job/ModuleManager), version 4.0.3 for 1.6.1 players, consult the table below otherwise.
+* [Environmental Visual Enhancements](https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases), version 1.4.1-2 for 1.6.1 players, consult the table below otherwise.
+   * _Note: only EnvironmentalVisualEnhancements-X.Y.Z.W.zip is required._
+* [Scatterer](http://spacedock.info/mod/141/scatterer), version 0.0540 for 1.6.1, you get the idea.
 
-    ### Reference Version List
+_Note: it is possible to install and use RSSVE even if a compatible KSP version is not listed, as long as the minimum required dependencies (Kopernicus, Module Manager, EVE and RSS) are installed and working correctly._
 
-    | KSP Version | RSSVE Version | Kopernicus Version | Module Manager Version | EVE Version | Scatterer Version |
-    |:-----------:|:-------------:|:------------------:|:----------------------:|:-----------:|:-----------------:|
-    |  **1.1.3**  | **N/A**       |    **N/A**         |       **N/A**          | **N/A**     |     **N/A**       |
-    |  **1.2.2**  | **1.2.2-RC4** |    **1.2.2-11**    |       **2.7.6**        | **1.2.2-1** |     **0.0320**    |
-    |  **1.3.1**  | **1.3.1-6**   |    **1.3.1-25**    |       **3.0.4**        | **1.2.2-1** |     **0.0320b**   |
-    |  **1.4.5**  | **1.4.5-RC1** |    **1.4.5-16**    |       **4.0.3**        | **1.4.2-2** |     **0.053**     |
-    |  **1.5.1**  | **1.4.5-RC1** |    **1.5.1-11**    |       **4.0.3**        | **1.4.2-2** |     **0.053**     |
-    |  **1.6.1**  | **1.6.1-RC1** |    **1.6.1-10**    |       **4.0.3**        | **1.4.2-2** |     **0.0540**    |
-    |  **1.7.3**  | **1.6.1-RC1** |    **1.7.3-1**     |       **4.0.3**        | **1.7.3-0** |     **0.0540**    |
+### Install Optional Mods:
+Optional (but recommended) mods for RSSVE include:
 
-    <sub><sup>Note that it is possible to install and use RSSVE even if a compatible KSP version is not listed, as long as the minimum required dependencies (Kopernicus, Module Manager, EVE and RSS) are installed and working correctly.</sup></sub>
+_Note: this list may be outdated for 1.6.1. In that case, better to refer to [our official suggestions](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#5-pretty-graphics--sound-mods)._
 
-    Optional (but recommended) mods for RSSVE include:
+* [Community Terrain Textures Pack](https://github.com/Galileo88/Community-Terrain-Texture-Pack/releases)
+* [Distant Object Enhancement](https://github.com/MOARdV/DistantObject/releases)
+* [Flare Replacer](https://github.com/Galileo88/FlareReplacer/releases)
+* [PlanetShine](https://kerbal.curseforge.com/projects/planetshine)
+* [Texture Replacer](https://github.com/ducakar/TextureReplacer/releases) (for use in conjunction with [Galenmacil's RSS Galaxy Skybox](https://forum.kerbalspaceprogram.com/index.php?showtopic=166476))
+* [VaNnadin's 16K RSS Texture Pack](https://spacedock.info/mod/1357/VaNnadin%27s%2016K%20RSS%20texture%20pack)
 
-    * [**Community Terrain Textures Pack**](https://github.com/Galileo88/Community-Terrain-Texture-Pack/releases)
-    * [**Distant Object Enhancement**](https://github.com/MOARdV/DistantObject/releases)
-    * [**Flare Replacer**](https://github.com/Galileo88/FlareReplacer/releases)
-    * [**PlanetShine**](https://kerbal.curseforge.com/projects/planetshine)
-    * [**Texture Replacer**](https://github.com/ducakar/TextureReplacer/releases) (for use in conjunction with **[Galenmacil's RSS Galaxy Skybox](https://forum.kerbalspaceprogram.com/index.php?showtopic=166476)**)
-    * [**VaNnadin's 16K RSS Texture Pack**](https://spacedock.info/mod/1357/VaNnadin%27s%2016K%20RSS%20texture%20pack)
+## 2. Install RSSVE
 
-2. Download [**Real Solar System Visual Enhancements**](https://github.com/PhineasFreak/RSSVE/tags) **for your respective KSP version**. Depending on your computer hardware you have the option to download either the **low resolution (LR - 4K & 8K textures)** or the **high resolution (HR - 16K & 32K textures)** cloud pack. **Note that the high resolution cloud pack requires at least 16 GB of system RAM and 4 GB of VRAM and it is currently only applicable for the Earth and Jupiter.**
+Download [Real Solar System Visual Enhancements](https://github.com/PhineasFreak/RSSVE/tags), version 1.6.1-RC1 if you are on 1.6.1, check the table below otherwise. Depending on your computer hardware you have the option to download either the low resolution (LR - 4K & 8K textures) or the high resolution (HR - 16K & 32K textures) cloud pack. 
 
-3. Decompress the zip file and then copy or move the resulting "RSSVE" folder inside the "GameData" folder. The final installation tree should look like this:
+_Note: the high resolution cloud pack requires at least 16 GB of system RAM and 4 GB of VRAM and it is currently only applicable for the Earth and Jupiter._
 
-    * GameData/
+## 3. Confirm Installation
+
+As you know from reading [the how-to guide](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github), you'll need to decompress the zip file and then copy or move the resulting "RSSVE" folder inside the "GameData" folder. 
+
+Make sure your final installation tree looks like this, plus whatever other mods you've got installed:
+
+    + GameData/
+        - EnvironmentalVisualEnhancements
+        - Kopernicus
+        - ModularFlightIntegrator
+        - RealSolarSystem
+        - RSS-Textures
+        - RSSVE
+        - Scatterer
+        - Squad
         * ModuleManager.X.Y.Z.dll
-        * EnvironmentalVisualEnhancements
-        * Kopernicus
-        * ModularFlightIntegrator
-        * RealSolarSystem
-        * RSS-Textures
-        * RSSVE
-        * Scatterer
-        * Squad
 
-    **If you are upgrading then it is necessary to completely remove any previous versions of RSSVE that you have installed**.
+_Note: if you are upgrading then it is necessary to completely remove any previous versions of RSSVE that you have installed._
 
-4. Congratulations, you have installed RSSVE! Launch KSP and enjoy the new visual effects!
+Congratulations, you have installed RSSVE! Launch KSP and enjoy the new visual effects!
+
+### Reference Version List
+
+| KSP Version | RSSVE Version | Kopernicus Version | Module Manager Version | EVE Version | Scatterer Version |
+|:-----------:|:-------------:|:------------------:|:----------------------:|:-----------:|:-----------------:|
+|   _1.7.3_   |   1.6.1-RC1   |      1.7.3-1       |         4.0.3          |   1.7.3-0   |       0.0540      |
+|   _1.6.1_   |   1.6.1-RC1   |      1.6.1-10      |         4.0.3          |   1.4.2-2   |       0.0540      |
+|   _1.5.1_   |   1.4.5-RC1   |      1.5.1-11      |         4.0.3          |   1.4.2-2   |       0.053       |
+|   _1.4.5_   |   1.4.5-RC1   |      1.4.5-16      |         4.0.3          |   1.4.2-2   |       0.053       |
+|   _1.3.1_   |   1.3.1-6     |      1.3.1-25      |         3.0.4          |   1.2.2-1   |       0.0320b     |
+|   _1.2.2_   |   1.2.2-RC4   |      1.2.2-11      |         2.7.6          |   1.2.2-1   |       0.0320      |
+|   _1.1.3_   |   N/A         |      N/A           |         N/A            |   N/A       |       N/A         |
