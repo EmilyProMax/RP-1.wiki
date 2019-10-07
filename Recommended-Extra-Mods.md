@@ -1,4 +1,6 @@
-If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods. If you don't know how to install non-CKAN mods, [here](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) is a simple guide.
+If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods. 
+
+**NOTE**: If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
 
 This page was written for the 1.6.1 version of RP-1.
 
@@ -41,7 +43,8 @@ _Note: while none of these are exactly required, the game is balanced around usi
 
 * [ROTanks](https://github.com/KSP-RO/ROTanks) - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
     * Note: ROTanks is currently incompatible with SSTU for 1.6.1, so choose one.
-    * If your ROTanks are invisible in the VAB, it's probably because you screwed your TexturesUnlimited installation through CKAN. Reinstall it [from the github](https://github.com/shadowmage45/TexturesUnlimited).
+    * Note: ROTanks includes a nearly-empty RealFuels folder with just a .dll it in. **DO NOT** replace your existing RealFuels folder with this one unless you want to break your install. Just replace the .dll only with the one provided.
+    * If your modular tanks are invisible in the VAB, it's probably because you screwed your TexturesUnlimited installation through CKAN. Reinstall it [from the github](https://github.com/shadowmage45/TexturesUnlimited).
 
 * [ROCapsules](https://github.com/KSP-RO/ROCapsules) - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
 
