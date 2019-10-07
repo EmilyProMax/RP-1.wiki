@@ -61,4 +61,10 @@ If you want to clean up your parts list in the VAB, follow these steps:
 
  28. Make empty folders called NoNonRO and NoNonRP0 in your GameData folder. This will hide parts not configured, respectively, for RO and RP-1 in the VAB/SPH while in career mode. Non-configured parts will still be visible in sandbox mode.
 
-Finally, proceed to [[RP 1 v1.1 New Career Settings]] if you are playing RP-1.
+## Next Steps
+Congrats, you're done. 
+
+* Read the [FAQs](https://github.com/KSP-RO/RP-0/wiki/New-FAQs) if you're having install problems.
+* Proceed to [New Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings) if you are playing RP-1.
+* Consider some [thoughtful musings](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install) about your new installation.
+
