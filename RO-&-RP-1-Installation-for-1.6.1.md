@@ -66,5 +66,5 @@ Congrats, you're done.
 
 * Read the [FAQs](https://github.com/KSP-RO/RP-0/wiki/New-FAQs) if you're having install problems.
 * Proceed to [New Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings) if you are playing RP-1.
-* Consider some [thoughtful musings](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install) about your new installation.
+* Finally, consider some [thoughtful musings](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install) about your new installation.
 
