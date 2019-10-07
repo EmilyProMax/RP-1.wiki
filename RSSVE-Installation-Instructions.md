@@ -1,6 +1,6 @@
 **NOTE**: Do you know how to install mods from github? If not, you're going to have a bad time. [Read this first](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github). CKAN installations are not supported by RSSVE. All required mods _must_ be installed and managed manually.
 
-## 1. Install Dependancies
+## Install Dependencies
 
 Assuming that you already have installed Real Solar System; download and install the following required mods _according to the mod version table_ at the bottom of this article:
 * [Module Manager](https://ksp.sarbian.com/jenkins/job/ModuleManager), version 4.0.3 for 1.6.1 players, consult the table below otherwise.
@@ -22,15 +22,15 @@ _Note: this list may be outdated for 1.6.1. In that case, better to refer to [ou
 * [Texture Replacer](https://github.com/ducakar/TextureReplacer/releases) (for use in conjunction with [Galenmacil's RSS Galaxy Skybox](https://forum.kerbalspaceprogram.com/index.php?showtopic=166476))
 * [VaNnadin's 16K RSS Texture Pack](https://spacedock.info/mod/1357/VaNnadin%27s%2016K%20RSS%20texture%20pack)
 
-## 2. Install RSSVE
+## Install RSSVE
 
 Download [Real Solar System Visual Enhancements](https://github.com/PhineasFreak/RSSVE/tags), version 1.6.1-RC1 if you are on 1.6.1, check the table below otherwise. Depending on your computer hardware you have the option to download either the low resolution (LR - 4K & 8K textures) or the high resolution (HR - 16K & 32K textures) cloud pack. 
 
 _Note: the high resolution cloud pack requires at least 16 GB of system RAM and 4 GB of VRAM and it is currently only applicable for the Earth and Jupiter._
 
-## 3. Confirm Installation
+## Confirm Installation
 
-As you know from reading [the how-to guide](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github), you'll need to decompress the zip file and then copy or move the resulting "RSSVE" folder inside the "GameData" folder. 
+As you know from reading [the how-to guide](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github), you'll need to decompress the zip file, find the "RSSVE" folder, and then copy it to inside your KSP's GameData folder.
 
 Make sure your final installation tree looks like this, plus whatever other mods you've got installed:
 
