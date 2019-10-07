@@ -15,6 +15,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why won't my sounding rocket engine light?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-wont-my-sounding-rocket-engine-light)
 * [How do I rescale my parachutes?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-rescale-my-parachutes)
 * [I'm using ROEngines and there's a shroud on the Aerobee engine that looks like a copper can. Is this right?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#im-using-roengines-and-my-aerobee-engine-looks-like-a-copper-can-is-this-right)
+* [Why is my Aerobee telemetry core so massive?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#why-is-my-aerobee-telemetry-core-so-huge)
 
 **Completing Contracts**
 * [How do I add the payload I need for a contract?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-add-the-payload-i-need-for-a-contract)
@@ -84,7 +85,10 @@ Other, stupider reasons your rocket might not be working:
 Go to the action groups screen, select the parachute, and choose "next/prev size".
 
 ### I'm using ROEngines and my Aerobee engine looks like a copper can. Is this right?
-Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github. Don't use CKAN, it probably did this to you in the first place.
+Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github ([how?](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)). Don't use CKAN, it probably did this to you in the first place.
+
+### Why is my Aerobee telemetry core so huge? 
+Your install is a little bit borked. Replace your SXT with [version 0.3.28.2](https://github.com/linuxgurugamer/SXTContinued/releases/tag/0.3.28.2). If this doesn't fix it, try reinstalling [Restock & Vens](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#6-other-high-quality-parts-mods), and if that still doesn't fix it, reinstall B9PartSwitch. As above, don't use CKAN.
 
 ## Completing Contracts
 ### How do I add the payload I need for a contract?
