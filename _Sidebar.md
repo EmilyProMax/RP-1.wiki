@@ -26,6 +26,7 @@
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
 * ↱ [kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)
 * Using SCANsat
+* [RSSVE Installation Guide](https://github.com/KSP-RO/RP-0/wiki/RSSVE-Installation-Instructions)
 
 ### 1.3.1 RP-1
 * [Installation](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Installation-Instructions)
