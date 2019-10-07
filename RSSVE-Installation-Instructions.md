@@ -32,6 +32,9 @@ _Note: the high resolution cloud pack requires at least 16 GB of system RAM and 
 
 As you know from reading [the how-to guide](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github), you'll need to decompress the zip file, find the "RSSVE" folder, and then copy it to inside your KSP's GameData folder.
 
+_Note: don't put the "RSSVE-X.Y.Z-RC1" folder in your GameData directory. You want the "RSSVE" folder instead. Might need to poke around a bit to find it.
+
+
 Make sure your final installation tree looks like this, plus whatever other mods you've got installed:
 
     + GameData/
