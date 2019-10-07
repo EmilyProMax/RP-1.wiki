@@ -24,16 +24,13 @@ _Note: this list may be outdated for 1.6.1. In that case, better to refer to [ou
 
 ## Install RSSVE
 
-Download [Real Solar System Visual Enhancements](https://github.com/PhineasFreak/RSSVE/tags), version 1.6.1-RC1 if you are on 1.6.1, check the table below otherwise. Depending on your computer hardware you have the option to download either the low resolution (LR - 4K & 8K textures) or the high resolution (HR - 16K & 32K textures) cloud pack. 
-
-_Note: the high resolution cloud pack requires at least 16 GB of system RAM and 4 GB of VRAM and it is currently only applicable for the Earth and Jupiter._
+Download [Real Solar System Visual Enhancements](https://github.com/PhineasFreak/RSSVE/tags), version 1.6.1-RC1 if you are on 1.6.1, check the table below otherwise. 
 
 ## Confirm Installation
 
 As you know from reading [the how-to guide](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github), you'll need to decompress the zip file, find the "RSSVE" folder, and then copy it to inside your KSP's GameData folder.
 
 _Note: don't put the "RSSVE-X.Y.Z-RC1" folder in your GameData directory. You want the "RSSVE" folder instead. Might need to poke around a bit to find it._
-
 
 Make sure your final installation tree looks like this, plus whatever other mods you've got installed:
 
@@ -49,6 +46,47 @@ Make sure your final installation tree looks like this, plus whatever other mods
         * ModuleManager.X.Y.Z.dll
 
 _Note: if you are upgrading then it is necessary to completely remove any previous versions of RSSVE that you have installed._
+
+## Select textures
+In your new /GameData/RSSVE/Textures/MainTextures folder, there should be a number of folders, most of which end in _LR or _HR. It should look like this:
+
+    + GameData/
+        + RSSVE/
+             + Textures/
+                  + MainTextures/
+                       - EarthAuroras_LR
+                       - EarthCities_LR
+                       - EarthClouds_HR
+                       - EarthClouds_LR
+                       - JupiterClouds_HR
+                       - JupiterClouds_LR
+                       - MarsClouds_HR
+                       - MarsClouds_LR
+                       - Misc
+                       - NeptuneClouds_LR
+                       - SaturnClouds_LR
+                       - VenusClouds_HR
+                       - VenusClouds_LR
+
+You'll need to rename all the folders so that they don't have _LR or _HR on the end. Depending on your computer hardware you have the option to keep either the low resolution (LR, 4K & 8K textures) or the high resolution (H, 16K & 32K textures) cloud packs. Delete whichever ones you don't want. 
+
+_Note: the high resolution cloud pack requires at least 16 GB of system RAM and 4 GB of VRAM and it is currently only applicable for the Earth and Jupiter._
+
+When you're done, it should look like this: 
+
+    + GameData/
+        + RSSVE/
+             + Textures/
+                  + MainTextures/
+                       - EarthAuroras
+                       - EarthCities
+                       - EarthClouds
+                       - JupiterClouds
+                       - MarsClouds
+                       - Misc
+                       - NeptuneClouds
+                       - SaturnClouds
+                       - VenusClouds
 
 Congratulations, you have installed RSSVE! Launch KSP and enjoy the new visual effects!
 
