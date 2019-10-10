@@ -9,6 +9,7 @@
 * [Recommended Extra Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods)
 * [New Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings)
 * [Proper Care and Feeding of Your Install](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install)
+
 ### Getting Started
 * [FAQs](https://github.com/KSP-RO/RP-0/wiki/New-FAQs)
 * [Your First Launch](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D)
@@ -16,17 +17,18 @@
 * [Tech Research Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Researching-Technologies)
 * [Upgrading the VAB and R&D Complex](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
 * [New Player Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
+* [List of Youtube Tutorials](https://github.com/KSP-RO/RP-0/wiki/Youtube-Series)
 
 ### Additional Guides
 * [How to Install a Mod from Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)
-* ↱ [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
+* [RSSVE Installation Guide](https://github.com/KSP-RO/RP-0/wiki/RSSVE-Installation-Instructions)
 * [TestFlight vs. TestLite](https://github.com/KSP-RO/RP-0/wiki/TestLiteVsTestFlight)
-* ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * Troubleshooting Mechjeb PVG
+* Using SCANsat
+* ↱ [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
+* ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
 * ↱ [kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)
-* Using SCANsat
-* [RSSVE Installation Guide](https://github.com/KSP-RO/RP-0/wiki/RSSVE-Installation-Instructions)
 
 ### 1.3.1 RP-1
 * [Installation](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Installation-Instructions)
