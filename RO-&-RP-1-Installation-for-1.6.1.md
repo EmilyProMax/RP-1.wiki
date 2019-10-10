@@ -1,4 +1,4 @@
-You will be using CKAN as a tool to help install RP-1. While you're installing really important stuff (RSS/RO/RP-1) CKAN will suggest extra mods for you to install along with them. Do **NOT** let it install those mods yet! Write down which ones look interesting, we'll come back to them later.
+You will be using CKAN as a tool to help install RP-1. While you're installing really important stuff (RSS/RO/RP-1) CKAN will suggest extra mods for you to install along with them. Do **NOT** let it install those mods yet! Instead, write down which ones look interesting, we'll come back to them later.
 
 ## Main Installation Instructions
 1. Install a new copy of KSP 1.6.1. Do not try to install on top of your old modded KSP. It's not going to work.
@@ -7,7 +7,7 @@ You will be using CKAN as a tool to help install RP-1. While you're installing r
 4. Tell CKAN to allow Compatible KSP Versions of 1.6, 1.5, 1.4, and 1.3 [(screenshot)](https://camo.githubusercontent.com/30fe35af11109d24c53925c2b84e887060cca4dc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3331393835373232383930353434373433362f3533353633303639323130313635323530342f756e6b6e6f776e2e706e67).
 
 ### Realism Overhaul Installation
-_Note: do **NOT** allow CKAN to install recommendations/suggestions. Never allow CKAN to install recommendations/suggestions._
+_Note: do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** allow CKAN to install recommendations/suggestions._
 
 5. Via CKAN, install Real Solar System and its dependencies. 
 6. Via CKAN, install Realism Overhaul and its dependencies. 
@@ -18,7 +18,7 @@ _Note: do **NOT** allow CKAN to install recommendations/suggestions. Never allow
 ### Realistic Progression One Installation
 _Note: if you wish to play RP-1, the career mod for RSSRO, follow these steps. Otherwise, if you wish to play RO without RP-1, ignore steps 9-13 and jump to step 14._
  
- 9. Via CKAN, install Realistic Progression One (RP-1) and its dependencies. Again, don't let CKAN install recommendations/suggestions.
+ 9. Via CKAN, install Realistic Progression One (RP-1) and its dependencies. Again, **DO NOT** let CKAN install recommendations/suggestions.
     * Be sure to select the Custom Barn Kit - RO Build.
     * This will tell you to install Texture Replacer Replaced. **DO NOT DO THAT!!** It does not work for 1.6.1. Get regular Texture Replacer.
  10. Delete the RP-0 folder out of your GameData folder
@@ -27,12 +27,12 @@ _Note: if you wish to play RP-1, the career mod for RSSRO, follow these steps. O
  13. Launch KSP and make sure everything works.
 
 ### Extra Mod Installation
-All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. This is also a good time to browse the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) and see if anything catches your eye. 
+All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. But first, read the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) and see if anything catches your eye. 
 
-_Note: if you are playing RP-1, installing sections 1, 2, and 3 of the mod list is STRONGLY recommended._
+_Note: if you are playing RP-1, reading the mod list and installing sections 1, 2, and 3 is STRONGLY recommended._
 
- 14. Write down a list of all mods that can be installed through CKAN.
- 15. Use CKAN to install all those mods.
+ 14. Write down a list of all mods that can be installed through CKAN. Make sure you check against the [official extra mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) that they aren't supposed to be installed outside of CKAN.
+ 15. Use CKAN to install all mods that are CKAN-compatible.
  16. Launch KSP and make sure everything works.
  17. Install all the non-CKAN mods. (Don't know how to install a mod from Github? [Here's how.](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github))
  18. Launch KSP and make sure everything works.
