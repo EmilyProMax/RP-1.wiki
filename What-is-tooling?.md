@@ -9,6 +9,6 @@ Tooling can save you a lot of time and money. There is an RP-1 button in the VAB
 
 ## When should I tool?
 * Because tooling costs are so cheap for Tank I, it's recommended to tool all parts on your early rockets so you speed up your build times.
-* You should not tool all of the parts; it should really only be used for sizes you plan on using again.
+* Later you should not tool all of the parts; it should really only be used for sizes you plan on using again.
 * Plan ahead with your rocket builds, try to use similar diameters in order to maximize tooling.
 * Don't tool until you have tested your rocket design and determined that it is a good design you want to move forward with. It is a big waste of money if you don't.
