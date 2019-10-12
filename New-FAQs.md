@@ -29,6 +29,8 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [How on earth do I afford everything I need to build an orbital rocket?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-on-earth-do-i-afford-everything-i-need-to-build-an-orbital-rocket)
 * [Can I complete lunar flyby and impactor contracts with the same probe?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#can-i-complete-lunar-flyby-and-impactor-contracts-with-the-same-probe)
 * [I hit the moon with 40 kg of probe and the contract didn't complete. Why?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#i-hit-the-moon-with-40-kg-of-probe-and-the-contract-didnt-complete-why)
+* [What's the most efficient way to get into a Molynia or Tundra orbit?](
+https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#whats-the-most-efficient-way-to-get-into-a-molynia-or-tundra-orbit)
 
 **KCT Recovery and Editing**
 * [How do I recover a plane so I can fly it again?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-recover-a-plane-so-i-can-fly-it-again)
@@ -135,6 +137,13 @@ Yes, this is intended. If you miss the moon (like many historical impactors did)
 
 ### I hit the moon with 40 kg of probe and the contract didn't complete. Why?
 Because of how ContractConfigurator updates, this contract in particular can be buggy. Use the Alt+F12 contracts menu to force it to complete. 
+
+### What's the most efficient way to get into a Molynia or Tundra orbit?
+Molynia and Tundra orbits are very similar. Both are designed to linger over the northern latitudes, so they will require a burn while your probe is very deep in the southern hemisphere. As a result, they're much simpler to launch from super southern launch sites, but since there aren't many of those...
+
+Launch into a low circular orbit (150 km) with the right inclination. Your [argument of periapsis](https://en.wikipedia.org/wiki/Argument_of_periapsis) means you'll want an apogee high above the north pole and an perigee near the south pole. Thus, when you're at the appropriate latitude in the southern hemisphere (usually just off the coast of Antarctica is a good time), burn to raise your apogee to something fairly high. Eyeball the example orbit in the tracking station/map to get an idea of the altitude you need. You're unlikely to have connection during this burn, so depending on your difficulty settings, you may have to time and script the burn with kOS or MJ. 
+
+After that burn, you'll want to raise your perigee until your orbital period is half a sidereal day. A low-thrust motor makes this burn more accurate. Congrats, you've got a Molniya orbit.
 
 ## KCT Recovery and Editing
 ### How do I recover a plane so I can fly it again?
