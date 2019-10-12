@@ -3,7 +3,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 ### Table of Contents
 **Install Problems**
 * [What versions of KSP are supported by RP-1?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#what-versions-of-ksp-are-supported-by-rp-1)
-* [There's a ton of duplicate engines. How can I clean this up?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
+* [There's a ton of duplicate engines. How can I clean this up?](#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
 * [My reflective parts seem dark and glitched. Is TexturesUnlimited broken?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#my-reflective-parts-seem-dark-and-glitched-is-texturesunlimited-broken)
 * [I'm using ROEngines and there's a shroud on the Aerobee engine that looks like a copper can. Is this right?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#im-using-roengines-and-my-aerobee-engine-looks-like-a-copper-can-is-this-right)
 * [Why is my Aerobee telemetry core so massive?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#why-is-my-aerobee-telemetry-core-so-huge)
