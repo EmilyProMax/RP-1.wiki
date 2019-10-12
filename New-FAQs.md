@@ -1,9 +1,15 @@
 _Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction) first._
 
 ### Table of Contents
+**Install Problems**
+* [What versions of KSP are supported by RP-1?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#what-versions-of-ksp-are-supported-by-rp-1)
+* [There's a ton of duplicate engines. How can I clean this up?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
+* [My reflective parts seem dark and glitched. Is TexturesUnlimited broken?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#my-reflective-parts-seem-dark-and-glitched-is-texturesunlimited-broken)
+* [I'm using ROEngines and there's a shroud on the Aerobee engine that looks like a copper can. Is this right?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#im-using-roengines-and-my-aerobee-engine-looks-like-a-copper-can-is-this-right)
+* [Why is my Aerobee telemetry core so massive?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#why-is-my-aerobee-telemetry-core-so-huge)
+
 **First Questions**
 * [Why is it so dark?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-is-it-so-dark)
-* [There's a ton of duplicate engines. How can I clean this up?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
 * [How do I hide all non-RO/RP0 parts?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-hide-all-non-rorp0-parts)
 * [Wait, where are my parts?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#wait-where-are-my-parts)
 * [Why am I still in the VAB when I try to launch a rocket?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-am-i-still-in-the-vab-when-i-try-to-launch-a-rocket)
@@ -14,8 +20,6 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why are these parts so costly to unlock?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-are-these-parts-so-costly-to-unlock)
 * [Why won't my sounding rocket engine light?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-wont-my-sounding-rocket-engine-light)
 * [How do I rescale my parachutes?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-rescale-my-parachutes)
-* [I'm using ROEngines and there's a shroud on the Aerobee engine that looks like a copper can. Is this right?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#im-using-roengines-and-my-aerobee-engine-looks-like-a-copper-can-is-this-right)
-* [Why is my Aerobee telemetry core so massive?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#why-is-my-aerobee-telemetry-core-so-huge)
 
 **Completing Contracts**
 * [How do I add the payload I need for a contract?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-add-the-payload-i-need-for-a-contract)
@@ -32,6 +36,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why does KCT edit say I've made expensive changes when I haven't touched anything?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-does-kct-edit-say-ive-made-expensive-changes-when-i-havent-touched-anything)
 
 **Advanced Questions**
+* [Why did I lose all avionics control on my lunar probe?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/_edit#why-did-i-lose-all-my-avionics-control-on-my-lunar-probe)
 * [How do I build another pad at the same VAB?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-build-another-pad-at-the-same-vab)
 * [Why are my rollout costs so high and/or taking so long?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-are-my-rollout-costs-so-high-andor-taking-so-long)
 * [Why can't I put any astronauts in a capsule?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-cant-i-put-any-astronauts-in-a-capsule)
@@ -40,20 +45,41 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
 * [Is the admin building good for anything in RP-1?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#is-the-admin-building-good-for-anything-in-rp-1)
 
-## First Questions
-### Why is it so dark?
-Because it's night. You can warp a few hours ahead to the next morning.
+
+## Install Problems
+
+First: make sure you've read the installation guide _CAREFULLY_ and followed it exactly. Also make sure that none of the non-CKAN mods on the mod list were installed via CKAN or you're likely to have the wrong and outdated version of things. 
+
+Also, don't assume that everything got installed right--sometimes CKAN rolls installation back without the user noticing. Most of the time, if you can't find KRASH/StageRecovery/etc in your toolbar, it's because it's simply not installed. Check your GameData folder first.
+
+### What versions of KSP are supported by RP-1?
+1.6.1 and 1.3.1, and we strongly recommend you use 1.6.1. There are no plans to support 1.7.2 or higher at this time.
 
 ### There's a ton of duplicate engines. How can I clean this up?
 Install [ROEngines](https://github.com/KSP-RO/ROEngines). It's in the mod list.
 
+### My reflective parts seem dark and glitched. Is TexturesUnlimited broken?
+If your TU/ROTanks parts look like [this](https://cdn.discordapp.com/attachments/331813459417235457/630909455327821834/unknown.png), then you'll need to go to the graphics options from the main menu and raise your render quality. Sorry, laptop and potato owners.
+
+### I'm using ROEngines and my Aerobee engine looks like a copper can. Is this right?
+Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github ([how?](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)). Don't use CKAN, it probably did this to you in the first place.
+
+### Why is my Aerobee telemetry core so huge? 
+Your install is a little bit borked. Replace your SXT with [version 0.3.28.2](https://github.com/linuxgurugamer/SXTContinued/releases/tag/0.3.28.2). If this doesn't fix it, try reinstalling [Restock & Vens](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#6-other-high-quality-parts-mods), and if that still doesn't fix it, reinstall B9PartSwitch. As above, don't use CKAN.
+
 Conversely, if you're wondering where your favorite engines went, ROEngines might have cleaned them up for you. [Here's](https://github.com/KSP-RO/ROEngines#where-are-my-parts) how you can get them back.
 
+## First Questions
+### Why is it so dark?
+Because it's night. You can warp a few hours ahead to the next morning.
+
 ### How do I hide all non-RO/RP0 parts?
-Create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
+Many parts are included by mods (or stock) that are not configured for RO, meaning their mass/power/etc. is unrealistic and potientally cheaty, or not configured for RP-1, meaning that they are not priced accurately or placed properly in the tech tree. To hide these parts that you're not intended to use, create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
 
 ### Wait, where are my parts?
 They are unlocked in a separate node from the Starting Node. When you enter Mission Control (Contracts) building for the first time and exit, a contract will auto complete and it will unlock the node for you. You can then decide which parts you want to unlock. This helps to keep your parts list more uncluttered than it might normally be.
+
+If you've entered Mission Control and you still don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions (why?), it adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
 
 ### Why am I still in the VAB when I try to launch a rocket?
 Your rocket was put into the KCT build queue, which you can see by clicking on the KCT button on the toolbar in the space center or by clicking on the launchpad. It will take some time to build--you can warp ahead to when it is finished. After build is complete, you'll need to roll your rocket out to the pad and then you can launch it.
@@ -82,13 +108,7 @@ Other, stupider reasons your rocket might not be working:
 * There's no fuel in the tank. Hey, we said these were the stupid reasons.
 
 ### How do I rescale my parachutes?
-Go to the action groups screen, select the parachute, and choose "next/prev size".
-
-### I'm using ROEngines and my Aerobee engine looks like a copper can. Is this right?
-Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github ([how?](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)). Don't use CKAN, it probably did this to you in the first place.
-
-### Why is my Aerobee telemetry core so huge? 
-Your install is a little bit borked. Replace your SXT with [version 0.3.28.2](https://github.com/linuxgurugamer/SXTContinued/releases/tag/0.3.28.2). If this doesn't fix it, try reinstalling [Restock & Vens](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#6-other-high-quality-parts-mods), and if that still doesn't fix it, reinstall B9PartSwitch. As above, don't use CKAN.
+Go to the action groups screen, select the parachute, and choose "next/prev size" from that big menu.
 
 ## Completing Contracts
 ### How do I add the payload I need for a contract?
@@ -116,7 +136,6 @@ Yes, this is intended. If you miss the moon (like many historical impactors did)
 ### I hit the moon with 40 kg of probe and the contract didn't complete. Why?
 Because of how ContractConfigurator updates, this contract in particular can be buggy. Use the Alt+F12 contracts menu to force it to complete. 
 
-
 ## KCT Recovery and Editing
 ### How do I recover a plane so I can fly it again?
 Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB.
@@ -128,6 +147,9 @@ Sometimes this happens when using parachutes. Use the edit function of KCT (in t
 You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SPH to check what they are. Tooling all parts will make sure that a 0% edited vehicle is considered 0% edited. This is not intended behavior, and fixing this is on the to-do list.
 
 ## Advanced Questions
+### Why did I lose all my avionics control on my lunar probe?
+Some types of avionics are radio-based systems and only function near the earth (generally, below GEO altitude). Make sure you're using Deep Space or similar types of avionics if you're going further than that.
+
 ### How do I build another pad at the same VAB?
 At the bottom of the KCT menu there's an indicator that tells you what launch pad you're on. Press the new button next to it to build another. There is a long-standing visual-only bug where it estimates the time to build a new pad in _years_ instead of _days_. Ignore this, it won't take a century to build a new launch pad.
 
