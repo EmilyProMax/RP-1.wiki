@@ -2,50 +2,50 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 
 ### Table of Contents
 **Install Problems**
-* [What versions of KSP are supported by RP-1?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#what-versions-of-ksp-are-supported-by-rp-1)
+* [What versions of KSP are supported by RP-1?](#what-versions-of-ksp-are-supported-by-rp-1)
 * [There's a ton of duplicate engines. How can I clean this up?](#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
-* [My reflective parts seem dark and glitched. Is TexturesUnlimited broken?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#my-reflective-parts-seem-dark-and-glitched-is-texturesunlimited-broken)
-* [I'm using ROEngines and there's a shroud on the Aerobee engine that looks like a copper can. Is this right?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#im-using-roengines-and-my-aerobee-engine-looks-like-a-copper-can-is-this-right)
-* [Why is my Aerobee telemetry core so massive?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#why-is-my-aerobee-telemetry-core-so-huge)
+* [My reflective parts seem dark and glitched. Is TexturesUnlimited broken?](#my-reflective-parts-seem-dark-and-glitched-is-texturesunlimited-broken)
+* [I'm using ROEngines and there's a shroud on the Aerobee engine that looks like a copper can. Is this right?](#im-using-roengines-and-my-aerobee-engine-looks-like-a-copper-can-is-this-right)
+* [Why is my Aerobee telemetry core so massive?](#why-is-my-aerobee-telemetry-core-so-huge)
 
 **First Questions**
-* [Why is it so dark?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-is-it-so-dark)
-* [How do I hide all non-RO/RP0 parts?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-hide-all-non-rorp0-parts)
-* [Wait, where are my parts?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#wait-where-are-my-parts)
-* [Why am I still in the VAB when I try to launch a rocket?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-am-i-still-in-the-vab-when-i-try-to-launch-a-rocket)
-* [I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#im-on-the-launchpad-but-my-electric-chargeliquid-oxygen-goes-down-how-do-i-fix-this)
+* [Why is it so dark?](#why-is-it-so-dark)
+* [How do I hide all non-RO/RP0 parts?](#how-do-i-hide-all-non-rorp0-parts)
+* [Wait, where are my parts?](#wait-where-are-my-parts)
+* [Why am I still in the VAB when I try to launch a rocket?](#why-am-i-still-in-the-vab-when-i-try-to-launch-a-rocket)
+* [I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?](#im-on-the-launchpad-but-my-electric-chargeliquid-oxygen-goes-down-how-do-i-fix-this)
 
 **Building Rockets**
-* [Why is my tiny rocket so expensive and takes so long to build?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-is-my-tiny-rocket-so-expensive-and-takes-so-long-to-build)
-* [Why are these parts so costly to unlock?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-are-these-parts-so-costly-to-unlock)
-* [Why won't my sounding rocket engine light?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-wont-my-sounding-rocket-engine-light)
-* [How do I rescale my parachutes?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-rescale-my-parachutes)
+* [Why is my tiny rocket so expensive and takes so long to build?](#why-is-my-tiny-rocket-so-expensive-and-takes-so-long-to-build)
+* [Why are these parts so costly to unlock?](#why-are-these-parts-so-costly-to-unlock)
+* [Why won't my sounding rocket engine light?](#why-wont-my-sounding-rocket-engine-light)
+* [How do I rescale my parachutes?](#how-do-i-rescale-my-parachutes)
 
 **Completing Contracts**
-* [How do I add the payload I need for a contract?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-add-the-payload-i-need-for-a-contract)
-* [How do I complete the 3000 km downrange contract?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-complete-the-3000-km-downrange-contract)
-* [How do I see how far downrange I am without accepting the contract?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-see-how-far-downrange-i-am-without-accepting-the-contract)
-* [Why is it so hard to get into orbit?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-is-it-so-hard-to-get-into-orbit)
-* [How on earth do I afford everything I need to build an orbital rocket?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-on-earth-do-i-afford-everything-i-need-to-build-an-orbital-rocket)
-* [Can I complete lunar flyby and impactor contracts with the same probe?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#can-i-complete-lunar-flyby-and-impactor-contracts-with-the-same-probe)
-* [I hit the moon with 40 kg of probe and the contract didn't complete. Why?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#i-hit-the-moon-with-40-kg-of-probe-and-the-contract-didnt-complete-why)
+* [How do I add the payload I need for a contract?](#how-do-i-add-the-payload-i-need-for-a-contract)
+* [How do I complete the 3000 km downrange contract?](#how-do-i-complete-the-3000-km-downrange-contract)
+* [How do I see how far downrange I am without accepting the contract?](#how-do-i-see-how-far-downrange-i-am-without-accepting-the-contract)
+* [Why is it so hard to get into orbit?](#why-is-it-so-hard-to-get-into-orbit)
+* [How on earth do I afford everything I need to build an orbital rocket?](#how-on-earth-do-i-afford-everything-i-need-to-build-an-orbital-rocket)
+* [Can I complete lunar flyby and impactor contracts with the same probe?](#can-i-complete-lunar-flyby-and-impactor-contracts-with-the-same-probe)
+* [I hit the moon with 40 kg of probe and the contract didn't complete. Why?](#i-hit-the-moon-with-40-kg-of-probe-and-the-contract-didnt-complete-why)
 * [What's the most efficient way to get into a Molniya or Tundra orbit?](
-https://github.com/KSP-RO/RP-0/wiki/New-FAQs/#whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
+#whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
 
 **KCT Recovery and Editing**
-* [How do I recover a plane so I can fly it again?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-recover-a-plane-so-i-can-fly-it-again)
-* [I recovered my plane but it says it's too big to fly again?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#i-recovered-my-plane-but-it-says-its-too-big-to-fly-again)
-* [Why does KCT edit say I've made expensive changes when I haven't touched anything?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-does-kct-edit-say-ive-made-expensive-changes-when-i-havent-touched-anything)
+* [How do I recover a plane so I can fly it again?](#how-do-i-recover-a-plane-so-i-can-fly-it-again)
+* [I recovered my plane but it says it's too big to fly again?](#i-recovered-my-plane-but-it-says-its-too-big-to-fly-again)
+* [Why does KCT edit say I've made expensive changes when I haven't touched anything?](#why-does-kct-edit-say-ive-made-expensive-changes-when-i-havent-touched-anything)
 
 **Advanced Questions**
-* [Why did I lose all avionics control on my lunar probe?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs/_edit#why-did-i-lose-all-my-avionics-control-on-my-lunar-probe)
-* [How do I build another pad at the same VAB?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-build-another-pad-at-the-same-vab)
-* [Why are my rollout costs so high and/or taking so long?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-are-my-rollout-costs-so-high-andor-taking-so-long)
-* [Why can't I put any astronauts in a capsule?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-cant-i-put-any-astronauts-in-a-capsule)
-* [What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#what-is-all-this-couldnt-find-celestial-body-with-name-kerbin-logconsole-spam)
-* [How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#how-do-i-simulate-a-rocket-bigger-than-my-largest-pad-i-will-have-the-pad-ready-by-the-time-its-going-to-finish-building)
-* [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
-* [Is the admin building good for anything in RP-1?](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#is-the-admin-building-good-for-anything-in-rp-1)
+* [Why did I lose all avionics control on my lunar probe?](#why-did-i-lose-all-my-avionics-control-on-my-lunar-probe)
+* [How do I build another pad at the same VAB?](#how-do-i-build-another-pad-at-the-same-vab)
+* [Why are my rollout costs so high and/or taking so long?](#why-are-my-rollout-costs-so-high-andor-taking-so-long)
+* [Why can't I put any astronauts in a capsule?](#why-cant-i-put-any-astronauts-in-a-capsule)
+* [What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?](#what-is-all-this-couldnt-find-celestial-body-with-name-kerbin-logconsole-spam)
+* [How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.](#how-do-i-simulate-a-rocket-bigger-than-my-largest-pad-i-will-have-the-pad-ready-by-the-time-its-going-to-finish-building)
+* [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
+* [Is the admin building good for anything in RP-1?](#is-the-admin-building-good-for-anything-in-rp-1)
 
 
 ## Install Problems
