@@ -85,7 +85,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
   * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
 * kOS - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 * KSC Switcher - Allows you to change your launch site from the default (Kennedy Space Center).
-* [Stage Recovery](https://github.com/linuxgurugamer/StageRecovery) - Get some money back for saving your stages.
+* [Stage Recovery](https://spacedock.info/mod/219/StageRecovery) - Get some money back for saving your stages.
 
 ## §5: Pretty Graphics & Sound Mods
 * [Scatterer + RSSVE](https://github.com/KSP-RO/RP-0/wiki/RSSVE-Installation-Instructions) - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
