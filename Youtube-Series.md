@@ -2,8 +2,12 @@ The following page compiles useful Youtube resources for learning RP-1. As the l
 
 ### [NathanKell's RP-0 Career](https://www.youtube.com/playlist?list=PLI_cTKGllaWhVsKMRM_3axuFPcR6HYluL)
 
-By far the most comprehensive and most referenced tutorial playthrough out there. A mostly-US run of RP-1's predecessor, RP-0, the series holds up despite its age and is excellent at guiding the viewer through advanced and time-saving rocketry tricks and techniques. While it wasn't made for RP-1, it is still absolutely worth a watch if you're not used to the more realistic mechanics of RSSRO. Runs all the way through manned lunar landings.
+By far the most comprehensive and most referenced tutorial playthrough out there for the early through mid game. A mostly-US run of RP-1's predecessor, RP-0, the series holds up despite its age and is excellent at guiding the viewer through advanced and time-saving rocketry tricks and techniques. While it wasn't made for RP-1, it is still absolutely worth a watch if you're not used to the more realistic mechanics of RSSRO. Runs all the way through manned lunar landings.
+
+### [Cosmonaut Crash's RP-0 Career](https://www.youtube.com/playlist?list=PLCY3ZpzUHCcEfE6VMM27FI8oxenSM9hUb)
+
+Also an RP-0 run, Cosmonaut Crash's career has produced an incredible and lengthy (approaching 600 episodes) series of videos. While Cosmo doesn't dive into the nitty gritty details of the very early game as much as NathanKell, this series tracks his career from first orbit all the way through manned landings on the Jovian moons. Cosmo dives into the details of advanced mission design and planning. An inspirational series for those trying to start a long-running career.
 
 ### [Gazpachian's RP-1 Career](https://www.youtube.com/playlist?list=PLU7wQ4eJKCc-puwyRFE66f5azc0JoSTU7)
 
-A new and (as of Q4 2019) actively produced series based on getting through the early suborbital rocketry phase as rapidly as possible so you can get on to the good stuff. Based on [this guide](https://pastebin.com/Y3rTQm4g).
+A new and (as of Q4 2019) actively produced series based on getting through the early suborbital rocketry phase as rapidly as possible so you can get on to the good stuff. Based on [this guide](https://pastebin.com/Y3rTQm4g). This is an excellent and brief series for those trying to get their first or second career off the ground.
