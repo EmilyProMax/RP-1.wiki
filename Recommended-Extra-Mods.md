@@ -21,7 +21,7 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
 
 * RSS DateTime Formatter - Displays dates as properly-formatted dates, e.g. "4 October, 1957". Without this, dates will be displayed in the stock "Day 23 Year 3" format.
 
-* [RSSRunwayFix](https://github.com/whale2/RSSRunwayFix) - Smooths over the plane-eating gaps and bumps in the RSS runway. Aircraft are nearly impossible without this mod.
+* [RSSRunwayFix](https://github.com/whale2/RSSRunwayFix), *from master branch* - Smooths over the plane-eating gaps and bumps in the RSS runway. Aircraft are nearly impossible without this mod.
 
 * Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
 
@@ -29,7 +29,7 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
 
 * Mechjeb - Besides the CRITICALLY ESSENTIAL dV/staging readouts in the VAB (both stock and KER's dV calculations fail when modeling real fuels), Mechjeb's PVG (Primer Vector Guidance), developed for RSSRO/RP-1, is an extremely powerful tool for optimally guiding your rockets into orbit. It's not perfect, but close to it. You can ask it to do a lot of things that can't be done, and it will respond weirdly. There's an article on the sidebar to help you not do this.
 
-* [KRASH](https://github.com/linuxgurugamer/KRASH/releases/tag/0.5.30.1) - Test fly your rockets without using precious time and money to build them. KRASH lets you simulate your designs from the VAB. 
+* [KRASH](https://github.com/linuxgurugamer/KRASH/releases/tag/0.5.30.1), *from release* - Test fly your rockets without using precious time and money to build them. KRASH lets you simulate your designs from the VAB. 
   * Note: Default simulation prices are far too expensive for RP-1 balance. Either set them to free or copy over the [RP-1 recommendations](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).
 
 ## §2: Essential Parts Mods
@@ -41,14 +41,14 @@ _Note: while none of these are exactly required, the game is balanced around usi
 
 * Procedural Fairings & Procedural Fairings for Everything - Two mods, both virtually required to get your payload into space through the realistic FAR-modeled atmosphere. Fairing shapes can be fully customized and now you can configure fairing colors and textures just as you could in ROTanks.
 
-* [ROTanks](https://github.com/KSP-RO/ROTanks) - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
+* [ROTanks](https://github.com/KSP-RO/ROTanks), *from master branch* - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
     * Note: ROTanks is currently incompatible with SSTU for 1.6.1, so choose one.
     * Note: ROTanks includes a nearly-empty RealFuels folder with just a .dll it in. **DO NOT** replace your existing RealFuels folder with this one unless you want to break your install. Just replace the .dll only with the one provided.
     * If your modular tanks are invisible in the VAB, it's probably because you screwed your TexturesUnlimited installation through CKAN. Reinstall it [from the github](https://github.com/shadowmage45/TexturesUnlimited).
 
-* [ROCapsules](https://github.com/KSP-RO/ROCapsules) - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
+* [ROCapsules](https://github.com/KSP-RO/ROCapsules), *from master branch* - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
 
-* [ROEngines](https://github.com/KSP-RO/ROEngines) - Uses PatchManager to replace duplicate engines with one part using the best available model. 
+* [ROEngines](https://github.com/KSP-RO/ROEngines), *from master branch* - Uses PatchManager to replace duplicate engines with one part using the best available model. 
     * Note: you will need B9PartSwitch and Patch Manager, it is easiest to install them via CKAN.
     * Wait, [I don't want to remove all my engines](https://github.com/KSP-RO/ROEngines#where-are-my-parts)!
 
@@ -56,7 +56,7 @@ _Note: while none of these are exactly required, the game is balanced around usi
 _Note: while Principia may be too big of a departure from the simple stock system for some to stomach, it is STRONGLY recommended that you decide on mods to handle communications, engine reliability, and life support. Playing without these restrictions is an entirely different game than is intended for RP-1._
 
 ### Gravitation
-* [Principia](https://github.com/mockingbirdnest/Principia#principia) - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, syn-synchronous orbits, and perturbation due to mascons. Reading the Principia wiki (linked in the sidebar) is highly recommended.
+* [Principia](https://github.com/mockingbirdnest/Principia#principia), *check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, syn-synchronous orbits, and perturbation due to mascons. Reading the Principia wiki (linked in the sidebar) is highly recommended.
    * Because Principia is written in C++, not in C#, you can't install it like other github mods. Click the link, scroll down to the readme, and follow the download instructions.
 
 ### Communications
@@ -64,44 +64,45 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 * RemoteTech - RemoteTech has historically been the comms system that is the best balanced and structured for RP-1. However, it is a _major_ source of lag, especially if you have any amount of debris. RemoteTech models signal delay due to the slow speed of light, something absent from RealAntennas.
 
-* [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases) - RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. Documentation can be found in the sidebar. 
+* [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases), *from release* - RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. Documentation can be found in the sidebar. 
 
 ### Engine Reliability
 *Do not install both mods. Choose one.*
 * TestFlight - Tracks rated engine burn times and enables engine failures. Engine reliability improves as you accumulate flight data (du). As you fly more engines and especially if they suffer failures, you gather flight data. TestFlight is older, somewhat more complex, and tends to be a greater source of lag. To gather additional data on engines you may hire research teams in the VAB. 
 
-* [TestLite](https://github.com/ec429/TestLite) - TestLite does the same things as TestFlight, but is newer and more lightweight with added features and slighly different balance. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
+* [TestLite](https://github.com/ec429/TestLite), *from master branch* - TestLite does the same things as TestFlight, but is newer and more lightweight with added features and slighly different balance. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
 
 ### Life Support
 *It goes without saying that ROKerbalism and TAC Life Support are incompatible.*
 
 * TAC Life Support - As in Real Life (tm), astronauts need oxygen, water, food and other necessities to stay alive. TACLS is a dedicated life support mod, and is recommended if that's all you want. 
 
-* [ROKerbalism](https://github.com/Standecco/ROKerbalism) - ROK provides realistic configurations for Kerbalism, a much broader mod than TACLS. While Kerbalism also makes your astronauts require oxygen, water, and food, Kerbalism additionally converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. More information about ROK's changes to science can be found in the sidebar.
+* [Kerbalism + ROKerbalism](https://github.com/Standecco/ROKerbalism), *from master branch* - ROK provides realistic configurations for Kerbalism, a much broader mod than TACLS. While Kerbalism also makes your astronauts require oxygen, water, and food, Kerbalism additionally converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. More information about ROK's changes to science can be found in the sidebar.
+   * It is strongly recommended that you use the development version of Kerbalism included in the ROKerbalism github. 
 
 ## §4: Major Gameplay Additions
-* [SPE](https://github.com/ec429/SPEngine) - Simple Procedural Engines. Much more significant than just a parts mod. Basically allows you to make bigger (and more expensive) or smaller (and cheaper) versions of about two dozen engine classes. Helps to avoid being railroaded into the same set of rocket designs every game by the launchpad tonnage limits. A few configs (notably the peroxide engines) go in a slightly alt-hist direction later in the tech tree.
+* [SPE](https://github.com/ec429/SPEngine), *from master branch* - Simple Procedural Engines. Much more significant than just a parts mod. Basically allows you to make bigger (and more expensive) or smaller (and cheaper) versions of about two dozen engine classes. Helps to avoid being railroaded into the same set of rocket designs every game by the launchpad tonnage limits. A few configs (notably the peroxide engines) go in a slightly alt-hist direction later in the tech tree.
 * SCANsat - Create maps for the planetary bodies to find biomes and see height maps. More information can be found in the sidebar.
   * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
 * kOS - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 * KSC Switcher - Allows you to change your launch site from the default (Kennedy Space Center).
-* [Stage Recovery](https://spacedock.info/mod/219/StageRecovery) - Get some money back for saving your stages.
+* [Stage Recovery](https://spacedock.info/mod/219/StageRecovery), *from Spacedock* - Get some money back for saving your stages.
 
 ## §5: Pretty Graphics & Sound Mods
-* [Scatterer + RSSVE](https://github.com/KSP-RO/RP-0/wiki/RSSVE-Installation-Instructions) - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
+* [Scatterer + RSSVE](https://github.com/KSP-RO/RP-0/wiki/RSSVE-Installation-Instructions), *just... read the link* - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
    * RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install.
 * PlanetShine - Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
-* [KSP-EngineLight](https://github.com/tatjam/KSP-EngineLight/releases) - Makes engines light up nearby surfaces when firing. Don't use Engine Lighting Relit, it produces terrible log spam.
-* [KS3P](https://spacedock.info/mod/1618/KS3P): Beautiful, lightweight post-processing. Press Alt+3 to access the in-depth options menu.
+* [KSP-EngineLight](https://github.com/tatjam/KSP-EngineLight/releases), *from release* - Makes engines light up nearby surfaces when firing. Don't use Engine Lighting Relit, it produces terrible log spam.
+* [KS3P](https://spacedock.info/mod/1618/KS3P), *from Spacedock* - Beautiful, lightweight post-processing. Press Alt+3 to access the in-depth options menu.
 * Distant Object Enhancement, RSS Conf: Makes ships and distant planets look better.
 * CollisionFX-Updated - Sparks and stuff when you bash into things. Can be a source of log spam.
 * Oinker's Skybox - Makes the sky dark and the stars pretty.
-* [Audio Muffler](https://github.com/SerTheGreat/Audio-Muffler-Redux) - Makes audio fade out as you enter vacuum. Can be very CPU-intensive.
-* [Rocket Sound Enhancement](https://github.com/Gordon-Dry/RocketSoundEnhancement/tree/fix_for_Realism_Overhaul) - Improves audio effects of rocket engines.
+* [Audio Muffler](https://github.com/SerTheGreat/Audio-Muffler-Redux), *from master branch* - Makes audio fade out as you enter vacuum. Can be very CPU-intensive.
+* [Rocket Sound Enhancement](https://github.com/Gordon-Dry/RocketSoundEnhancement/tree/fix_for_Realism_Overhaul), *from the linked branch* - Improves audio effects of rocket engines.
 
 ## §6: Other High-Quality Parts Mods
 
-* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases) - Remodels all stock-derived parts, looks way better. Use the 0.1.3 release version.
+* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from release* - Remodels all stock-derived parts, looks way better. Use the 0.1.3 release version.
     * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/blob/3ebbf63caf0462663deef6ddc315a981ef7f31a1/DocBin/VenStockRevamp_v2.0.0.zip) to work. Make sure you replace VSR after installing Restock from github.
 
 ### Engine Mods
@@ -122,7 +123,6 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Coatl Areospace, aka ProbesPlus! - Adds a modest number of useful small parts suited for probes and unmanned landers.
 * Hullcam - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
 * InternalRCS - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
-* Universal Storage II - While not all parts are placed in the RP-1 tech tree yet, and almost all the functionality can be done using the more boring procedural service modules, Universal Storage II (UvSii) makes things more interesting. UvSii is a "wedge-based parts mod." UvSii service modules are built from a central core, around which you can place various resource and processor wedges and shroud it in customizable fairings and payload doors.
 
 ## §7: Quality-of-Life Mods
 * Extended information about scientific experiments in VAB - Does exactly what it says on the tin. Since RP-1 rebalances science collection, this might come in useful so you don't add useless experiments to your probe.
@@ -130,8 +130,8 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Kerbal Engineer Redux - Get all of the important readouts on your vessel. dV calculations are not as trustworthy as MechJeb, but KER adds a number of useful overlays to the VAB. 
 * Kerbal Renamer - Rename the Kerbals to more human sounding names.
 * Hangar Extender - In order to make the size rockets you will need for some larger missions, this is a must.
-* [Historian](https://github.com/Aelfhe1m/Historian-Expanded) - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
-* [Hyperspace](https://forum.kerbalspaceprogram.com/index.php?/topic/172841-14-16-hyperspace-load-ksp-faster-on-hdd-or-not/) - Can improve KSP startup time if you have slow storage or not much memory.
+* [Historian](https://github.com/Aelfhe1m/Historian-Expanded), *from master* - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
+* [Hyperspace](https://forum.kerbalspaceprogram.com/index.php?/topic/172841-14-16-hyperspace-load-ksp-faster-on-hdd-or-not/), *from release, read the link* - Can improve KSP startup time if you have slow storage or not much memory.
 * Janitors Closet - RO and RP-1 have a LOT of parts when you have the parts mods. Use this to clean up your VAB and SPH to make building your crafts easier. Use Alt+click to hide specific parts, such as hiding all propeller engines in the VAB.
 * Kronal Vessel Viewer - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right.
 * NEBULA Decals - A nice decal mod. Requires only a little bit of configuration to add custom decals. You'll need Tweakscale to make full use of it. Tweakscale isn't generally recommended for use with RO, but if you're cautious about what you tweak you should be fine.
