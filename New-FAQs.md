@@ -3,6 +3,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 ### Table of Contents
 **Install Problems**
 * [What versions of KSP are supported by RP-1?](#what-versions-of-ksp-are-supported-by-rp-1)
+* [How do I properly install a mod from Github?](#how-do-i-properly-install-a-mod-from-github)
 * [There's a ton of duplicate engines. How can I clean this up?](#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
 * [My reflective parts seem dark and glitched. Is TexturesUnlimited broken?](#my-reflective-parts-seem-dark-and-glitched-is-texturesunlimited-broken)
 * [I'm using ROEngines and there's a shroud on the Aerobee engine that looks like a copper can. Is this right?](#im-using-roengines-and-my-aerobee-engine-looks-like-a-copper-can-is-this-right)
@@ -56,6 +57,9 @@ Also, don't assume that everything got installed right--sometimes CKAN rolls ins
 
 ### What versions of KSP are supported by RP-1?
 1.6.1 and 1.3.1, and we strongly recommend you use 1.6.1. There are no plans to support 1.7.2 or higher at this time.
+
+### How do I properly install a mod from Github? 
+Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link in case you can't find it.
 
 ### There's a ton of duplicate engines. How can I clean this up?
 Install [ROEngines](https://github.com/KSP-RO/ROEngines). It's in the mod list.
