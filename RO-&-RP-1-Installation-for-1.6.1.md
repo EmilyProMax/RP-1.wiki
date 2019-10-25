@@ -64,7 +64,7 @@ If you want to have the most up to date changes for Realism Overhaul, then follo
 If you want to try the extra-in-development build of RP-1, then follow these steps and know that you're voiding your warranty:
 
  22. Delete the KerbalConstructionTime folder from your GameData folder.
- 23. Download the SepIntegration-Merge branch of KCT from here: https://github.com/KSP-RO/KCT/tree/SepIntegration-Merge
+ 23. Download the beta release of KCT from here: https://github.com/linuxgurugamer/KCT/releases/tag/1.4.6.12
  24. Inside the downloaded zip, navigate to the GameData folder and copy the KerbalConstructionTime folder into your installed GameData folder.
  25. Delete the RP-1 folder from your GameData folder.
  26. Download the TEST Branch of RP-1 from here: https://github.com/KSP-RO/RP-0/tree/TEST
