@@ -43,7 +43,6 @@ _Note: while none of these are exactly required, the game is balanced around usi
 
 * [ROTanks](https://github.com/KSP-RO/ROTanks), *from master branch* - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
     * Note: ROTanks is currently incompatible with SSTU for 1.6.1, so choose one.
-    * Note: ROTanks includes a nearly-empty RealFuels folder with just a .dll it in. **DO NOT** replace your existing RealFuels folder with this one unless you want to break your install. Just replace the .dll only with the one provided.
     * If your modular tanks are invisible in the VAB, it's probably because you screwed your TexturesUnlimited installation through CKAN. Reinstall it [from the github](https://github.com/shadowmage45/TexturesUnlimited).
 
 * [ROCapsules](https://github.com/KSP-RO/ROCapsules), *from master branch* - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
