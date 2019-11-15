@@ -116,6 +116,9 @@ Other, stupider reasons your rocket might not be working:
 ### How do I rescale my parachutes?
 Go to the action groups screen, select the parachute, and choose "next/prev size" from that big menu.
 
+### How can I get more dV out of my rocket?
+"Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (Tank I) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. The first tank upgrade, from Tank I to Tank II will massively improve your rocket's performance.
+
 ## Completing Contracts
 ### How do I add the payload I need for a contract?
 Some Contracts now require payloads. Sounding Rockets, Weather Satellites and Communications Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure Tank I, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
@@ -135,6 +138,11 @@ Other things that can help is not having to always push heavy avionics around. U
 
 ### How on earth do I afford everything I need to build an orbital rocket?
 After you _accept_ the first orbit milestone, several orbital milestones become available that can be completed at the same time. One of these, the First Scientific Satellite milestone, has a very large advance. You should accept this contract (be aware of the deadline!) and use the advance money to fund your orbital attempts. With a more capable rocket, you can even complete first orbit (FO) and first scientific orbit (FSO) at the same time!
+
+### What is payload and how do I add payload to a rocket?
+Some Contracts now require payloads. Sounding Rockets, Navigation Satellites, Weather Satellites, and Communications Satellites all have unique "payloads". These payloads can be loaded into a Service Module tank. You use the tank UI on a service module tank. Scroll through the list until you find the one you want and then and a tank full of it of the appropriate size. These payloads is used to simulate the different sizes and requirements of satellites, representing an abstracted mass that is supposed to represent the power requirements, mission instrumentation, avionics and attitude control, etc.--everything that goes into making a successful satellite that you probably can't be bothered to design. 
+
+Note that all payloads can go into any service module (SM) tank, but sounding rocket payload is special and can go into a highly pressurized (HP) Tank I also, but not any higher-tier HP tanks.
 
 ### Can I complete lunar flyby and impactor contracts with the same probe?
 Yes, this is intended. If you miss the moon (like many historical impactors did), you'll get the consolation prize of a flyby.
