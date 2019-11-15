@@ -21,6 +21,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why are these parts so costly to unlock?](#why-are-these-parts-so-costly-to-unlock)
 * [Why won't my sounding rocket engine light?](#why-wont-my-sounding-rocket-engine-light)
 * [How do I rescale my parachutes?](#how-do-i-rescale-my-parachutes)
+* [How can I get more dV out of my rocket?](#how-can-i-get-more-dv-out-of-my-rocket)
 
 **Completing Contracts**
 * [How do I add the payload I need for a contract?](#how-do-i-add-the-payload-i-need-for-a-contract)
@@ -138,11 +139,6 @@ Other things that can help is not having to always push heavy avionics around. U
 
 ### How on earth do I afford everything I need to build an orbital rocket?
 After you _accept_ the first orbit milestone, several orbital milestones become available that can be completed at the same time. One of these, the First Scientific Satellite milestone, has a very large advance. You should accept this contract (be aware of the deadline!) and use the advance money to fund your orbital attempts. With a more capable rocket, you can even complete first orbit (FO) and first scientific orbit (FSO) at the same time!
-
-### What is payload and how do I add payload to a rocket?
-Some Contracts now require payloads. Sounding Rockets, Navigation Satellites, Weather Satellites, and Communications Satellites all have unique "payloads". These payloads can be loaded into a Service Module tank. You use the tank UI on a service module tank. Scroll through the list until you find the one you want and then and a tank full of it of the appropriate size. These payloads is used to simulate the different sizes and requirements of satellites, representing an abstracted mass that is supposed to represent the power requirements, mission instrumentation, avionics and attitude control, etc.--everything that goes into making a successful satellite that you probably can't be bothered to design. 
-
-Note that all payloads can go into any service module (SM) tank, but sounding rocket payload is special and can go into a highly pressurized (HP) Tank I also, but not any higher-tier HP tanks.
 
 ### Can I complete lunar flyby and impactor contracts with the same probe?
 Yes, this is intended. If you miss the moon (like many historical impactors did), you'll get the consolation prize of a flyby.
