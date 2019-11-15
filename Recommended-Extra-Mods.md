@@ -97,7 +97,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * CollisionFX-Updated - Sparks and stuff when you bash into things. Can be a source of log spam.
 * Oinker's Skybox - Makes the sky dark and the stars pretty.
 * [Audio Muffler](https://github.com/SerTheGreat/Audio-Muffler-Redux), *from master branch* - Makes audio fade out as you enter vacuum. Can be very CPU-intensive.
-* [Rocket Sound Enhancement](https://github.com/Gordon-Dry/RocketSoundEnhancement/tree/fix_for_Realism_Overhaul), *from the linked branch* - Improves audio effects of rocket engines.
+* [Rocket Sound Enhancement](https://github.com/Gordon-Dry/RocketSoundEnhancement/tree/additional-effects), *from the linked branch* - Improves audio effects of rocket engines.
 
 ## §6: Other High-Quality Parts Mods
 
