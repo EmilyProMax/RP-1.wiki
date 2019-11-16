@@ -98,6 +98,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Oinker's Skybox - Makes the sky dark and the stars pretty.
 * [Audio Muffler](https://github.com/SerTheGreat/Audio-Muffler-Redux), *from master branch* - Makes audio fade out as you enter vacuum. Can be very CPU-intensive.
 * [Rocket Sound Enhancement](https://github.com/Gordon-Dry/RocketSoundEnhancement/tree/additional-effects), *from the linked branch* - Improves audio effects of rocket engines.
+* [Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-16x-docking-sounds-v211227690-10716/) - Adds sound effects to docking. Check the thread for alternative sounds.
 
 ## §6: Other High-Quality Parts Mods
 
