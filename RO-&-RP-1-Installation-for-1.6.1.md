@@ -28,7 +28,7 @@ _Note: if you wish to play RP-1, the career mod for RSSRO, follow these steps. O
     * Be sure to select the Custom Barn Kit - RO Build.
     * This will tell you to install Texture Replacer Replaced. **DO NOT DO THAT!!** It does not work for 1.6.1. Get regular Texture Replacer.
  10. Delete the RP-0 folder out of your GameData folder
- 11. Download the *RC* Branch of RP-1 from here: https://github.com/KSP-RO/RP-0/tree/RC
+ 11. Download the master branch of RP-1 from here: https://github.com/KSP-RO/RP-0
  12. Inside the downloaded zip, navigate to the GameData folder and copy the RP-0 folder into your installed GameData folder.
  13. Via CKAN, install the Toolbar Controller mod
  14. Delete the KerbalConstructionTime folder from your GameData folder.
