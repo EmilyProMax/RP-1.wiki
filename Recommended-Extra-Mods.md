@@ -103,7 +103,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 ## §6: Other High-Quality Parts Mods
 
 * [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from release* - Remodels all stock-derived parts, looks way better. Use the 0.1.3 release version.
-    * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/blob/3ebbf63caf0462663deef6ddc315a981ef7f31a1/DocBin/VenStockRevamp_v2.0.0.zip) to work. Make sure you replace VSR after installing Restock from github.
+    * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) to work. Make sure you replace VSR after installing Restock from github.
 
 ### Engine Mods
 * RealEngines - Very good selection of high quality Russian, Ukranian and US engines.
