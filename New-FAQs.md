@@ -19,7 +19,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 **Building Rockets**
 * [Why is my tiny rocket so expensive and takes so long to build?](#why-is-my-tiny-rocket-so-expensive-and-takes-so-long-to-build)
 * [Why are these parts so costly to unlock?](#why-are-these-parts-so-costly-to-unlock)
-* [Why won't my sounding rocket engine light?](#why-wont-my-sounding-rocket-engine-light)
+* [Why won't my sounding rocket engine light? (Vapor in feed line problems)](#why-wont-my-sounding-rocket-engine-light)
 * [How do I rescale my parachutes?](#how-do-i-rescale-my-parachutes)
 * [How can I get more dV out of my rocket?](#how-can-i-get-more-dv-out-of-my-rocket)
 
