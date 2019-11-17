@@ -26,14 +26,10 @@ _Note: if you wish to play RP-1, the career mod for RSSRO, follow these steps. O
  
  9. Via CKAN, install Realistic Progression One (RP-1) and its dependencies. Again, **DO NOT** let CKAN install recommendations/suggestions.
     * Be sure to select the Custom Barn Kit - RO Build.
-    * This will tell you to install Texture Replacer Replaced. **DO NOT DO THAT!!** It does not work for 1.6.1. Get regular Texture Replacer.
  10. Delete the RP-0 folder out of your GameData folder
  11. Download the master branch of RP-1 from here: https://github.com/KSP-RO/RP-0
  12. Inside the downloaded zip, navigate to the GameData folder and copy the RP-0 folder into your installed GameData folder.
- 13. Via CKAN, install the Toolbar Controller mod
- 14. Delete the KerbalConstructionTime folder from your GameData folder.
- 15. Download KCT from here: https://github.com/linuxgurugamer/KCT/releases/download/1.4.7.3/KerbalConstructionTime-1.7.3-1.4.6.14-173.zip
- 16. Inside the downloaded zip, navigate to the GameData folder and copy the KerbalConstructionTime folder into your installed GameData folder.
+ 13. Via CKAN, install the Toolbar Controller mod in case it didn't get installed automatically
  17. Launch KSP and make sure everything works.
 
 ### Extra Mod Installation
