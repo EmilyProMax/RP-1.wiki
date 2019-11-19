@@ -22,26 +22,23 @@ _Note: do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
 8. Launch KSP and make sure everything works.
 
 ### Realistic Progression One Installation
-_Note: if you wish to play RP-1, the career mod for RSSRO, follow these steps. Otherwise, if you wish to play RO without RP-1, ignore steps 9-14 and jump to step 15._
+_Note: if you wish to play RP-1, the career mod for RSSRO, follow these steps. Otherwise, if you wish to play RO without RP-1, ignore steps 9-11 and jump to step 12._
  
  9. Via CKAN, install Realistic Progression One (RP-1) and its dependencies. Again, **DO NOT** let CKAN install recommendations/suggestions.
     * Be sure to select the Custom Barn Kit - RO Build.
- 10. Delete the RP-0 folder out of your GameData folder
- 11. Download the master branch of RP-1 from here: https://github.com/KSP-RO/RP-0
- 12. Inside the downloaded zip, navigate to the GameData folder and copy the RP-0 folder into your installed GameData folder.
- 13. Via CKAN, install the Toolbar Controller mod in case it didn't get installed automatically
- 14. Launch KSP and make sure everything works.
+ 10. Via CKAN, install the Toolbar Controller mod in case it didn't get installed automatically
+ 11. Launch KSP and make sure everything works.
 
 ### Extra Mod Installation
 All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. But first, read the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) and see if anything catches your eye. 
 
 _Note: if you are playing RP-1, **READ THE MOD LIST**. Selecting and installing mods from sections 1, 2, and 3 is necessary for the complete RP-1 experience._
 
- 15. Write down a list of all mods that can be installed through CKAN. Make sure you check against the [official extra mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) that they aren't supposed to be installed outside of CKAN.
- 16. Use CKAN to install all mods that are CKAN-compatible.
- 17. Launch KSP and make sure everything works.
- 18. Install all the non-CKAN mods. (Don't know how to install a mod from Github? [Here's how.](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github))
- 19. Launch KSP and make sure everything works.
+ 12. Write down a list of all mods that can be installed through CKAN. Make sure you check against the [official extra mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) that they aren't supposed to be installed outside of CKAN.
+ 13. Use CKAN to install all mods that are CKAN-compatible.
+ 14. Launch KSP and make sure everything works.
+ 15. Install all the non-CKAN mods. (Don't know how to install a mod from Github? [Here's how.](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github))
+ 16. Launch KSP and make sure everything works.
   
 **NOTE**: SSTU does not work in KSP 1.6.1. You can get SSTU tanks using ROTanks and some of the engines with ROEngines. (read the above mod list). Also, Community Tech Tree is not only incompatible with RP-1, it's completely useless, as RP-1 uses its own historical tech tree.
 
@@ -56,11 +53,18 @@ Congrats, you're done. Here's what you should do next:
 ### OPTIONAL STEPS
 If you want to have the most up to date changes for Realism Overhaul, then follow these steps:
 
- 20. Delete the RealismOverhaul folder from your GameData folder.
- 21. Download the Master Branch of RO from here: https://github.com/KSP-RO/RealismOverhaul
- 22. Inside the downloaded zip, navigate to the GameData folder and copy the RealismOverhaul folder into your installed GameData folder.
+ 17. Delete the RealismOverhaul folder from your GameData folder.
+ 18. Download the Master Branch of RO from here: https://github.com/KSP-RO/RealismOverhaul
+ 19. Inside the downloaded zip, navigate to the GameData folder and copy the RealismOverhaul folder into your installed GameData folder.
 
 ### OPTIONAL STEPS PART 2
+If you want to try the in-development build of RP-1, then follow these steps:
+
+ 20. Delete the RP-0 folder out of your GameData folder
+ 21. Download the master branch of RP-1 from here: https://github.com/KSP-RO/RP-0
+ 22. Inside the downloaded zip, navigate to the GameData folder and copy the RP-0 folder into your installed GameData folder.
+
+### OPTIONAL STEPS PART 3
 If you want to clean up your parts list in the VAB, follow these steps:
 
  23. Make empty folders called NoNonRO and NoNonRP0 in your GameData folder. This will hide parts not configured, respectively, for RO and RP-1 in the VAB/SPH while in career mode. Non-configured parts will still be visible in sandbox mode.
