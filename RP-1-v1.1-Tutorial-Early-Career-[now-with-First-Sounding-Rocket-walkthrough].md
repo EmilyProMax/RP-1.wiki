@@ -23,7 +23,9 @@ This tutorial will contain some concrete suggestions about how you may want to d
 
 ## Designing Your First Sounding Rocket
 
-We're going to start with a simple sounding rocket with a solid booster and a pressure-fed sustainer.  First, go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 3,600 funds, but we're going to earn a lot more.  Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
+We're going to start with a simple sounding rocket with a solid booster and a pressure-fed sustainer. Like many good designs, it will be based on a real-life rocket, in this case, the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal) sounding rocket. 
+
+First, go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 3,600 funds, but we're going to earn a lot more.  Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
 
 ### Probe Core and Tanks
 
