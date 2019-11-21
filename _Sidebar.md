@@ -3,7 +3,6 @@
 * [RP-1 Wiki Home](https://github.com/KSP-RO/RP-0/wiki)
 * [Introduction and Overview](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction)
 * ↱ [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki) 
-* ↱ [Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)
 
 ### RO/RP-1 Setup Guide
 * [Main Installation](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.6.1)
@@ -12,6 +11,7 @@
 * [Proper Care and Feeding of Your Install](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install)
 
 ### Getting Started
+* ↱ [Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)
 * [FAQs](https://github.com/KSP-RO/RP-0/wiki/New-FAQs)
 * [Your First Launch](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D)
 * [What is Tooling?](https://github.com/KSP-RO/RP-0/wiki/What-is-tooling%3F)
