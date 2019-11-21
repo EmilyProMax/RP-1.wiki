@@ -2,6 +2,14 @@
 
 Welcome to Realistic Progression One (RP-1), one of the most challenging and rewarding experiences available in KSP.  RP-1 provides a well-developed and carefully balanced career mode for use in conjunction with Real Solar System (RSS) and Realism Overhaul (RO), and comes closer to running a real space program than just about anything else available for KSP.
 
+## What is RP-1?
+
+Realistic Progression One is the modern (KSP versions 1.3.1 - 1.7.3) career mod for Realism Overhaul and the successor to RP-0. 
+
+RO revamps KSP to accurately reflect the properties and behavior of real rockets engines and rocketry materials, transonic aerodynamics in Earth's atmosphere, power generation and consumption, and much more. 
+
+RP-1 adds a historically grounded tech tree, contract progression, and time/project/manufacturing concerns to provide you with the opportunity to guide your own astronautics program through the space race.
+
 ## Is RP-1 right for me?
 
 Do you enjoy learning about real spaceflight history and hardware?  Do you enjoy sifting through a lot of data to select the best parts for a particular design?  Do you find stock career mode lacking because you can launch a capsule multiple times on day one of a new career?  Do you wish for greater realism with things like challenging objectives, tight budgets, engine failures, and astronauts who retire earlier if you never launch them into space?  If these sorts of questions have you nodding your head, then RP-1 is probably right up your alley.
