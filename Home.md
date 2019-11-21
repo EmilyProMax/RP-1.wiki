@@ -1,7 +1,6 @@
 Welcome to the RP-1 wiki! You can:
 
 * Begin by [reading the introduction to RP-1](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction).
-* Learn about some of the [real-life challenges](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons) Realism Overhaul adds to rocketry design.
 * See [what other mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) you can add to RP-1.
 * Get started with the [installation guide](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.6.1).
 * Or go read the [FAQs](https://github.com/KSP-RO/RP-0/wiki/New-FAQs). 
