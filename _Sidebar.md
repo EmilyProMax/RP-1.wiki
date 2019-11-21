@@ -1,13 +1,14 @@
 ### About RO and RP-1
 
 * [RP-1 Wiki Home](https://github.com/KSP-RO/RP-0/wiki)
-* ↱ [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki) 
 * [Introduction and Overview](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction)
+* ↱ [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki) 
+* ↱ [Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)
 
-### Setup Guide
+### RO/RP-1 Setup Guide
 * [Main Installation](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.6.1)
 * [Recommended Extra Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods)
-* [New Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings)
+* [New RP-1 Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings)
 * [Proper Care and Feeding of Your Install](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install)
 
 ### Getting Started
