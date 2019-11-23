@@ -16,7 +16,7 @@ Again, **DO NOT EVER** allow CKAN to install _recommended_ and _suggested_ mods.
 1. Install a new copy of KSP **1.7.3** Do not try to install on top of your old modded KSP. It's not going to work.
 2. Delete all _files_ out of the Ships folder and subdirectories, but leave the _folders_. This is because CKAN is dumb and we need to fix its stupid hangups about things that don't matter.
 3. Install CKAN and point it at your new KSP **1.7.3** install.
-4. Tell CKAN to allow Compatible KSP Versions of **1.7** 1.6, 1.5, 1.4, and 1.3 [(screenshot)](https://camo.githubusercontent.com/30fe35af11109d24c53925c2b84e887060cca4dc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3331393835373232383930353434373433362f3533353633303639323130313635323530342f756e6b6e6f776e2e706e67).
+4. Tell CKAN to allow Compatible KSP Versions of **1.7,** 1.6, 1.5, 1.4, and 1.3 [(screenshot)](https://camo.githubusercontent.com/30fe35af11109d24c53925c2b84e887060cca4dc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3331393835373232383930353434373433362f3533353633303639323130313635323530342f756e6b6e6f776e2e706e67).
 
 ### Realism Overhaul Installation
 _Note: do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** allow CKAN to install recommendations/suggestions._
@@ -25,6 +25,7 @@ _Note: do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
 6. Via CKAN, install Realism Overhaul and its dependencies. 
    * Be sure to select FAR Continued.
 7. Via CKAN, revert SmokeScreen version to v2.8.1. The version that gets installed automatically doesn't work correctly [(screenshot)](https://cdn.discordapp.com/attachments/512556137380315139/623208783522299914/2019-09-16_20-28-12.jpg).
+(**is this still necessary for 1.7.3 ??? **)
 8. Launch KSP and make sure everything works.
 
 ### Realistic Progression One Installation
