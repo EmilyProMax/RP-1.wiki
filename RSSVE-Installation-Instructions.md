@@ -3,7 +3,8 @@
 ## Install Dependencies
 
 Assuming that you already have installed Real Solar System; download and install the following required mods _according to the mod version table_ at the bottom of this article:
-* [Module Manager](https://ksp.sarbian.com/jenkins/job/ModuleManager), version 4.0.3 for 1.6.1 players, consult the table below otherwise.
+* [Module Manager](https://ksp.sarbian.com/jenkins/job/ModuleManager), version 4.0.3 for 1.6.1 players, consult the table below otherwise. 
+  * _Note: You just want the .dll, not the whole folder._
 * [Environmental Visual Enhancements](https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases), version 1.4.2-2 for 1.6.1 players, consult the table below otherwise.
    * _Note: only EnvironmentalVisualEnhancements-X.Y.Z.W.zip is required._
 * [Scatterer](http://spacedock.info/mod/141/scatterer), version 0.0540 for 1.6.1, you get the idea.
