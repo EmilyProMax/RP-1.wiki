@@ -3,25 +3,25 @@ The following tutorial is offered merely as one way of progressing at a healthy 
 This tutorial will contain some concrete suggestions about how you may want to design your first handful of rockets, discuss some of the considerations which affect those designs, explore certain strategic decisions which affect the trajectory of your career, and offer some modest min-maxing advice to help your program get ahead and stay solvent.  The goal is to help you, the new RP-1 player, to stay on your feet while proceeding at a healthy pace in the right general direction, while avoiding some of the common missteps which have the potential to derail a new RP-1 career.  
 
 ### Table of Contents
-**1. Designing Your First Sounding Rocket**
-* [Probe Core and Tanks](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#probe-core-and-tanks)
-* [Engines and Burn Times](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#engines-and-burn-times)
-* [Fins and Drag](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#fins-and-drag)
-* [Decoupler, Booster, and Clamps](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#decoupler-booster-and-clamps)
-* [Scientific Experiments](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#scientific-experiments)
-* [Flight Profile and Testing](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#flight-profile-and-testing)
+**1. [Designing Your First Sounding Rocket](#1-Designing-Your-First-Sounding-Rocket)**
+* [Probe Core and Tanks](#probe-core-and-tanks)
+* [Engines and Burn Times](#engines-and-burn-times)
+* [Fins and Drag](#fins-and-drag)
+* [Decoupler, Booster, and Clamps](#decoupler-booster-and-clamps)
+* [Scientific Experiments](#scientific-experiments)
+* [Flight Profile and Testing](#flight-profile-and-testing)
 
 **2. Building a Rocket**
-* [Tooling and Building a Copy](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#tooling-and-building-a-copy)
-* [Speeding Up the VAB](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#speeding-up-the-vab)
+* [Tooling and Building a Copy](#tooling-and-building-a-copy)
+* [Speeding Up the VAB](#speeding-up-the-vab)
 
 **3. Additional Thoughts**
-* [To Rush or Not To Rush](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#to-rush-or-not-to-rush)
-* [Stacking Tanks and Overburning](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#stacking-tanks-and-overburning)
+* [To Rush or Not To Rush](#to-rush-or-not-to-rush)
+* [Stacking Tanks and Overburning](#stacking-tanks-and-overburning)
 
-**4. [Go For Launch](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D#go-for-launch)**
+**4. [Go For Launch](#4-go-for-launch)**
 
-## 1. Designing Your First Sounding Rocket
+## §1: Designing Your First Sounding Rocket
 
 We're going to start with a simple sounding rocket with a solid booster and a pressure-fed sustainer. Like many good designs, it will be based on a real-life rocket, in this case, the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal) sounding rocket. 
 
@@ -83,7 +83,7 @@ We're going to try and maximize the number of biomes we hit on the initial launc
 
 Now it's time to test your creation.  Press the KRASH button to enter a simulation.  If everything works well, your rocket should leave the atmosphere.  Use [X] Science to see how many biomes you're hitting, and adjust the angle in the VAB slightly if you're either going too far sideways (missing space above Shores) or not far enough sideways (missing some or all of the Forest biomes).
 
-## 2. Building a Rocket
+## §2: Building a Rocket
 
 ### Tooling and Building a Copy
 
@@ -99,7 +99,7 @@ Exit the VAB.  If you've followed these instructions, you should have between 20
 
 If you feel like living life even closer to the edge, you can rush build your rocket a bit by selecting the asterisk next to it in the build queue.  However, I wouldn't recommend it unless you're participating in a Race Into Space competition.  Keep in mind that any R&D you're doing on the Aerobee will cost a bit of funds, and it will take 40 to 50 funds to integrate and roll out your rocket once it's built.
 
-## 3. Additional Thoughts
+## §3: Additional Thoughts
 
 ### To Rush or Not To Rush
 
@@ -118,7 +118,7 @@ Stacking tanks isn't the most realistic way of building rockets.  Ideally all ta
 ![](https://i.imgur.com/N4E9tJe.png)
 
 
-## 4. Go For Launch!
+## §4: Go For Launch!
 
 Press “Warp to Complete” to fast forward to when your rocket is done, then press the green “Rollout” button next to your completed rocket.  Warp to Complete again to fast forward to the rocket being on the pad.  If it's night time, warp to morning so you can enjoy the visuals of your first RP-1 rocket launch.  Press the green “Launch” button to get this party started!  Here's what the demonstration rocket looks like on the pad, with info windows showing:
 
