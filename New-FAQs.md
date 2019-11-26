@@ -1,7 +1,7 @@
 _Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction) first._
 
 ### Table of Contents
-**Install Problems**
+**1. Install Problems**
 * [What versions of KSP are supported by RP-1?](#what-versions-of-ksp-are-supported-by-rp-1)
 * [How do I properly install a mod from Github?](#how-do-i-properly-install-a-mod-from-github)
 * [There's a ton of duplicate engines. How can I clean this up?](#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
@@ -10,21 +10,21 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why is my Aerobee telemetry core so massive?](#why-is-my-aerobee-telemetry-core-so-huge)
 * [I just launched the game and the KSC is all jittery and weird. How do I fix this?](#i-just-launched-the-game-and-the-ksc-is-all-jittery-and-weird-how-do-i-fix-this)
 
-**First Questions**
+**2. First Questions**
 * [Why is it so dark?](#why-is-it-so-dark)
 * [How do I hide all non-RO/RP0 parts?](#how-do-i-hide-all-non-rorp0-parts)
 * [Wait, where are my parts?](#wait-where-are-my-parts)
 * [Why am I still in the VAB when I try to launch a rocket?](#why-am-i-still-in-the-vab-when-i-try-to-launch-a-rocket)
 * [I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?](#im-on-the-launchpad-but-my-electric-chargeliquid-oxygen-goes-down-how-do-i-fix-this)
 
-**Building Rockets**
+**3. Building Rockets**
 * [Why is my tiny rocket so expensive and takes so long to build?](#why-is-my-tiny-rocket-so-expensive-and-takes-so-long-to-build)
 * [Why are these parts so costly to unlock?](#why-are-these-parts-so-costly-to-unlock)
 * [Why won't my sounding rocket engine light? (Vapor in feed line problems)](#why-wont-my-sounding-rocket-engine-light)
 * [How do I rescale my parachutes?](#how-do-i-rescale-my-parachutes)
 * [How can I get more dV out of my rocket?](#how-can-i-get-more-dv-out-of-my-rocket)
 
-**Completing Contracts**
+**4. Completing Contracts**
 * [How do I add the payload I need for a contract?](#how-do-i-add-the-payload-i-need-for-a-contract)
 * [How do I complete the 3000 km downrange contract?](#how-do-i-complete-the-3000-km-downrange-contract)
 * [How do I see how far downrange I am without accepting the contract?](#how-do-i-see-how-far-downrange-i-am-without-accepting-the-contract)
@@ -35,12 +35,12 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [What's the most efficient way to get into a Molniya or Tundra orbit?](
 #whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
 
-**KCT Recovery and Editing**
+**5. KCT Recovery and Editing**
 * [How do I recover a plane so I can fly it again?](#how-do-i-recover-a-plane-so-i-can-fly-it-again)
 * [I recovered my plane but it says it's too big to fly again?](#i-recovered-my-plane-but-it-says-its-too-big-to-fly-again)
 * [Why does KCT edit say I've made expensive changes when I haven't touched anything?](#why-does-kct-edit-say-ive-made-expensive-changes-when-i-havent-touched-anything)
 
-**Advanced Questions**
+**6. Advanced Questions**
 * [Why did I lose all avionics control on my lunar probe?](#why-did-i-lose-all-my-avionics-control-on-my-lunar-probe)
 * [How do I build another pad at the same VAB?](#how-do-i-build-another-pad-at-the-same-vab)
 * [Why are my rollout costs so high and/or taking so long?](#why-are-my-rollout-costs-so-high-andor-taking-so-long)
@@ -51,7 +51,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Is the admin building good for anything in RP-1?](#is-the-admin-building-good-for-anything-in-rp-1)
 
 
-## Install Problems
+## 1. Install Problems
 
 First: make sure you've read the installation guide _CAREFULLY_ and followed it exactly. Also make sure that none of the non-CKAN mods on the mod list were installed via CKAN or you're likely to have the wrong and outdated version of things. 
 
@@ -80,7 +80,7 @@ Conversely, if you're wondering where your favorite engines went, ROEngines migh
 ### I just launched the game and the KSC is all [jittery and weird](https://media.discordapp.net/attachments/319857228905447436/648646186491838464/screenshot0.png). How do I fix this?
 It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two scene changes will fix it, so just pop into the tracking station twice (might need to use the sidebar on the bottom left because it's probably hard to click on the messed up buildings).
 
-## First Questions
+## 2. First Questions
 ### Why is it so dark?
 Because it's night. You can warp a few hours ahead to the next morning.
 
@@ -98,7 +98,7 @@ Your rocket was put into the KCT build queue, which you can see by clicking on t
 ### I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?
 Use a launch clamp that has a generator and fuel pump. It'll keep your charge fresh until launch, and it'll keep your [cryogenics](https://en.wikipedia.org/wiki/Cryogenic_fuel) topped off from boiloff on the pad.
 
-## Building Rockets
+## 3. Building Rockets
 ### Why is my tiny rocket so expensive and takes so long to build?
 You probably didn't [tool your parts](https://github.com/KSP-RO/RP-0/wiki/What-is-tooling%3F). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).
 
@@ -124,7 +124,7 @@ Go to the action groups screen, select the parachute, and choose "next/prev size
 ### How can I get more dV out of my rocket?
 "Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (Tank I) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. The first tank upgrade, from Tank I to Tank II will massively improve your rocket's performance.
 
-## Completing Contracts
+## 4. Completing Contracts
 ### How do I add the payload I need for a contract?
 Some Contracts now require payloads. Sounding Rockets, Weather Satellites and Communications Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure Tank I, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
 
@@ -157,7 +157,7 @@ Launch into a low circular orbit (150 km) with the right inclination. Your [argu
 
 After that burn, you'll want to raise your perigee until your orbital period is half a sidereal day. A low-thrust motor makes this burn more accurate. Congrats, you've got a Molniya orbit.
 
-## KCT Recovery and Editing
+## 5. KCT Recovery and Editing
 ### How do I recover a plane so I can fly it again?
 Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB.
 
@@ -167,7 +167,7 @@ Sometimes this happens when using parachutes. Use the edit function of KCT (in t
 ### Why does KCT edit say I've made expensive changes when I haven't touched anything?
 You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SPH to check what they are. Tooling all parts will make sure that a 0% edited vehicle is considered 0% edited. This is not intended behavior, and fixing this is on the to-do list.
 
-## Advanced Questions
+## 6. Advanced Questions
 ### Why did I lose all my avionics control on my lunar probe?
 Some types of avionics are radio-based systems and only function near the earth (generally, below GEO altitude). Make sure you're using Deep Space or similar types of avionics if you're going further than that.
 
