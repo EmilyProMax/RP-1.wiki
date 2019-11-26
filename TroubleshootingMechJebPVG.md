@@ -12,6 +12,20 @@ To set this up, you should open the flight recorder window and ensure that "Time
 
 ![PVG launch good](https://cdn.discordapp.com/attachments/485125363253641228/644725380997185546/PVG_launch_good.png)
 
+This is a near-optimal launch.  The pitch program is composed of a vertical rise until the Pitch Start speed (of 50 m/s) is met, which is followed by a pitchover maneuver based on the Pitch Rate setting (this is the downwards bump in the purple AoA line)  Very quickly surface velocity of the rocket will "catch up" with this fixed rate Pitch Rate, once it does the manual Pitch rate is no longer followed and the rocket follows a zero Angle-of-Attack gravity turn through max Q (the flat purple AoA line through Max Q, and the slight "knee" in the pitch graph).
+
+Once MaxQ has dropped to 95% of its maximum then the guidance shifts to the PVG vacuum guidance.  This is done somewhat gradually by applying a linear scaling as Q drops from 95% to 90% of its maximum (so that the pitch command is gradually introduced) and then subjecting the command to the Q-alpha limitation to constrain the pitch command so as not to flip the rocket, and to gradually allow the vacuum guidance to take over as the dynamic pressure drops.
+
+On this launch the Q-alpha limiter is actually not being activated at all and the purple line for AoA forms a near perfect smooth parabola.  On some launches the Q-alpha limiter may kick in and take a small "bite" out of the upper left of the parabola -- this is likely not worth worrying about.
+
 ![PVG launch overloft](https://cdn.discordapp.com/attachments/485125363253641228/644725416539586605/PVG_launch_overloft.png)
 
+This is a launch which is "overlofted" and has pitched over too slowly.  By the time PVG is transitioning to vacuum guidance as it comes out of Max Q it has to pitch down aggressively.  You can see the steep transition between 90-95% of MaxQ until the Q-alpha limiter kicks in.  Eventually dynamic pressure drops enough that the Q-alpha limiter is no longer kicking in and guidance becomes equal to vacuum guidance and the purple AoA line becomes a smooth parabola again.
+
+In order to fix this problem one should decrease the Pitch Rate, generally in increments of 0.1 deg/sec, down to a minimum of 0.1 deg/sec.  If the rocket has such a low TWR and/or the target conditions are high enough that 0.1 deg/sec is still overlofting the rocket, then I typically bump up the Pitch Start to 75 m/s or 100 m/s and back the Pitch Rate off to 0.5 deg/sec again and start over with tuning the Pitch Rate.  For most rockets I leave the Pitch Rate set at 50 m/s however.
+
 ![PVG launch flat](https://cdn.discordapp.com/attachments/485125363253641228/644725444817715223/PVG_launch_flat.png)
+
+This is a launch which is too aggressively pitched over.  Before the rocket hits max Q the rocket has pitched over so aggressively that it has already "met" the vacuum guidance prediction.  This rocket is at a risk of flying a too steep trajectory and overheating or breaking up due to aerodynamic stresses or simply not being able to escape the atmosphere and having aerodynamic constraints pull the trajectory back down to Earth.  In order to attempt to save the launch, PVG shifts to vacuum guidance early, subject to the Q-alpha constraint to not flip the rocket.  This is what is shown by the purple line deviating from zero before max Q.  This is not an extreme example and rockets may deviate even sooner -- which will typically result in failure due to aerodynamic stress or heating.  To attempt to save such a rocket launch Q-alpha can be increased to 4000 or so, but that risks the rocket flipping.
+
+To adjust this, simply increase the Pitch Rate.  Sometimes the Pitch rate may need to be increase to over 2 degrees/sec for particularly high TWR rockets in the early game and/or Soviet path.
