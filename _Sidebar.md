@@ -6,8 +6,7 @@
 
 ### RO/RP-1 Setup Guide
 * [Main Installation](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.6.1)
-* [Recommended Extra Mods For 1.6.1](https://github.com/KSP-RO/RP-0/wiki/Reccomended-Extra-Mods)
-* [Recommended Extra Mods For 1.7.3 WIP](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods-For-1.7.3-(WIP))
+* [Recommended Extra Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods)
 * [New RP-1 Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings)
 * [Proper Care and Feeding of Your Install](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install)
 
@@ -25,7 +24,7 @@
 * [How to Install a Mod from Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)
 * [RSSVE Installation Guide](https://github.com/KSP-RO/RP-0/wiki/RSSVE-Installation-Instructions)
 * [TestFlight vs. TestLite](https://github.com/KSP-RO/RP-0/wiki/TestLiteVsTestFlight)
-* [Troubleshooting MechJeb PVG](https://github.com/KSP-RO/RP-0/wiki/TroubleshootingMechJebPVG)
+* Troubleshooting Mechjeb PVG
 * Using SCANsat
 * ↱ [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
