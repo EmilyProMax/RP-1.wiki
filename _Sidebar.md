@@ -1,32 +1,32 @@
 ### About RO and RP-1
 
-* **[RP-1 Wiki Home](../home)**
-* **[Introduction and Overview](../RP-1-v1.1-Introduction)**
+* **[RP-1 Wiki Home](./home)**
+* **[Introduction and Overview](./RP-1-v1.1-Introduction)**
 * ↱ [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki) 
 
 ### RO/RP-1 Setup Guide
-* **[Main Installation Guides](../Installation)**
-  * [v1.7.3](../RO-&-RP-1-Installation-for-1.7.3)
-  * **[v1.6.1](../RO-&-RP-1-Installation-for-1.6.1)**
-* **[Recommended Extra Mods](../Recommended-Extra-Mods)**
-* [New RP-1 Career Setup](../New-Career-Settings)
-* [Proper Care and Feeding of Your Install](../Proper-Care-and-Feeding-of-Your-Install)
+* **[Main Installation Guides](./Installation)**
+  * [v1.7.3](./RO-&-RP-1-Installation-for-1.7.3)
+  * **[v1.6.1](./RO-&-RP-1-Installation-for-1.6.1)**
+* **[Recommended Extra Mods](./Recommended-Extra-Mods)**
+* [New RP-1 Career Setup](./New-Career-Settings)
+* [Proper Care and Feeding of Your Install](./Proper-Care-and-Feeding-of-Your-Install)
 
 ### Getting Started
-* **[FAQs](../New-FAQs)**
-* **[First Launch Tutorial](../RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D)**
+* **[FAQs](./New-FAQs)**
+* **[First Launch Tutorial](./RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D)**
 * ↱ **[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
-* [What is Tooling?](../What-is-tooling%3F)
-* [Tech Research Advice](../Researching-Technologies)
-* [Upgrading the VAB and R&D Complex](../Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
-* [New Player Advice](../RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
-* [Youtube Career Tutorials](../Youtube-Series)
+* [What is Tooling?](./What-is-tooling%3F)
+* [Tech Research Advice](./Researching-Technologies)
+* [Upgrading the VAB and R&D Complex](./Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
+* [New Player Advice](./RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
+* [Youtube Career Tutorials](./Youtube-Series)
 
 ### Additional Guides
-* [How to Install a Mod from Github](../How-To-Install-a-Mod-From-Github)
-* [RSSVE Installation Guide](../RSSVE-Installation-Instructions)
-* [TestFlight vs. TestLite](../TestLiteVsTestFlight)
-* [Troubleshooting MechJeb PVG](../TroubleshootingMechJebPVG)
+* [How to Install a Mod from Github](./How-To-Install-a-Mod-From-Github)
+* [RSSVE Installation Guide](./RSSVE-Installation-Instructions)
+* [TestFlight vs. TestLite](./TestLiteVsTestFlight)
+* [Troubleshooting MechJeb PVG](./TroubleshootingMechJebPVG)
 * Using SCANsat
 * ↱ [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
@@ -34,10 +34,10 @@
 * ↱ [kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)
 
 ### 1.3.1 RP-1
-* [Installation](../RP-1-v1.1-Installation-Instructions)
-* [Old FAQs](../FAQ)
+* [Installation](./RP-1-v1.1-Installation-Instructions)
+* [Old FAQs](./FAQ)
 
 ### Contribution and Development Notes
-* [Part Browser](../Part-Browser:-How-to-edit-part-configurations-to-RP1)
-* [Entry Cost Modifiers](../Entry-Cost-Modifiers)
-* [Procedural Avionics](../Procedural-Avionics)
+* [Part Browser](./Part-Browser:-How-to-edit-part-configurations-to-RP1)
+* [Entry Cost Modifiers](./Entry-Cost-Modifiers)
+* [Procedural Avionics](./Procedural-Avionics)
