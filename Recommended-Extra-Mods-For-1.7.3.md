@@ -1,8 +1,13 @@
+**NOTE**: This is a WIP, Most of this was copied directly from the 1.6.1 version of this document, so there might be issues. 
+
+
 If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods. 
 
 **NOTE**: If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
 
-This page was written for the 1.6.1 version of RP-1.
+This page was written for the 1.7.3 version of RP-1. 
+
+Most Credits go to the makers of the original 1.6.1 from which most of this was shamelessly copy pasted. 
 
 ### Table of Contents
 
@@ -105,8 +110,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 ## §6: Other High-Quality Parts Mods
 
 * [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from release* - Remodels all stock-derived parts, looks way better. Use the 0.1.3 release version.
-    * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) to work. Make sure you replace VSR after installing Restock from github.
-    * Note: If running KSP 1.7.3 Instead install Ven's Stock Revamp via Ckan and delete the Partpatches and Squad folders inside the Ven's Stock Revamp folder. (Removing the Squad folder from your game data folder will ruin your installation.)
+    * Note: Requires the following: Install Ven's Stock Revamp via Ckan and delete the Partpatches and Squad folders inside the Ven's Stock Revamp folder. (Removing the Squad folder from your game data folder will ruin your installation.)
 
 ### Engine Mods
 * RealEngines - Very good selection of high quality Russian, Ukranian and US engines.
