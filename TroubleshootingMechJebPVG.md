@@ -4,7 +4,7 @@ FIXME: blather some words about what it is as an intro.
 
 
 ### Table of Contents
-**1. [Pitch Program Tuning](#pitch-program-tuning)**
+**1. [Pitch Program Tuning](#1-pitch-program-tuning)**
 * [Overlofted Launch](#overlofted-launch)
 * [Overpitched Launch](#overpitched-launch)
 * [Optimal Launch](#optimal-launch)
@@ -18,9 +18,9 @@ FIXME: blather some words about what it is as an intro.
 **3. When To Press The "Do Not Press" Button**
 
 **4. Other Issues**
-* Why is my throttle cut after I turn PVG off?
+* Why does my throttle cut off after I disable PVG?
 
-## Pitch Program Tuning
+## §1: Pitch Program Tuning
 
 PVG is inherently limited because the math that it does does not know about the atmosphere and does not know about the surface of the Earth.  It will happily find solutions which will be aerodynamically unstable, will overheat your rocket, or will send it through the surface of the Earth because those trajectories are "optimal solutions" as far as it is concerned.
 
@@ -52,7 +52,7 @@ Once MaxQ has dropped to 95% of its maximum then the guidance shifts to the PVG 
 
 On this launch the Q-alpha limiter is actually not being activated at all and the purple line for AoA forms a near perfect smooth parabola.  On some launches the Q-alpha limiter may kick in and take a small "bite" out of the upper left of the parabola -- this is likely not worth worrying about.
 
-## Diagnosing Rocket Design Issues
+## §2: Diagnosing Rocket Design Issues
 
 ### Coasts, Target Conditions and Booster ∆v
 
