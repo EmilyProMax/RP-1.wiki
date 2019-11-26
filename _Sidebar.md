@@ -25,7 +25,7 @@
 * [How to Install a Mod from Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)
 * [RSSVE Installation Guide](https://github.com/KSP-RO/RP-0/wiki/RSSVE-Installation-Instructions)
 * [TestFlight vs. TestLite](https://github.com/KSP-RO/RP-0/wiki/TestLiteVsTestFlight)
-* Troubleshooting Mechjeb PVG
+* [Troubleshooting MechJeb PVG](https://github.com/KSP-RO/RP-0/wiki/TroubleshootingMechJebPVG)
 * Using SCANsat
 * ↱ [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
