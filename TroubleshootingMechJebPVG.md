@@ -33,14 +33,14 @@ To set this up, you should open the flight recorder window and ensure that "Time
 
 This is a launch which is "overlofted" and has pitched over too slowly.  By the time PVG is transitioning to vacuum guidance as it comes out of Max Q it has to pitch down aggressively.  You can see the steep transition between 90-95% of MaxQ until the Q-alpha limiter kicks in.  Eventually dynamic pressure drops enough that the Q-alpha limiter is no longer kicking in and guidance becomes equal to vacuum guidance and the purple AoA line becomes a smooth parabola again.
 
-In order to fix this problem one should decrease the Pitch Rate, generally in increments of 0.1 deg/sec, down to a minimum of 0.1 deg/sec.  If the rocket has such a low TWR and/or the target conditions are high enough that 0.1 deg/sec is still overlofting the rocket, then I typically bump up the Pitch Start to 75 m/s or 100 m/s and back the Pitch Rate off to 0.5 deg/sec again and start over with tuning the Pitch Rate.  For most rockets I leave the Pitch Rate set at 50 m/s however.
+To adjust this, simply increase the Pitch Rate.  Sometimes the Pitch rate may need to be increase to over 2 degrees/sec for particularly high TWR rockets in the early game and/or Soviet path.
 
 ### Overpitched Launch
 ![PVG launch flat](https://cdn.discordapp.com/attachments/485125363253641228/644725444817715223/PVG_launch_flat.png)
 
 This is a launch which is too aggressively pitched over.  Before the rocket hits max Q the rocket has pitched over so aggressively that it has already "met" the vacuum guidance prediction.  This rocket is at a risk of flying a too steep trajectory and overheating or breaking up due to aerodynamic stresses or simply not being able to escape the atmosphere and having aerodynamic constraints pull the trajectory back down to Earth.  In order to attempt to save the launch, PVG shifts to vacuum guidance early, subject to the Q-alpha constraint to not flip the rocket.  This is what is shown by the purple line deviating from zero before max Q.  This is not an extreme example and rockets may deviate even sooner -- which will typically result in failure due to aerodynamic stress or heating.  To attempt to save such a rocket launch Q-alpha can be increased to 4000 or so, but that risks the rocket flipping.
 
-To adjust this, simply increase the Pitch Rate.  Sometimes the Pitch rate may need to be increase to over 2 degrees/sec for particularly high TWR rockets in the early game and/or Soviet path.
+In order to fix this problem one should decrease the Pitch Rate, generally in increments of 0.1 deg/sec, down to a minimum of 0.1 deg/sec.  If the rocket has such a low TWR and/or the target conditions are high enough that 0.1 deg/sec is still overlofting the rocket, then I typically bump up the Pitch Start to 75 m/s or 100 m/s and back the Pitch Rate off to 0.5 deg/sec again and start over with tuning the Pitch Rate.  For most rockets I leave the Pitch Rate set at 50 m/s however.
 
 
 ### Optimal Launch
