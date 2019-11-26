@@ -6,15 +6,30 @@ This page was written for the 1.6.1 version of RP-1.
 
 ### Table of Contents
 
-_Note: this mod list is intended as a menu, not a bucket list. While installing the mods from sections 1, 2, and 3 is _highly_ recommended, trying to install everything at the same time will likely cause a mess._
+**1. [Essential Add-ons](#1-essential-add-ons)**
 
-1. [Essential Add-ons](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#1-essential-add-ons)
-1. [Essential Parts Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#2-essential-parts-mods)
-1. [Essential Gameplay Overhauls](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#3-essential-gameplay-overhauls)
-1. [Major Gameplay Additions](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#4-major-gameplay-additions)
-1. [Pretty Graphics & Sound Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#5-pretty-graphics--sound-mods)
-1. [Other High-Quality Parts Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#6-other-high-quality-parts-mods)
-1. [Quality-of-Life Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#7-quality-of-life-mods)
+**2. [Essential Parts Mods](2-essential-parts-mods)**
+
+**3. Essential Gameplay Overhauls**
+
+* [Gravitation](#Gravitation)
+* [Communications](#Communications)
+* [Engine Reliability](#Engine-Reliability)
+* [Life Support](#Life-Support)
+
+**4. [Major Gameplay Additions](#4-major-gameplay-additions)**
+
+**5. [Pretty Graphics & Sound Mods](#5-pretty-graphics--sound-mods)**
+
+**6. Other High-Quality Parts Mods**
+
+* [Engine Mods](#Engine-Mods)
+* [Rocket Parts](#Rocket-Parts)
+* [Misc Parts](#Misc-Parts)
+
+**7. [Quality-of-Life Mods](#7-quality-of-life-mods)**
+
+_Note: this mod list is intended as a menu, not a bucket list. While installing the mods from sections 1, 2, and 3 is _highly_ recommended, trying to install everything at the same time will likely cause a mess._
 
 ## §1: Essential Add-ons
 _Note: you really ought to install all of these if you want the full RP-1 experience as intended by the developers._
@@ -36,6 +51,9 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
 
 ## §2: Essential Parts Mods
 _Note: while none of these are exactly required, the game is balanced around using procedural parts rather than prebuilt ones. Installing at least the first three mods is basically mandatory. The remainder are new additions by the KSP-RO team for 1.6.1 that make your procedural spacecraft very very pretty looking without having to hunt down myriad conflicting mods._
+
+* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from release* - Remodels all stock-derived parts, looks way better. Use the 0.1.3 release version.
+    * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) to work. Make sure you replace VSR after installing Restock from github.
 
 * [Procedural Parts](https://github.com/KSP-RO/ProceduralParts/releases/tag/v1.4.0), *from release* - Procedural tanks, decouplers, and structures. Very important, even with ROTanks. Good texture packs include MainSailor's complete, Ven's Revamp Style, Saturn/Nova pack, Hazard Tanks, Freedom Textures, and Basic Procedural Textures (most available from CKAN).
 
@@ -103,9 +121,6 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * [Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-16x-docking-sounds-v211227690-10716/) - Adds sound effects to docking. Check the thread for alternative sounds.
 
 ## §6: Other High-Quality Parts Mods
-
-* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from release* - Remodels all stock-derived parts, looks way better. Use the 0.1.3 release version.
-    * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) to work. Make sure you replace VSR after installing Restock from github.
 
 ### Engine Mods
 * RealEngines - Very good selection of high quality Russian, Ukranian and US engines.
