@@ -1,4 +1,4 @@
-Welcome to the installation instructions for RSS, RO, and RP-1. 
+Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.6.1. 
 
 Please carefully read and follow every word of this detailed guide. RSS/RO/RP-1 is complex and fragile. Not following this guide to the letter will break things and make you very frustrated.
 
@@ -7,6 +7,9 @@ You will be using CKAN as a tool to aid installation. While you're installing re
 Again, **DO NOT EVER** allow CKAN to install _recommended_ and _suggested_ mods. When it asks you if you want to install these, deselect all options.
 
 ## Main Installation Instructions
+
+**NOTE**: If you wish to install on KSP 1.7.3, those instructions may be found [here](RO-&-RP-1-Installation-for-1.7.3).
+
 1. Install a new copy of KSP 1.6.1. Do not try to install on top of your old modded KSP. It's not going to work.
 2. Delete all _files_ out of the Ships folder and subdirectories, but leave the _folders_. This is because CKAN is dumb and we need to fix its stupid hangups about things that don't matter.
 3. Install CKAN and point it at your new KSP 1.6.1 install.
