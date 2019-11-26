@@ -30,7 +30,7 @@ _Note: if you wish to play RP-1, the career mod for RSSRO, follow these steps. O
  11. Launch KSP and make sure everything works.
 
 ### Extra Mod Installation
-All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. But first, read the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) and see if anything catches your eye. 
+All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. But first, read the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Reccomended-Extra-Mods-for-1.6.1) and see if anything catches your eye. 
 
 _Note: if you are playing RP-1, **READ THE MOD LIST**. Selecting and installing mods from sections 1, 2, and 3 is necessary for the complete RP-1 experience._
 
