@@ -5,7 +5,7 @@
 * ↱ [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki) 
 
 ### RO/RP-1 Setup Guide
-* [Main Installation Guide](https://github.com/KSP-RO/RP-0/wiki/InstallationLandingPage)
+* [Main Installation Guide](https://github.com/KSP-RO/RP-0/wiki/Installation)
 * [Recommended Extra Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods)
 * [New RP-1 Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings)
 * [Proper Care and Feeding of Your Install](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install)
