@@ -32,11 +32,11 @@ _Note: if you wish to play RP-1, the career mod for RSS+RO, follow these steps. 
  11. Launch KSP and make sure everything works.
 
 ### Extra Mod Installation
-All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. But first, read the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Reccomended-Extra-Mods-for-1.7.3) and see if anything catches your eye. 
+All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. But first, read the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods-For-1.7.3) and see if anything catches your eye. 
 
 _Note: if you are playing RP-1, **READ THE MOD LIST**. Selecting and installing mods from sections 1, 2, and 3 is necessary for the complete RP-1 experience._
 
- 12. Write down a list of all mods that can be installed through CKAN. Make sure you check against the [official extra mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) that they aren't supposed to be installed outside of CKAN.
+ 12. Write down a list of all mods that can be installed through CKAN. Make sure you check against the [official extra mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods-For-1.7.3) that they aren't supposed to be installed outside of CKAN.
  13. Use CKAN to install all mods that are CKAN-compatible.
  14. Launch KSP and make sure everything works.
  15. Install all the non-CKAN mods. (Don't know how to install a mod from Github? [Here's how.](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github))
