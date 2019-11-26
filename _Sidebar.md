@@ -7,6 +7,7 @@
 ### RO/RP-1 Setup Guide
 * [Main Installation](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.6.1)
 * [Recommended Extra Mods For 1.6.1](https://github.com/KSP-RO/RP-0/wiki/Reccomended-Extra-Mods-for-1.6.1)
+* [Recommended Extra Mods For 1.7.3 WIP](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods-For-1.7.3-(WIP)
 * [New RP-1 Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings)
 * [Proper Care and Feeding of Your Install](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install)
 
