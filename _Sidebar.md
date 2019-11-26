@@ -26,7 +26,7 @@
   * ↙ [Reach 3000 km Downrange](New-FAQs#how-do-i-complete-the-3000-km-downrange-contract)
   * ↙ [Make Your First Orbit](New-FAQs#why-is-it-so-hard-to-get-into-orbit)
   * [Get to Geostationary Orbit](Getting-to-Geostationary-Orbit)
-  * ↙ [Enter a Molniya or Tundra Orbit](New-FAQs#whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
+  * ↙ [Enter a Molniya Orbit](New-FAQs#whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
   * [Land on the Moon](Apollo-Landing-Tutorial)
 
 ### Additional Guides
