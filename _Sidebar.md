@@ -23,7 +23,8 @@
 * [Youtube Career Tutorials](./Youtube-Series)
 
 ### Additional Guides
-* [How to Install a Mod from Github](./How-To-Install-a-Mod-From-Github)
+* [How to Install a Mod From Github](./How-To-Install-a-Mod-From-Github)
+* [How to Land on the Moon](Apollo-Landing-Tutorial)
 * [RSSVE Installation Guide](./RSSVE-Installation-Instructions)
 * [TestFlight vs. TestLite](./TestLiteVsTestFlight)
 * [Troubleshooting MechJeb PVG](./TroubleshootingMechJebPVG)
