@@ -22,9 +22,15 @@
 * [New Player Advice](RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
 * [Youtube Career Tutorials](Youtube-Series)
 
+**How To:**
+  * [Reach 3000 km Downrange](New-FAQs#how-do-i-complete-the-3000-km-downrange-contract)
+  * [Make Your First Orbit](New-FAQs#why-is-it-so-hard-to-get-into-orbit)
+  * [Get to Geostationary Orbit](Getting-to-Geostationary-Orbit)
+  * [Enter a Molniya or Tundra Orbit](New-FAQs#whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
+  * [Land on the Moon](Apollo-Landing-Tutorial)
+
 ### Additional Guides
-* [How to Install a Mod From Github](How-To-Install-a-Mod-From-Github)
-* [How to Land on the Moon](Apollo-Landing-Tutorial)
+* [Installing Mods From Github](How-To-Install-a-Mod-From-Github)
 * [RSSVE Installation Guide](RSSVE-Installation-Instructions)
 * [TestFlight vs. TestLite](TestLiteVsTestFlight)
 * [Troubleshooting MechJeb PVG](TroubleshootingMechJebPVG)
@@ -34,7 +40,7 @@
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
 * ↱ [kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)
 
-### 1.3.1 RP-1
+### RP-1 v1.1 (KSP v1.3.1)
 * [Installation](RP-1-v1.1-Installation-Instructions)
 * [Old FAQs](FAQ)
 
