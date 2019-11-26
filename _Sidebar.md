@@ -48,4 +48,4 @@
 * [Part Browser](./Part-Browser:-How-to-edit-part-configurations-to-RP1)
 * [Entry Cost Modifiers](Entry-Cost-Modifiers)
 * [Procedural Avionics](Procedural-Avionics)
-* ↱ [Spacecraft/Rocket Reference Material](https://www.dropbox.com/sh/gvwuozx2pnp02q3/AADXC7Dk5YqcACGXnl811GrDa?dl=0)
+* ↱ [Spacecraft/Rocket Reference Material](https://drive.google.com/open?id=1GZCJ14twrbjZol7agr3COdfIqzM_4Q1D)
