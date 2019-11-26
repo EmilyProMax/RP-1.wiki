@@ -39,7 +39,7 @@
 * [Old FAQs](FAQ)
 
 ### Contribution and Development Notes
-* [Part Browser](Part-Browser:-How-to-edit-part-configurations-to-RP1)
+* [Part Browser](./Part-Browser:-How-to-edit-part-configurations-to-RP1)
 * [Entry Cost Modifiers](Entry-Cost-Modifiers)
 * [Procedural Avionics](Procedural-Avionics)
 * ↱ [Spacecraft/Rocket Reference Material](https://www.dropbox.com/sh/gvwuozx2pnp02q3/AADXC7Dk5YqcACGXnl811GrDa?dl=0)
