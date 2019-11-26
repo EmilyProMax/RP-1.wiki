@@ -52,6 +52,8 @@ Once MaxQ has dropped to 95% of its maximum then the guidance shifts to the PVG 
 
 On this launch the Q-alpha limiter is actually not being activated at all and the purple line for AoA forms a near perfect smooth parabola.  On some launches the Q-alpha limiter may kick in and take a small "bite" out of the upper left of the parabola -- this is likely not worth worrying about.
 
+## Diagnosing Rocket Design Issues
+
 ### Coasts, Target Conditions and Booster ∆v
 
 PVG is limited in where it can insert coasts.  It only supports one coast phase before the final orbital insertion stage.  This ensures that stages only require one ignition.  There are also difficulties with multiple coasts since by adding them PVG (due to its limitation as a vacuum optimizer which does not know about the atmosphere or the surface of the Earth) would invariably produce "optimal" trajectories that would burn up and/or collide with the surface of the Earth.
