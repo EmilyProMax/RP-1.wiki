@@ -106,7 +106,6 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 * [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from release* - Remodels all stock-derived parts, looks way better. Use the 0.1.3 release version.
     * Note: requires a [modified version of Ven's Stock Revamp](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) to work. Make sure you replace VSR after installing Restock from github.
-    * Note: If running KSP 1.7.3 Instead install Ven's Stock Revamp via Ckan and delete the Partpatches and Squad folders inside the Ven's Stock Revamp folder. (Removing the Squad folder from your game data folder will ruin your installation.)
 
 ### Engine Mods
 * RealEngines - Very good selection of high quality Russian, Ukranian and US engines.
