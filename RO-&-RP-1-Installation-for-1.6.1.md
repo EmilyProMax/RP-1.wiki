@@ -49,8 +49,8 @@ _Note: if you are playing RP-1, **READ THE MOD LIST**. Selecting and installing 
 Congrats, you're done. Here's what you should do next: 
 
 * Consider trying some of the optional installation steps below.
-* Proceed to [New Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings) if you are playing RP-1.
-* Consider some [thoughtful musings](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install) about your new installation.
+* Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
+* Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
 * Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. It is recommended that you start by reading through the FAQs and then work your way down through the tutorials and resources. 
 
 ### OPTIONAL STEPS
