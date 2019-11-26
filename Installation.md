@@ -1,4 +1,6 @@
-Realism Overhaul and Realistic Progression One are available for several different versions of KSP. Please choose a guide:
+This is not an installation guide. This is a landing page to ensure that you, the reader, follow the correct installation guide. 
+
+Realism Overhaul and Realistic Progression One are available for several different versions of KSP. Please choose an appropriate link:
 
 ### Current Installation Guides (RP-1 v1.2)
 
