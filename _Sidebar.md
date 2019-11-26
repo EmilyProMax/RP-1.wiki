@@ -7,16 +7,16 @@
 ### RO/RP-1 Setup Guide
 * [Main Installation Guide](https://github.com/KSP-RO/RP-0/wiki/Installation)
 * [Recommended Extra Mods](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods)
-* [New RP-1 Career Setup](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-New-Career-Settings)
-* [Proper Care and Feeding of Your Install](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Proper-Care-and-Feeding-of-Your-Install)
+* [New RP-1 Career Setup](https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings)
+* [Proper Care and Feeding of Your Install](https://github.com/KSP-RO/RP-0/wiki/Proper-Care-and-Feeding-of-Your-Install)
 
 ### Getting Started
 * ↱ [Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)
 * [FAQs](https://github.com/KSP-RO/RP-0/wiki/New-FAQs)
 * [Your First Launch](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D)
 * [What is Tooling?](https://github.com/KSP-RO/RP-0/wiki/What-is-tooling%3F)
-* [Tech Research Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Researching-Technologies)
-* [Upgrading the VAB and R&D Complex](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
+* [Tech Research Advice](https://github.com/KSP-RO/RP-0/wiki/Researching-Technologies)
+* [Upgrading the VAB and R&D Complex](https://github.com/KSP-RO/RP-0/wiki/Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
 * [New Player Advice](https://github.com/KSP-RO/RP-0/wiki/RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
 * [List of Youtube Tutorials](https://github.com/KSP-RO/RP-0/wiki/Youtube-Series)
 
