@@ -62,7 +62,8 @@ Due to some bugs in MechJeb's handling of disabling controls, the throttle might
 
 A good example video of a rocket launch which has insufficient avionics in a second stage is in this video:
 
-https://www.youtube.com/watch?time_continue=1&v=lzGlOLNUI-Y&t=22s
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lzGlOLNUI-Y/0.jpg)](https://www.youtube.com/watch?time_continue=1&v=lzGlOLNUI-Y&t=22s)
+
 
 Not that on stage separation the "Insufficient Avonics" banner is flashed on the screen for a few seconds and then disappears.  The rocket then flies with a relatively fixed attitude during the period that avionics are disabled, which pushes the Apoapsis to above 200km well above the 150km target orbit.  Once the fuel in the rocket is drained below the avionics limit, avonics kicks on again and PVG is able to guide the rocket again, where it finds that it needs to burn straight down in order to achieve the target orbit.
 
