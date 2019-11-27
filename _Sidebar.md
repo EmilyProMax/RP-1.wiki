@@ -14,7 +14,7 @@
 
 ### Getting Started
 * **[FAQs](New-FAQs)**
-* **[First Launch Tutorial](RP-1-v1.1-Tutorial-Early-Career-%5Bnow-with-First-Sounding-Rocket-walkthrough%5D)**
+* **[First Launch Tutorial](First-Launch-Tutorial)**
 * ↱ **[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
 * [What is Tooling?](What-is-tooling%3F)
 * [Tech Research Advice](Researching-Technologies)
