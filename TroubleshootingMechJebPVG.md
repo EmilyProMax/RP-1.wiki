@@ -17,6 +17,13 @@ FIXME: blather some words about what it is as an intro.
 
 **3. When To Press The "Do Not Press" Button**
 
+The biggest issue around the Reset Guidance button is when not to press it.  Do not press it when your trajectory should include a planned coast.  The bootstrapping process of the Launcher assumes a launch from the ground which initiates with a burn phase, and not a coast phase.  By resetting the guidance in the middle of a flight you will always reset to a burn phase.  Thus, never push the button during a coast phase.  If your rockets engines are firing, then it SHOULD be safe to press it.
+
+This may be useful if guidance has gotten badly out of whack.  There are several possible symptoms which you can look for.
+
+- A climbing "staleness" time that is well above "1s".  This tracks the last time the optimizer successfully solved the guidance problem and if it being to repetitively fail it will continue climbing instead of resetting to "0s" every time.
+- FIXME: put in some others.
+
 **4. Other Issues**
 * Why does my throttle cut off after I disable PVG?
 
