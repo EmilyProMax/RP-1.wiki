@@ -30,6 +30,7 @@
   * [Land (Softly) on the Moon](Apollo-Landing-Tutorial)
 
 ### Additional Guides
+* [RSS ∆v Maps](RSS-∆v-Maps)
 * [Installing Mods From Github](How-To-Install-a-Mod-From-Github)
 * [RSSVE Installation Guide](RSSVE-Installation-Instructions)
 * [TestFlight vs. TestLite](TestLiteVsTestFlight)
