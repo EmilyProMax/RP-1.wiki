@@ -1,4 +1,4 @@
-Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.6.1. 
+Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.6.1.
 
 Please carefully read and follow every word of this detailed guide. RSS/RO/RP-1 is complex and fragile. Not following this guide to the letter will break things and make you very frustrated.
 
@@ -6,9 +6,28 @@ You will be using CKAN as a tool to aid installation. While you're installing re
 
 Again, **DO NOT EVER** allow CKAN to install _recommended_ and _suggested_ mods. When it asks you if you want to install these, deselect all options.
 
-## Main Installation Instructions
+### Table of Contents
 
-**NOTE**: If you wish to install on KSP 1.7.3, those instructions may be found [here](RO-&-RP-1-Installation-for-1.7.3).
+**1. Main Installation Instructions**
+
+* [Preparing a New Install](#preparing-a-new-install)
+* [Realism Overhaul Installation](#realism-overhaul-installation)
+* [Realistic Progression One Installation](#realistic-progression-one-installation)
+* [Extra Mod Installation](#extra-mod-installation)
+
+**2. [Next Steps](#3-next-steps)**
+
+**3. Optional Instructions**
+
+* [Update Realism Overhaul](#update-realism-overhaul)
+* [Install In-Development RP-1](#install-in-development-rp-1)
+* [Hide Unconfigured Parts](#hide-unconfigured-parts)
+
+## §1: Main Installation Instructions
+
+**NOTE**: This is a guide for KSP 1.6.1. If you wish to install on KSP 1.7.3, those instructions may be found [here](RO-&-RP-1-Installation-for-1.7.3).
+
+### Preparing a New Install
 
 1. Install a new copy of KSP 1.6.1. Do not try to install on top of your old modded KSP. It's not going to work.
 2. Delete all _files_ out of the Ships folder and subdirectories, but leave the _folders_. This is because CKAN is dumb and we need to fix its stupid hangups about things that don't matter.
@@ -45,7 +64,7 @@ _Note: if you are playing RP-1, **READ THE MOD LIST**. Selecting and installing 
   
 **NOTE**: SSTU does not work in KSP 1.6.1. You can get SSTU tanks using ROTanks and some of the engines with ROEngines. (read the above mod list). Also, Community Tech Tree is not only incompatible with RP-1, it's completely useless, as RP-1 uses its own historical tech tree.
 
-## Next Steps
+## §2: Next Steps
 Congrats, you're done. Here's what you should do next: 
 
 * Consider trying some of the optional installation steps below.
@@ -53,21 +72,23 @@ Congrats, you're done. Here's what you should do next:
 * Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
 * Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. It is recommended that you start by reading through the FAQs and then work your way down through the tutorials and resources. 
 
-### OPTIONAL STEPS
+## §3: Optional Instructions
+
+### Update Realism Overhaul
 If you want to have the most up to date changes for Realism Overhaul, then follow these steps:
 
  17. Delete the RealismOverhaul folder from your GameData folder.
  18. Download the Master Branch of RO from here: https://github.com/KSP-RO/RealismOverhaul
  19. Inside the downloaded zip, navigate to the GameData folder and copy the RealismOverhaul folder into your installed GameData folder.
 
-### OPTIONAL STEPS PART 2
+### Install In-Development RP-1
 If you want to try the in-development build of RP-1, then follow these steps:
 
  20. Delete the RP-0 folder out of your GameData folder
  21. Download the master branch of RP-1 from here: https://github.com/KSP-RO/RP-0
  22. Inside the downloaded zip, navigate to the GameData folder and copy the RP-0 folder into your installed GameData folder.
 
-### OPTIONAL STEPS PART 3
+### Hide Unconfigured Parts
 If you want to clean up your parts list in the VAB, follow these steps:
 
  23. Make empty folders called NoNonRO and NoNonRP0 in your GameData folder. This will hide parts not configured, respectively, for RO and RP-1 in the VAB/SPH while in career mode. Non-configured parts will still be visible in sandbox mode.
