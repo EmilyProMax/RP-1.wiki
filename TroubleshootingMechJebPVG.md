@@ -4,7 +4,7 @@ FIXME: blather some words about what it is as an intro.
 
 
 ### Table of Contents
-**1. [Pitch Program Tuning](#1-pitch-program-tuning)**
+**1. Pitch Program Tuning**
 * [Overlofted Launch](#overlofted-launch)
 * [Overpitched Launch](#overpitched-launch)
 * [Optimal Launch](#optimal-launch)
