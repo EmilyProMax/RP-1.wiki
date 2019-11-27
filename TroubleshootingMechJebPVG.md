@@ -10,7 +10,7 @@ FIXME: blather some words about what it is as an intro.
 * [Optimal Launch](#optimal-launch)
 
 **2. Diagnosing Rocket Design Issues**
-* Insufficient Avionics
+* [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * Insufficient Gimbal Authority
 * Difficulty of Short Burn Times
 * [Coasts, Target Conditions and Booster ∆v](#coasts-target-conditions-and-booster-v)
