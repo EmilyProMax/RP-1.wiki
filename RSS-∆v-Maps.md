@@ -1,0 +1,14 @@
+The following page collects three high-quality ∆v maps of our solar system.
+
+Be aware that these numbers are generalized, and specific values will vary based upon ascent parameters, vehicle properties, and mission design. In particular when playing with more accurate n-body gravitation (such as that offered by the excellent Principia mod), ∆v values may vary depending upon inclination changes, orbital precession, and certain types of low-energy and ballistic capture trajectories.
+
+Nevertheless, the following resources are excellent guides for initial mission planning.
+
+## RSS ∆v Map 1
+![Subway Style Delta V Map](http://i.imgur.com/AAGJvD1.png)
+
+## RSS ∆v Map 2
+![Basic Delta V Map](http://i.imgur.com/SqdzxzF.png)
+
+## RSS ∆v Map 3
+![Expanded Delta V Map](http://i.imgur.com/WGOy3qT.png)
