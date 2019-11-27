@@ -65,11 +65,11 @@ A good example video of a rocket launch which has insufficient avionics in a sec
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lzGlOLNUI-Y/0.jpg)](https://www.youtube.com/watch?time_continue=1&v=lzGlOLNUI-Y&t=22s)
 
 
-Not that on stage separation the "Insufficient Avonics" banner is flashed on the screen for a few seconds and then disappears.  The rocket then flies with a relatively fixed attitude during the period that avionics are disabled, which pushes the Apoapsis to above 200km well above the 150km target orbit.  Once the fuel in the rocket is drained below the avionics limit, avonics kicks on again and PVG is able to guide the rocket again, where it finds that it needs to burn straight down in order to achieve the target orbit.
+Not that on stage separation the "Insufficient Avionics" banner is flashed on the screen for a few seconds and then disappears.  The rocket then flies with a relatively fixed attitude during the period that avionics are disabled, which pushes the Apoapsis to above 200km well above the 150km target orbit.  Once the fuel in the rocket is drained below the avionics limit, avionics kicks on again and PVG is able to guide the rocket again, where it finds that it needs to burn straight down in order to achieve the target orbit.
 
 The solution to this is to include sufficient avionics on all stages and stop being a dirty cheater.
 
-The idea of leaving the "Insufficient Avonics" banner on the screen permanently as long as avionics was disabled was discussed but rejected due to it meaning that message would be permanently splashed on the screen during the sounding rocket era.  Current builds of MechJeb will display "CONTROL DISABLED (AVIONICS)" in red and all caps instead of "Stable Guidance" as a status in the Ascent Guidance window.
+The idea of leaving the "Insufficient Avionics" banner on the screen permanently as long as avionics was disabled was discussed but rejected due to it meaning that message would be permanently splashed on the screen during the sounding rocket era.  Current builds of MechJeb will display "CONTROL DISABLED (AVIONICS)" in red and all caps instead of "Stable Guidance" as a status in the Ascent Guidance window.
 
 ### Coasts, Target Conditions and Booster ∆v
 
