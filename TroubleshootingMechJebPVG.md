@@ -54,6 +54,22 @@ On this launch the Q-alpha limiter is actually not being activated at all and th
 
 ## §2: Diagnosing Rocket Design Issues
 
+### Insufficient Avionics Problems (My Rocket Starts Burning Straight Down)
+
+In recent versions of RP-1 there is now integration with MechJeb so that if a stage has insufficient avionics, MechJeb's controls are killed.
+
+Due to some bugs in MechJeb's handling of disabling controls, the throttle might also be killed so some instances of "MechJeb kill my throttle on stage separation" may be due to old versions of MechJeb interacting with RP-1 killing MechJeb's controls when there are insufficient avionics.
+
+A good example video of a rocket launch which has insufficient avionics in a second stage is in this video:
+
+https://www.youtube.com/watch?time_continue=1&v=lzGlOLNUI-Y&t=22s
+
+Not that on stage separation the "Insufficient Avonics" banner is flashed on the screen for a few seconds and then disappears.  The rocket then flies with a relatively fixed attitude during the period that avionics are disabled, which pushes the Apoapsis to above 200km well above the 150km target orbit.  Once the fuel in the rocket is drained below the avionics limit, avonics kicks on again and PVG is able to guide the rocket again, where it finds that it needs to burn straight down in order to achieve the target orbit.
+
+The solution to this is to include sufficient avionics on all stages and stop being a dirty cheater.
+
+The idea of leaving the "Insufficient Avonics" banner on the screen permanently as long as avionics was disabled was discussed but rejected due to it meaning that message would be permanently splashed on the screen during the sounding rocket era.  Current builds of MechJeb will display "CONTROL DISABLED (AVIONICS)" in red and all caps instead of "Stable Guidance" as a status in the Ascent Guidance window.
+
 ### Coasts, Target Conditions and Booster ∆v
 
 PVG is limited in where it can insert coasts.  It only supports one coast phase before the final orbital insertion stage.  This ensures that stages only require one ignition.  There are also difficulties with multiple coasts since by adding them PVG (due to its limitation as a vacuum optimizer which does not know about the atmosphere or the surface of the Earth) would invariably produce "optimal" trajectories that would burn up and/or collide with the surface of the Earth.
