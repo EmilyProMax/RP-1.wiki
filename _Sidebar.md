@@ -15,11 +15,11 @@
 ### Getting Started
 * **[FAQs](New-FAQs)**
 * **[First Launch Tutorial](First-Launch-Tutorial)**
+* **[New Player Advice](new-player-advice)**
 * ↱ **[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
 * [What is Tooling?](What-is-tooling%3F)
 * [Tech Research Advice](Researching-Technologies)
 * [Upgrading the VAB and R&D Complex](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
-* [New Player Advice](RP-1-%22Do%22s-and-%22Don't%22s---Tips-for-Newer-Players)
 * [Youtube Career Tutorials](Youtube-Series)
 
 **How To:**
