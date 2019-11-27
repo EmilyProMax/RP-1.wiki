@@ -15,7 +15,7 @@ Again, **DO NOT EVER** allow CKAN to install _recommended_ and _suggested_ mods.
 * [Realistic Progression One Installation](#realistic-progression-one-installation)
 * [Extra Mod Installation](#extra-mod-installation)
 
-**2. [Next Steps](#3-next-steps)**
+**2. [Next Steps](#2-next-steps)**
 
 **3. Optional Instructions**
 
