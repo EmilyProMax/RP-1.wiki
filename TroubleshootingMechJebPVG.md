@@ -1,7 +1,8 @@
 # Primer Vector Guidance
 
-FIXME: blather some words about what it is as an intro.
+Primer Vector Guidance is an implementation of a trajectory optimizer that is based around the "indirect" method of optimal control theory using Pontrayagin's Minimum Principle and the calculus of variations.  It uses RKF45 as a forward integration to do multiple shooting and then Levenburg-Marquardt as a quasi-Newtonian root finding algorithm.  The problem is non linearized, so it is considerably more accurate than PEG and other guidance models which linearize the guidance problem, at the cost of substantially more computational overhead (as a result PVG runs in its own dedicated thread, and may take multiple KSP time ticks in order to solve the optimal control problem).
 
+The limitations of PVG are that the indirect method that it uses is sensitive to initial conditions, and is not usable for dissipative systems.  In more plain English this means that atmospheric modelling is highly problematic to nearly impossible, particularly for any generalized solver that isn't constrained to specific problems.  That means that PVG will remain a vacuum-only optimizer until it is completely rewritten.  The biggest take away from this is that it implies that it is up to the human user to deal with the complexities of the initial aerodynamic flight.
 
 ### Table of Contents
 **1. Pitch Program Tuning**
