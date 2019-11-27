@@ -43,7 +43,7 @@ The first thing to understand is that RP-1 is a very different experience from R
 
 ## §2: Major Features of RP-1
 
-### 1Time
+### Time
 
 Time is one of the key considerations in RP-1.  To paraphrase the movie Interstellar, you have to think about time as a resource, just like funds or science.  Rockets take time to build, and more time to integrate and roll out to the pad.  Pads must be refurbished after each launch.  New technology takes time to research.  Astronauts take time to train, and will eventually retire. Launch windows and transfer windows come and go.  Most contracts have deadlines, and some have severe financial penalties for not completing them in time.  Balancing the relationship between funds, science, and time is key to progressing well in an RP-1 career.  
 
