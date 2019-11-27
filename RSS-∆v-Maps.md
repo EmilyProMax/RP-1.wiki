@@ -4,6 +4,8 @@ Be aware that these numbers are generalized, and specific values will vary based
 
 Nevertheless, the following resources are excellent guides for initial mission planning.
 
+Images may be expanded by right-clicking on them and selecting "view image".
+
 ## RSS ∆v Map 1
 ![Subway Style Delta V Map](http://i.imgur.com/AAGJvD1.png)
 
