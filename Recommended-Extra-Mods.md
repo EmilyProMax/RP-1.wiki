@@ -147,7 +147,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Kerbal Engineer Redux - Get all of the important readouts on your vessel. dV calculations are not as trustworthy as MechJeb, but KER adds a number of useful overlays to the VAB. 
 * Kerbal Renamer - Rename the Kerbals to more human sounding names.
 * Hangar Extender - In order to make the size rockets you will need for some larger missions, this is a must.
-* [Historian](https://github.com/Aelfhe1m/Historian-Expanded), *from master* - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
+* [Historian](https://github.com/Aelfhe1m/Historian-Expanded/releases/tag/1.3.3), *from release* - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
 * [Hyperspace](https://forum.kerbalspaceprogram.com/index.php?/topic/172841-14-16-hyperspace-load-ksp-faster-on-hdd-or-not/), *from release, read the link* - Can improve KSP startup time if you have slow storage or not much memory.
 * Janitors Closet - RO and RP-1 have a LOT of parts when you have the parts mods. Use this to clean up your VAB and SPH to make building your crafts easier. Use Alt+click to hide specific parts, such as hiding all propeller engines in the VAB.
 * Kronal Vessel Viewer - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right.
