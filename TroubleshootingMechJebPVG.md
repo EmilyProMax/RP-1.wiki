@@ -46,9 +46,17 @@ This may be useful if guidance has gotten badly out of whack.  There are several
 * Guidance Interval:  (sec).  How often the optimizer runs.  Leave this at 1 second.  It does not permit using lower values, increasing this value would be for computers where the impact on performance is noticeable.
 * Qα limit: (Pa-rad).  This is the equivalent of the Angle-of-Attack limiter.  It is not optional.  Values of 1000-4000 are reasonable for real rockets.  Generally leave this at 2000.  If rockets flip decrease this number for a tighter constraint, if the rockets is highly stable, it can be increased.  1000 Pa-rads is roughly 2 degrees of AoA at a max Q of 30 kPa.
 * Omit Coast:  Use this if you are hotstaging a 2 stage-to-orbit rocket and your rocket cannot coast, or if the resulting coast is long and produces a burn-up trajectory (due to PVG being vacuum-only).
-* 
 
+### Status Display
 
+* Rocket Stage Analysis:  The lines show you how PVG has analyzed your rocket.  The first number is the logical stage (first stage, second stage, etc).  If it says "burn 2" it is referring to the KSP stage #2 (which corresponds to the ∆v stats display in MechJeb, and the staging controller in KSP).  The next number is the planned burntime in seconds.  The next number is the planned ∆v in m/s (vacuum ∆v, because PVG is vacuum-only).  The number in parenthesis is the residual ∆v in m/s in that stage.  It should be positive for the last stage, indicating that some propellant will be left over after the burn, and should be zero for all prior stages.  If these numbers do not make sense then guidance has become confused, and Reset Guidance may actually be called for.
+* Guidance Status:  This shows the state of the guidance controller state machine.
+* Converges:  This is a count of how many times the optimizer has successfully solved the problem, it should increase by one every second.
+* Status:  This is the status result from the alglib.net mlmoptimize() call to the Levenburg-Marquardt algorithm (this is for me, probably not you).
+* N:  This is the last number of iterations required to converge the solution and the number in parens is the maximum iterations which has been seen.
+* Staleness: This is how old the last successful guidance solution is.  It should mostly be on "0s" and if it starts incrementing that implies guidance is actively failing (again consider Reset Guidance).
+* Znorm:  This is the distance the optimizer stopped from the origin of the root finding problem on the last run, it should be on the order of 1e-8 or smaller.
+* Autopilot Status:  
 
 ## §2: Pitch Program Tuning
 
