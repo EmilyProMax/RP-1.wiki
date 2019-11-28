@@ -34,6 +34,21 @@ This may be useful if guidance has gotten badly out of whack.  There are several
 
 ## §1: Quick Start
 
+### Controls
+
+* Reset Guidance:  This is marked "DO NOT PRESS" because it is not safe to press under all circumstances (see discussion in section below)
+* Target Periapsis:  (km of altitude).  Note that high periapsis targets become increasingly more and more difficult to achieve.
+* Target Apoapsis:  (km of altitude).  Values less than the periapsis down to zero result in circular orbits, negative values are hyperbolic.
+* Orbit Inc: (degrees).  Target inclination, note that inclination less than your launch site latitude rapidly becomes very expensive (broadly equivalent to a plane-change maneuver of the difference in degrees in low-Earth orbit).
+* Booster Pitch Start:  (km/s).  The initial pitch program is initiated after the rocket hits this speed after a vertical rise.  Generally leave at 50 m/s (see discussion in section below).
+* Booster Pitch Rate:  (deg/s).  The rate at which to initially pitch over.  This must be tuned broadly to the SLT (sea level thrust-to-weight ratio) of the rocket (see discussion in section below).
+* Guidance Interval:  (sec).  How often the optimizer runs.  Leave this at 1 second.  It does not permit using lower values, increasing this value would be for computers where the impact on performance is noticeable.
+* Qα limit: (Pa-rad).  This is the equivalent of the Angle-of-Attack limiter.  It is not optional.  Values of 1000-4000 are reasonable for real rockets.  Generally leave this at 2000.  If rockets flip decrease this number for a tighter constraint, if the rockets is highly stable, it can be increased.  1000 Pa-rads is roughly 2 degrees of AoA at a max Q of 30 kPa.
+* Omit Coast:  Use this if you are hotstaging a 2 stage-to-orbit rocket and your rocket cannot coast, or if the resulting coast is long and produces a burn-up trajectory (due to PVG being vacuum-only).
+* 
+
+
+
 ## §2: Pitch Program Tuning
 
 PVG is inherently limited because the math that it does does not know about the atmosphere and does not know about the surface of the Earth.  It will happily find solutions which will be aerodynamically unstable, will overheat your rocket, or will send it through the surface of the Earth because those trajectories are "optimal solutions" as far as it is concerned.
