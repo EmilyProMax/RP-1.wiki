@@ -22,7 +22,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 
 **4. When To Press The "Do Not Press" Button**
 
-The biggest issue around the Reset Guidance button is when not to press it.  Do not press it when your trajectory should include a planned coast.  The bootstrapping process of the Launcher assumes a launch from the ground which initiates with a burn phase, and not a coast phase.  By resetting the guidance in the middle of a flight you will always reset to a burn phase.  Thus, never push the button during a coast phase.  If your rockets engines are firing, then it SHOULD be safe to press it.
+The biggest issue around the Reset Guidance button is when not to press it.  Do not press it when your trajectory should include a planned coast.  The bootstrapping process of the Launcher assumes a launch from the ground which initiates with a burn phase, and not a coast phase.  By resetting the guidance in the middle of a flight you will always reset to a burn phase -- this may be exorbitantly expensive in terms of necessary ∆v compared to the planned trajectory with the coast.  Thus, never push the button during a coast phase.  If your rockets engines are firing, then it SHOULD be safe to press it.
 
 This may be useful if guidance has gotten badly out of whack.  There are several possible symptoms which you can look for.
 
