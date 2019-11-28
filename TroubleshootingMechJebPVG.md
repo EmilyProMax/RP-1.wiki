@@ -5,7 +5,7 @@ Primer Vector Guidance is an implementation of a trajectory optimizer that is ba
 The limitations of PVG are that the indirect method that it uses is sensitive to initial conditions, and is not usable for dissipative systems.  In more plain English this means that atmospheric modelling is highly problematic to nearly impossible, particularly for any generalized solver that isn't constrained to specific problems.  That means that PVG will remain a vacuum-only optimizer until it is completely rewritten.  The biggest take away from this is that it implies that it is up to the human user to deal with the complexities of the initial aerodynamic flight.
 
 ### Table of Contents
-**1. Quick Start
+**1. Quick Start**
 * [Controls](#controls)
 * [Basic Launch](#basic-launch)
 
