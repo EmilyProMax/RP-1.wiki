@@ -56,7 +56,8 @@ This may be useful if guidance has gotten badly out of whack.  There are several
 * N:  This is the last number of iterations required to converge the solution and the number in parens is the maximum iterations which has been seen.
 * Staleness: This is how old the last successful guidance solution is.  It should mostly be on "0s" and if it starts incrementing that implies guidance is actively failing (again consider Reset Guidance).
 * Znorm:  This is the distance the optimizer stopped from the origin of the root finding problem on the last run, it should be on the order of 1e-8 or smaller.
-* Autopilot Status:  
+* Last Failure:  If this is shown in red it displays the last failure of the optimizer.  The optimizer MAY have recovered, so this shows the LAST failure.  Check the staleness number and other indications to see if it is currently healthy or not.  Some of the error messages like "Target Conditions Unreachable" are human-consumable.  Some of them may indicate internal errors and bugs.
+* Autopilot Status:  This shows the condition of the overall ascent guidance state machine (the transition from vertical rise, to pitch initiation, to gravit turn, to guidance).
 
 ## §2: Pitch Program Tuning
 
