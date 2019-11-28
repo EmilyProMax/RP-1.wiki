@@ -32,7 +32,9 @@ This may be useful if guidance has gotten badly out of whack.  There are several
 **4. Other Issues**
 * Why does my throttle cut off after I disable PVG?
 
-## §1: Pitch Program Tuning
+## §1: Quick Start
+
+## §2: Pitch Program Tuning
 
 PVG is inherently limited because the math that it does does not know about the atmosphere and does not know about the surface of the Earth.  It will happily find solutions which will be aerodynamically unstable, will overheat your rocket, or will send it through the surface of the Earth because those trajectories are "optimal solutions" as far as it is concerned.
 
@@ -64,7 +66,7 @@ Once MaxQ has dropped to 95% of its maximum then the guidance shifts to the PVG 
 
 On this launch the Q-alpha limiter is actually not being activated at all and the purple line for AoA forms a near perfect smooth parabola.  On some launches the Q-alpha limiter may kick in and take a small "bite" out of the upper left of the parabola -- this is likely not worth worrying about.
 
-## §2: Diagnosing Rocket Design Issues
+## §3: Diagnosing Rocket Design Issues
 
 ### Insufficient Avionics Problems (My Rocket Starts Burning Straight Down)
 
