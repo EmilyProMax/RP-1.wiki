@@ -5,18 +5,22 @@ Primer Vector Guidance is an implementation of a trajectory optimizer that is ba
 The limitations of PVG are that the indirect method that it uses is sensitive to initial conditions, and is not usable for dissipative systems.  In more plain English this means that atmospheric modelling is highly problematic to nearly impossible, particularly for any generalized solver that isn't constrained to specific problems.  That means that PVG will remain a vacuum-only optimizer until it is completely rewritten.  The biggest take away from this is that it implies that it is up to the human user to deal with the complexities of the initial aerodynamic flight.
 
 ### Table of Contents
-**1. Pitch Program Tuning**
+**1. Quick Start
+* [Controls](#controls)
+* [Basic Launch](#basic-launch)
+
+**2. Pitch Program Tuning**
 * [Overlofted Launch](#overlofted-launch)
 * [Overpitched Launch](#overpitched-launch)
 * [Optimal Launch](#optimal-launch)
 
-**2. Diagnosing Rocket Design Issues**
+**3. Diagnosing Rocket Design Issues**
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * Insufficient Gimbal Authority
 * Difficulty of Short Burn Times
 * [Coasts, Target Conditions and Booster ∆v](#coasts-target-conditions-and-booster-v)
 
-**3. When To Press The "Do Not Press" Button**
+**4. When To Press The "Do Not Press" Button**
 
 The biggest issue around the Reset Guidance button is when not to press it.  Do not press it when your trajectory should include a planned coast.  The bootstrapping process of the Launcher assumes a launch from the ground which initiates with a burn phase, and not a coast phase.  By resetting the guidance in the middle of a flight you will always reset to a burn phase.  Thus, never push the button during a coast phase.  If your rockets engines are firing, then it SHOULD be safe to press it.
 
