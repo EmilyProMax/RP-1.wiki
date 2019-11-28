@@ -7,6 +7,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 ### Table of Contents
 **1. Quick Start**
 * [Controls](#controls)
+* [Status Display](#status-display)
 * [Basic Launch](#basic-launch)
 
 **2. Pitch Program Tuning**
