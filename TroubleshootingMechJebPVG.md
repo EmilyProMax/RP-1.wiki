@@ -8,56 +8,51 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 **1. Quick Start**
 * [Controls](#controls)
 * [Status Display](#status-display)
-* [Basic Launch](#basic-launch)
+* Basic Launch
 
 **2. Pitch Program Tuning**
 * [Overlofted Launch](#overlofted-launch)
 * [Overpitched Launch](#overpitched-launch)
 * [Optimal Launch](#optimal-launch)
 
-**3. Diagnosing Rocket Design Issues**
+**3. [When To Press The "Do Not Press" Button](3-when-to-press-the-do-not-press-button)**
+
+**4. Diagnosing Rocket Design Issues**
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * Insufficient Gimbal Authority
 * Difficulty of Short Burn Times
-* [Coasts, Target Conditions and Booster ∆v](#coasts-target-conditions-and-booster-v)
-
-**4. When To Press The "Do Not Press" Button**
-
-The biggest issue around the Reset Guidance button is when not to press it.  Do not press it when your trajectory should include a planned coast.  The bootstrapping process of the launcher assumes a launch from the ground which initiates with a burn phase, and not a coast phase.  By resetting the guidance in the middle of a flight you will always re-bootstrap to a burn phase -- this may be exorbitantly expensive in terms of necessary ∆v compared to the planned trajectory with the coast.  Thus, never push the button during a coast phase.  If your rockets engines are firing, then it SHOULD be safe to press it.
-
-This may be useful if guidance has gotten badly out of whack.  There are several possible symptoms which you can look for.
-
-- A climbing "staleness" time that is well above "1s".  This tracks the last time the optimizer successfully solved the guidance problem and if it being to repetitively fail it will continue climbing instead of resetting to "0s" every time.
-- FIXME: put in some others.
-
-**4. Other Issues**
 * Why does my throttle cut off after I disable PVG?
+* [Coasts, Target Conditions and Booster ∆v](#coasts-target-conditions-and-booster-v)
 
 ## §1: Quick Start
 
+TO DO: put a screenshot here of the menu
+
 ### Controls
 
-* Reset Guidance:  This is marked "DO NOT PRESS" because it is not safe to press under all circumstances (see discussion in section below)
-* Target Periapsis:  (km of altitude).  Note that high periapsis targets become increasingly more and more difficult to achieve.
-* Target Apoapsis:  (km of altitude).  Values less than the periapsis down to zero result in circular orbits, negative values are hyperbolic.
-* Orbit Inc: (degrees).  Target inclination, note that inclination less than your launch site latitude rapidly becomes very expensive (broadly equivalent to a plane-change maneuver of the difference in degrees in low-Earth orbit).
-* Booster Pitch Start:  (km/s).  The initial pitch program is initiated after the rocket hits this speed after a vertical rise.  Generally leave at 50 m/s (see discussion in section below).
-* Booster Pitch Rate:  (deg/s).  The rate at which to initially pitch over.  This must be tuned broadly to the SLT (sea level thrust-to-weight ratio) of the rocket (see discussion in section below).
-* Guidance Interval:  (sec).  How often the optimizer runs.  Leave this at 1 second.  It does not permit using lower values, increasing this value would be for computers where the impact on performance is noticeable.
-* Qα limit: (Pa-rad).  This is the equivalent of the Angle-of-Attack limiter.  It is not optional.  Values of 1000-4000 are reasonable for real rockets.  Generally leave this at 2000.  If rockets flip decrease this number for a tighter constraint, if the rockets is highly stable, it can be increased.  1000 Pa-rads is roughly 2 degrees of AoA at a max Q of 30 kPa.
-* Omit Coast:  Use this if you are hotstaging a 2 stage-to-orbit rocket and your rocket cannot coast, or if the resulting coast is long and produces a burn-up trajectory (due to PVG being vacuum-only).
+* Reset Guidance - This is marked "DO NOT PRESS" because it is not safe to press under all circumstances (see discussion in section below)
+
+* Target Periapsis, _km of altitude_ - Note that high periapsis targets become increasingly more and more difficult to achieve.
+* Target Apoapsis, _km of altitude_ - Values less than the periapsis down to zero result in circular orbits, negative values are hyperbolic.
+* Orbit Inc, _degrees_ - Target inclination, note that inclination less than your launch site latitude rapidly becomes very expensive (broadly equivalent to a plane-change maneuver of the difference in degrees in low-Earth orbit).
+* Booster Pitch Start, _km/s_ - The initial pitch program is initiated after the rocket hits this speed after a vertical rise. Generally leave at 50 m/s (see discussion in section below).
+* Booster Pitch Rate, _deg/s_ - The rate at which to initially pitch over. This must be tuned broadly to the SLT (sea level thrust-to-weight ratio) of the rocket (see discussion in section below).
+* Guidance Interval, _sec_ - How often the optimizer runs. Leave this at 1 second. It does not permit using lower values, increasing this value would be for computers where the impact on performance is noticeable.
+* Qα limit, _Pa-rad_ - This is the equivalent of the Angle-of-Attack limiter. It is not optional. Values of 1000-4000 are reasonable for real rockets. Generally leave this at 2000. If rockets flip decrease this number for a tighter constraint, if the rockets is highly stable, it can be increased. 1000 Pa-rads is roughly 2 degrees of AoA at a max Q of 30 kPa.
+* Omit Coast - Use this if you are hotstaging a 2 stage-to-orbit rocket and your rocket cannot coast, or if the resulting coast is long and produces a burn-up trajectory (due to PVG being vacuum-only).
 
 ### Status Display
 
-* Rocket Stage Analysis:  The lines show you how PVG has analyzed your rocket.  The first number is the logical stage (first stage, second stage, etc).  If it says "burn 2" it is referring to the KSP stage #2 (which corresponds to the ∆v stats display in MechJeb, and the staging controller in KSP).  The next number is the planned burntime in seconds.  The next number is the planned ∆v in m/s (vacuum ∆v, because PVG is vacuum-only).  The number in parenthesis is the residual ∆v in m/s in that stage.  It should be positive for the last stage, indicating that some propellant will be left over after the burn, and should be zero for all prior stages.  If these numbers do not make sense then guidance has become confused, and Reset Guidance may actually be called for.
-* Guidance Status:  This shows the state of the guidance controller state machine.
-* Converges:  This is a count of how many times the optimizer has successfully solved the problem, it should increase by one every second.
-* Status:  This is the status result from the alglib.net minlmoptimize() call to the Levenburg-Marquardt algorithm (this is for me, probably not you).
-* N:  This is the last number of iterations required to converge the solution and the number in parens is the maximum iterations which has been seen.
-* Staleness: This is how old the last successful guidance solution is.  It should mostly be on "0s" and if it starts incrementing that implies guidance is actively failing (again consider Reset Guidance).
-* Znorm:  This is the distance the optimizer stopped from the origin of the root finding problem on the last run, it should be on the order of 1e-8 or smaller.
-* Last Failure:  If this is shown in red it displays the last failure of the optimizer.  The optimizer MAY have recovered, so this shows the LAST failure.  Check the staleness number and other indications to see if it is currently healthy or not.  Some of the error messages like "Target Conditions Unreachable" are human-consumable.  Some of them may indicate internal errors and bugs.
-* Autopilot Status:  This shows the condition of the overall ascent guidance state machine (the transition from vertical rise, to pitch initiation, to gravit turn, to guidance).
+* Rocket Stage Analysis - The lines show you how PVG has analyzed your rocket. The first number is the logical stage (first stage, second stage, etc). If it says "burn 2" it is referring to the KSP stage #2 (which corresponds to the ∆v stats display in MechJeb, and the staging controller in KSP). he next number is the planned burntime in seconds. The next number is the planned ∆v in m/s (vacuum ∆v, because PVG is vacuum-only). The number in parenthesis is the residual ∆v in m/s in that stage. It should be positive for the last stage, indicating that some propellant will be left over after the burn, and should be zero for all prior stages. If these numbers do not make sense then guidance has become confused, and Reset Guidance may actually be called for.
+
+* Guidance Status - This shows the state of the guidance controller state machine.
+* Converges - This is a count of how many times the optimizer has successfully solved the problem, it should increase by one every second.
+* Status - This is the status result from the alglib.net minlmoptimize() call to the Levenburg-Marquardt algorithm (this is for me, probably not you).
+* N - This is the last number of iterations required to converge the solution and the number in parens is the maximum iterations which has been seen.
+* Staleness - This is how old the last successful guidance solution is. It should mostly be on "0s" and if it starts incrementing that implies guidance is actively failing (again consider Reset Guidance).
+* Znorm - This is the distance the optimizer stopped from the origin of the root finding problem on the last run, it should be on the order of 1e-8 or smaller.
+* Last Failure - If this is shown in red it displays the last failure of the optimizer. The optimizer MAY have recovered, so this shows the LAST failure. Check the staleness number and other indications to see if it is currently healthy or not. Some of the error messages like "Target Conditions Unreachable" are human-consumable. Some of them may indicate internal errors and bugs.
+* Autopilot Status - This shows the condition of the overall ascent guidance state machine (the transition from vertical rise, to pitch initiation, to gravity turn, to guidance).
 
 ## §2: Pitch Program Tuning
 
@@ -91,8 +86,15 @@ Once MaxQ has dropped to 95% of its maximum then the guidance shifts to the PVG 
 
 On this launch the Q-alpha limiter is actually not being activated at all and the purple line for AoA forms a near perfect smooth parabola.  On some launches the Q-alpha limiter may kick in and take a small "bite" out of the upper left of the parabola -- this is likely not worth worrying about.
 
-## §3: Diagnosing Rocket Design Issues
+## §3: When to Press the "Do Not Press" Button
+The biggest issue around the Reset Guidance button is when not to press it.  Do not press it when your trajectory should include a planned coast.  The bootstrapping process of the launcher assumes a launch from the ground which initiates with a burn phase, and not a coast phase.  By resetting the guidance in the middle of a flight you will always re-bootstrap to a burn phase -- this may be exorbitantly expensive in terms of necessary ∆v compared to the planned trajectory with the coast.  Thus, never push the button during a coast phase.  If your rockets engines are firing, then it SHOULD be safe to press it.
 
+This may be useful if guidance has gotten badly out of whack.  There are several possible symptoms which you can look for.
+
+- A climbing "staleness" time that is well above "1s".  This tracks the last time the optimizer successfully solved the guidance problem and if it being to repetitively fail it will continue climbing instead of resetting to "0s" every time.
+- FIXME: put in some others.
+
+## §4: Diagnosing Rocket Design Issues
 ### Insufficient Avionics Problems (My Rocket Starts Burning Straight Down)
 
 In recent versions of RP-1 there is now integration with MechJeb so that if a stage has insufficient avionics, MechJeb's controls are killed.
@@ -102,7 +104,6 @@ Due to some bugs in MechJeb's handling of disabling controls, the throttle might
 A good example video of a rocket launch which has insufficient avionics in a second stage is in this video:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lzGlOLNUI-Y/0.jpg)](https://www.youtube.com/watch?time_continue=1&v=lzGlOLNUI-Y&t=22s)
-
 
 Note that on stage separation the "Insufficient Avionics" banner is flashed on the screen for a few seconds and then disappears.  The rocket then flies with a relatively fixed attitude during the period that avionics are disabled, which pushes the Apoapsis to above 200km well above the 150km target orbit.  Once the fuel in the rocket is drained below the avionics limit, avionics kicks on again and PVG is able to guide the rocket again, where it finds that it needs to burn straight down in order to achieve the target orbit.
 
