@@ -31,11 +31,11 @@
   * [Land (Softly) on the Moon](Apollo-Landing-Tutorial)
 
 ### Additional Guides
-* [RSS ∆v Maps](RSS-∆v-Maps)
+* **[RSS ∆v Maps](RSS-∆v-Maps)**
+* **[Troubleshooting MechJeb PVG](TroubleshootingMechJebPVG)**
 * [Installing Mods From Github](How-To-Install-a-Mod-From-Github)
 * [RSSVE Installation Guide](RSSVE-Installation-Instructions)
 * [TestFlight vs. TestLite](TestLiteVsTestFlight)
-* [Troubleshooting MechJeb PVG](TroubleshootingMechJebPVG)
 * Using SCANsat
 * ↱ [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
