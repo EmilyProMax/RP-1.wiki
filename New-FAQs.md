@@ -9,6 +9,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [I'm using ROEngines and there's a shroud on the Aerobee engine that looks like a copper can. Is this right?](#im-using-roengines-and-my-aerobee-engine-looks-like-a-copper-can-is-this-right)
 * [Why is my Aerobee telemetry core so massive?](#why-is-my-aerobee-telemetry-core-so-huge)
 * [I just launched the game and the KSC is all jittery and weird. How do I fix this?](#i-just-launched-the-game-and-the-ksc-is-all-jittery-and-weird-how-do-i-fix-this)
+* [The attachment nodes on my procedural parts are offset. How do I fix them?](#the-attachment-nodes-on-my-procedural-parts-are-offset-how-do-i-fix-them)
 
 **2. First Questions**
 * [Why is it so dark?](#why-is-it-so-dark)
@@ -79,6 +80,10 @@ Conversely, if you're wondering where your favorite engines went, ROEngines migh
 
 ### I just launched the game and the KSC is all [jittery and weird](https://media.discordapp.net/attachments/319857228905447436/648646186491838464/screenshot0.png). How do I fix this?
 It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two scene changes will fix it, so just pop into the tracking station twice (might need to use the sidebar on the bottom left because it's probably hard to click on the messed up buildings).
+
+### The attachment nodes on my procedural parts are offset. How do I fix them?
+
+Make sure you have the [right version](https://github.com/KSP-RO/ProceduralParts/releases/tag/v1.4.0) of Procedural Parts installed.
 
 ## §2: First Questions
 ### Why is it so dark?
