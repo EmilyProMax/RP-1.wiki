@@ -29,6 +29,8 @@ This page was written for the 1.6.1 version of RP-1.
 
 **7. [Quality-of-Life Mods](#7-quality-of-life-mods)**
 
+**8. [The Blacklist: Mods to Avoid](#8-the-blacklist-mods-to-avoid)**
+
 _Note: this mod list is intended as a menu, not a bucket list. While installing the mods from sections 1, 2, and 3 is _highly_ recommended, trying to install everything at the same time will likely cause a mess._
 
 ## §1: Essential Add-ons
@@ -36,17 +38,18 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
 
 * RSS DateTime Formatter - Displays dates as properly-formatted dates, e.g. "4 October, 1957". Without this, dates will be displayed in the stock "Day 23 Year 3" format.
 
-* [RSSRunwayFix](https://github.com/whale2/RSSRunwayFix), *from master branch* - Smooths over the plane-eating gaps and bumps in the RSS runway. Aircraft are nearly impossible without this mod.
-
 * Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
 
-* Persistent Rotation - Persistent rotation through timewarp and for unloaded vessels.
+* Persistent Rotation - Persistent rotation through timewarp and for unloaded vessels. Doesn't just add challenge, it's fairly critical for executing some historical missions (and thus, can be very helpful in the early game). Examples include spin-stabilized lunar orbiters like the US launched in the early 1960s.
 
 * Connected Living Space - Improves the way that living areas for astronauts are calculated. The version installed by CKAN has a long standing bug that prevents crew transfer after docking. Consider using the [fixed version by taniwha](https://github.com/taniwha/ConnectedLivingSpace).
 
-* Mechjeb - Besides the CRITICALLY ESSENTIAL dV/staging readouts in the VAB (both stock and KER's dV calculations fail when modeling real fuels), Mechjeb's PVG (Primer Vector Guidance), developed for RSSRO/RP-1, is an extremely powerful tool for optimally guiding your rockets into orbit. It's not perfect, but close to it. You can ask it to do a lot of things that can't be done, and it will respond weirdly. There's an article on the sidebar to help you not do this.
+* Mechjeb - Besides the CRITICALLY ESSENTIAL dV/staging readouts in the VAB (both stock and KER's dV calculations fail when modeling real fuels), Mechjeb's PVG (Primer Vector Guidance), developed for RSSRO/RP-1, is an extremely powerful tool for optimally guiding your rockets into orbit. PVG isn't perfect, but it's close to it. 
+7-quality-of-life-mods
+  * Do read the article in the sidebar. It's clearly-written, quite comprehensive, and is designed to help you use PVG correctly and not ask it to do things it can't or shouldn't do.
 
 * [KRASH](https://github.com/linuxgurugamer/KRASH/releases/tag/0.5.30.1), *from release* - Test fly your rockets without using precious time and money to build them. KRASH lets you simulate your designs from the VAB. 
+
   * Note: Default simulation prices are far too expensive for RP-1 balance. Either set them to free or copy over the [RP-1 recommendations](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).
 
 ## §2: Essential Parts Mods
@@ -75,18 +78,21 @@ _Note: while none of these are exactly required, the game is balanced around usi
 _Note: while Principia may be too big of a departure from the simple stock system for some to stomach, it is STRONGLY recommended that you decide on mods to handle communications, engine reliability, and life support. Playing without these restrictions is an entirely different game than is intended for RP-1._
 
 ### Gravitation
-* [Principia](https://github.com/mockingbirdnest/Principia#principia), *check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, syn-synchronous orbits, and perturbation due to mascons. Reading the Principia wiki (linked in the sidebar) is highly recommended.
-   * Because Principia is written in C++, not in C#, you can't install it like other github mods. Click the link, scroll down to the readme, and follow the download instructions.
+* [Principia](https://github.com/mockingbirdnest/Principia#principia), *check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, syn-synchronous orbits, and perturbation due to mascons. 
+
+  * Reading the Principia wiki (linked in the sidebar) is highly recommended.
+  * Because Principia is written in C++, not in C#, you can't install it like other github mods. Click the link, scroll down to the readme, and follow the download instructions.
 
 ### Communications
 *Do NOT install RemoteTech and RealAntennas together.*
 
 * RemoteTech - RemoteTech has historically been the comms system that is the best balanced and structured for RP-1. However, it is a _major_ source of lag, especially if you have any amount of debris. RemoteTech models signal delay due to the slow speed of light, something absent from RealAntennas.
 
-* [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases), *from release* - RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. Documentation can be found in the sidebar. 
+* [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases), *from release* - RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. 
+  * Documentation can be found in the sidebar. 
 
 ### Engine Reliability
-*Do not install both mods. Choose one.*
+*Do not install both mods. Choose one. A deeper comparison of both can be found in the sidebar.*
 * TestFlight - Tracks rated engine burn times and enables engine failures. Engine reliability improves as you accumulate flight data (du). As you fly more engines and especially if they suffer failures, you gather flight data. TestFlight is older, somewhat more complex, and tends to be a greater source of lag. To gather additional data on engines you may hire research teams in the VAB. 
 
 * [TestLite](https://github.com/ec429/TestLite), *from master branch* - TestLite does the same things as TestFlight, but is newer and more lightweight with added features and slighly different balance. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
@@ -96,8 +102,8 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 * TAC Life Support - As in Real Life (tm), astronauts need oxygen, water, food and other necessities to stay alive. TACLS is a dedicated life support mod, and is recommended if that's all you want. 
 
-* [Kerbalism + ROKerbalism](https://github.com/Standecco/ROKerbalism), *from master branch* - ROK provides realistic configurations for Kerbalism, a much broader mod than TACLS. While Kerbalism also makes your astronauts require oxygen, water, and food, Kerbalism additionally converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. More information about ROK's changes to science can be found in the sidebar.
-   * It is strongly recommended that you use the development version of Kerbalism included in the ROKerbalism github. 
+* [Kerbalism](https://github.com/Kerbalism/Kerbalism) (core), _from master branch_, and [ROKerbalism](https://github.com/Standecco/ROKerbalism) (configs), *from master branch* - ROK provides realistic configurations for Kerbalism, a much broader mod than TACLS. While Kerbalism also makes your astronauts require oxygen, water, and food, Kerbalism additionally converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. 
+  * More information about ROK's changes to science can be found in the sidebar. 
 
 ## §4: Major Gameplay Additions
 * [SPE](https://github.com/ec429/SPEngine), *from master branch* - Simple Procedural Engines. Much more significant than just a parts mod. Basically allows you to make bigger (and more expensive) or smaller (and cheaper) versions of about two dozen engine classes. Helps to avoid being railroaded into the same set of rocket designs every game by the launchpad tonnage limits. A few configs (notably the peroxide engines) go in a slightly alt-hist direction later in the tech tree.
@@ -105,11 +111,10 @@ _Note: while Principia may be too big of a departure from the simple stock syste
   * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
 * kOS - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 * KSC Switcher - Allows you to change your launch site from the default (Kennedy Space Center).
-* [Stage Recovery](https://spacedock.info/mod/219/StageRecovery), *from Spacedock* - Get some money back for saving your stages.
 
 ## §5: Pretty Graphics & Sound Mods
 * [Scatterer + RSSVE](https://github.com/KSP-RO/RP-0/wiki/RSSVE-Installation-Instructions), *just... read the link* - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
-   * RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install.
+   * RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install. The guide is in the sidebar if you need to find it later.
 * PlanetShine - Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
 * [KSP-EngineLight](https://github.com/tatjam/KSP-EngineLight/releases), *from release* - Makes engines light up nearby surfaces when firing. Don't use Engine Lighting Relit, it produces terrible log spam.
 * [KS3P](https://spacedock.info/mod/1618/KS3P), *from Spacedock, v6.1* - Beautiful, lightweight post-processing. Press Alt+3 to access the in-depth options menu.
@@ -157,3 +162,9 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Science Situation Info - Very useful mod that tells you the different places the science parts can be used. With the new science system in RP-1, this is very useful. Not required if you're using Kerbalism, science parts will automatically collect science where it is available.
 * Ship Manifest - This makes it easier to access the various parts of your ships and to keep track of stored science and life support resources.
 * WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
+
+## §8: The Blacklist: Mods to Avoid
+Don't install these mods. Don't let CKAN install these mods.
+* Stage Recovery - Throws off early-game balance, spams your log, adds lag. Not worth using. 
+* SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
+* RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RP-1.
