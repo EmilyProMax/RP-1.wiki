@@ -50,7 +50,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.](#how-do-i-simulate-a-rocket-bigger-than-my-largest-pad-i-will-have-the-pad-ready-by-the-time-its-going-to-finish-building)
 * [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
 * [Is the admin building good for anything in RP-1?](#is-the-admin-building-good-for-anything-in-rp-1)
-
+* (Kerbalism users): [Why can't I transfer samples in uncrewed vehicles?](#why-cant-i-transfer-samples-in-uncrewed-vehicles) 
 
 ## §1: Install Problems
 
@@ -196,5 +196,9 @@ Never reroot radially attached procedural parts!
 
 ### Is the admin building good for anything in RP-1?
 Nope.
+
+### Why can't I transfer samples in uncrewed vehicles?
+This question is only relevant when using Kerbalism: Uncrewed sample transfer is an in-game difficulty setting
+It’s on by default and off in hard games.
 
 _Got more questions? Head over the [RP-1 discord server](https://discord.gg/F9xNZFY) and ask them there._
