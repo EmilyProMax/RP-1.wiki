@@ -8,7 +8,7 @@ This page was written for the 1.6.1 version of RP-1.
 
 **1. [Essential Add-ons](#1-essential-add-ons)**
 
-**2. [Essential Parts Mods](2-essential-parts-mods)**
+**2. [Essential Parts Mods](#2-essential-parts-mods)**
 
 **3. Essential Gameplay Overhauls**
 
