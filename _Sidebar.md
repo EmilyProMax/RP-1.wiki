@@ -4,6 +4,7 @@
 * **[Introduction and Overview](Introduction-and-Overview)**
 * ↱ [RO Wiki Home](https://github.com/KSP-RO/RealismOverhaul/wiki) 
 * ↱ [RP-1 Forum Thread](https://forum.kerbalspaceprogram.com/index.php?/topic/190040-161-173-rp-1-realistic-progression-one-v12/)
+* ↱ [Community Screenshot Gallery](https://imgur.com/gallery/QUMU6JA)
 
 ### RO/RP-1 Setup Guide
 * **[Main Installation Guides](Installation)**
