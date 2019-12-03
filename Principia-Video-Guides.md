@@ -1,6 +1,6 @@
 WIP - Holding area for Principia related video content.
 
-Scott Manley, 'Principia - Doing Gravity Properly' - https://youtu.be/LJbBPfXcNJg (old but still relevant)
+Scott Manley, 'Principia - Doing Gravity Properly' - https://youtu.be/eU-kLLeE7n0 (old but still relevant)
 
 Abrin, 'Principia | Mun Lagrange Points L1 - L2' - https://youtu.be/LJbBPfXcNJg
 
