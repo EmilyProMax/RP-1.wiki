@@ -2,7 +2,7 @@ If no link is provided for a mod, it is available via CKAN. Remember, when setti
 
 **NOTE**: If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
 
-This page was written for the 1.6.1 version of RP-1.
+This page was written for the 1.6.1 version of RP-1. 🚧 1.7.3-tested instructions are a work in progress 🚧
 
 ### Table of Contents
 
