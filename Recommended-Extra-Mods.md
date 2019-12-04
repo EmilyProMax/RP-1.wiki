@@ -104,6 +104,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * TAC Life Support - As in Real Life (tm), astronauts need oxygen, water, food and other necessities to stay alive. TACLS is a dedicated life support mod, and is recommended if that's all you want. 
 
 * [Kerbalism](https://github.com/Kerbalism/Kerbalism) (core), _from master branch_, and [ROKerbalism](https://github.com/Standecco/ROKerbalism) (configs), *from master branch* - ROK provides realistic configurations for Kerbalism, a much broader mod than TACLS. While Kerbalism also makes your astronauts require oxygen, water, and food, Kerbalism additionally converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. 
+  * After installing, make sure you only have the ROKerbalism config in KerbalismConfig/Profiles, not "Default"
   * More information about ROK's changes to science can be found in the sidebar. 
 
 ## §4: Major Gameplay Additions
