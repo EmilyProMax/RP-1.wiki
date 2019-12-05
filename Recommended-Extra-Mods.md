@@ -164,6 +164,10 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Science Situation Info - Very useful mod that tells you the different places the science parts can be used. With the new science system in RP-1, this is very useful. Not required if you're using Kerbalism, science parts will automatically collect science where it is available.
 * Ship Manifest - This makes it easier to access the various parts of your ships and to keep track of stored science and life support resources.
 * WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
+* AECS Motion Suppressor - prevents your control surfaces and aerobrakes from moving in space, also engine gimbal would no longer work if the engine itself is turned off.
+* BetterBurnTime - when you create a node automatically adds a timer that calculates optimal countdown to start your burn, you don't need to manually divide the time to node by half and account for your specific burn times.
+* Editor Extensions Redux - allows you to place up to 20 symmetric parts instead of standard 8, adds more different angles like 1/5/15/45/60/90 degrees instead of stock 25 degrees.
+* Warp Everywhere - adds additional really fast timewarp levels (physical timewarp stays the same, 4x maximum) as some people may consider stock timewarp too slow for RSS.
 
 ## §8: The Blacklist: Mods to Avoid
 Don't install these mods. Don't let CKAN install these mods.
