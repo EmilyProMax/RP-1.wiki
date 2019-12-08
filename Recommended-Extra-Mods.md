@@ -172,4 +172,4 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 Don't install these mods. Don't let CKAN install these mods.
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Not worth using. 
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
-* RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RP-1.
+* RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
