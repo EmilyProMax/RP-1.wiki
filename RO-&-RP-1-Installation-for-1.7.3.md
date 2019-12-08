@@ -47,8 +47,9 @@ _Note: if you wish to play RP-1, the career mod for RSS+RO, follow these steps. 
  
  8. Via CKAN, install Realistic Progression One (RP-1) and its dependencies. Again, **DO NOT** let CKAN install recommendations/suggestions.
     * Be sure to select the Custom Barn Kit - RO Build. (If not selectable, see step 4)
- 9. Via CKAN, install the Toolbar Controller mod in case it didn't get installed automatically
- 10. Launch KSP and make sure everything works.
+ 9. Via CKAN, install Ven's New Parts (a new dependency not yet handled automatically)
+ 10. Via CKAN, install the Toolbar Controller mod in case it didn't get installed automatically
+ 11. Launch KSP and make sure everything works.
 
 ### Extra Mod Installation
 All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. But first, read the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) and see if anything catches your eye. 
