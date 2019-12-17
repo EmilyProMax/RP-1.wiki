@@ -35,11 +35,11 @@
 ### Additional Guides
 * **[RSS ∆v Maps](RSS-∆v-Maps)**
 * **[Troubleshooting MechJeb PVG](TroubleshootingMechJebPVG)**
+* **↱ [RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)**
 * [Installing Mods From Github](How-To-Install-a-Mod-From-Github)
 * [RSSVE Installation Guide](RSSVE-Installation-Instructions)
 * [TestFlight vs. TestLite](TestLiteVsTestFlight)
 * Using SCANsat
-* ↱ [RealAntennas Information](https://github.com/DRVeyl/RealAntennas/wiki)
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
 * ↱ [Principia Videos](https://github.com/KSP-RO/RP-0/wiki/Principia-Video-Guides)
