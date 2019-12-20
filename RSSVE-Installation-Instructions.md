@@ -25,7 +25,7 @@ _Note: this list may be outdated for 1.6.1. In that case, better to refer to [ou
 
 ## Install RSSVE
 
-Download [Real Solar System Visual Enhancements]#(LINK DEAD)#(https://github.com/PhineasFreak/RSSVE/tags), version 1.6.1-RC1 if you are on 1.6.1, check the table below otherwise. 
+Download [Real Solar System Visual Enhancements](🚧 FIXME: dead link! 🚧)(https://github.com/PhineasFreak/RSSVE/tags), version 1.6.1-RC1 if you are on 1.6.1, check the table below otherwise. 
 
 ## Confirm Installation
 
