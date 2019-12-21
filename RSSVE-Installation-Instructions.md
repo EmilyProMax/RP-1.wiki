@@ -27,6 +27,8 @@ _Note: this list may be outdated for 1.6.1. In that case, better to refer to [ou
 
 Download [Real Solar System Visual Enhancements](🚧 FIXME: dead link! 🚧)(https://github.com/PhineasFreak/RSSVE/tags), version 1.6.1-RC1 if you are on 1.6.1, check the table below otherwise. 
 
+[RSSVE has been orphaned; this fork should do for now](https://github.com/jrodrigv/RSSVE/releases)
+
 ## Confirm Installation
 
 As you know from reading [the how-to guide](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github), you'll need to decompress the zip file, find the "RSSVE" folder, and then copy it to inside your KSP's GameData folder.
