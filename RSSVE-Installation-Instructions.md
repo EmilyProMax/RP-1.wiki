@@ -91,7 +91,7 @@ When you're done, it should look like this:
                        - SaturnClouds
                        - VenusClouds
 
-Congratulations, you have installed RSSVE! Launch KSP and enjoy the new visual effects!
+Congratulations, you have installed RSSVE! Launch KSP and enjoy the new visual effects! Don't forget to "Apply" them in the EVE Config Editor via the E.V.E button in the Tracking Station.
 
 ### Reference Version List
 
