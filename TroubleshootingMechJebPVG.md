@@ -22,7 +22,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * Insufficient Gimbal Authority
 * Difficulty of Short Burn Times
-* Why does my throttle cut off after I disable PVG?
+* [Why does my throttle cut off after I disable PVG?](#why-does-my-throttle-cut-off-after-i-disable-pvg)
 * [Coasts, Target Conditions and Booster ∆v](#coasts-target-conditions-and-booster-v)
 * [Incorrect Staging:  Sep Motors in the Wrong Stage](#incorrect-staging--sep-motors-in-the-wrong-stage)
 
