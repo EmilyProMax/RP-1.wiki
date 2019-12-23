@@ -100,6 +100,10 @@ This may be useful if guidance has gotten badly out of whack.  There are several
 
 ## §4: Diagnosing Issues
 
+### Throttle Limiters Killing Your Throttle
+
+Don't use any of the throttle limiters.  In particular don't worry about Max-Q or anything like that.  For orbital class launchers on Earth that are remotely realistic, the atmospheric drag does not matter and it is always more optimal to use bang-bang control (either 0% or 100% throttle).  The only useful throttle limiter would be the g-limiter, to prevent splattering kerbals with high g to orbit, but that hasn't been fixed and re-enabled yet, so generally all the throttle limiters are useless.  If they kick in they may kill your throttle on the way to orbit and scrub your launch.
+
 ### For Best Results Do Not Adjust Staging During Ascent
 
 A long time ago circa KSP 0.18 the staging used to be fixed in flight, so whatever you setup in the VAB was what you got.  This was later changed so that players could rearrange their staging at will during flight, and lots of absent-minded game players started taking advantage of that.  NASA does not do this, and fiddling with staging dynamically, while the rocket is flying to orbit actually is more like doing brain surgery on a walking patient.  This is by FAR one of the hardest problems to solve in writing real-life guidance algorithms in KSP, and PVG is the 3rd or 4th iteration in trying to accurately do dynamic logical rocket stage tracking.
@@ -108,7 +112,7 @@ The problem is that when you drag the staging around you're changing the propert
 
 Since PVG consumes the delta-V stats in order to predict the future performance of the rocket, any nonsense numbers, even transiently present in the delta-V window may cause it to hiccup and start producing nonsense guidance.  My STRONG recommendation is to check yo staging on the pad and fix it before enabling PVG.  If you fiddle with it after PVG is running on the pad then enable/disable PVG to reboot it (or Reset Guidance) after fiddling with staging.  If you MUST fiddle with staging on the way to orbit, then pay attention to what PVG's stage analysis plan is telling you, ensure that it still makes sense, DO NOT fiddle with staging during a coast, and you may need to press Reset Guidance after you are done fiddling.
 
-There is probably a 4th gen algorithm that should be written which would simply avoid "tracking" staging at all, and would simply reanalyze the rocket on every guidance cycle.  All it would use to bootstrap the next guidance cycle would be the position / velocity / pointing direction splines from the last solution.  By being optimally dumb about tracking and starting from zero every time, it should be immune to most issues caused by reordering staging problems.  Until that gets written though the stage tracking algorithm is not perfectly robust, and care should be taken to minimize how much strain you place on it by avoiding dynamic rearrangement of staging during flight.
+There is probably a next-gen algorithm that should be written which would simply avoid "tracking" staging at all, and would simply reanalyze the rocket on every guidance cycle.  All it would use to bootstrap the next guidance cycle would be the position / velocity / pointing direction splines from the last solution and throw away all the staging information that was last used and start from scratch.  By being optimally dumb about tracking and starting from zero every time, it should be immune to most issues caused by reordering staging problems.  Until that gets written though the stage tracking algorithm is not perfectly robust, and care should be taken to minimize how much strain you place on it by avoiding dynamic rearrangement of staging during flight.
 
 ### Insufficient Avionics Problems (My Rocket Starts Burning Straight Down)
 
