@@ -18,6 +18,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 **3. [When To Press The "Do Not Press" Button](#3-when-to-press-the-do-not-press-button)**
 
 **4. Diagnosing Issues**
+* [Your Delta-V Stats Analysis Must Be Correct]
 * [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
 * [For Best Results Do Not Adjust Staging During Ascent](#for-best-results-do-not-adjust-staging-during-ascent)
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
@@ -95,10 +96,14 @@ The biggest issue around the Reset Guidance button is when not to press it.  Do 
 This may be useful if guidance has gotten badly out of whack.  There are several possible symptoms which you can look for.
 
 - A climbing "staleness" time that is well above "1s".  This tracks the last time the optimizer successfully solved the guidance problem and if it being to repetitively fail it will continue climbing instead of resetting to "0s" every time.
-- The rocket stage analysis section of the PVG status output looks completely out of whack.  Pay attention to how PVG is analyzing your rocket.  If you stages that don't exist, or in the wrong order, repeated staeges, or coasts where there shouldn't be, or delta-V (consumed or remaining) values that seem very wrong then stage analysis has gone buggy.  Whacking Reset Guidance may fix that.
+- The rocket stage analysis section of the PVG status output looks completely out of whack.  Pay attention to how PVG is analyzing your rocket.  If you stages that don't exist, or in the wrong order, repeated stages, or coasts where there shouldn't be, or delta-V (consumed or remaining) values that seem very wrong then stage analysis has gone buggy.  Whacking Reset Guidance may fix that.
 - FIXME: put in some others.
 
 ## §4: Diagnosing Issues
+
+### Your Delta-V Stats Analysis Must Be Correct
+
+You MUST pay attention to your delta-V stats analysis window.  PVG consumes that, analyzes it, and tries to pull off what your actual significant rocket stages look like in order to accurately predict the future.  This is a pretty strict Garbage-In-Garbage-Out process, so if your ∆v stats display is off then PVG will be impacted and may be less accurate, may do somewhat wild pitch maneuvers on staging, or may not work at all.  When the ∆v stats predict the future accurately then PVG will be accurate and optimal.  The causes of ∆v stats being off are many and varied.  It may be fundamental rocket design issue (ie. trying to do 1.5 stage) or it may be a VAB mistake (wrong root part), it may be a staging mistake (sep motors in the incorrect stage) or generally just some edge condition of the way MechJeb analyzes the ∆v of stages (which is a remarkably difficult thing to do in KSP).  The general rule though is that if the ∆v is off then you need to fix it or PVG will not function correctly.
 
 ### Throttle Limiters Killing Your Throttle
 
