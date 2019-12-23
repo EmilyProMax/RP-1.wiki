@@ -93,6 +93,7 @@ The biggest issue around the Reset Guidance button is when not to press it.  Do 
 This may be useful if guidance has gotten badly out of whack.  There are several possible symptoms which you can look for.
 
 - A climbing "staleness" time that is well above "1s".  This tracks the last time the optimizer successfully solved the guidance problem and if it being to repetitively fail it will continue climbing instead of resetting to "0s" every time.
+- The rocket stage analysis section of the PVG status output looks completely out of whack.  Pay attention to how PVG is analyzing your rocket.  If you stages that don't exist, or in the wrong order, repeated staeges, or coasts where there shouldn't be, or delta-V (consumed or remaining) values that seem very wrong then stage analysis has gone buggy.  Whacking Reset Guidance may fix that.
 - FIXME: put in some others.
 
 ## §4: Diagnosing Rocket Design Issues
