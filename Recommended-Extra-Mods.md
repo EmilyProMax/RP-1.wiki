@@ -57,7 +57,7 @@ _Note: while none of these are required, the game is balanced around using proce
 
 * [Procedural Parts](https://github.com/KSP-RO/ProceduralParts/releases/tag/v1.4.0), *from github release* - Procedural tanks, decouplers, and structures. Very important, even with ROTanks. Good texture packs include MainSailor's complete, Ven's Revamp Style, Saturn/Nova pack, Hazard Tanks, Freedom Textures, and Basic Procedural Textures (most available from CKAN).
 
-* B9 Proc Wings Fork - Procedural wings. Very important for building good sounding rockets. Right-click on slider buttons for finer control.
+* B9 Aerospace Procedural Wings (Fork) - Very important for building sounding rockets with good fins. (tip: when resizing, right-click on slider buttons for finer control).
 
 * Procedural Fairings & Procedural Fairings for Everything - Two mods, both virtually required to get your payload into space through the realistic FAR-modeled atmosphere. Fairing shapes can be fully customized and now you can configure fairing colors and textures just as you could in ROTanks.
 
