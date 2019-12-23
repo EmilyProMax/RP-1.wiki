@@ -17,7 +17,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 
 **3. [When To Press The "Do Not Press" Button](#3-when-to-press-the-do-not-press-button)**
 
-**4. Diagnosing Rocket Design Issues**
+**4. Diagnosing Issues**
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * Insufficient Gimbal Authority
 * Difficulty of Short Burn Times
@@ -96,7 +96,18 @@ This may be useful if guidance has gotten badly out of whack.  There are several
 - The rocket stage analysis section of the PVG status output looks completely out of whack.  Pay attention to how PVG is analyzing your rocket.  If you stages that don't exist, or in the wrong order, repeated staeges, or coasts where there shouldn't be, or delta-V (consumed or remaining) values that seem very wrong then stage analysis has gone buggy.  Whacking Reset Guidance may fix that.
 - FIXME: put in some others.
 
-## §4: Diagnosing Rocket Design Issues
+## §4: Diagnosing Issues
+
+### For Best Results Do Not Adjust Staging During Ascent
+
+A long time ago circa KSP 0.18 the staging used to be fixed in flight, so whatever you setup in the VAB was what you got.  This was later changed so that players could rearrange their staging at will during flight, and lots of absent-minded game players started taking advantage of that.  NASA does not do this, and fiddling with staging dynamically, while the rocket is flying to orbit actually is more like doing brain surgery on a walking patient.  This is by FAR one of the hardest problems to solve in writing real-life guidance algorithms in KSP, and PVG is the 3rd or 4th iteration in trying to accurately do dynamic logical rocket stage tracking.
+
+The problem is that when you drag the staging around you're changing the properties (thrust, burntime, mass, delta-V) of your stages, and as you drag the rocket around you may go through "moves" which create fairly nonsensical rocket designs before you've arrived at your fixed solution.  It is also just difficult to try to track stages when they may be appearing and disappearing.  This may also be combined with you dragging around stages and having them appear and disappear and renumber while the rocket is itself autostaging and dropping engines.  You can see this in the delta-V window in MechJeb as you drag stages around (take a video of yourself dragging rocket stages around and play it back and meditate on how the delta-V stats reported by MechJeb are jumping around as you do it -- including stage numbering changing and stages appearing and disappearing).
+
+Since PVG consumes the delta-V stats in order to predict the future performance of the rocket, any nonsense numbers, even transiently present in the delta-V window may cause it to hiccup and start producing nonsense guidance.  My STRONG recommendation is to check yo staging on the pad and fix it before enabling PVG.  If you fiddle with it after PVG is running on the pad then enable/disable PVG to reboot it (or Reset Guidance) after fiddling with staging.  If you MUST fiddle with staging on the way to orbit, then pay attention to what PVG's stage analysis plan is telling you, ensure that it still makes sense, DO NOT fiddle with staging during a coast, and you may need to press Reset Guidance after you are done fiddling.
+
+There is probably a 4th gen algorithm that should be written which would simply avoid "tracking" staging at all, and would simply reanalyze the rocket on every guidance cycle.  All it would use to bootstrap the next guidance cycle would be the position / velocity / pointing direction splines from the last solution.  By being optimally dumb about tracking and starting from zero every time, it should be immune to most issues caused by reordering staging problems.  Until that gets written though the stage tracking algorithm is not perfectly robust, and care should be taken to minimize how much strain you place on it by avoiding dynamic rearrangement of staging during flight.
+
 ### Insufficient Avionics Problems (My Rocket Starts Burning Straight Down)
 
 In recent versions of RP-1 there is now integration with MechJeb so that if a stage has insufficient avionics, MechJeb's controls are killed.
