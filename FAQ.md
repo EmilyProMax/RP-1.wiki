@@ -1,4 +1,4 @@
-If you haven't seen it already, you should probably start with the [New FAQ](New FAQ)
+If you haven't seen it already, you should probably start with the [[New FAQ|New FAQs]]
 
 [RP-0 Kerbal Forum Thread](http://forum.kerbalspaceprogram.com/index.php?/topic/162117-122-realistic-progression-zero-rp-0-lightweight-realismoverhaul-career-v054-june-15/)
 
