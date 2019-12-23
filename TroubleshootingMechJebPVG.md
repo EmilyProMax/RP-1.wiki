@@ -17,12 +17,14 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 
 **3. [When To Press The "Do Not Press" Button](#3-when-to-press-the-do-not-press-button)**
 
-**4. Diagnosing Issues**
+**4. Best Practices**
 * [Your Delta-V Stats Analysis Must Be Correct](#your-delta-v-stats-analysis-must-be-correct)
 * [PVG Must Be Able To Predict The Future And Cannot Read Your Mind](#pvg-must-be-able-to-predict-the-future-and-cannot-read-your-mind)
 * [No Stage And A Half Support](#no-stage-and-a-half-support)
-* [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
 * [For Best Results Do Not Adjust Staging During Ascent](#for-best-results-do-not-adjust-staging-during-ascent)
+
+**5. Diagnosing Issues**
+* [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * Insufficient Gimbal Authority
 * Difficulty of Short Burn Times
@@ -101,7 +103,7 @@ This may be useful if guidance has gotten badly out of whack.  There are several
 - The rocket stage analysis section of the PVG status output looks completely out of whack.  Pay attention to how PVG is analyzing your rocket.  If you stages that don't exist, or in the wrong order, repeated stages, or coasts where there shouldn't be, or delta-V (consumed or remaining) values that seem very wrong then stage analysis has gone buggy.  Whacking Reset Guidance may fix that.
 - FIXME: put in some others.
 
-## §4: Diagnosing Issues
+## §4: Best Practices
 
 ### Your Delta-V Stats Analysis Must Be Correct
 
@@ -123,9 +125,6 @@ The general recommendation is to restrict yourself to the rocket designs that PV
 
 If you have to ask about 1.5 stage the answer is going to be "No".  If you can figure it out for yourself, its still very much off-label and may have sharp edges.
 
-### Throttle Limiters Killing Your Throttle
-
-Don't use any of the throttle limiters.  In particular don't worry about Max-Q or anything like that.  For orbital class launchers on Earth that are remotely realistic, the atmospheric drag does not matter and it is always more optimal to use [bang-bang control](https://en.wikipedia.org/wiki/Bang%E2%80%93bang_control) (either 0% or 100% throttle).  Real rockets throttle down at Max-Q to reduce dynamic pressure and stresses on the airframe which are not modeled sufficiently accurately in KSP to make it a concern, they do not throttle down due to drag.  The only useful throttle limiter would be the g-limiter, to prevent splattering kerbals with high g loads, but that hasn't been fixed and re-enabled yet, so generally all the throttle limiters are useless.  If they kick in they may kill your throttle on the way to orbit and scrub your launch.  This is not unique to PVG.
 
 ### For Best Results Do Not Adjust Staging During Ascent
 
@@ -136,6 +135,12 @@ The problem is that when you drag the staging around you're changing the propert
 Since PVG consumes the delta-V stats in order to predict the future performance of the rocket, any nonsense numbers, even transiently present in the delta-V window may cause it to hiccup and start producing nonsense guidance.  My STRONG recommendation is to check yo staging on the pad and fix it before enabling PVG.  If you fiddle with it after PVG is running on the pad then enable/disable PVG to reboot it (or Reset Guidance) after fiddling with staging.  If you MUST fiddle with staging on the way to orbit, then pay attention to what PVG's stage analysis plan is telling you, ensure that it still makes sense, DO NOT fiddle with staging during a coast, and you may need to press Reset Guidance after you are done fiddling.
 
 There is probably a next-gen algorithm that should be written which would simply avoid "tracking" staging at all, and would simply reanalyze the rocket on every guidance cycle.  All it would use to bootstrap the next guidance cycle would be the position / velocity / pointing direction splines from the last solution and throw away all the staging information that was last used and start from scratch.  By being optimally dumb about tracking and starting from zero every time, it should be immune to most issues caused by reordering staging problems.  Until that gets written though the stage tracking algorithm is not perfectly robust, and care should be taken to minimize how much strain you place on it by avoiding dynamic rearrangement of staging during flight.
+
+## §5: Diagnosing Issues
+
+### Throttle Limiters Killing Your Throttle
+
+Don't use any of the throttle limiters.  In particular don't worry about Max-Q or anything like that.  For orbital class launchers on Earth that are remotely realistic, the atmospheric drag does not matter and it is always more optimal to use [bang-bang control](https://en.wikipedia.org/wiki/Bang%E2%80%93bang_control) (either 0% or 100% throttle).  Real rockets throttle down at Max-Q to reduce dynamic pressure and stresses on the airframe which are not modeled sufficiently accurately in KSP to make it a concern, they do not throttle down due to drag.  The only useful throttle limiter would be the g-limiter, to prevent splattering kerbals with high g loads, but that hasn't been fixed and re-enabled yet, so generally all the throttle limiters are useless.  If they kick in they may kill your throttle on the way to orbit and scrub your launch.  This is not unique to PVG.
 
 ### Insufficient Avionics Problems (My Rocket Starts Burning Straight Down)
 
