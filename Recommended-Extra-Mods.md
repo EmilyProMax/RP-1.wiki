@@ -53,11 +53,7 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
   * Note: Default simulation prices are far too expensive for RP-1 balance. Either set them to free or copy over the [RP-1 recommendations](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).
 
 ## §2: Essential Parts Mods
-_Note: while none of these are exactly required, the game is balanced around using procedural parts rather than prebuilt ones. Installing at least the first three mods is basically mandatory. The remainder are new additions by the KSP-RO team for 1.6.1 that make your procedural spacecraft very very pretty looking without having to hunt down myriad conflicting mods._
-
-* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from github release* - Remodels all stock-derived parts, looks way better. ⚠️ Conflicts with Ven's Stock Revamp, a dependency of RP-1; so some hoops are involved
-   * For ksp 1.6: install ReStock 0.1.3 from github. Then delete GameData/VenStockRevamp and replace by [this version](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) (🚧 FIXME: dead link! 🚧)
-   * For ksp 1.7: install ReStock 0.1.4 from github. You should already have VSR 1.13.0 from CKAN; delete GameData/VenStockRevamp/PathPatches and GameData/VenStockRevamp/Squad/data 🚧 Currently in flux; please don't "fix" these instructions until things get sorted out 🚧
+_Note: while none of these are required, the game is balanced around using procedural parts rather than prebuilt ones. Installing at least the first three mods is strongly encouraged. Most of the remainder are new additions by the KSP-RO team for 1.6.1 that make your procedural spacecraft very very pretty looking without having to hunt down myriad conflicting mods._
 
 * [Procedural Parts](https://github.com/KSP-RO/ProceduralParts/releases/tag/v1.4.0), *from github release* - Procedural tanks, decouplers, and structures. Very important, even with ROTanks. Good texture packs include MainSailor's complete, Ven's Revamp Style, Saturn/Nova pack, Hazard Tanks, Freedom Textures, and Basic Procedural Textures (most available from CKAN).
 
@@ -74,6 +70,11 @@ _Note: while none of these are exactly required, the game is balanced around usi
 * [ROEngines](https://github.com/KSP-RO/ROEngines), *from master branch* - Provides a good selection of engines with nice models borrowed from other mods; hides duplicate engines from other installed mods. 
     * Note: you will need B9PartSwitch and Patch Manager, it is easiest to install them via CKAN.
     * Wait, [I don't want to remove all my engines](https://github.com/KSP-RO/ROEngines#where-are-my-parts)!
+
+* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from github release* - Remodels all stock-derived parts, looks way better. ⚠️ Conflicts with Ven's Stock Revamp, a dependency of RP-1; so some hoops are involved
+   * For ksp 1.6: install ReStock 0.1.3 from github. Then delete GameData/VenStockRevamp and replace by [this version](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) (🚧 FIXME: dead link! 🚧)
+   * For ksp 1.7: install ReStock 0.1.4 from github. You should already have VSR 1.13.0 from CKAN; delete GameData/VenStockRevamp/PathPatches and GameData/VenStockRevamp/Squad/data 🚧 Currently in flux; please don't "fix" these instructions until things get sorted out 🚧
+
 
 ## §3: Essential Gameplay Overhauls
 _Note: while Principia may be too big of a departure from the simple stock system for some to stomach, it is STRONGLY recommended that you decide on mods to handle communications, engine reliability, and life support. Playing without these restrictions is an entirely different game than is intended for RP-1._
