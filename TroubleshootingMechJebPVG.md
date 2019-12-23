@@ -15,7 +15,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [Overpitched Launch](#overpitched-launch)
 * [Optimal Launch](#optimal-launch)
 
-**3. [When To Press The "Do Not Press" Button](3-when-to-press-the-do-not-press-button)**
+**3. [When To Press The "Do Not Press" Button](#3-when-to-press-the-do-not-press-button)**
 
 **4. Diagnosing Rocket Design Issues**
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
