@@ -125,6 +125,12 @@ The solution to this is to include sufficient avionics on all stages and stop be
 
 The idea of leaving the "Insufficient Avionics" banner on the screen permanently as long as avionics was disabled was discussed but rejected due to it meaning that message would be permanently splashed on the screen during the sounding rocket era.  Current builds of MechJeb will display "CONTROL DISABLED (AVIONICS)" in red and all caps instead of "Stable Guidance" as a status in the Ascent Guidance window.
 
+### Why does my throttle cut off after I disable PVG?
+
+You need to go into the MechJeb Settings menu (not the Utilities menu), and enable the "Module disabling does not kill throttle (RSS/RO)" setting.
+
+Additionally, however, you need to ensure that either you fully throttle up at launch, or else that you go into KSP's settings and find the default throttle setting for launch and set that to 100%.  The MechJeb setting only ensures that it does not actively kill the throttle, but that winds up with the throttle being restored to its pre-autopilot setting.  If that pre-autopilot setting was zero, then that will still kill the throttle.
+
 ### Coasts, Target Conditions and Booster ∆v
 
 PVG is limited in where it can insert coasts.  It only supports one coast phase before the final orbital insertion stage.  This ensures that stages only require one ignition.  There are also difficulties with multiple coasts since by adding them PVG (due to its limitation as a vacuum optimizer which does not know about the atmosphere or the surface of the Earth) would invariably produce "optimal" trajectories that would burn up and/or collide with the surface of the Earth.
