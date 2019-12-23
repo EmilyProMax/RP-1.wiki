@@ -10,6 +10,8 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why is my Aerobee telemetry core so massive?](#why-is-my-aerobee-telemetry-core-so-huge)
 * [I just launched the game and the KSC is all jittery and weird. How do I fix this?](#i-just-launched-the-game-and-the-ksc-is-all-jittery-and-weird-how-do-i-fix-this)
 * [The attachment nodes on my procedural parts are offset. How do I fix them?](#the-attachment-nodes-on-my-procedural-parts-are-offset-how-do-i-fix-them)
+* [Why is the tech tree full of empty nodes?](why-is-the-tech-tree-full-of-empty-nodes)
+
 
 **2. First Questions**
 * [Why is it so dark?](#why-is-it-so-dark)
@@ -84,6 +86,15 @@ It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two 
 ### The attachment nodes on my procedural parts are offset. How do I fix them?
 
 Make sure you have the [right version](https://github.com/KSP-RO/ProceduralParts/releases/tag/v1.4.0) of Procedural Parts installed.
+
+
+### Why is the tech tree full of empty nodes?
+
+The big blank ones are "blue sky" nodes, representing "pure research". Or, in game terms, shared prerequisites for  multiple downstream branches, with no parts of their own. Those are intended to be blank. 
+
+Most of the late-tree blank ones are just 'nothing there yet'; chances you'll never get that far.
+
+A few mid-tree nodes are blank by default but get some parts from optional mods; unless you feel like hunting some down, they can be treated like unofficial blue-sky nodes.
 
 ## §2: First Questions
 ### Why is it so dark?
