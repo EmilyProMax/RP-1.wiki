@@ -18,7 +18,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 **3. [When To Press The "Do Not Press" Button](#3-when-to-press-the-do-not-press-button)**
 
 **4. Diagnosing Issues**
-* [Throttle Limiters Killing Your Throttle]
+* [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
 * [For Best Results Do Not Adjust Staging During Ascent](#for-best-results-do-not-adjust-staging-during-ascent)
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * Insufficient Gimbal Authority
