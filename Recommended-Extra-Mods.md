@@ -100,13 +100,12 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * [TestLite](https://github.com/ec429/TestLite), *from master branch* - TestLite does the same things as TestFlight, but is newer and more lightweight with added features and slighly different balance. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
 
 ### Life Support
-*It goes without saying that ROKerbalism and TAC Life Support are incompatible.*
+* don't try to use both of these in one install, it probably won't do what you expect.
 
 * TAC Life Support - As in Real Life (tm), astronauts need oxygen, water, food and other necessities to stay alive. TACLS is a dedicated life support mod, and is recommended if that's all you want. 
 
-* Kerbalism, with ROKerbalism configs (both from ckan) - ROK provides realistic configurations for Kerbalism, a much broader mod than TACLS. While Kerbalism also makes your astronauts require oxygen, water, and food, Kerbalism additionally converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. 
-  * After installing, make sure you only have the ROKerbalism config in KerbalismConfig/Profiles, not "Default"
-  * More information about ROK's changes to science can be found in the sidebar. 
+* Kerbalism, with the "Kerbalism - Realism Overhaul Config" (otherwise known as ROKerbalism) - a much broader mod than TACLS. While Kerbalism also makes your astronauts require oxygen, water, and food, Kerbalism additionally converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. 
+  * More information about ROKerbalism's changes to science can be found in the sidebar. 
 
 ## §4: Major Gameplay Additions
 * [SPE](https://github.com/ec429/SPEngine), *from master branch* - Simple Procedural Engines. Much more significant than just a parts mod. Basically allows you to make bigger (and more expensive) or smaller (and cheaper) versions of about two dozen engine classes. Helps to avoid being railroaded into the same set of rocket designs every game by the launchpad tonnage limits. A few configs (notably the peroxide engines) go in a slightly alt-hist direction later in the tech tree.
