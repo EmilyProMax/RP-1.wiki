@@ -2,7 +2,7 @@ If no link is provided for a mod, it is available via CKAN. Remember, when setti
 
 **NOTE**: If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
 
-This page was written for the 1.6.1 version of RP-1. 🚧 1.7.3-tested instructions are a work in progress 🚧
+This page was originally written for a ksp 1.6.1 install, but should be good for 1.7.3 as well. version-specific instructions are given where needed
 
 ### Table of Contents
 
@@ -73,7 +73,7 @@ _Note: while none of these are required, the game is balanced around using proce
 
 * [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from github release* - Remodels all stock-derived parts, looks way better. ⚠️ Conflicts with Ven's Stock Revamp, a dependency of RP-1; so some hoops are involved
    * For ksp 1.6: install ReStock 0.1.3 from github. Then delete GameData/VenStockRevamp and replace by [this version](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) (🚧 FIXME: dead link! 🚧)
-   * For ksp 1.7: install ReStock 0.1.4 from github. You should already have VSR 1.13.0 from CKAN; delete GameData/VenStockRevamp/PathPatches and GameData/VenStockRevamp/Squad/data 🚧 Currently in flux; please don't "fix" these instructions until things get sorted out 🚧
+   * For ksp 1.7: install ReStock 0.1.4 from github. You should already have VSR 1.13.0 from CKAN; delete GameData/VenStockRevamp/PathPatches and GameData/VenStockRevamp/Squad/data
 
 
 ## §3: Essential Gameplay Overhauls
