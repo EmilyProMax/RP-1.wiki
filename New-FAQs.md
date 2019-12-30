@@ -76,8 +76,6 @@ To clarify, this doesn't affect all ROE engines, just the Aerobee and the A-4/RD
 ### Why is my Aerobee telemetry core so huge? 
 Your install is a little bit borked. Replace your SXT with [version 0.3.28.2](https://github.com/linuxgurugamer/SXTContinued/releases/tag/0.3.28.2). If this doesn't fix it, try reinstalling [Restock & Vens](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#6-other-high-quality-parts-mods), and if that still doesn't fix it, reinstall B9PartSwitch. As above, don't use CKAN.
 
-Conversely, if you're wondering where your favorite engines went, ROEngines might have cleaned them up for you. [Here's](https://github.com/KSP-RO/ROEngines#where-are-my-parts) how you can get them back.
-
 ### I just launched the game and the KSC is all [jittery and weird](https://media.discordapp.net/attachments/319857228905447436/648646186491838464/screenshot0.png). How do I fix this?
 It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two scene changes will fix it, so just pop into the tracking station twice (might need to use the sidebar on the bottom left because it's probably hard to click on the messed up buildings).
 
@@ -93,6 +91,8 @@ Because it's night. You can warp a few hours ahead to the next morning.
 They are unlocked in a separate node from the Starting Node. When you enter Mission Control (Contracts) building for the first time and exit, a contract will auto complete and it will unlock the node for you. You can then decide which parts you want to unlock. This helps to keep your parts list more uncluttered than it might normally be.
 
 If you've entered Mission Control and you still don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions (why?), it adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
+
+Conversely, if you're wondering where your favorite engines went, ROEngines might have cleaned them up for you. [Here's](https://github.com/KSP-RO/ROEngines#where-are-my-parts) how you can get them back.
 
 ### How do I hide all non-RO/RP0 parts?
 Many parts are included by mods (or stock) that are not configured for RO, meaning their mass/power/etc. is unrealistic and potientally cheaty, or not configured for RP-1, meaning that they are not priced accurately or placed properly in the tech tree. To hide these parts that you're not intended to use, create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
