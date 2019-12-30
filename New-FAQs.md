@@ -1,26 +1,27 @@
 _Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction) first._
 
 ### Table of Contents
-**1. Install Problems**
+**1. Installation & Troubleshooting**
 * [What versions of KSP are supported by RP-1?](#what-versions-of-ksp-are-supported-by-rp-1)
 * [How do I properly install a mod from Github?](#how-do-i-properly-install-a-mod-from-github)
-* [There's a ton of duplicate engines. How can I clean this up?](#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
 * [My reflective parts seem dark and glitched. Is TexturesUnlimited broken?](#my-reflective-parts-seem-dark-and-glitched-is-texturesunlimited-broken)
-* [I'm using ROEngines and there's a shroud on the Aerobee engine that looks like a copper can. Is this right?](#im-using-roengines-and-my-aerobee-engine-looks-like-a-copper-can-is-this-right)
+* [Why are there shrouds hiding all my ROEngines parts models?](#why-are-there-shrouds-hiding-all-my-roengines-parts-models)
 * [Why is my Aerobee telemetry core so massive?](#why-is-my-aerobee-telemetry-core-so-huge)
 * [I just launched the game and the KSC is all jittery and weird. How do I fix this?](#i-just-launched-the-game-and-the-ksc-is-all-jittery-and-weird-how-do-i-fix-this)
 * [The attachment nodes on my procedural parts are offset. How do I fix them?](#the-attachment-nodes-on-my-procedural-parts-are-offset-how-do-i-fix-them)
-* [Why is the tech tree full of empty nodes?](why-is-the-tech-tree-full-of-empty-nodes)
 
 
 **2. First Questions**
 * [Why is it so dark?](#why-is-it-so-dark)
-* [How do I hide all non-RO/RP0 parts?](#how-do-i-hide-all-non-rorp0-parts)
 * [Wait, where are my parts?](#wait-where-are-my-parts)
+* [How do I hide all non-RO/RP0 parts?](#how-do-i-hide-all-non-rorp0-parts)
+* [Why are there deprecated tank parts?](why-are-there-deprecated-tank-parts)
+* [There's a ton of duplicate engines. How can I clean this up?](#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
+* [Why is the tech tree full of empty nodes?](why-is-the-tech-tree-full-of-empty-nodes)
 * [Why am I still in the VAB when I try to launch a rocket?](#why-am-i-still-in-the-vab-when-i-try-to-launch-a-rocket)
 * [I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?](#im-on-the-launchpad-but-my-electric-chargeliquid-oxygen-goes-down-how-do-i-fix-this)
 
-**3. Building Rockets**
+**3. Building Sounding Rockets**
 * [Why is my tiny rocket so expensive and takes so long to build?](#why-is-my-tiny-rocket-so-expensive-and-takes-so-long-to-build)
 * [Why are these parts so costly to unlock?](#why-are-these-parts-so-costly-to-unlock)
 * [Why won't my sounding rocket engine light? (Vapor in feed line problems)](#why-wont-my-sounding-rocket-engine-light)
@@ -52,9 +53,9 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.](#how-do-i-simulate-a-rocket-bigger-than-my-largest-pad-i-will-have-the-pad-ready-by-the-time-its-going-to-finish-building)
 * [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
 * [Is the admin building good for anything in RP-1?](#is-the-admin-building-good-for-anything-in-rp-1)
-* (Kerbalism users): [Why can't I transfer samples in uncrewed vehicles?](#why-cant-i-transfer-samples-in-uncrewed-vehicles) 
+* [Why can't I transfer samples in uncrewed vehicles?](#why-cant-i-transfer-samples-in-uncrewed-vehicles) (Kerbalism users)
 
-## §1: Install Problems
+## §1: Installation & Troubleshooting
 
 First: make sure you've read the installation guide _CAREFULLY_ and followed it exactly. Also make sure that none of the non-CKAN mods on the mod list were installed via CKAN or you're likely to have the wrong and outdated version of things. 
 
@@ -66,14 +67,11 @@ RP-1 v1.2 supports 1.6.1 and 1.7.3. Documentation and support is best for 1.6.1 
 ### How do I properly install a mod from Github? 
 Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link in case you can't find it.
 
-### There's a ton of duplicate engines. How can I clean this up?
-Install [ROEngines](https://github.com/KSP-RO/ROEngines). It's in the mod list.
-
 ### My reflective parts seem dark and glitched. Is TexturesUnlimited broken?
 If your TU/ROTanks parts look like [this](https://cdn.discordapp.com/attachments/331813459417235457/630909455327821834/unknown.png), then you'll need to go to the graphics options from the main menu and raise your render quality. Sorry, laptop and potato owners.
 
-### I'm using ROEngines and my Aerobee engine looks like a copper can. Is this right?
-Nope. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github ([how?](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)). Don't use CKAN, it probably did this to you in the first place.
+### Why are there shrouds hiding all my ROEngines parts models?
+To clarify, this doesn't affect all ROE engines, just the Aerobee and the A-4/RD100 series. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github ([how?](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)). Don't use CKAN, it probably did this to you in the first place.
 
 ### Why is my Aerobee telemetry core so huge? 
 Your install is a little bit borked. Replace your SXT with [version 0.3.28.2](https://github.com/linuxgurugamer/SXTContinued/releases/tag/0.3.28.2). If this doesn't fix it, try reinstalling [Restock & Vens](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#6-other-high-quality-parts-mods), and if that still doesn't fix it, reinstall B9PartSwitch. As above, don't use CKAN.
@@ -87,26 +85,28 @@ It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two 
 
 Make sure you have the [right version](https://github.com/KSP-RO/ProceduralParts/releases/tag/v1.4.0) of Procedural Parts installed.
 
-
-### Why is the tech tree full of empty nodes?
-
-The big blank ones are "blue sky" nodes, representing "pure research". Or, in game terms, shared prerequisites for  multiple downstream branches, with no parts of their own. Those are intended to be blank. 
-
-Most of the late-tree blank ones are just 'nothing there yet'; chances you'll never get that far.
-
-A few mid-tree nodes are blank by default but get some parts from optional mods; unless you feel like hunting some down, they can be treated like unofficial blue-sky nodes.
-
 ## §2: First Questions
 ### Why is it so dark?
 Because it's night. You can warp a few hours ahead to the next morning.
-
-### How do I hide all non-RO/RP0 parts?
-Many parts are included by mods (or stock) that are not configured for RO, meaning their mass/power/etc. is unrealistic and potientally cheaty, or not configured for RP-1, meaning that they are not priced accurately or placed properly in the tech tree. To hide these parts that you're not intended to use, create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
 
 ### Wait, where are my parts?
 They are unlocked in a separate node from the Starting Node. When you enter Mission Control (Contracts) building for the first time and exit, a contract will auto complete and it will unlock the node for you. You can then decide which parts you want to unlock. This helps to keep your parts list more uncluttered than it might normally be.
 
 If you've entered Mission Control and you still don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions (why?), it adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
+
+### How do I hide all non-RO/RP0 parts?
+Many parts are included by mods (or stock) that are not configured for RO, meaning their mass/power/etc. is unrealistic and potientally cheaty, or not configured for RP-1, meaning that they are not priced accurately or placed properly in the tech tree. To hide these parts that you're not intended to use, create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
+
+### Why are there deprecated tank parts?
+We used to have a bunch of different parts that were Tank-I, Tank-II, Tank-III, etc. and also Service Module-I, Service Module-II, etc. Now, we have a single Tank part which can be configured to change tankage level and a single Service Module which can also be configured. However, rather than delete the old parts, they were marked as "Deprecated" and left in the game. This way, old rocket designs aren't broken. However, they're marked as deprecated to let you know they're not worth using any more. Use alt+click on the part if you have Janitors Closet installed to hide them. 
+
+### There's a ton of duplicate engines. How can I clean this up?
+Install [ROEngines](https://github.com/KSP-RO/ROEngines). It's in the mod list.
+
+### Why is the tech tree full of empty nodes?
+The big blank ones are "blue sky" nodes, representing "pure research". Or, in game terms, shared prerequisites for  multiple downstream branches, with no parts of their own. Those are intended to be blank. Most of the late-tree blank ones are just 'nothing there yet'; chances you'll never get that far.
+
+A few mid-tree nodes are blank by default but get some parts from optional mods; unless you feel like hunting some down, they can be treated like unofficial blue-sky nodes.
 
 ### Why am I still in the VAB when I try to launch a rocket?
 Your rocket was put into the KCT build queue, which you can see by clicking on the KCT button on the toolbar in the space center or by clicking on the launchpad. It will take some time to build--you can warp ahead to when it is finished. After build is complete, you'll need to roll your rocket out to the pad and then you can launch it.
@@ -114,7 +114,7 @@ Your rocket was put into the KCT build queue, which you can see by clicking on t
 ### I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?
 Use a launch clamp that has a generator and fuel pump. It'll keep your charge fresh until launch, and it'll keep your [cryogenics](https://en.wikipedia.org/wiki/Cryogenic_fuel) topped off from boiloff on the pad.
 
-## §3: Building Rockets
+## §3: Building Sounding Rockets
 ### Why is my tiny rocket so expensive and takes so long to build?
 You probably didn't [tool your parts](What-is-tooling). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).
 
