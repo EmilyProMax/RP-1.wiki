@@ -1,4 +1,4 @@
-_Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Introduction) first._
+_Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](Introduction-and-Overview) first._
 
 ### Table of Contents
 **1. Installation & Troubleshooting**
