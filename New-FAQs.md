@@ -68,7 +68,7 @@ RP-1 v1.2 supports 1.6.1 and 1.7.3. Documentation and support is best for 1.6.1 
 Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link in case you can't find it.
 
 ### My reflective parts seem dark and glitched. Is TexturesUnlimited broken?
-If your TU/ROTanks parts look like [this](https://cdn.discordapp.com/attachments/331813459417235457/630909455327821834/unknown.png), then you'll need to go to the graphics options from the main menu and raise your render quality. Sorry, laptop and potato owners.
+If your TU/ROTanks parts look like [this](https://cdn.discordapp.com/attachments/331813459417235457/630909455327821834/unknown.png), then you'll need to go to the graphics options from the main menu and raise your render quality. Also make sure "reflection refresh mode" isn't set to "Off".
 
 ### Why are there shrouds hiding all my ROEngines parts models?
 To clarify, this doesn't affect all ROE engines, just the Aerobee and the A-4/RD100 series. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github ([how?](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)). Don't use CKAN, it probably did this to you in the first place.
