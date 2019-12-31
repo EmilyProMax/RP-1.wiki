@@ -18,7 +18,7 @@ In the Contract Configurator screen, make sure that all contract packs other tha
 
 Accept the settings, select an appropriate flag and career name, and then start. Once you're in the space center scene, there will be a number of popup windows.  Choose the RP-1 preset in Kerbal Construction Time, then close that window.  Read and then dismiss the note about the retirement dates of your starting astronauts.  
 
-### KRASH Sanity
+### Don't Let KRASH Spend All Your Money
 
 Go into KRASH (on the bottom toolbar in the space center) and either set all costs to free or copy over the settings from the [RP-1 config](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg) into a new custom setting, since those still won't automatically copy over for most players. 
 
