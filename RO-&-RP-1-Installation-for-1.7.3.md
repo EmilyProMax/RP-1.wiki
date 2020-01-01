@@ -45,11 +45,26 @@ _Note: do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
 ### Realistic Progression One Installation
 _Note: if you wish to play RP-1, the career mod for RSS+RO, follow these steps. Otherwise, if you wish to play RO without RP-1, ignore steps 8-10 and jump to step 11._
  
- 8. Via CKAN, install Realistic Progression One (RP-1) and its dependencies. Again, **DO NOT** let CKAN install recommendations/suggestions.
-    * Be sure to select the Custom Barn Kit - RO Build. (If not selectable, see step 4)
- 9. Via CKAN, install Ven's New Parts (a new dependency not yet handled automatically)
- 10. Via CKAN, install the Toolbar Controller mod in case it didn't get installed automatically
- 11. Launch KSP and make sure everything works.
+8. Via CKAN, install the following: (Again, **DO NOT** let CKAN install recommendations/suggestions!)
+  * Custom Bar Kit - RO Build
+  * Toolbar Controller
+  * Firespitter Core
+  * Firespitter Resources config
+  * Retractable Lifting Surface Module
+  * Contract Configurator
+  * Deadly Reentry Continuded
+  * Ven's Stock Part Revamp
+  * Ven's Stock Part Revamp Core
+  * Ven's New Parts
+  * Kerbal Construction Time
+  * MagiCore
+  * Click Through Blocker
+  * DMagic Orbital Science
+  * DMModuleScienceAnimateGeneric
+9. Install STXContinued from Github: https://github.com/linuxgurugamer/SXTContinued
+  * Note: You will need to open the newly-installed SXT folder in after installation and double-click on the file Windows_CopyTextures.bat. If you're not on Windows, there should be a bash script. If you're unsure of what (or why) you're doing, read the README in that Github repo.
+10. Install RP-1 from Github: https://github.com/KSP-RO/RP-0
+11. Launch KSP and make sure everything works.
 
 ### Extra Mod Installation
 All those mods you wrote down? All the extra ones on CKAN? Yeah, we're going to go ahead and install them now. But first, read the [Recommended Extra Mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods) and see if anything catches your eye. 
