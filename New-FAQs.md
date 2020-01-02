@@ -9,7 +9,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why is my Aerobee telemetry core so massive?](#why-is-my-aerobee-telemetry-core-so-huge)
 * [I just launched the game and the KSC is all jittery and weird. How do I fix this?](#i-just-launched-the-game-and-the-ksc-is-all-jittery-and-weird-how-do-i-fix-this)
 * [The attachment nodes on my procedural parts are offset. How do I fix them?](#the-attachment-nodes-on-my-procedural-parts-are-offset-how-do-i-fix-them)
-
+* [My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?](#my-rocket-disappears-the-world-goes-dark-and-nans-are-everywhere-when-i-try-to-launch-a-rocket-what-mod-is-causing-this)
 
 **2. First Questions**
 * [Why is it so dark?](#why-is-it-so-dark)
@@ -82,6 +82,12 @@ It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two 
 ### The attachment nodes on my procedural parts are offset. How do I fix them?
 
 Make sure you have the [right version](https://github.com/KSP-RO/ProceduralParts/releases/tag/v1.4.0) of Procedural Parts installed.
+
+### My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?
+
+This is a really really rare problem that very occasionally comes up again when somebody tries to set up a new install. Typically, the advice has been to start over and reinstall everything, but this author thinks it has something to do with an outdated version of FAR (make sure you've installed FAR Continued!)
+
+Try reinstalling FAR from the latest Github release and see if that fixes it: https://github.com/dkavolis/Ferram-Aerospace-Research/releases
 
 ## §2: First Questions
 ### Why is it so dark?
