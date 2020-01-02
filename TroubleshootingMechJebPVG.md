@@ -26,7 +26,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 **5. Diagnosing Issues**
 * [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
-* [Issues with Autostaging Fairings]
+* [Issues with Autostaging Fairings](#issues-with-autostaging-fairings)
 * Insufficient Gimbal Authority
 * Difficulty of Short Burn Times
 * [Why does my throttle cut off after I disable PVG?](#why-does-my-throttle-cut-off-after-i-disable-pvg)
