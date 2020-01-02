@@ -26,6 +26,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 **5. Diagnosing Issues**
 * [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
+* [Issues with Autostaging Fairings]
 * Insufficient Gimbal Authority
 * Difficulty of Short Burn Times
 * [Why does my throttle cut off after I disable PVG?](#why-does-my-throttle-cut-off-after-i-disable-pvg)
@@ -157,6 +158,16 @@ Note that on stage separation the "Insufficient Avionics" banner is flashed on t
 The solution to this is to include sufficient avionics on all stages and stop being a dirty cheater.
 
 The idea of leaving the "Insufficient Avionics" banner on the screen permanently as long as avionics was disabled was discussed but rejected due to it meaning that message would be permanently splashed on the screen during the sounding rocket era.  Current builds of MechJeb will display "CONTROL DISABLED (AVIONICS)" in red and all caps instead of "Stable Guidance" as a status in the Ascent Guidance window.
+
+### Issues with Autostaging Fairings
+
+The first issue is the Real Scale Boosters (RSB) fairings aren't identified as fairings at all my MechJeb, they're some kind of decoupler rather than a fairing, and MJ would need some heuristics to determine that the decouplers wouldn't drop any other parts or something like that.  They just don't work at all for staging the fairings.
+
+Even for regular fairings MJ can't distinguish between interstage fairings and normal fairings.  That means that you have to correctly configure the fairing staging in the appropriate point in the KSP staging list manually.  The effect of the autostaging then is to block autostaging of that fairing until the conditions are met for autostaging.  If you have selected a location which is too soon, then MJ will block all autostaging until the conditions are met.
+
+Furthermore if you are trying to autostage fairings during a coast phase, that gets blocked by the way the coast phase is implemented to block MJ's autostaging.  It has no ability to peek into the next stage and see there's a fairing there and fire it when the conditions are met (again issues due to correctly identifying fairings being nontrivial).  So the behavior will be to drag the fairings up to the insertion burn.
+
+The best suggestion of how to deal with fairings is probably to not using the fairing autostaging at all right now since it is so fussy.  Just ditch them normally when you drop boosters somewhere above 50km or in the stage that initiates a coast phase.  Not perfectly realistic but KSP doesn't perfectly model heat and dynamic pressure effects against sensitive payloads so it won't matter and if you drop it sooner you get a tiny bit more ∆v.
 
 ### Why does my throttle cut off after I disable PVG?
 
