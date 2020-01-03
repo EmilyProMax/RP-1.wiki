@@ -1,4 +1,4 @@
-Welcome to the RP-1 wiki! You can:
+Welcome to the Realistic Progression One wiki! You can:
 
 * Begin by [reading the introduction to RP-1](Introduction-and-Overview).
 * Learn about some of the [real-life challenges](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons) Realism Overhaul adds to rocketry design.
