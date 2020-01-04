@@ -120,6 +120,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * PlanetShine - Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
 * [KSP-EngineLight](https://github.com/tatjam/KSP-EngineLight/releases), *from github release* - Makes engines light up nearby surfaces when firing. Don't use Engine Lighting Relit, it produces terrible log spam.
 * [KS3P](https://spacedock.info/mod/1618/KS3P), *from Spacedock, v6.1* - Beautiful, lightweight post-processing. Press Alt+3 to access the in-depth options menu.
+* TextureReplacer (not Texture Replacer Replaced): Required for some mods such as skyboxes. Do not install unless it's a pre-requisite for another mod.
 * Distant Object Enhancement, RSS Conf: Makes ships and distant planets look better.
 * CollisionFX-Updated - Sparks and stuff when you bash into things. Can be a source of log spam.
 * Oinker's Skybox - Makes the sky dark and the stars pretty.
