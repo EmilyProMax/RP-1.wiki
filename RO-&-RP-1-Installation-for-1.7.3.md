@@ -6,6 +6,8 @@ You will be using CKAN as a tool to aid installation. While you're installing re
 
 Again, **DO NOT EVER** allow CKAN to install _recommended_ and _suggested_ mods. When it asks you if you want to install these, deselect all options.
 
+It may also be wise to keep a backup copy before each major set of changes.
+
 ### Table of Contents
 
 **1. Main Installation Instructions**
@@ -46,7 +48,7 @@ _Note: do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
 _Note: if you wish to play RP-1, the career mod for RSS+RO, follow these steps. Otherwise, if you wish to play RO without RP-1, ignore steps 8-10 and jump to step 11._
  
 8. Via CKAN, install the following: (Again, **DO NOT** let CKAN install recommendations/suggestions!)
-    * Custom Bar Kit - RO Build
+    * Custom Barn Kit - RO Build
     * Toolbar Controller
     * Firespitter Core
     * Firespitter Resources config
@@ -61,7 +63,7 @@ _Note: if you wish to play RP-1, the career mod for RSS+RO, follow these steps. 
     * Click Through Blocker
     * DMagic Orbital Science
     * DMModuleScienceAnimateGeneric
-9. Install STXContinued from Github: https://github.com/linuxgurugamer/SXTContinued
+9. Install SXTContinued from Github: https://github.com/linuxgurugamer/SXTContinued
     * Note: You will need to open the newly-installed SXT folder in after installation and double-click on the file Windows_CopyTextures.bat. If you're not on Windows, there should be a bash script. If you're unsure of what (or why) you're doing, read the README in that Github repo.
 10. Install RP-1 from Github: https://github.com/KSP-RO/RP-0
 11. Launch KSP and make sure everything works.
