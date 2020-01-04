@@ -56,7 +56,7 @@ _Note: if you wish to play RP-1, the career mod for RSS+RO, follow these steps. 
     * Ven's Stock Part Revamp
     * Ven's Stock Part Revamp Core
     * Ven's New Parts
-    * Kerbal Construction Time
+    * Kerbal Construction Time-1.7.3
     * MagiCore
     * Click Through Blocker
     * DMagic Orbital Science
