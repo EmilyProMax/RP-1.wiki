@@ -155,8 +155,9 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Kerbal Renamer - Rename the Kerbals to more human sounding names.
 * Hangar Extender - In order to make the size rockets you will need for some larger missions, this is a must.
 * [Historian](https://github.com/Aelfhe1m/Historian-Expanded/releases/tag/1.3.3), *from github release* - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
-* [Hyperspace](https://forum.kerbalspaceprogram.com/index.php?/topic/172841-14-16-hyperspace-load-ksp-faster-on-hdd-or-not/), *from release, read the link* - Can improve KSP startup time if you have slow storage or not much memory.
+* [Hyperspace](https://forum.kerbalspaceprogram.com/index.php?/topic/172841-14-16-hyperspace-load-ksp-faster-on-hdd-or-not/), *from github release, read the link* - Can improve KSP startup time if you have slow storage or not much memory.
 * Janitors Closet - RO and RP-1 have a LOT of parts when you have the parts mods. Use this to clean up your VAB and SPH to make building your crafts easier. Use Alt+click to hide specific parts, such as hiding all propeller engines in the VAB.
+* [KSPWheel](https://github.com/shadowmage45/KSPWheel/releases), *from github release* - Make wheels work better.
 * Kronal Vessel Viewer - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right.
 * NEBULA Decals - A nice decal mod. Requires only a little bit of configuration to add custom decals. You'll need Tweakscale to make full use of it. Tweakscale isn't generally recommended for use with RO, but if you're cautious about what you tweak you should be fine.
 * Project Manager - Automatically numbers your missions and renames vessels to match.
