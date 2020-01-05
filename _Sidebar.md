@@ -25,6 +25,7 @@
 * [Youtube Career Tutorials](Youtube-Series)
 
 **How To:**
+  * ↙ [Launch A Sounding Rocket](New-FAQS#why-wont-my-sounding-rocket-engine-light)
   * [Spin-Stabilize Your Rocket](Spin-Stabilization-for-Dummies)
   * ↙ [Fly 3000 km Downrange](New-FAQs#how-do-i-complete-the-3000-km-downrange-contract)
   * ↙ [Make First Orbit](New-FAQs#why-is-it-so-hard-to-get-into-orbit)
