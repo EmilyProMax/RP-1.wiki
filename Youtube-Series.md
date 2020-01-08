@@ -6,7 +6,7 @@ By far the most comprehensive and most referenced tutorial playthrough out there
 
 ### [Cosmonaut Crash's RP-0 Career](https://www.youtube.com/playlist?list=PLCY3ZpzUHCcEfE6VMM27FI8oxenSM9hUb)
 
-Also an RP-0 run, Cosmonaut Crash's career has produced an incredible and lengthy (approaching 600 episodes) series of videos. While Cosmo doesn't dive into the nitty gritty details of the very early game as much as NathanKell, this series tracks his career from first orbit all the way through manned landings on the Jovian moons. Cosmo dives into the details of advanced mission design and planning. An inspirational series for those trying to start a long-running career.
+Also an RP-0 run, Cosmonaut Crash's career has produced an incredible and lengthy (approaching 600 episodes) series of videos. While Cosmo doesn't dive into the nitty gritty details of the very early game as much as NathanKell, this series tracks his career from first orbit all the way through manned landings on Mars and it's moons. Cosmo dives into the details of advanced mission design and planning. An inspirational series for those trying to start a long-running career.
 
 ### [Gazpachian's RP-1 Career](https://www.youtube.com/playlist?list=PLU7wQ4eJKCc-puwyRFE66f5azc0JoSTU7)
 
