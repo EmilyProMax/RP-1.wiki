@@ -65,7 +65,7 @@ _Note: if you wish to play RP-1, the career mod for RSS+RO, follow these steps. 
     * DMModuleScienceAnimateGeneric
 9. Install SXTContinued from Github: https://github.com/linuxgurugamer/SXTContinued
     * Note: You will need to open the newly-installed SXT folder in after installation and double-click on the file Windows_CopyTextures.bat. If you're not on Windows, there should be a bash script. If you're unsure of what (or why) you're doing, read the README in that Github repo.
-10. Install RP-1 from Github: https://github.com/KSP-RO/RP-0
+10. Install RP-1 release from Github: https://github.com/KSP-RO/RP-0/releases
 11. Launch KSP and make sure everything works.
 
 ### Extra Mod Installation
@@ -110,4 +110,3 @@ If you want to try the in-development build of RP-1, then follow these steps:
 If you want to clean up your parts list in the VAB, follow these steps:
 
  22. Make empty folders called NoNonRO and NoNonRP0 in your GameData folder. This will hide parts not configured, respectively, for RO and RP-1 in the VAB/SPH while in career mode. Non-configured parts will still be visible in sandbox mode.
-
