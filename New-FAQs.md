@@ -103,6 +103,13 @@ Conversely, if you're wondering where your favorite engines went, ROEngines migh
 ### How do I hide all non-RO/RP0 parts?
 Many parts are included by mods (or stock) that are not configured for RO, meaning their mass/power/etc. is unrealistic and potientally cheaty, or not configured for RP-1, meaning that they are not priced accurately or placed properly in the tech tree. To hide these parts that you're not intended to use, create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
 
+If you wish to add back certain parts, add this to a .cfg file somewhere. If you add configs like this, good practice is to create a folder in GameData and put your personal configs there, instead of attempting to write over other mods' configs directly.
+
+`@PART[yourPart]:NEEDS[RP-0]:FINAL {`
+    `%RSSROConfig = true`
+    `%RP0conf = true`
+`}`
+
 ### Why are there deprecated tank parts?
 We used to have a bunch of different parts that were Tank-I, Tank-II, Tank-III, etc. and also Service Module-I, Service Module-II, etc. Now, we have a single Tank part which can be configured to change tankage level and a single Service Module which can also be configured. However, rather than delete the old parts, they were marked as "Deprecated" and left in the game. This way, old rocket designs aren't broken. However, they're marked as deprecated to let you know they're not worth using any more. Use alt+click on the part if you have Janitors Closet installed to hide them. 
 
