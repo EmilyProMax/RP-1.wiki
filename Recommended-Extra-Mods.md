@@ -45,7 +45,7 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
 * Connected Living Space - Improves the way that living areas for astronauts are calculated. The version installed by CKAN has a long standing bug that prevents crew transfer after docking. Consider using the [fixed version by taniwha](https://github.com/taniwha/ConnectedLivingSpace).
 
 * Mechjeb - Besides the CRITICALLY ESSENTIAL dV/staging readouts in the VAB (both stock and KER's dV calculations fail when modeling real fuels), Mechjeb's PVG (Primer Vector Guidance), developed for RSSRO/RP-1, is an extremely powerful tool for optimally guiding your rockets into orbit. PVG isn't perfect, but it's close to it. 
-  * for best results, go in CKAN settings and add Mechjeb-Dev as a metadata source
+  * for best results, [go in CKAN settings](https://github.com/MuMech/MechJeb2#via-ckan) and add Mechjeb-Dev as a metadata source
   * Do read the article in the sidebar. It's clearly-written, quite comprehensive, and is designed to help you use PVG correctly and not ask it to do things it can't or shouldn't do.
 
 * KRASH - Test fly your rockets without using precious time and money to build them. KRASH lets you simulate your designs from the VAB. 
