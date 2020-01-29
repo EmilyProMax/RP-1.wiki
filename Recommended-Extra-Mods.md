@@ -170,6 +170,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * BetterBurnTime - when you create a node automatically adds a timer that calculates optimal countdown to start your burn, you don't need to manually divide the time to node by half and account for your specific burn times.
 * Editor Extensions Redux - allows you to place up to 20 symmetric parts instead of standard 8, adds more different angles like 1/5/15/45/60/90 degrees instead of stock 25 degrees.
 * Warp Everywhere - adds additional really fast timewarp levels (physical timewarp stays the same, 4x maximum) as some people may consider stock timewarp too slow for RSS.
+* Werner Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you with forgetting to add certain parts to your vessel such as solar panels, rcs, parachutes, and other parts before you launch and having to revert or scrub a launch. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config).
 
 ## §8: The Blacklist: Mods to Avoid
 Don't install these mods. Don't let CKAN install these mods.
