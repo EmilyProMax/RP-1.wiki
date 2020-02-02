@@ -27,9 +27,9 @@ Welcome to Realistic Progression One (RP-1), one of the most challenging and rew
 
 ### What is RP-1?
 
-Realistic Progression One is the modern (KSP versions 1.3.1 - 1.7.3) career mod for Realism Overhaul and the successor to RP-0. 
+Realistic Progression One is the modern (KSP versions 1.3.1 - 1.7.3) career mod for Realism Overhaul and the successor to RP-0. As before it is heavily dependent on a mod suite to provide changes to game play.
 
-RO revamps KSP to accurately reflect the properties and behavior of real rockets engines and rocketry materials, transonic aerodynamics in Earth's atmosphere, power generation and consumption, and much more. 
+RO revamps KSP to accurately reflect the properties and behavior of real rockets engines and rocketry materials, aerodynamics in planetary atmospheres, power generation and consumption, and much more. 
 
 RP-1 adds a historically grounded tech tree, contract progression, and time/project/manufacturing concerns to provide you with the opportunity to guide your own astronautics program through the space race.
 
@@ -39,7 +39,7 @@ Do you enjoy learning about real spaceflight history and hardware?  Do you enjoy
 
 ### Returning RP-0 Players
 
-The first thing to understand is that RP-1 is a very different experience from RP-0. This is the reason we decided on the name change, it is basically the equivalent of a sequel. There are new game mechanics that you will have to learn all over again, so please RTFM and learn what is new. This is a very simple overview, look at the detailed sections on each new mechanic.
+The first thing to understand is that RP-1 is a very different experience from RP-0. This is the reason we decided on the name change, it is basically the equivalent of a sequel. There are new game mechanics that you will have to learn all over again, so please read and learn what is new. This is a very simple overview, look at the detailed sections on each new mechanic.
 
 ## §2: Major Features of RP-1
 
@@ -49,11 +49,11 @@ Time is one of the key considerations in RP-1.  To paraphrase the movie Interste
 
 ### Crew Management
 
-Prior to going up in a craft, each crew member must complete a one-time proficiency course to become qualified on the cockpit or capsule type.  Additional mission-specific training is required prior to each flight.  Returning crew will be on leave for a variable period of time after each mission.  And eventually, each astronaut on your roster will choose to retire from your space agency.  Many of these timeframes are affected by each astronaut's stats, so it's a good idea to hire the smartest and bravest applicants you can, then fly them on a regular basis so they'll stick around longer.
+Prior to going up in a craft, each crew member must complete a one-time proficiency course to become qualified on the cockpit or capsule type.  Additional mission-specific training is required prior to each flight.  Returning crew will be on leave for a variable period of time after each mission.  And eventually, each astronaut on your roster will choose to retire from your space agency.  Many of these time frames are affected by each astronaut's stats, so it's a good idea to hire the smartest and bravest applicants you can, then fly them on a regular basis so they'll stick around longer.
 
 ### KSC Facility Upgrades
 
-KSC upgrades are more extensive in RP-1.  There are seven levels of the R&D Complex, and upgrades get expensive quickly.  There are five levels of Tracking Station, and the first upgrade only lets you see orbit lines; it takes two upgrades to access maneuver nodes.  There are also seven levels of launch pads, and it's possible – and a good idea – to build a number of launch pads in different sizes.  (Launch pads are taken out of service for refurbishment after each launch, and are not available for use while they're being upgraded to a larger size.)  Upgrades to the VAB or SPH will not only increase the speed at which craft are built, but will open up additional production lines so you can build multiple craft simultaneously.  
+KSC upgrades are more extensive in RP-1.  There are seven levels of the R&D Complex, and upgrades get expensive quickly.  There are five levels of Tracking Station, and the first upgrade only lets you see orbit lines; it takes two upgrades to access maneuver nodes.  There are also seven levels of launch pads, and it's possible – and a good idea – to build a number of launch pads in different sizes.  (Launch pads are taken out of service for refurbishment after each launch, and are not available for use while they're being upgraded to a larger size.)  Upgrades to the VAB or SPH will not only increase the speed at which craft are built, but will open up additional production lines so you can build multiple craft simultaneously.  Lastly the strategic nature of the administration building is disabled.
 
 ### Tooling    
 
@@ -61,7 +61,7 @@ Tooling is available for most procedural parts, and represents setting up a fact
 
 ### Customized Tech Tree
 
-RP-1 uses a highly customized tech tree which which is far more complex than stock, and contains none of the stock tech tree nodes.  Parts are placed in the tech tree via whitelist only – that is, all parts are excluded unless someone has specifically configured it to work with RP-1.  The tech tree also contains “Blue Sky” nodes which represent significant advances in materials science and electronics.  Many desirable and advanced technologies are gated behind these Blue Sky nodes, which frequently require that the R&D Complex be upgraded in order to unlock them.  And some parts (such as the Apollo capsule) are incredibly expensive to unlock.  
+RP-1 uses a highly customized tech tree which which is far more complex than stock, and contains none of the stock tech tree nodes.  Parts are placed in the tech tree via whitelist only – that is, all parts are excluded unless someone has specifically configured it to work with RP-1.  The tech tree also contains “Blue Sky” nodes which represent significant advances in materials science and electronics.  Many desirable and advanced technologies are gated behind these Blue Sky nodes, which frequently require that the R&D Complex be upgraded in order to unlock them.  And some parts (such as the Apollo capsule) are incredibly expensive to unlock.  An "Orphaned" part node is provided to locate missing parts that may be in works and thus unplaced in a correct node. These
 
 _Side discussion: Earlier tech tree nodes have generally received more more attention than nodes at the end of the tree.  Populating the latter half of the tech tree with balanced implementations of interesting and useful parts from compatible mods with RO/RP-1 configs is an ongoing effort._  
 
@@ -79,11 +79,11 @@ The science system has been completely redone, with lower tier instruments frequ
 
 ### Engine Variants
 
-Many engine variants are available and purchased via the Engine GUI, accessible from the PAW of each engine part in the VAB. These variants represent the evolution of a family of engines over time, and each variant has its own reliability, thrust, and specific impulse ratings. These variant upgrades will be unlocked through the tech tree.
+Many engine variants are available and purchased via the **Engine** GUI, accessible from the PAW of each engine part in the VAB. These variants represent the evolution of a family of engines over time, and each variant has its own reliability, thrust, and specific impulse ratings. These variant upgrades will be unlocked through the tech tree.
 
 ### Part Tags
 
 Rollout and launch costs are significantly affected by the types of systems on the craft. For instance, toxic hypergolic fuels require special handling and disposal. So while a solid rocket motor driven craft may at first glance seem more expensive, it may indeed be less costly due to reduced launch costs. These part tags that modify launch costs are indicated in the parts menu in the VAB.
 
 ## §3: How Do I Get Started?
-You read your way down the sidebar. The bolded links are very important, but all the resources available on the wiki have been compiled to improve the lives of players and enrich their RO/RP-1 experience. It is worth reading everything you can.
+You read your way down the sidebar. The bold links are very important, but all the resources available on the wiki have been compiled to improve the lives of players and enrich their RO/RP-1 experience. It is worth reading everything you can.
