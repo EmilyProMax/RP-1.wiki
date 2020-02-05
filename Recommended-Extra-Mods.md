@@ -61,13 +61,13 @@ _Note: while none of these are required, the game is balanced around using proce
 
 * Procedural Fairings & Procedural Fairings for Everything - Two mods, both virtually required to get your payload into space through the realistic FAR-modeled atmosphere. Fairing shapes can be fully customized and now you can configure fairing colors and textures just as you could in ROTanks.
 
-* [ROTanks](https://github.com/KSP-RO/ROTanks), *from master branch* - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
+* ROTanks - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
     * Note: ROTanks is currently incompatible with SSTU for 1.6.1, so choose one.
     * If your modular tanks are invisible in the VAB, it's probably because you screwed your TexturesUnlimited installation through CKAN. Reinstall it [from the github](https://github.com/shadowmage45/TexturesUnlimited).
 
-* [ROCapsules](https://github.com/KSP-RO/ROCapsules), *from master branch* - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
+* ROCapsules - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
 
-* [ROEngines](https://github.com/KSP-RO/ROEngines), *from master branch* - Provides a good selection of engines with nice models borrowed from other mods; hides duplicate engines from other installed mods. 
+* ROEngines - Provides a good selection of engines with nice models borrowed from other mods; hides duplicate engines from other installed mods. 
     * Note: you will need B9PartSwitch and Patch Manager, it is easiest to install them via CKAN.
     * Wait, [I don't want to remove all my engines](https://github.com/KSP-RO/ROEngines#where-are-my-parts)!
 
