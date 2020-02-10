@@ -38,7 +38,7 @@
 * **[Troubleshooting MechJeb PVG](TroubleshootingMechJebPVG)**
 * ↱ **[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)**
 * [Installing Mods From Github](How-To-Install-a-Mod-From-Github)
-* [RSSVE Installation Guide](RSSVE-Installation-Instructions)
+* ↱ [RSSVE Installation Guide](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide)
 * [TestFlight vs. TestLite](TestLiteVsTestFlight)
 * Using SCANsat
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
