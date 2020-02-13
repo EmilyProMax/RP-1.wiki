@@ -90,7 +90,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 * RemoteTech - RemoteTech has historically been the comms system that is the best balanced and structured for RP-1. However, it is a _major_ source of lag, especially if you have any amount of debris. RemoteTech models signal delay due to the slow speed of light, something absent from RealAntennas.
 
-* [RealAntennas](https://github.com/DRVeyl/RealAntennas/releases), *from github release* - RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. 
+* RealAntennas - RealAntennas is a newer mod that extends the stock comms system with a realistic model of radio communications. It is much more flexible and less laggy than RemoteTech, and rather than being the RT "you cannot communicate/you can communicate" binary, RA data rates decrease with distance until transmission with your probe is finally too low to track. 
   * Documentation can be found in the sidebar. 
 
 ### Engine Reliability
