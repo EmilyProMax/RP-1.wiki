@@ -26,6 +26,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why are these parts so costly to unlock?](#why-are-these-parts-so-costly-to-unlock)
 * [Why won't my sounding rocket engine light? (Vapor in feed line problems)](#why-wont-my-sounding-rocket-engine-light)
 * [How do I rescale my parachutes?](#how-do-i-rescale-my-parachutes)
+* [How do I rescale my parachutes?](#why-are-realchutes-so-damn-expensive)
 * [How can I get more dV out of my rocket?](#how-can-i-get-more-dv-out-of-my-rocket)
 
 **4. Completing Contracts**
@@ -149,6 +150,9 @@ Other, stupider reasons your rocket might not be working:
 
 ### How do I rescale my parachutes?
 Go to the action groups screen, select the parachute, and choose "next/prev size" from that big menu.
+
+### Why are RealChutes so damn expensive?
+Go to the action groups screen, select the parachute, and set "spare chutes" to 0. Unsure why it packs 5 extra by default, but it's very expensive to pack 6 chutes when you only need one. 
 
 ### How can I get more dV out of my rocket?
 "Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (Tank I) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. The first tank upgrade, from Tank I to Tank II will massively improve your rocket's performance.
