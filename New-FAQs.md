@@ -26,7 +26,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why are these parts so costly to unlock?](#why-are-these-parts-so-costly-to-unlock)
 * [Why won't my sounding rocket engine light? (Vapor in feed line problems)](#why-wont-my-sounding-rocket-engine-light)
 * [How do I rescale my parachutes?](#how-do-i-rescale-my-parachutes)
-* [How do I rescale my parachutes?](#why-are-realchutes-so-damn-expensive)
+* [Why are RealChutes so damn expensive?](#why-are-realchutes-so-damn-expensive)
 * [How can I get more dV out of my rocket?](#how-can-i-get-more-dv-out-of-my-rocket)
 
 **4. Completing Contracts**
