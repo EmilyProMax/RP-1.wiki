@@ -71,9 +71,11 @@ _Note: while none of these are required, the game is balanced around using proce
     * Note: you will need B9PartSwitch and Patch Manager, it is easiest to install them via CKAN.
     * Wait, [I don't want to remove all my engines](https://github.com/KSP-RO/ROEngines#where-are-my-parts)!
 
-* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from github release* - Remodels all stock-derived parts, looks way better. ⚠️ Conflicts with Ven's Stock Revamp, a dependency of RP-1; so some hoops are involved
-   * For ksp 1.6: install ReStock 0.1.3 from github. Then delete GameData/VenStockRevamp and replace by [this version](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) (🚧 FIXME: dead link! 🚧)
-   * For ksp 1.7: install ReStock 0.1.4 from github. You should already have VSR 1.13.0 from CKAN; delete GameData/VenStockRevamp/PathPatches and GameData/VenStockRevamp/Squad/data
+* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from github release* - Remodels all stock-derived parts, looks way better. 
+
+   * _Note: Conflicts with Ven's Stock Revamp, a dependency of RP-1; so some hoops are involved._
+   * For KSP 1.6: install ReStock 0.1.3 from Github. Then delete GameData/VenStockRevamp and replace by [this version](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) (🚧 FIXME: dead link! 🚧)
+   * For KSP 1.7: install ReStock 0.1.4 from Github. You should already have VSR 1.13.0 from CKAN; delete GameData/VenStockRevamp/PathPatches and GameData/VenStockRevamp/Squad/data
 
 
 ## §3: Essential Gameplay Overhauls
@@ -100,8 +102,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * [TestLite](https://github.com/ec429/TestLite), *from master branch* - TestLite does the same things as TestFlight, but is newer and more lightweight with added features and slighly different balance. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
 
 ### Life Support
-* don't try to use both of these in one install, it probably won't do what you expect.
-
+*Don't try to use both of these in one install.*
 * TAC Life Support - As in Real Life (tm), astronauts need oxygen, water, food and other necessities to stay alive. TACLS is a dedicated life support mod, and is recommended if that's all you want. 
 
 * Kerbalism, with the "Kerbalism - Realism Overhaul Config" (otherwise known as [ROKerbalism](https://github.com/Standecco/ROKerbalism)) - a much broader mod than TACLS. While Kerbalism also makes your astronauts require oxygen, water, and food, Kerbalism additionally converts science experiments into ongoing processes that take time to complete, models power draw on unloaded vessels, tracks radiation exposure, crew mental stability, and much more than simple air/food/water requirements. 
@@ -126,7 +127,9 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Oinker's Skybox - Makes the sky dark and the stars pretty.
 * [Audio Muffler](https://github.com/SerTheGreat/Audio-Muffler-Redux), *from master branch* - Makes audio fade out as you enter vacuum. Can be very CPU-intensive.
 * [Rocket Sound Enhancement](https://github.com/Gordon-Dry/RocketSoundEnhancement/tree/additional-effects), *from the linked branch* - Improves audio effects of rocket engines.
-* [Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-16x-docking-sounds-v211227690-10716/) - Adds sound effects to docking. Check the thread for alternative sounds.
+* [Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-16x-docking-sounds-v211227690-10716/), *from the forums* - Adds sound effects to docking. Check the thread for alternative sounds.
+* [Texture Unlimited Recolor Depot](https://drive.google.com/uc?id=1CnyojsFQLvxqgmMQs-dhSXfWaZW5xEQJ&export=download), *from this sketchy google drive link found on the forums* - Lets you recolor & make shiny all stock-derived models (cockpits, etc.). 
+  * _Note: the linked download is for 1.7.3 ONLY!_
 
 ## §6: Other High-Quality Parts Mods
 
