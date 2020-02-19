@@ -1,3 +1,7 @@
+Ignore this; go to https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide
+
+TODO: someday delete this page. not doing it now, there might still be links to it somewhere
+
 **NOTE**: Do you know how to install mods from github? If not, you're going to have a bad time. [Read this first](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github). CKAN installations are not supported by RSSVE. All required mods _must_ be installed and managed manually.
 
 ## Install Dependencies
