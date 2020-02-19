@@ -116,7 +116,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * KSC Switcher - Allows you to change your launch site from the default (Kennedy Space Center).
 
 ## §5: Pretty Graphics & Sound Mods
-* [Scatterer + RSSVE](https://github.com/KSP-RO/RP-0/wiki/RSSVE-Installation-Instructions), *just... read the link* - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
+* [Scatterer + RSSVE](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide), *just... read the link* - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
    * RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install. The guide is in the sidebar if you need to find it later.
 * PlanetShine - Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
 * [KSP-EngineLight](https://github.com/tatjam/KSP-EngineLight/releases), *from github release* - Makes engines light up nearby surfaces when firing. Don't use Engine Lighting Relit, it produces terrible log spam.
