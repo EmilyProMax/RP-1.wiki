@@ -130,6 +130,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * [Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-16x-docking-sounds-v211227690-10716/), *from the forums* - Adds sound effects to docking. Check the thread for alternative sounds.
 * [Texture Unlimited Recolor Depot](https://drive.google.com/uc?id=1CnyojsFQLvxqgmMQs-dhSXfWaZW5xEQJ&export=download), *from this sketchy google drive link found on the forums* - Lets you recolor & make shiny all stock-derived models (cockpits, etc.). 
   * _Note: the linked download is for 1.7.3 ONLY!_
+* [Real Chatterer](https://forum.kerbalspaceprogram.com/index.php?/topic/183083-real-chatterer-v05-173-real-clips-for-chatterer-0997/) - Replaces kerbal gibberish normally played from the Chatterer mod with recordings from real astronauts during their historical missions.
 
 ## §6: Other High-Quality Parts Mods
 
