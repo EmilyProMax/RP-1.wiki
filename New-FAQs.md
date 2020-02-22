@@ -130,7 +130,9 @@ Use a launch clamp that has a generator and fuel pump. It'll keep your charge fr
 
 ## §3: Building Sounding Rockets
 ### Why is my tiny rocket so expensive and takes so long to build?
-You probably didn't [tool your parts](What-is-tooling). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).
+You probably didn't [tool your parts](What-is-tooling%3F). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).
+
+If you've tooled all your parts and you have a few points in the KCT and your rockets still seem like they're taking forever (more than 6 months is way too long), then either you're using horribly inefficient designs or you're trying to do contracts that you don't have the tech for level. Check out some real-life rocket designs & take note of which engines they used ([this Wikipedia page is a good start](https://en.wikipedia.org/wiki/List_of_United_States_rockets)) or attempt easier contracts while you await better tech.
 
 ### Why are these parts so costly to unlock?
 Entry costs are paid to unlock items for use in the VAB. Entry costs are modified by other items, for example, if you unlock a procedural Tank I, Tank II will be cheaper. This is true for many parts, especially for engines that were historically used together. Unlocking the RD108 will make the RD107 far far cheaper (180,000 funds down to 10,000), and vice-versa. Unlocking the LR-89 will make the LR-105 free. Sometimes, there is shared technology between multiple parts. the Nike, GCRC, and Castor solid rocket boosters all share an entry cost modifier for being hollow solid motors. Unlocking any one of those reduces the cost of the others.
