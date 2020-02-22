@@ -112,7 +112,9 @@ If you wish to add back certain parts, add this to a .cfg file somewhere. If you
 `}`
 
 ### Why are there deprecated tank parts?
-We used to have a bunch of different parts that were Tank-I, Tank-II, Tank-III, etc. and also Service Module-I, Service Module-II, etc. Now, we have a single Tank part which can be configured to change tankage level and a single Service Module which can also be configured. However, rather than delete the old parts, they were marked as "Deprecated" and left in the game. This way, old rocket designs aren't broken. However, they're marked as deprecated to let you know they're not worth using any more. Use alt+click on the part if you have Janitors Closet installed to hide them. 
+RP-0 is a work in progress and probably always will be.  An old save can still be used through the changes if some part we intend to no longer use are left in place and marked ([Deprecated](https://en.wikipedia.org/wiki/Deprecation)).
+
+We used to have a bunch of different parts that were Tank-I, Tank-II, Tank-III, etc. and also Service Module-I, Service Module-II, etc. Now, we have a single Tank part which can be configured to change tankage level and a single Service Module which can also be configured. However, rather than delete the old parts, they were marked as "Deprecated" and left in the game. This way, old rocket designs aren't broken. However, they're marked as deprecated to let you know they're not worth using any more. Use alt+click on the part if you have Janitors Closet installed to hide them.
 
 ### There's a ton of duplicate engines. How can I clean this up?
 Install [ROEngines](https://github.com/KSP-RO/ROEngines). It's in the mod list.
