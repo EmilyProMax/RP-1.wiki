@@ -121,7 +121,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
    * RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install. The guide is in the sidebar if you need to find it later.
 * PlanetShine - Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
 * [KSP-EngineLight](https://github.com/tatjam/KSP-EngineLight/releases), *from github release* - Makes engines light up nearby surfaces when firing. Don't use Engine Lighting Relit, it produces terrible log spam.
-* [KS3P](https://spacedock.info/mod/1618/KS3P), *from Spacedock, v6.1* - Beautiful, lightweight post-processing. Press Alt+3 to access the in-depth options menu.
+* [KS3P](https://github.com/c1usta/KS3P/releases), *from c1usta's fork, v6.1 patch 1* - Beautiful, lightweight post-processing. Press Alt+3 to access the in-depth options menu.
 * TextureReplacer (not Texture Replacer Replaced): Required for some mods such as skyboxes. Do not install unless it's a pre-requisite for another mod.
 * Distant Object Enhancement, RSS Conf: Makes ships and distant planets look better.
 * CollisionFX-Updated - Sparks and stuff when you bash into things. Can be a source of log spam.
