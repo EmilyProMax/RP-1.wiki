@@ -206,7 +206,7 @@ You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SP
 
 ## §6: Advanced Questions
 ### Why did I lose all my avionics control on my lunar probe?
-Some types of avionics are radio-based systems and only function near the earth (generally, below GEO altitude). Make sure you're using Deep Space or similar types of avionics if you're going further than that.
+Some types of avionics are radio-based systems and only function near the earth, aka Space Low (GEO altitude and slightly above). Make sure you're using Deep Space or similar types of avionics if you're going further than that. 
 
 ### How do I build another pad at the same VAB?
 At the bottom of the KCT menu there's an indicator that tells you what launch pad you're on. Press the new button next to it to build another. There is a long-standing visual-only bug where it estimates the time to build a new pad in _years_ instead of _days_. Ignore this, it won't take a century to build a new launch pad.
