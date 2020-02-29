@@ -72,11 +72,11 @@ _Note: while none of these are required, the game is balanced around using proce
     * Note: you will need B9PartSwitch and Patch Manager, it is easiest to install them via CKAN.
     * Wait, [I don't want to remove all my engines](https://github.com/KSP-RO/ROEngines#where-are-my-parts)!
 
-* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from github release* - Remodels all stock-derived parts, looks way better. 
+* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from github release* - Remodels all stock-derived parts, looks way better. **Note the proper versions below**.
 
    * _Note: Conflicts with Ven's Stock Revamp, a dependency of RP-1; so some hoops are involved._
-   * For KSP 1.6: install ReStock 0.1.3 from Github. Then delete GameData/VenStockRevamp and replace by [this version](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) (🚧 FIXME: dead link! 🚧)
-   * For KSP 1.7: install ReStock 0.1.4 from Github. You should already have VSR 1.13.0 from CKAN; delete GameData/VenStockRevamp/PathPatches and GameData/VenStockRevamp/Squad/data
+   * For KSP 1.6: install **ReStock 0.1.3** from Github. Then delete GameData/VenStockRevamp and replace by [this version](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) (🚧 FIXME: dead link! 🚧)
+   * For KSP 1.7: install **ReStock 0.1.4** from Github. You should already have VSR 1.13.0 from CKAN; delete GameData/VenStockRevamp/PathPatches and GameData/VenStockRevamp/Squad/data
 
 
 ## §3: Essential Gameplay Overhauls
