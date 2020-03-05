@@ -63,7 +63,7 @@ First: make sure you've read the installation guide _CAREFULLY_ and followed it 
 Also, don't assume that everything got installed right--sometimes CKAN rolls installation back without the user noticing. Most of the time, if you can't find KRASH/StageRecovery/etc in your toolbar, it's because it's simply not installed. Check your GameData folder first.
 
 ### What versions of KSP are supported by RP-1? 
-RP-1 v1.2 supports 1.6.1 and 1.7.3. Documentation and support is best for 1.6.1 at the moment, although 1.7.3 is recommended for its better performance if you are willing to do some work and creative problem solving. RP-1 v1.1 supported 1.3.1. There are no plans to support 1.8.1 or higher at this time. 
+RP-1 v1.2 supports 1.6.1 and 1.7.3. Documentation and support is best for 1.6.1 at the moment, although 1.7.3 is recommended for its better performance if you are willing to do some work and creative problem solving. RP-1 v1.1 supported 1.3.1.
 
 ### How do I properly install a mod from Github? 
 Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link in case you can't find it.
