@@ -167,7 +167,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * [KSPWheel](https://github.com/shadowmage45/KSPWheel/releases), *from github release* - Make wheels work better.
 * Kronal Vessel Viewer - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right.
 * NEBULA Decals - A nice decal mod. Requires only a little bit of configuration to add custom decals. You'll need Tweakscale to make full use of it. Tweakscale isn't generally recommended for use with RO, but if you're cautious about what you tweak you should be fine.
-* Project Manager - Automatically numbers your missions and renames vessels to match.
+* Project Manager - Automatically numbers your missions and renames vessels to match. (Note: this breaks MechJeb's per-Vessel settings)
 * RCS Build Aid - Balance of thrusters is even more important at this scale. RCS Build Aid helps visualize the forces and torques your RCS and engines exert on your rocket.
 * Science Situation Info - Very useful mod that tells you the different places the science parts can be used. With the new science system in RP-1, this is very useful. Not required if you're using Kerbalism, science parts will automatically collect science where it is available.
 * Ship Manifest - This makes it easier to access the various parts of your ships and to keep track of stored science and life support resources.
