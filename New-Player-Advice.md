@@ -19,7 +19,7 @@ There's nothing wrong with grinding sounding rocket or satellite contracts while
 ### Do – Tool all your procedural parts, and reuse previously tooled diameters.  
 Tooling is critical to speeding up rocket production.  To keep a lid on costs, reuse existing diameters as much as possible in new rocket designs.  My early rockets tend to feature 0.38 m and 1.7 m diameters, since those are the diameters needed for early probe cores, parachutes, and engines.  Even when I'm further in a career with larger rockets, I'll still frequently use that 1.7 m tank diameter (as either Tank II or Tank III) as part of a liquid-fueled booster or upper stage.
 ### Do – Build multiple launch pads, and use the smallest one for your rocket.  
-Using a launch pad that's unnecessarily large (such as a 150-ton pad for a 50-ton rocket) adds cost and rollout time.  And if you're no longer using a small pad, upgrade it to a useful size!     
+Using a launch pad that's unnecessarily large (such as a 150-ton pad for a 50-ton rocket) increases rollout cost and time as well as maintenance costs.  And if you're no longer using a small pad, you can always get rid of it by clicking the "Dismantle" button in KCT window.     
 ### Do – Learn to use real life techniques.  
 Spin stabilization of upper stages in early career is helpful, and was done in real life.  Hot staging, separation motors, and RCS are all used to address ullage in real designs, and can help you too.  There are lots of good resources online.
 ### Do – See how others do it to pick up more tips and techniques.  
