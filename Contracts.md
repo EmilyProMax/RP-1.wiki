@@ -6,5 +6,7 @@ The initial contracts are quite straightforward. comparatively soon there will b
 
 The big first step is to accept the **first orbital contract**. Once you accept this, sounding rocket contracts are gone. The payout of the first orbit contract are not that high, the big money is the one that only appears after you completed the first orbit: **scientific orbit**
 
+## Contract Completion
 
+Note that some contracts may not complete as intended. For example, with Kerbalism, science is only marked as complete (for contract purposes) after ~90% of the science is complete. If a contract stipulates 14 days' endurance and "transmit radiation detection science", contract completion will not trigger as it should. In this case, we recommend going to the debug menu (alt-F12), going to the contracts tab, to the active subtab, and completing the contract that way.
 
