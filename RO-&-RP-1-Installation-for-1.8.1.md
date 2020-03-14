@@ -39,7 +39,7 @@ _Note: do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
 4. Via CKAN, install Real Solar System and its dependencies. 
 5. Via CKAN, install Realism Overhaul and its dependencies. 
    * Be sure to select FAR Continued.
-   * Be sure to select SmokeScreen - Realism Overhaul.
+   * Be sure to select SmokeScreen.
 6. Launch KSP and make sure everything works.
 
 ### Realistic Progression One Installation
