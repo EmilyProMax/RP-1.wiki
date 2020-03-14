@@ -32,20 +32,20 @@ _Note: This is a guide for KSP 1.8.1. If you wish to install on a different vers
 
 2. Delete all _files_ out of the Ships folder and subdirectories (including those inside @thumbs), but leave the _folders_. This is because CKAN is dumb and we need to fix its stupid hangups about things that don't matter.
 3. Install CKAN and point it at your new KSP 1.8.1 install.
-4. Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6, 1.5, 1.4, and 1.3. 🚧 SCREENSHOT NEEDED HERE 🚧
 
 ### Realism Overhaul Installation
 _Note: do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** allow CKAN to install recommendations/suggestions._
 
-5. Via CKAN, install Real Solar System and its dependencies. 
-6. Via CKAN, install Realism Overhaul and its dependencies. 
+4. Via CKAN, install Real Solar System and its dependencies. 
+5. Via CKAN, install Realism Overhaul and its dependencies. 
    * Be sure to select FAR Continued.
    * Be sure to select SmokeScreen - Realism Overhaul.
-7. Launch KSP and make sure everything works.
+6. Launch KSP and make sure everything works.
 
 ### Realistic Progression One Installation
 _Note: if you wish to play RP-1, the career mod for RSS+RO, follow these steps. Otherwise, if you wish to play RO without RP-1, ignore steps 8-10 and jump to step 11._
- 
+
+7. Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6, 1.5, 1.4. 🚧 SCREENSHOT NEEDED HERE 🚧 
 8. Via CKAN, install Realistic Progression One and its dependencies. 
 9. Close CKAN, then go into your GameData folder and COMPLETELY DELETE the RP-0 folder.
 10. Install RP-1 1.8-TEST branch from Github: https://github.com/KSP-RO/RP-0/tree/1.8-TEST
