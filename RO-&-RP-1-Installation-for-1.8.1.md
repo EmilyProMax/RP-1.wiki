@@ -61,7 +61,7 @@ If you want to clean up your parts list in the VAB, follow these steps:
 ### Install Scatterer and RSSVE
 Download and install:
 
-* RSSVE 1.6.1-RC1: https://github.com/jrodrigv/RSSVE/releases
+* RSSVE 1.7.3-RC1: https://github.com/KSP-RO/RSSVE/releases/tag/1.7.3-RC1
 * EVE 1.8.0-2: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
 * K3SP 6.1.2 Beta 3: https://github.com/c1usta/KS3P/releases
 * Scatterer 0.55: https://github.com/LGhassen/Scatterer/releases
