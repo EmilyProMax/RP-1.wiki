@@ -19,6 +19,7 @@ It may also be wise to keep a backup copy before each major set of changes.
 **2. Optional Instructions**
 * [Hide Unconfigured Parts](#hide-unconfigured-parts)
 * [Install Scatterer and RSSVE](#install-scatterer-and-rssve)
+* [Install ROFamily Mods](#install-rofamily-mods)
 
 ## §1: Main Installation Instructions
 
@@ -56,7 +57,7 @@ _Note: if you wish to play RP-1, the career mod for RSS+RO, follow these steps. 
 ### Hide Unconfigured Parts
 If you want to clean up your parts list in the VAB, follow these steps:
 
-12. Make empty folders called NoNonRO, NoNonRP0, and NoNonProc in your GameData folder.
+12. Make empty folders called NoNonRO, NoNonRP0, and NoNonProc in your GameData folder. 🚧 NONONPROC PR HASN'T BEEN MERGED YET 🚧
 
 ### Install Scatterer and RSSVE
 Download and install:
@@ -65,3 +66,11 @@ Download and install:
 * EVE 1.8.0-2: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
 * K3SP 6.1.2 Beta 3: https://github.com/c1usta/KS3P/releases
 * Scatterer 0.55: https://github.com/LGhassen/Scatterer/releases
+
+### Install ROFamily Mods
+Download and install:
+
+* ROLib from master: https://github.com/KSP-RO/ROLibrary
+* ROEngines from master: https://github.com/KSP-RO/ROEngines
+* ROCapsules from master: https://github.com/KSP-RO/ROCapsules
+* ROTanks from master: https://github.com/KSP-RO/ROTanks
