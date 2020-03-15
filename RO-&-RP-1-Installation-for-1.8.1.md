@@ -70,7 +70,7 @@ Download and install:
 ### Install ROFamily Mods
 Download and install:
 
-* ROLib from master: https://github.com/KSP-RO/ROLibrary
+* ROLib from master: https://github.com/KSP-RO/ROLibrary/tree/1.8
 * ROEngines from master: https://github.com/KSP-RO/ROEngines
 * ROCapsules from master: https://github.com/KSP-RO/ROCapsules
 * ROTanks from master: https://github.com/KSP-RO/ROTanks
