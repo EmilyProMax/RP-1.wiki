@@ -24,8 +24,8 @@ _Note: This is a guide for KSP 1.8.1. If you wish to install on a different vers
 ### Preparing for Installation
 
 1. Install a new copy of KSP 1.8.1. Do not try to install on top of your old modded KSP. 
-    * **NOTE**: If this is a Steam controlled copy rename the game directory (in ...Steam/steamapps/common/) so that further changes do not modify your installation.
-2. Delete all _files_ out of the Ships folder and subdirectories (including those inside @thumbs), but leave the _folders_. This is because CKAN is dumb, and we need to fix its stupid hangups about things that don't matter.
+    * **NOTE**: If this is a Steam controlled copy rename the game directory (in `Steam/steamapps/common/`) so that further changes do not modify your installation.
+2. Delete all _files_ out of the `Ships` folder and subdirectories (including those inside `@thumbs`), but leave the _folders_. This is because CKAN is dumb, and we need to fix its stupid hangups about things that don't matter.
 3. Install CKAN and point it at your new KSP 1.8.1 installation.
 
 ### Main Installation
@@ -72,7 +72,7 @@ If you want to use the latest updates to RO, do the following:
 ### Mods from CKAN
 1. Open CKAN and go to Settings --> CKAN Settings. 
 2. Locate the list of Metadata Repositories and press New.
-3. Select the one called "MechJeb2-dev" and confirm it is added to the list. 
+3. Select the one called `MechJeb2-dev` and confirm it is added to the list. 
 4. Close settings and press the refresh button.
 5. select the following mods:
 
@@ -124,7 +124,7 @@ If you want to use the latest updates to RO, do the following:
 * RSSVE 1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
 	* You'll need to choose between between high res (HR) and low res (LR).
 * RSS 16k textures, from this sketchy link: https://drive.google.com/file/d/1b6jV7Jtosh9VTUajD7W2VfyyBzhp6-v_/view
-	* To install, do **NOT** remove the existing RSS-Textures folder in your GameData first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
+	* To install, do **NOT** remove the existing `RSS-Textures` folder in your `GameData` first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
 * Scatterer 0.055, from release: https://github.com/LGhassen/Scatterer/releases
 * TUFX 1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
 * TU Stock Recolor 0.3.3, from this sketchy link: https://drive.google.com/file/d/1GXjyxHEFhdBYEaFlYWpaXEwOP8QcyoJD/view
