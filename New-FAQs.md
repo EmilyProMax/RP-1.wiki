@@ -15,9 +15,9 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why is it so dark?](#why-is-it-so-dark)
 * [Wait, where are my parts?](#wait-where-are-my-parts)
 * [How do I hide all non-RO/RP0 parts?](#how-do-i-hide-all-non-rorp0-parts)
-* [Why are there deprecated tank parts?](why-are-there-deprecated-tank-parts)
+* [Why are there deprecated tank parts?](#why-are-there-deprecated-tank-parts)
 * [There's a ton of duplicate engines. How can I clean this up?](#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
-* [Why is the tech tree full of empty nodes?](why-is-the-tech-tree-full-of-empty-nodes)
+* [Why is the tech tree full of empty nodes?](#why-is-the-tech-tree-full-of-empty-nodes)
 * [Why am I still in the VAB when I try to launch a rocket?](#why-am-i-still-in-the-vab-when-i-try-to-launch-a-rocket)
 * [I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?](#im-on-the-launchpad-but-my-electric-chargeliquid-oxygen-goes-down-how-do-i-fix-this)
 
