@@ -18,6 +18,12 @@ In the Contract Configurator screen, make sure that all contract packs other tha
 
 Accept the settings, select an appropriate flag and career name, and then start. Once you're in the space center scene, there will be a number of popup windows.  Choose the RP-1 preset in Kerbal Construction Time, then close that window.  Read and then dismiss the note about the retirement dates of your starting astronauts.  
 
+## Choose and Setup your Desired Space Center ##
+**Important.  If you skip this step you will be unable to build vehicles properly, and may have no choice but to start a new game.**
+When you first start RP-1 you have essentially zero infrastructure for constructing rockets.  Even the simplest sounding rocket will take you something like 100 years to complete.  So before you do anything else, you need to pick your starting space center.  By default, this is Kennedy Space Center in Florida.  If you would like to start somewhere else, open the tracking center and select the correct location.
+
+Next, open the KCT window, go to Upgrades, then VAB, and **put at least one upgrade point** into the VAB.
+
 ### Don't Let KRASH Spend All Your Money
 
 Go into KRASH (on the bottom toolbar in the space center) and either set all costs to free or copy over the settings from the [RP-1 config](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg) into a new custom setting, since those still won't automatically copy over for most players. 
