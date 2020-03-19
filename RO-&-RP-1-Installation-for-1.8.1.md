@@ -1,76 +1,128 @@
-Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. 
-
-Please carefully read and follow every word of this detailed guide. RSS/RO/RP-1 is complex and fragile. Not following this guide to the letter will break things and make you very frustrated.
-
-You will be using CKAN as a tool to aid installation. While you're installing really important stuff (RSS/RO/RP-1) CKAN will suggest extra "recommended" and "suggested" mods for you to install along with them. Do **NOT** let it install those mods yet! Instead, write down which ones look interesting, we'll come back to them later.
-
-Again, **DO NOT EVER** allow CKAN to install _recommended_ and _suggested_ mods. When it asks you if you want to install these, deselect all options.
-
-It may also be wise to keep a backup copy before each major set of changes.
+Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. This document is a work in progress. Currently, it is written by Neph just jotting down what he is doing. All content is likely to change once RP-1 & associated mods are properly released for 1.8.
 
 ### Table of Contents
 
 **1. Main Installation Instructions**
 
-* [Preparing a New Install](#preparing-a-new-install)
-* [Realism Overhaul Installation](#realism-overhaul-installation)
-* [Realistic Progression One Installation](#realistic-progression-one-installation)
+* [Preparing a New Install](#preparing-for-Installation)
+* [Main Installation](#main-installation)
+* [Updating to Development Builds](#updating-to-development-rp-1)
 
 **2. Optional Instructions**
 * [Hide Unconfigured Parts](#hide-unconfigured-parts)
-* [Install Scatterer and RSSVE](#install-scatterer-and-rssve)
-* [Install ROFamily Mods](#install-rofamily-mods)
+
+**3. Extra Mod Installation**
+* [Mods From CKAN](#essential-mods-from-ckan)
+* [Kerbalism Components](#kerbalism-components)
+* [RO Family Mods](#ro-family-mods)
+* [Visual Mods](#visual-mods)
 
 ## §1: Main Installation Instructions
 
 _Note: This is a guide for KSP 1.8.1. If you wish to install on a different version, you will need a different guide._
 
-### Preparing a New Install
+### Preparing for Installation
 
 1. Install a new copy of KSP 1.8.1. Do not try to install on top of your old modded KSP. 
+    * **NOTE**: If this is a Steam controlled copy rename the game directory (in ...Steam/steamapps/common/) so that further changes do not modify your installation.
+2. Delete all _files_ out of the Ships folder and subdirectories (including those inside @thumbs), but leave the _folders_. This is because CKAN is dumb, and we need to fix its stupid hangups about things that don't matter.
+3. Install CKAN and point it at your new KSP 1.8.1 installation.
 
-    * **NOTE**: If this is a Steam controlled copy rename the game directory (in ...Steam/steamapps/common/) so that further changes do not modify your install.
+### Main Installation
+_Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** allow CKAN to install recommendations/suggestions._
 
-2. Delete all _files_ out of the Ships folder and subdirectories (including those inside @thumbs), but leave the _folders_. This is because CKAN is dumb and we need to fix its stupid hangups about things that don't matter.
-3. Install CKAN and point it at your new KSP 1.8.1 install.
-
-### Realism Overhaul Installation
-_Note: do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** allow CKAN to install recommendations/suggestions._
-
-4. Via CKAN, install Real Solar System and its dependencies. 
-5. Via CKAN, install Realism Overhaul and its dependencies. 
+4. Via CKAN, select Real Solar System and its dependencies. Don't install yet.
+   * Select the texture set you want. If you intend on replacing textures with UHD ones later, just grab the lowest-resolution pack. 
+5. Via CKAN, select Realism Overhaul and its dependencies. 
    * Be sure to select FAR Continued.
-   * Be sure to select SmokeScreen.
-6. Launch KSP and make sure everything works.
+   * Be sure to select SmokeScreen Extended (non-RO version).
 
-### Realistic Progression One Installation
-_Note: if you wish to play RP-1, the career mod for RSS+RO, follow these steps. Otherwise, if you wish to play RO without RP-1, ignore steps 8-10 and jump to step 11._
+_Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NOW**. Install the mods you have selected in CKAN. You are done. You may now go look through the [recommended extra mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods-v1.8.1). Otherwise, continue reading._
 
-7. Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6, 1.5, 1.4. 🚧 SCREENSHOT NEEDED HERE 🚧 
-8. Via CKAN, install Realistic Progression One and its dependencies. 
-9. Close CKAN, then go into your GameData folder and COMPLETELY DELETE the RP-0 folder.
-10. Install RP-1 1.8-TEST branch from Github: https://github.com/KSP-RO/RP-0/tree/1.8-TEST
+6. Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6, 1.5, 1.4.
+7. Via CKAN, select Realistic Progression One and its dependencies. 
+   * Be sure to select Custom Barn Kit - RO Build.
+8. Press install to install all the mods in your change set now. Do **NOT** let CKAN install any "Recommendations" or "Suggestions". Deselect all those before you continue.
+
+### Updating to Development RP-1
+_Note: This is required for now, but once RP-1 is released for 1.8 it will be strictly optional._
+
+9. Once all mods are installed, close CKAN, then go into your `GameData` folder and **COMPLETELY DELETE** the `RP-0` folder.
+10. Install RP-1 dev build for 1.8 from Github branch: https://github.com/nepphhh/RP-0/tree/1.8-dev
+	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
 11. Launch KSP and make sure everything works.
 
-## 2: Optional Instructions
+## §2: Optional Instructions
 
 ### Hide Unconfigured Parts
-If you want to clean up your parts list in the VAB, follow these steps:
+If you want to clean up your parts list in the VAB, do the following:
 
-12. Make empty folders called NoNonRO, NoNonRP0, and NoNonProc in your GameData folder. 🚧 NONONPROC PR HASN'T BEEN MERGED YET 🚧
+12. Make empty folders called NoNonRO, NoNonRP0, and NoNonProc in your GameData folder.
 
-### Install Scatterer and RSSVE
-Download and install:
+## Get the Latest Realism Overhaul
+If you want to use the latest updates to RO, do the following: 
 
-* RSSVE 1.7.3-RC1: https://github.com/KSP-RO/RSSVE/releases/tag/1.7.3-RC1
-* EVE 1.8.0-2: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
-* K3SP 6.1.2 Beta 3: https://github.com/c1usta/KS3P/releases
-* Scatterer 0.55: https://github.com/LGhassen/Scatterer/releases
+13. Go into your `GameData` folder and **COMPLETELY DELETE** the `RealismOverhaul` folder.
+14. Install RO from Github branch: https://github.com/KSP-RO/RealismOverhaul
+	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
+	* You only need to put the `RealismOverhaul` folder into your `GameData`, not the `EngineGroupController` folder.
 
-### Install ROFamily Mods
-Download and install:
+## §3: Additional Mod Installation
 
-* ROLib from master: https://github.com/KSP-RO/ROLibrary/tree/1.8
-* ROEngines from master: https://github.com/KSP-RO/ROEngines
-* ROCapsules from master: https://github.com/KSP-RO/ROCapsules
-* ROTanks from master: https://github.com/KSP-RO/ROTanks
+### Mods from CKAN
+1. Open CKAN and go to Settings --> CKAN Settings. 
+2. Locate the list of Metadata Repositories and press New.
+3. Select the one called "MechJeb2-dev" and confirm it is added to the list. 
+4. Close settings and press the refresh button.
+5. select the following mods:
+
+* B9 Aerospace Procedural Wings (Fork)
+* KRASH
+* KSP Wheel
+* Mechjeb 2 - DEV RELEASE
+* Persistent Rotation
+* Procedural Parts v2.0
+* RealAntennas
+* RSS DateTime Formatter
+* Semi-Saturable Reaction Wheels
+* Textures Unlimited
+
+6. Install the selected mods. Ignore the suggestions & recommendations for now.
+
+### Kerbalism Components
+7. Are you _suuuure_ you know how to install from Github? If not, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
+8. Download and install:
+
+* Kerbalism 1.7, from release: https://github.com/Kerbalism/Kerbalism/releases
+  * You just need the `Kerbalism` folder.
+* ROKerbalism, from master: https://github.com/Standecco/ROKerbalism
+  * You just need the `KerbalismConfig` folder.
+  
+### RO Family Mods
+9. Download and install:
+
+* ROLib, from master: https://github.com/KSP-RO/ROLibrary/tree/1.8
+* ROEngines, from master: https://github.com/KSP-RO/ROEngines
+* ROCapsules, from master: https://github.com/KSP-RO/ROCapsules
+* ROTanks, from master: https://github.com/KSP-RO/ROTanks
+
+### Other Mods
+10. Download and install:
+
+* Principia, see the link at the top of the README: https://github.com/mockingbirdnest/Principia/blob/master/README.md
+* TestLite, from this sketchy link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza9Pm3ulkeKq7g
+
+
+### Visual & Sound Mods
+11. Download and install:
+
+* AudioMuffler 2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
+* EVE 1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
+* PlanetShine 0.2.6.55, from release: https://github.com/prestja/ksp-planetshine/releases/
+* RSSVE 1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
+	* You'll need to choose between between high res (HR) and low res (LR).
+* RSS 16k textures, from this sketchy link: https://drive.google.com/file/d/1b6jV7Jtosh9VTUajD7W2VfyyBzhp6-v_/view
+	* To install, do **NOT** remove the existing RSS-Textures folder in your GameData first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
+* Scatterer 0.055, from release: https://github.com/LGhassen/Scatterer/releases
+* TUFX 1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
+* TU Stock Recolor 0.3.3, from this sketchy link: https://drive.google.com/file/d/1GXjyxHEFhdBYEaFlYWpaXEwOP8QcyoJD/view
