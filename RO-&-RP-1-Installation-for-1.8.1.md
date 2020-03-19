@@ -81,7 +81,6 @@ If you want to use the latest updates to RO, do the following:
 * KSP Wheel
 * Mechjeb 2 - DEV RELEASE
 * Persistent Rotation
-* Procedural Parts v2.0
 * RealAntennas
 * RSS DateTime Formatter
 * Semi-Saturable Reaction Wheels
