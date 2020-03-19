@@ -81,6 +81,7 @@ If you want to use the latest updates to RO, do the following:
 * B9 Partswitch
 * KRASH
 * KSP Wheel
+* Kerbal Engineer Redux
 * Mechjeb 2 - DEV RELEASE
 * Persistent Rotation
 * Procedural Fairings
