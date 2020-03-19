@@ -51,19 +51,20 @@ _Note: This is required for now, but once RP-1 is released for 1.8 it will be st
 10. Install RP-1 dev build for 1.8 from Github branch: https://github.com/nepphhh/RP-0/tree/1.8-dev
 	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
 11. Launch KSP and make sure everything works.
+12. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
 
 ## §2: Optional Instructions
 
 ### Hide Unconfigured Parts
 If you want to clean up your parts list in the VAB, do the following:
 
-12. Make empty folders called NoNonRO, NoNonRP0, and NoNonProc in your GameData folder.
+13. Make empty folders called NoNonRO, NoNonRP0, and NoNonProc in your GameData folder.
 
 ## Get the Latest Realism Overhaul
 If you want to use the latest updates to RO, do the following: 
 
-13. Go into your `GameData` folder and **COMPLETELY DELETE** the `RealismOverhaul` folder.
-14. Install RO from Github branch: https://github.com/KSP-RO/RealismOverhaul
+14. Go into your `GameData` folder and **COMPLETELY DELETE** the `RealismOverhaul` folder.
+15. Install RO from Github branch: https://github.com/KSP-RO/RealismOverhaul
 	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
 	* You only need to put the `RealismOverhaul` folder into your `GameData`, not the `EngineGroupController` folder.
 
@@ -117,13 +118,14 @@ If you want to use the latest updates to RO, do the following:
 ### Visual & Sound Mods
 11. Download and install:
 
-* AudioMuffler 2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
-* EVE 1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
-* PlanetShine 0.2.6.55, from release: https://github.com/prestja/ksp-planetshine/releases/
-* RSSVE 1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
+* AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
+* Distanct Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
+* EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
+* PlanetShine v0.2.6.55, from release: https://github.com/prestja/ksp-planetshine/releases/
+* RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
 	* You'll need to choose between between high res (HR) and low res (LR).
 * RSS 16k textures, from this sketchy link: https://drive.google.com/file/d/1b6jV7Jtosh9VTUajD7W2VfyyBzhp6-v_/view
 	* To install, do **NOT** remove the existing `RSS-Textures` folder in your `GameData` first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
-* Scatterer 0.055, from release: https://github.com/LGhassen/Scatterer/releases
-* TUFX 1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
-* TU Stock Recolor 0.3.3, from this sketchy link: https://drive.google.com/file/d/1GXjyxHEFhdBYEaFlYWpaXEwOP8QcyoJD/view
+* Scatterer v0.055, from release: https://github.com/LGhassen/Scatterer/releases
+* TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
+* TU Stock Recolor v0.3.3, from this sketchy link: https://drive.google.com/file/d/1GXjyxHEFhdBYEaFlYWpaXEwOP8QcyoJD/view
