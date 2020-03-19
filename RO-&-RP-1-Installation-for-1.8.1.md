@@ -101,6 +101,8 @@ If you want to use the latest updates to RO, do the following:
 ### RO Family Mods
 9. Download and install:
 
+* Procedural Fairings, from master: https://github.com/KSP-RO/ProceduralFairings
+* Procedural Parts, from master: https://github.com/KSP-RO/ProceduralParts
 * ROLib, from master: https://github.com/KSP-RO/ROLibrary/tree/1.8
 * ROEngines, from master: https://github.com/KSP-RO/ROEngines
 * ROCapsules, from master: https://github.com/KSP-RO/ROCapsules
