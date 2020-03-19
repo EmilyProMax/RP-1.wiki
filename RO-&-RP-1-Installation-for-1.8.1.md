@@ -78,6 +78,7 @@ If you want to use the latest updates to RO, do the following:
 5. select the following mods:
 
 * B9 Aerospace Procedural Wings (Fork)
+* B9 Partswitch
 * KRASH
 * KSP Wheel
 * Mechjeb 2 - DEV RELEASE
