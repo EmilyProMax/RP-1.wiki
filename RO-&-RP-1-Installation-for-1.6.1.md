@@ -1,5 +1,7 @@
 Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.6.1.
 
+At this point, however, we strongly recommend using a 1.7.3 installation, a guide for which can be found [here](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.7.3).
+
 Please carefully read and follow every word of this detailed guide. RSS/RO/RP-1 is complex and fragile. Not following this guide to the letter will break things and make you very frustrated.
 
 You will be using CKAN as a tool to aid installation. While you're installing really important stuff (RSS/RO/RP-1) CKAN will suggest extra "recommended" and "suggested" mods for you to install along with them. Do **NOT** let it install those mods yet! Instead, write down which ones look interesting, we'll come back to them later.
