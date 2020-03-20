@@ -199,7 +199,7 @@ After that burn, you'll want to raise your perigee until your orbital period is 
 Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB.
 
 ### I recovered my plane but it says it's too big to fly again?
-Sometimes this happens when using parachutes. Use the edit function of KCT (in the * menu next to that vehicle) and press "B" to move it back down. If your plane's pointing up, rotate it back to horizontal. Make sure to extend your landing gear if they're closed!
+Sometimes this happens when using parachutes. Use the edit function of KCT (in the * menu next to that vehicle) and press "B" to move it back down (this is a shortcut provided by Editor Extensions, which you should totally download if you haven't already). If your plane's pointing up, rotate it back to horizontal. Make sure to extend your landing gear if they're closed!
 
 ### Why does KCT edit say I've made expensive changes when I haven't touched anything?
 You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SPH to check what they are. Tooling all parts will make sure that a 0% edited vehicle is considered 0% edited. This is not intended behavior, and fixing this is on the to-do list.
