@@ -83,6 +83,7 @@ If you want to use the latest updates to RO, do the following:
 * KSP Wheel
 * Kerbal Engineer Redux
 * Mechjeb 2 - DEV RELEASE
+* PatchManager
 * Persistent Rotation
 * Procedural Fairings
 * Procedural Parts v2
