@@ -113,6 +113,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
   * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
 * kOS - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 * KSC Switcher - Allows you to change your launch site from the default (Kennedy Space Center).
+* NavHud - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing and also has alignment indicator for docking.
 * Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
 * Connected Living Space - Improves the way that living areas for astronauts are calculated. The version installed by CKAN has a long standing bug that prevents crew transfer after docking. Consider using the [fixed version by taniwha](https://github.com/taniwha/ConnectedLivingSpace).
   * Note: CLS's status on this list is under review. Maybe hold off on installing it for a bit.
@@ -157,6 +158,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * InternalRCS - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
 
 ## §7: Quality-of-Life Mods
+* AtmosphereAutopilot - Makes flying planes a lot easier and more fun
 * Extended information about scientific experiments in VAB - Does exactly what it says on the tin. Since RP-1 rebalances science collection, this might come in useful so you don't add useless experiments to your probe.
 * Kerbal Alarm Clock - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
 * Kerbal Engineer Redux - Get all of the important readouts on your vessel. dV calculations are not as trustworthy as MechJeb, but KER adds a number of useful overlays to the VAB. 
