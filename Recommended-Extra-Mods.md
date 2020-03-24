@@ -38,12 +38,9 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
 
 * RSS DateTime Formatter - Displays dates as properly-formatted dates, e.g. "4 October, 1957". Without this, dates will be displayed in the stock "Day 23 Year 3" format.
 
-* Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
-
 * Persistent Rotation - Persistent rotation through timewarp and for unloaded vessels. Doesn't just add challenge, it's fairly critical for executing some historical missions (and thus, can be very helpful in the early game). Examples include spin-stabilized lunar orbiters like the US launched in the early 1960s.
 
-* Connected Living Space - Improves the way that living areas for astronauts are calculated. The version installed by CKAN has a long standing bug that prevents crew transfer after docking. Consider using the [fixed version by taniwha](https://github.com/taniwha/ConnectedLivingSpace).
-  * Note: CLS's status on this list is under review. Maybe hold off on installing it for a bit.
+  * Note: Principia users shouldn't install this because rotation is handled by Principia itself
 
 * Mechjeb - Besides the CRITICALLY ESSENTIAL dV/staging readouts in the VAB (both stock and KER's dV calculations fail when modeling real fuels), Mechjeb's PVG (Primer Vector Guidance), developed for RSSRO/RP-1, is an extremely powerful tool for optimally guiding your rockets into orbit. PVG isn't perfect, but it's close to it. 
   * For best results, install the Mechjeb PVG Dev version by [going in your CKAN settings](https://github.com/MuMech/MechJeb2#via-ckan) and adding Mechjeb-Dev as a metadata source before installing it.
@@ -115,6 +112,9 @@ _Note: while Principia may be too big of a departure from the simple stock syste
   * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
 * kOS - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 * KSC Switcher - Allows you to change your launch site from the default (Kennedy Space Center).
+* Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
+* Connected Living Space - Improves the way that living areas for astronauts are calculated. The version installed by CKAN has a long standing bug that prevents crew transfer after docking. Consider using the [fixed version by taniwha](https://github.com/taniwha/ConnectedLivingSpace).
+  * Note: CLS's status on this list is under review. Maybe hold off on installing it for a bit.
 
 ## §5: Pretty Graphics & Sound Mods
 * [Scatterer + RSSVE](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide), *just... read the link* - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
