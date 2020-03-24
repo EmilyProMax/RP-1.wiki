@@ -11,3 +11,7 @@ Also an RP-0 run, Cosmonaut Crash's career has produced an incredible and length
 ### [Gazpachian's RP-1 Career](https://www.youtube.com/playlist?list=PLU7wQ4eJKCc-puwyRFE66f5azc0JoSTU7)
 
 A new and (as of Q4 2019) actively produced series based on getting through the early suborbital rocketry phase as rapidly as possible so you can get on to the good stuff. Based on [this guide](https://pastebin.com/Y3rTQm4g). This is an excellent and brief series for those trying to get their first or second career off the ground.
+
+### [Justin Bright's RP-1 Career](https://www.youtube.com/playlist?list=PLNDuU-8x2SmxAsmDO44ex66Av58qiuZZB)
+
+An ongoing RP-1 career focused on the new player experience. This series is near real-time and provides commentary on the additional things you need to learn to play an RP-1 career compared to a stock career. Justin draws from other guides and the community for lessons, but tries to break down this information in an accessible way. He also includes brief historical bits of context for why to use certain design philosophies at various points in career progression.
