@@ -1,3 +1,6 @@
+# WIP Unsupported Documentation
+**This document is an initial pass and still being worked out.  Do not consider it official.  It should only be attempted if you already know what you are doing.**
+
 Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. This document is a work in progress. Currently, it is written by Neph just jotting down what he is doing. All content is likely to change once RP-1 & associated mods are properly released for 1.8.
 
 ### Table of Contents
