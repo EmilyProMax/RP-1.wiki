@@ -111,6 +111,7 @@ If you want to use the latest updates to RO, do the following:
 * ROEngines, from master: https://github.com/KSP-RO/ROEngines
 * ROCapsules, from master: https://github.com/KSP-RO/ROCapsules
 * ROTanks, from master: https://github.com/KSP-RO/ROTanks
+* ROSolar, from master: https://github.com/KSP-RO/ROSolar
 
 ### Other Mods
 10. Download and install:
