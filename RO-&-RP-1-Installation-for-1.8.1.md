@@ -107,7 +107,7 @@ If you want to use the latest updates to RO, do the following:
 ### RO Family Mods
 9. Download and install:
 
-* ROLib, from master: https://github.com/KSP-RO/ROLibrary/tree/1.8
+* ROLib, from **1.8 branch**: https://github.com/KSP-RO/ROLibrary/tree/1.8
 * ROEngines, from master: https://github.com/KSP-RO/ROEngines
 * ROCapsules, from master: https://github.com/KSP-RO/ROCapsules
 * ROTanks, from master: https://github.com/KSP-RO/ROTanks
