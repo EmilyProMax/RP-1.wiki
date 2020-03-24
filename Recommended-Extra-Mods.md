@@ -74,6 +74,7 @@ _Note: while none of these are required, the game is balanced around using proce
    * _Note: Conflicts with Ven's Stock Revamp, a dependency of RP-1; so some hoops are involved._
    * For KSP 1.6: install **ReStock 0.1.3** from Github. Then delete GameData/VenStockRevamp and replace by [this version](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) (🚧 FIXME: dead link! 🚧)
    * For KSP 1.7: install **ReStock 0.1.4** from Github. You should already have VSR 1.13.0 from CKAN; delete GameData/VenStockRevamp/PathPatches and GameData/VenStockRevamp/Squad/data
+   * Restock versions meant for KSP 1.8+ are currently unsupported by RO
 
 
 ## §3: Essential Gameplay Overhauls
