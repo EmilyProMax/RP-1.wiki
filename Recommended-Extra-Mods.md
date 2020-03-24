@@ -113,7 +113,6 @@ _Note: while Principia may be too big of a departure from the simple stock syste
   * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
 * kOS - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 * KSC Switcher - Allows you to change your launch site from the default (Kennedy Space Center).
-* NavHud - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing and also has alignment indicator for docking.
 * Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
 * Connected Living Space - Improves the way that living areas for astronauts are calculated. The version installed by CKAN has a long standing bug that prevents crew transfer after docking. Consider using the [fixed version by taniwha](https://github.com/taniwha/ConnectedLivingSpace).
   * Note: CLS's status on this list is under review. Maybe hold off on installing it for a bit.
@@ -174,6 +173,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * RCS Build Aid - Balance of thrusters is even more important at this scale. RCS Build Aid helps visualize the forces and torques your RCS and engines exert on your rocket.
 * Science Situation Info - Very useful mod that tells you the different places the science parts can be used. With the new science system in RP-1, this is very useful. Not required if you're using Kerbalism, science parts will automatically collect science where it is available.
 * Ship Manifest - This makes it easier to access the various parts of your ships and to keep track of stored science and life support resources.
+* NavHud - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing and also has alignment indicator for docking.
 * WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
 * AECS Motion Suppressor - prevents your control surfaces and aerobrakes from moving in space, also engine gimbal would no longer work if the engine itself is turned off.
 * BetterBurnTime - when you create a node automatically adds a timer that calculates optimal countdown to start your burn, you don't need to manually divide the time to node by half and account for your specific burn times.
