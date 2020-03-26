@@ -1,3 +1,5 @@
+**NOTE**: This page is not yet updated for 1.8.  The install page for 1.8n also includes some of the additional recommended mods.**
+
 If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods. If there's a link, use it; either it's not on ckan, or ckan will give you the wrong version.
 
 **NOTE**: If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
