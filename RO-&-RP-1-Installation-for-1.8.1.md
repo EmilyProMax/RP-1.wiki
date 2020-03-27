@@ -1,7 +1,7 @@
 # WIP Unsupported Documentation
-**This document is an initial pass and still being worked out.  Do not consider it official.  It should only be attempted if you already know what you are doing.**
+**NOTE: Do not consider these instructions official.  Installation should only be attempted if you already know what you are doing.**
 
-Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. This document is a work in progress. Currently, it is written by Neph just jotting down what he is doing. All content is likely to change once RP-1 & associated mods are properly released for 1.8.
+Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. This document is a work in progress. All content is likely to change once RP-1 & associated mods are properly released for 1.8.
 
 ### Table of Contents
 
@@ -18,6 +18,8 @@ Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. Thi
 * [Mods From CKAN](#essential-mods-from-ckan)
 * [Kerbalism Components](#kerbalism-components)
 * [RO Family Mods](#ro-family-mods)
+* [Engine Reliability Models](#engine-reliability-modelse)
+* [Other Optional Mods](#other-optional-mods)
 * [Visual Mods](#visual-mods)
 
 ## §1: Main Installation Instructions
@@ -79,7 +81,6 @@ If you want to use the latest updates to RO, do the following:
 3. Select the one called `MechJeb2-dev` and confirm it is added to the list. 
 4. Close settings and press the refresh button.
 5. select the following mods:
-
 * B9 Aerospace Procedural Wings (Fork)
 * B9 Partswitch
 * KRASH
@@ -94,47 +95,39 @@ If you want to use the latest updates to RO, do the following:
 * RSS DateTime Formatter
 * Semi-Saturable Reaction Wheels
 * Textures Unlimited
-
 6. Install the selected mods. Ignore the suggestions & recommendations for now.
 
 ### Kerbalism Components
 7. Are you _suuuure_ you know how to install from Github? If not, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
 8. Download and install:
-
-* Kerbalism 3.7 (From CKAN) and ROKerbalism, from master: https://github.com/Standecco/ROKerbalism
-  * You need both the `Kerbalism` and the `KerbalismConfig` folder from this source. 
+* Kerbalism and ROKerbalism, from master: https://github.com/Standecco/ROKerbalism
+  * You need both the `Kerbalism` and the `KerbalismConfig` folder from this source. Don't install Kerbalism from CKAN; it doesn't seem to work in 1.8 with ROK.
   
 ### RO Family Mods
 9. Download and install:
+* ROLib, from `1.8` branch: https://github.com/KSP-RO/ROLibrary/tree/1.8
+* ROEngines, from `master`: https://github.com/KSP-RO/ROEngines
+* ROCapsules, from `master`: https://github.com/KSP-RO/ROCapsules
+* ROTanks, from `master`: https://github.com/KSP-RO/ROTanks
+* ROSolar, from `master`: https://github.com/KSP-RO/ROSolar
 
-* ROLib, from **1.8 branch**: https://github.com/KSP-RO/ROLibrary/tree/1.8
-* ROEngines, from master: https://github.com/KSP-RO/ROEngines
-* ROCapsules, from master: https://github.com/KSP-RO/ROCapsules
-* ROTanks, from master: https://github.com/KSP-RO/ROTanks
-* ROSolar, from master: https://github.com/KSP-RO/ROSolar
+### Engine Reliability Models
+10. Read [this article](https://github.com/KSP-RO/RP-0/wiki/TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do __NOT__ install both.
+* TestFlight can be installed via CKAN.
+* TestLite can be installed from this link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza9Pm3ulkeKq7g
 
-### Engine Reliability
-**Do not install both mods. Choose one.** A deeper comparison of both can be found in the sidebar.
-* TestFlight - Tracks rated engine burn times and enables engine failures. Engine reliability improves as you accumulate flight data (du). As you fly more engines and especially if they suffer failures, you gather flight data. To gather additional data on engines you may hire research teams in the VAB. 
-TestFlight can be installed via CKAN
-
-* TestLite - TestLite does the same things as TestFlight, but is newer and more lightweight with added features and slightly different balance. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks."
-TestLite can be installed from this link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza9Pm3ulkeKq7g
-
-### Other Mods
-10. Download and install:
-
+### Other Optional Mods
+11. Download and install:
 * Principia, see the link at the top of the README: https://github.com/mockingbirdnest/Principia/blob/master/README.md
 
 ### Visual & Sound Mods
-11. Download and install:
-
+12. Download and install:
 * AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
 * Distanct Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
 * EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
 * PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
 * RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
-	* You'll need to choose between between high res (HR) and low res (LR).
+	* You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
 * RSS 16k textures, from this link: https://drive.google.com/file/d/1b6jV7Jtosh9VTUajD7W2VfyyBzhp6-v_/view
 	* To install, do **NOT** remove the existing `RSS-Textures` folder in your `GameData` first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
 * Scatterer v0.055, from release: https://github.com/LGhassen/Scatterer/releases
