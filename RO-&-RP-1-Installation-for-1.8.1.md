@@ -101,7 +101,7 @@ If you want to use the latest updates to RO, do the following:
 7. Are you _suuuure_ you know how to install from Github? If not, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
 8. Download and install:
 
-* Kerbalism 3.7 with ROKerbalism, from master: https://github.com/Standecco/ROKerbalism
+* Kerbalism 3.7 (From CKAN) and ROKerbalism, from master: https://github.com/Standecco/ROKerbalism
   * You need both the `Kerbalism` and the `KerbalismConfig` folder from this source. 
   
 ### RO Family Mods
