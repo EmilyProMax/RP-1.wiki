@@ -89,7 +89,7 @@ If you want to use the latest updates to RO, do the following:
 * PatchManager
 * Persistent Rotation
 * Procedural Fairings
-* Procedural Parts v2
+* Procedural Parts
 * RealAntennas
 * RSS DateTime Formatter
 * Semi-Saturable Reaction Wheels
