@@ -53,8 +53,8 @@ _Note: This is required for now, but once RP-1 is released for 1.8 it will be st
 9. Once all mods are installed, close CKAN, then go into your `GameData` folder and **COMPLETELY DELETE** the `RP-0` folder.
 10. Install RP-1 dev build for 1.8 from Github branch: https://github.com/KSP-RO/RP-0/tree/1.8-TEST
 	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
-11. Launch KSP and make sure everything works.
-12. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
+11. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
+12. Launch KSP and make sure everything works.
 
 ## §2: Optional Instructions
 
