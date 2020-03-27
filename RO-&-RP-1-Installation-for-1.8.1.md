@@ -132,7 +132,7 @@ TestLite can be installed from this link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza
 * AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
 * Distanct Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
 * EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
-* PlanetShine v0.2.6.55, from release: https://github.com/prestja/ksp-planetshine/releases/
+* PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
 * RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
 	* You'll need to choose between between high res (HR) and low res (LR).
 * RSS 16k textures, from this link: https://drive.google.com/file/d/1b6jV7Jtosh9VTUajD7W2VfyyBzhp6-v_/view
