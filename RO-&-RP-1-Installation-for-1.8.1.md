@@ -37,7 +37,7 @@ _Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
 4. Via CKAN, select Real Solar System and its dependencies. Don't install yet.
    * Select the texture set you want. If you intend on replacing textures with UHD ones later, just grab the lowest-resolution pack. 
 5. Via CKAN, select Realism Overhaul and its dependencies. 
-   * Be sure to select FAR Continued.
+   * Be sure to select FAR Continued. (This should now be an automatic dependency)
    * Be sure to select SmokeScreen Extended (non-RO version).
 
 _Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NOW**. Install the mods you have selected in CKAN. You are done. You may now go look through the [recommended extra mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods-v1.8.1). Otherwise, continue reading._
