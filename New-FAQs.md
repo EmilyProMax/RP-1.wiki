@@ -44,6 +44,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [How do I recover a plane so I can fly it again?](#how-do-i-recover-a-plane-so-i-can-fly-it-again)
    1. [I recovered my plane but it says it's too big to fly again?](#i-recovered-my-plane-but-it-says-its-too-big-to-fly-again)
    1. [Why does KCT edit say I've made expensive changes when I haven't touched anything?](#why-does-kct-edit-say-ive-made-expensive-changes-when-i-havent-touched-anything)
+   1. [I've heard about airlaunching my planes. How does that work?](#ive-heard-about-airlaunching-my-planes-how-does-that-work)
 
 **6. Advanced Questions**
    1. [Why did I lose all avionics control on my lunar probe?](#why-did-i-lose-all-my-avionics-control-on-my-lunar-probe)
@@ -203,6 +204,43 @@ Sometimes this happens when using parachutes. Use the edit function of KCT (in t
 
 ### Why does KCT edit say I've made expensive changes when I haven't touched anything?
 You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SPH to check what they are. Tooling all parts will make sure that a 0% edited vehicle is considered 0% edited. This is not intended behavior, and fixing this is on the to-do list.
+
+### I've heard about airlaunching my planes. How does that work?
+It used to be you had to build a whole airplane to airlaunch your X-Plane, but those times are no more! KCT has a built-in airlaunch capability for vehicles built or recovered via the SPH. 
+
+Step 1: Research some plane nodes to unlock airlaunch tech. Note: despite there being an error in earlier versions that makes it look (falsely) like there is a ~32-35k buy-in cost, airlaunch tech is free and always has been. 
+
+Step 2: Once you have airlaunch tech unlocked, you will have the option (in the KCT window) to `Airlaunch` a newly built or recovered plane rather than fly it off the runway.
+
+Step 3: There are 3 (?) airlaunch levels, which correspond to the real capabilities of historical planes used for airlaunching X-planes. As a result, there are dimension and mass limitations for airlaunching, and different range, altitude, and velocity capabilities for each level. You can tweak these before you are airlaunched.
+
+* Airlaunch Level 1 (Tech Node ???)
+  * Plane 2
+  * 0x0x0 m
+  * 0 tons
+  * 000 km range
+  * 00 km ceiling
+  * 000 m/s max velocity
+* Airlaunch Level 1 (Tech Node ???)
+  * Plane 2
+  * 0x0x0 m
+  * 0 tons
+  * 000 km range
+  * 00 km ceiling
+  * 000 m/s max velocity
+* Airlaunch Level 1 (Tech Node ???)
+  * Plane 2
+  * 0x0x0 m
+  * 0 tons
+  * 000 km range
+  * 00 km ceiling
+  * 000 m/s max velocity
+
+The result: you will sit on the runway for ten seconds (there's a countdown). Make sure your gear is retracted, your flaps are up, and your airbrakes are down. Throttle will be reset after the countdown, so once you're in the air, you'll need to throttle up and ignite your engines. The extra starting speed & altitude of airlaunching vs. taking off from the runway will aid you in your X-plane exploits. 
+
+KCT airlaunch does not guarantee you won't tear your pilots apart with poorly-designed hypersonic rocketplanes.
+
+
 
 ## §6: Advanced Questions
 ### Why did I lose all my avionics control on my lunar probe?
