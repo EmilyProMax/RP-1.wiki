@@ -6,7 +6,7 @@
 * ↱ [RP-1 Forum Thread](https://forum.kerbalspaceprogram.com/index.php?/topic/190040-161-173-rp-1-realistic-progression-one-v12/)
 * ↱ [Community Screenshot Gallery](https://imgur.com/gallery/QUMU6JA)
 
-### RO/RP-1 Setup Guide
+### RO/RP-1 Setup
 * **[Main Installation Guides](Installation)**
   * [v1.8.1](RO-&-RP-1-Installation-for-1.8.1)
   * **[v1.7.3](RO-&-RP-1-Installation-for-1.7.3)**
@@ -31,7 +31,6 @@
 * **[RSS ∆v Maps](RSS-∆v-Maps)**
 * **[The MechJeb PVG Bible](TroubleshootingMechJebPVG)**
 * ↱ **[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)**
-* [Installing Mods From Github](How-To-Install-a-Mod-From-Github)
 * ↱ [RSSVE Installation Guide](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide)
 * [TestFlight vs. TestLite](TestLiteVsTestFlight)
 * Using SCANsat
