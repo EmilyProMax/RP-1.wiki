@@ -128,7 +128,7 @@ If you want to use the latest updates to RO, do the following:
 * PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
 * RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
 	* You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
-* RSS 16k textures, from this link: https://drive.google.com/file/d/1b6jV7Jtosh9VTUajD7W2VfyyBzhp6-v_/view
+* RSS 16k textures, from this link: https://github.com/Vannadin/VaNnadin-s-16K-RSS-texture-pack/releases
 	* To install, do **NOT** remove the existing `RSS-Textures` folder in your `GameData` first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
 * Scatterer v0.055, from release: https://github.com/LGhassen/Scatterer/releases
 * TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
