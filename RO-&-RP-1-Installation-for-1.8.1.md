@@ -132,4 +132,3 @@ If you want to use the latest updates to RO, do the following:
 	* To install, do **NOT** remove the existing `RSS-Textures` folder in your `GameData` first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
 * Scatterer v0.055, from release: https://github.com/LGhassen/Scatterer/releases
 * TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
-* TU Stock Recolor v0.3.3, from this link: https://drive.google.com/file/d/1GXjyxHEFhdBYEaFlYWpaXEwOP8QcyoJD/view
