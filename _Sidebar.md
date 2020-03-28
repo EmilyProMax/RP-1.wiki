@@ -10,7 +10,6 @@
 * **[Main Installation Guides](Installation)**
   * [v1.8.1](RO-&-RP-1-Installation-for-1.8.1)
   * **[v1.7.3](RO-&-RP-1-Installation-for-1.7.3)**
-  * [v1.6.1](RO-&-RP-1-Installation-for-1.6.1)
 * **[Recommended Extra Mods](Recommended-Extra-Mods)**
 * [New RP-1 Career Setup](New-Career-Settings)
 * [Proper Care and Feeding of Your Install](Proper-Care-and-Feeding-of-Your-Install)
