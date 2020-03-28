@@ -25,15 +25,7 @@
 * [Upgrading the VAB and R&D Complex](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
 * [Youtube Career Tutorials](Youtube-Series)
 
-**How To:**
-  * ↙ [Launch A Sounding Rocket](New-FAQS#why-wont-my-sounding-rocket-engine-light)
-  * [Spin-Stabilize Your Rocket](Spin-Stabilization-for-Dummies)
-  * ↙ [Airlaunch a plane](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#ive-heard-about-airlaunching-my-planes-how-does-that-work)
-  * ↙ [Fly 3000 km Downrange](New-FAQs#how-do-i-complete-the-3000-km-downrange-contract)
-  * ↙ [Make First Orbit](New-FAQs#why-is-it-so-hard-to-get-into-orbit)
-  * [Get to Geostationary Orbit](Getting-to-Geostationary-Orbit)
-  * ↙ [Enter a Molniya Orbit](New-FAQs#whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
-  * [Land (Softly) on the Moon](Apollo-Landing-Tutorial)
+**[The RP-1 Beginner's How-To Guide](How-To-Guide)**
 
 ### Additional Guides
 * **[RSS ∆v Maps](RSS-∆v-Maps)**
