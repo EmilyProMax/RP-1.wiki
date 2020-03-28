@@ -19,13 +19,13 @@
 * **[FAQs](New-FAQs)**
 * **[First Launch Tutorial](First-Launch-Tutorial)**
 * **[New Player Advice](new-player-advice)**
+* **[The How-To Guide](How-To-Guide)**
 * ↱ **[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
 * [What is Tooling?](What-is-tooling%3F)
 * [Tech Research Advice](Researching-Technologies)
 * [Upgrading the VAB and R&D Complex](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
 * [Youtube Career Tutorials](Youtube-Series)
 
-**[The How-To Guide](How-To-Guide)**
 
 ### Additional Guides
 * **[RSS ∆v Maps](RSS-∆v-Maps)**
