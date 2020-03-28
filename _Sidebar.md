@@ -27,7 +27,7 @@
 * [Youtube Career Tutorials](Youtube-Series)
 
 
-### Additional Guides
+### Additional Articles
 * **[RSS ∆v Maps](RSS-∆v-Maps)**
 * **[The MechJeb PVG Bible](TroubleshootingMechJebPVG)**
 * ↱ **[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)**
