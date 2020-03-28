@@ -25,7 +25,7 @@
 * [Upgrading the VAB and R&D Complex](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
 * [Youtube Career Tutorials](Youtube-Series)
 
-**[The RP-1 Beginner's How-To Guide](How-To-Guide)**
+**[The How-To Guide](How-To-Guide)**
 
 ### Additional Guides
 * **[RSS ∆v Maps](RSS-∆v-Maps)**
