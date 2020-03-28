@@ -1,5 +1,7 @@
 If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods. If there's a link, use it; either it's not on ckan, or ckan will give you the wrong version.
 
+This mod list was originally written for v1.6.1, and is up to date for v1.7.3. We are currently updating it for v1.8.1.
+
 **NOTE**: If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
 
 ### Table of Contents
