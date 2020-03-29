@@ -14,3 +14,7 @@ Images may be expanded by right-clicking on them and selecting "view image".
 
 ## RSS ∆v Map 3
 ![Expanded Delta V Map](http://i.imgur.com/WGOy3qT.png)
+
+## RSS ∆v Map 4
+Created by [u/logacube28](https://www.reddit.com/user/logacube28/) on Reddit. Contains every body you can think of!
+![Complete Delta V Map](https://i.redd.it/9l22vgf5v9p41.png)
