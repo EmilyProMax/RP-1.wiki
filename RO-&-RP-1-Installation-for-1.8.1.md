@@ -20,7 +20,7 @@ Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. Thi
 * [RO Family Mods](#ro-family-mods)
 * [Engine Reliability Models](#engine-reliability-modelse)
 * [Other Optional Mods](#other-optional-mods)
-* [Visual Mods](#visual-mods)
+* [Visual Mods](#visual--sound-mods)
 
 ## §1: Main Installation Instructions
 
