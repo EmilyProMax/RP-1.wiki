@@ -95,6 +95,7 @@ If you want to use the latest updates to RO, do the following:
 * RSS DateTime Formatter
 * Semi-Saturable Reaction Wheels
 * Textures Unlimited
+* Ven's New Parts
 6. Install the selected mods. Ignore the suggestions & recommendations for now.
 
 ### Kerbalism Components
