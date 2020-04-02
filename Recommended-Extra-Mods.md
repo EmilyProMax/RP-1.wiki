@@ -143,25 +143,21 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 ## §6: Other High-Quality Parts Mods
 
 ### Engine Mods
-* RealEngines - Very good selection of high quality Russian, Ukranian and US engines.
+* RealEngines - Very good selection of high quality Russian, Ukranian and US engines. All of those have been integrated into ROEngines.
   * 🚧 Untested in 1.8.
 * FASA - US mod with many parts that cover the era from Explorer to Apollo (one of the best supported mods, has basically every part added into RP-1)
-  * 🚧 Untested in 1.8.
 * Bluedog Design Bureau - Updated US mod that recreates the era from Explorer to Apollo with a more stockalike approach (large number of parts, not all supported yet, but the engines are).
 * Forgotten Real Engines - Some lesser known historical engines really well done.
   * 🚧 Untested in 1.8.
 * Niche Parts - Very useful smaller engines that fit niche categories.
   * 🚧 Untested in 1.8.
 * Soviet Engines Pack - Old pack, but still has nice engines, might have been mostly replaced by RealEngines though.
-  * 🚧 Untested in 1.8.
 
 ### Rocket Parts
 * Taerobee - Stockalike versions of Aerobee and V-2 Rockets. Some other parts, such as its inline 380 mm parachute, make the early game much easier and more realistic. Strongly recommended. 
   * Don't use its science pack, it's way too heavy.
 * RaiderNick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. Some of them are not configured for full use with RP-1 (costs), but we especially recommend Soviet Probes and the US Probes packs.
-  * 🚧 Untested in 1.8.
 * FASA - We mention it here again because of the large number of historical and beautiful rocket fuselages it adds to the game. Note  that FASA will really increase your load times!
-  * 🚧 Untested in 1.8.
 * Real Scale Boosters - Replica versions of Saturn to modern era of real world rockets. Well done and features many rockets from US and India as well.
   * 🚧 Untested in 1.8.
 
@@ -175,13 +171,11 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 ## §7: Quality-of-Life Mods
 * AtmosphereAutopilot - Makes flying planes a lot easier and more fun
-  * 🚧 Untested in 1.8.
 * Extended information about scientific experiments in VAB - Does exactly what it says on the tin. Since RP-1 rebalances science collection, this might come in useful so you don't add useless experiments to your probe.
   * 🚧 Untested in 1.8.
 * Kerbal Alarm Clock - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
 * Kerbal Engineer Redux - Get all of the important readouts on your vessel. dV calculations are not as trustworthy as MechJeb, but KER adds a number of useful overlays to the VAB. 
 * Kerbal Renamer - Rename the Kerbals to more human sounding names.
-  * 🚧 Untested in 1.8.
 * Hangar Extender - In order to make the size rockets you will need for some larger missions, this is a must.
 * [Historian](https://github.com/Aelfhe1m/Historian-Expanded/releases/tag/1.3.3), *from github release* - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
   * 🚧 Untested in 1.8.
@@ -196,13 +190,11 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * Project Manager - Automatically numbers your missions and renames vessels to match. (Note: this breaks MechJeb's per-Vessel settings)
   * 🚧 Untested in 1.8.
 * RCS Build Aid - Balance of thrusters is even more important at this scale. RCS Build Aid helps visualize the forces and torques your RCS and engines exert on your rocket.
-  * 🚧 Untested in 1.8.
 * Science Situation Info - Very useful mod that tells you the different places the science parts can be used. With the new science system in RP-1, this is very useful. Not required if you're using Kerbalism, science parts will automatically collect science where it is available.
   * 🚧 Untested in 1.8.
 * Ship Manifest - This makes it easier to access the various parts of your ships and to keep track of stored science and life support resources.
   * 🚧 Untested in 1.8.
 * NavHud - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing and also has alignment indicator for docking.
-  * 🚧 Untested in 1.8.
 * WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
   * 🚧 Untested in 1.8.
 * AECS Motion Suppressor - prevents your control surfaces and aerobrakes from moving in space, also engine gimbal would no longer work if the engine itself is turned off.
@@ -210,7 +202,6 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * BetterBurnTime - when you create a node automatically adds a timer that calculates optimal countdown to start your burn, you don't need to manually divide the time to node by half and account for your specific burn times.
   * 🚧 Untested in 1.8.
 * Editor Extensions Redux - allows you to place up to 20 symmetric parts instead of standard 8, adds more different angles like 1/5/15/45/60/90 degrees instead of stock 25 degrees.
-  * 🚧 Untested in 1.8.
 * Warp Everywhere - adds additional really fast timewarp levels (physical timewarp stays the same, 4x maximum) as some people may consider stock timewarp too slow for RSS.
   * 🚧 Untested in 1.8.
 * Werner Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you remember to add certain parts to your vessel such as solar panels, rcs, parachutes, and other parts before you launch and having to revert or scrub a launch.The RP1 config can check for example, if you have enough payload on your spacecraft for the contract you're aiming to do. The RP1 config is configured to work with RA,RT, and ROKerbalism. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config). 
