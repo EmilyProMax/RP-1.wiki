@@ -242,6 +242,7 @@ Step 3: There are 4 airlaunch levels, which correspond to the real capabilities 
   * 1000 km range
   * 13750 m ceiling
   * 272 m/s max velocity
+
 The result: you will sit on the runway for ten seconds (there's a countdown). Make sure your gear is retracted, your flaps are up, and your airbrakes are down. Throttle will be reset after the countdown, so once you're in the air, you'll need to throttle up and ignite your engines. The extra starting speed & altitude of airlaunching vs. taking off from the runway will aid you in your X-plane exploits. 
 
 KCT airlaunch does not guarantee you won't tear your pilots apart with poorly-designed hypersonic rocketplanes.
