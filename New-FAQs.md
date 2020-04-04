@@ -10,7 +10,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [I just launched the game and the KSC is all jittery and weird. How do I fix this?](#i-just-launched-the-game-and-the-ksc-is-all-jittery-and-weird-how-do-i-fix-this)
    1. [The attachment nodes on my procedural parts are offset. How do I fix them?](#the-attachment-nodes-on-my-procedural-parts-are-offset-how-do-i-fix-them)
    1. [My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?](#my-rocket-disappears-the-world-goes-dark-and-nans-are-everywhere-when-i-try-to-launch-a-rocket-what-mod-is-causing-this)
-   1. [Where are procedrural solids?](#where-are-procedural-solids)
+   1. [Where are procedural solids?](#where-are-procedural-solids)
 
 **2. First Questions**
    1. [Why is it so dark?](#why-is-it-so-dark)
@@ -92,7 +92,7 @@ This is a really really rare problem that very occasionally comes up again when 
 
 Try reinstalling FAR from the latest Github release and see if that fixes it: https://github.com/dkavolis/Ferram-Aerospace-Research/releases
 
-### Where are procedrural solids?
+### Where are procedural solids?
 Gone. We don't use them any more.
 
 ## §2: First Questions
