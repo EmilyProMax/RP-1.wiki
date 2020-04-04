@@ -5,6 +5,8 @@ Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. Thi
 
 ### Table of Contents
 
+**[0. Known Issues](#preamble-known-issues)**
+
 **1. Main Installation Instructions**
 
 * [Preparing a New Install](#preparing-for-Installation)
@@ -22,7 +24,12 @@ Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. Thi
 * [Other Optional Mods](#other-optional-mods)
 * [Visual Mods](#visual--sound-mods)
 
-**[4. Known Issues](#4-known-issues)**
+## §0: Known Issues
+_Note: The following is an incomplete list Neph is putting together as he remembers things. These are the issues you will encounter if you follow this guide exactly. They are mostly harmless._
+
+* Proc tanks appear black in the editor sidebar.
+* ROTanks are missing their top in the editor sidebar.
+* __FIXED__: Proc fairings have broken shaders/lighting.
 
 ## §1: Main Installation Instructions
 
@@ -135,10 +142,3 @@ If you want to use the latest updates to RO, do the following:
 	* To install, do **NOT** remove the existing `RSS-Textures` folder in your `GameData` first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
 * Scatterer v0.055, from release: https://github.com/LGhassen/Scatterer/releases
 * TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
-
-## §4: Known Issues
-_Note: The following is an incomplete list Neph is putting together as he remembers things._
-
-* Proc tanks appear black in the editor sidebar.
-* ROTanks are missing their top in the editor sidebar.
-* __FIXED__: Proc fairings have broken shaders/lighting.
