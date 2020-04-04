@@ -11,7 +11,7 @@ Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. Thi
 
 * [Preparing a New Install](#preparing-for-Installation)
 * [Main Installation](#main-installation)
-* [Updating to Development Builds](#updating-to-development-rp-1)
+* [Updating to Development Builds](#updating-to-development-builds)
 
 **2. Optional Instructions**
 * [Hide Unconfigured Parts](#hide-unconfigured-parts)
@@ -58,27 +58,37 @@ _Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NO
    * Be sure to select Custom Barn Kit (non-RO version).
 8. Press install to install all the mods in your change set now. Do **NOT** let CKAN install any "Recommendations" or "Suggestions". Deselect all those before you continue.
 
-### Updating to Development RP-1
-_Note: This is required for now, but once RP-1 is released for 1.8 it will be strictly optional._
+### Updating to Development Builds
 
 9. Once all mods are installed, close CKAN, then go into your `GameData` folder and **COMPLETELY DELETE** the `RP-0` folder.
 10. Install RP-1 dev build for 1.8 from Github branch: https://github.com/KSP-RO/RP-0/tree/1.8-TEST
 	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
+
+_Note: Updating RP-1 from Github is required for now, but once RP-1 is released for 1.8 it will be strictly optional._
+
 11. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
-12. Launch KSP and make sure everything works.
+
+_Note: This is required because current DRE will crash your game before the main menu._
+
+12. Go into your `GameData` folder and **COMPLETELY DELETE** the `FerramAerospaceResearch` folder.
+13. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
+
+_Note: This is required because current FAR release has a drag bug that makes maintaining proper ullage in some sounding rockets impossible._
+
+14. Launch KSP and make sure everything works.
 
 ## §2: Optional Instructions
 
 ### Hide Unconfigured Parts
 If you want to clean up your parts list in the VAB, do the following:
 
-13. Make empty folders called NoNonRO, NoNonRP0, and NoNonProc in your GameData folder.
+15. Make empty folders called NoNonRO, NoNonRP0, and NoNonProc in your GameData folder.
 
 ## Get the Latest Realism Overhaul
 If you want to use the latest updates to RO, do the following: 
 
-14. Go into your `GameData` folder and **COMPLETELY DELETE** the `RealismOverhaul` folder.
-15. Install RO from Github branch: https://github.com/KSP-RO/RealismOverhaul
+16. Go into your `GameData` folder and **COMPLETELY DELETE** the `RealismOverhaul` folder.
+17. Install RO from Github branch: https://github.com/KSP-RO/RealismOverhaul
 	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
 	* You only need to put the `RealismOverhaul` folder into your `GameData`, not the `EngineGroupController` folder.
 
