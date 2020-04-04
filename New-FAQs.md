@@ -251,6 +251,8 @@ The result: you will sit on the runway for ten seconds (there's a countdown). Ma
 
 KCT airlaunch does not guarantee you won't tear your pilots apart with poorly-designed hypersonic rocketplanes.
 
+[Here's a brief video demonstrating using use of the KCT Airlaunch function.](https://drive.google.com/file/d/1lt91tA-r3y1QaWFr3AA1forCAv8h-tQn/view)
+
 
 
 ## §6: Advanced Questions
