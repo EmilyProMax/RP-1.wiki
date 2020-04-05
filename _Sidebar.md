@@ -7,7 +7,7 @@
 * ↱ [Community Screenshot Gallery](https://imgur.com/gallery/QUMU6JA)
 
 ### RO/RP-1 Setup
-* **[Main Installation Guides](Installation)**
+* **[Installation Guides](Installation)**
   * [v1.8.1](RO-&-RP-1-Installation-for-1.8.1)
   * **[v1.7.3](RO-&-RP-1-Installation-for-1.7.3)**
 * **[Recommended Extra Mods](Recommended-Extra-Mods)**
