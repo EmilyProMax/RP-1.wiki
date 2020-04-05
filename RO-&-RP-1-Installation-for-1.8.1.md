@@ -3,6 +3,8 @@
 
 Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. This document is a work in progress. All content is likely to change once RP-1 & associated mods are properly released for 1.8.
 
+Unlike previous guides, this is a complete guide to install not only core RO/RP-1 but also the essential extra mods used alongside it. As a result, it is _LONG_. Don't be intimidated by the length; the extra words are to better hold your hand through the process.
+
 ### Table of Contents
 
 **Disclaimer: [Known Issues](#0-known-issues)**
@@ -136,10 +138,11 @@ _Note: These steps are only because RP-1 and its dependencies are still in devel
 ## §3: Next Steps
 Congrats, you're done. Here's what you should do next: 
 
-* Consider trying some of the optional installation steps below.
-* Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
-* Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
-* Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. It is recommended that you start by reading through the FAQs and then work your way down through the tutorials and resources. 
+1. Consider trying some of the optional installation steps below.
+2. Maybe install even more mods from our [Recommended Extra Mod List](Recommended-Extra-Mods).
+3. Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
+4. Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
+5. Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. It is recommended that you start by reading through the FAQs and then work your way down through the tutorials and resources. 
 
 ## §4: Optional Instructions
 
