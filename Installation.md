@@ -2,7 +2,7 @@ This is not an installation guide. This is a landing page to ensure that you, th
 
 Realism Overhaul and Realistic Progression One are available for several versions of KSP. Please choose an appropriate link from the list below.
 
-**NOTE**: All installation instructions use CKAN as a tool to assist in the installation process. Unless you are very well-informed on the RO/RP-1 mod ecosystem, _you will have a VERY BAD TIME_ if you insist upon installing without CKAN. If you are unfamiliar with CKAN, it may be informative to read our [CKAN 101](CKAN 101) article before proceeding.
+**NOTE**: All installation instructions use CKAN as a tool to assist in the installation process. Unless you are very well-informed on the RO/RP-1 mod ecosystem, _you will have a VERY BAD TIME_ if you insist upon installing without CKAN. If you are unfamiliar with CKAN, it may be informative to read our [CKAN 101](CKAN-101) article before proceeding.
 
 ### Current Installation Guides
 
