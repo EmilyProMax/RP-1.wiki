@@ -5,7 +5,7 @@ Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. Thi
 
 ### Table of Contents
 
-**[0. Known Issues](#0-known-issues)**
+**0. [Known Issues](#0-known-issues)**
 
 **1. Main Installation Instructions**
 
@@ -13,16 +13,19 @@ Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. Thi
 * [Main Installation](#main-installation)
 * [Updating Broken Mods](#updating-broken-mods)
 
-**2. Optional Instructions**
-* [Hide Unconfigured Parts](#hide-unconfigured-parts)
-
-**3. Extra Mod Installation**
+**2. Extra Mod Installation**
 * [Mods From CKAN](#essential-mods-from-ckan)
 * [Kerbalism Components](#kerbalism-components)
 * [RO Family Mods](#ro-family-mods)
 * [Engine Reliability Models](#engine-reliability-modelse)
 * [Other Optional Mods](#other-optional-mods)
 * [Visual Mods](#visual--sound-mods)
+
+**3. [Next Steps](#3-next-steps)**
+
+**4. Optional Instructions**
+* [Hide Unconfigured Parts](#hide-unconfigured-parts)
+* [Get the Latest Realism Overhaul](#get-the-latest-realism-overhaul)
 
 ## §0: Known Issues
 _Note: The following is an incomplete list Neph is putting together as he remembers things. These are the issues you will encounter if you follow this guide exactly. They are mostly harmless._
@@ -74,26 +77,10 @@ _Note: These steps are only because RP-1 and its dependencies are still in devel
 	* This is required for now because current FAR release has a drag bug that makes maintaining proper ullage in some sounding rockets impossible.
 14. Launch KSP and make sure everything works.
 
-## §2: Optional Instructions
-
-### Hide Unconfigured Parts
-If you want to clean up your parts list in the VAB, do the following:
-
-15. Make empty folders called `NoNonRO`, `NoNonRP0`, and `NoNonProc` in your `GameData` folder.
-    * _Empty folders?? But Neph, how does that work?_ You see, it's quite simple, really. It's magic and we're wizards.
-
-## Get the Latest Realism Overhaul
-If you want to use the latest updates to RO, do the following: 
-
-16. Go into your `GameData` folder and **COMPLETELY DELETE** the `RealismOverhaul` folder.
-17. Install RO from Github branch: https://github.com/KSP-RO/RealismOverhaul
-	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
-	* You only need to put the `RealismOverhaul` folder into your `GameData`, not the `EngineGroupController` folder.
-
-## §3: Additional Mod Installation
+## §2: Additional Mod Installation
 
 ### Mods from CKAN
-1. Open CKAN and go to Settings --> CKAN Settings. 
+1. Open CKAN and go to Settings → CKAN Settings. 
 2. Locate the list of Metadata Repositories and press New.
 3. Select the one called `MechJeb2-dev` and confirm it is added to the list. 
 4. Close settings and press the refresh button.
@@ -129,11 +116,6 @@ If you want to use the latest updates to RO, do the following:
     * ROTanks, from `master`: https://github.com/KSP-RO/ROTanks
     * ROSolar, from `master`: https://github.com/KSP-RO/ROSolar
 
-### Engine Reliability Models
-10. Read [this article](https://github.com/KSP-RO/RP-0/wiki/TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do __NOT__ install both.
-    * TestFlight can be installed via CKAN.
-    * TestLite can be installed from this link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza9Pm3ulkeKq7g
-
 ### Other Optional Mods
 11. Download and install:
     * Principia, see the link at the top of the README: https://github.com/mockingbirdnest/Principia/blob/master/README.md
@@ -150,3 +132,27 @@ If you want to use the latest updates to RO, do the following:
       * To install, do **NOT** remove the existing `RSS-Textures` folder in your `GameData` first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
     * Scatterer v0.055, from release: https://github.com/LGhassen/Scatterer/releases
     * TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
+
+## §3: Next Steps
+Congrats, you're done. Here's what you should do next: 
+
+* Consider trying some of the optional installation steps below.
+* Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
+* Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
+* Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. It is recommended that you start by reading through the FAQs and then work your way down through the tutorials and resources. 
+
+## §4: Optional Instructions
+
+### Hide Unconfigured Parts
+If you want to clean up your parts list in the VAB, do the following:
+
+1. Make empty folders called `NoNonRO`, `NoNonRP0`, and `NoNonProc` in your `GameData` folder.
+    * _Empty folders?? But Neph, how does that work?_ You see, it's quite simple, really. It's magic and we're wizards.
+
+## Get the Latest Realism Overhaul
+If you want to use the latest updates to RO, do the following: 
+
+2. Go into your `GameData` folder and **COMPLETELY DELETE** the `RealismOverhaul` folder.
+3. Install RO from Github branch: https://github.com/KSP-RO/RealismOverhaul
+	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
+	* You only need to put the `RealismOverhaul` folder into your `GameData`, not the `EngineGroupController` folder.
