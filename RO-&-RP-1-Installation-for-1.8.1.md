@@ -69,7 +69,7 @@ _Note: These steps are only because RP-1 and its dependencies are still in devel
 	* **NOTE**: Updating RP-1 from Github is required for now, but once RP-1 is released for 1.8 it will be strictly optional.
 11. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
 	* This is required for now because otherwise current DRE will randomly crash your game before the main menu.
-12. Go into your GameData folder and COMPLETELY DELETE the FerramAerospaceResearch folder.
+12. Go into your GameData folder and COMPLETELY DELETE the `FerramAerospaceResearch` folder.
 13. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
 	* This is required for now because current FAR release has a drag bug that makes maintaining proper ullage in some sounding rockets impossible.
 14. Launch KSP and make sure everything works.
@@ -79,7 +79,8 @@ _Note: These steps are only because RP-1 and its dependencies are still in devel
 ### Hide Unconfigured Parts
 If you want to clean up your parts list in the VAB, do the following:
 
-15. Make empty folders called NoNonRO, NoNonRP0, and NoNonProc in your GameData folder.
+15. Make empty folders called `NoNonRO`, `NoNonRP0`, and `NoNonProc` in your `GameData` folder.
+    * _Empty folders?? But Neph, how does that work?_ You see, it's quite simple, really. It's magic and we're wizards.
 
 ## Get the Latest Realism Overhaul
 If you want to use the latest updates to RO, do the following: 
