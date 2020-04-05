@@ -19,7 +19,7 @@ Note that the primary thing affected by the difficulty setting is funds – most
 
 After choosing your new career settings and entering the KSC scene, select the RP-1 preset in KCT. However, do not spend your two initial KCT upgrade points unless you want to base your career out of Cape Canaveral, Florida.  You still have to press the second button on that initial KCT window to proceed, but then simply close the window.  
 
-![](https://imgur.com/XgDHaFC)
+![](https://i.imgur.com/XgDHaFC.png)
 
 Go into the Tracking Station and select the launch site you wish to use (Brownsville is good for beginners), then pull up the main KCT window and spend the two upgrade points as desired. 
 
