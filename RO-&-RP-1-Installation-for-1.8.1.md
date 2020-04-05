@@ -39,8 +39,10 @@ _Note: This is a guide for KSP 1.8.1. If you wish to install on a different vers
 
 1. Install a new copy of KSP 1.8.1. Do not try to install on top of your old modded KSP. 
     * **NOTE**: If this is a Steam controlled copy rename the game directory (in `Steam/steamapps/common/`) so that further changes do not modify your installation.
-2. Delete all _files_ out of the `Ships` folder and subdirectories (including those inside `@thumbs`), but leave the _folders_. This is because CKAN is dumb, and we need to fix its stupid hangups about things that don't matter.
+2. Delete all _files_ out of the `Ships` folder and subdirectories (including those inside `@thumbs`), but leave the _folders_. This is because CKAN is dumb, and we need to fix its stupid hangups about things that don't matter. 
 3. Install CKAN and point it at your new KSP 1.8.1 installation.
+    * If you don't know how to install or use CKAN, read [CKAN 101](CKAN-101).
+    * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. 
 
 ### Main Installation
 _Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** allow CKAN to install recommendations/suggestions._
@@ -90,55 +92,55 @@ If you want to use the latest updates to RO, do the following:
 3. Select the one called `MechJeb2-dev` and confirm it is added to the list. 
 4. Close settings and press the refresh button.
 5. select the following mods:
-* B9 Aerospace Procedural Wings (Fork)
-* B9 Partswitch
-* KRASH
-* KSP Wheel
-* Kerbal Engineer Redux
-* Mechjeb 2 - DEV RELEASE
-* PatchManager
-* Persistent Rotation
-* Procedural Fairings
-* Procedural Parts
-* RealAntennas
-* RSS DateTime Formatter
-* Semi-Saturable Reaction Wheels
-* Textures Unlimited
-* Ven's New Parts
+    * B9 Aerospace Procedural Wings (Fork)
+    * B9 Partswitch
+    * KRASH
+    * KSP Wheel
+    * Kerbal Engineer Redux
+    * Mechjeb 2 - DEV RELEASE
+    * PatchManager
+    * Persistent Rotation
+    * Procedural Fairings
+    * Procedural Parts
+    * RealAntennas
+    * RSS DateTime Formatter
+    * Semi-Saturable Reaction Wheels
+    * Textures Unlimited
+    * Ven's New Parts
 6. Install the selected mods. Ignore the suggestions & recommendations for now.
 
 ### Kerbalism Components
 7. Are you _suuuure_ you know how to install from Github? If not, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
 8. Download and install:
-* Kerbalism and ROKerbalism, from master: https://github.com/Standecco/ROKerbalism
-  * You need both the `Kerbalism` and the `KerbalismConfig` folder from this source. Don't install Kerbalism from CKAN; it doesn't seem to work in 1.8 with ROK.
+    * Kerbalism and ROKerbalism, from master: https://github.com/Standecco/ROKerbalism
+      * You need both the `Kerbalism` and the `KerbalismConfig` folder from this source. Don't install Kerbalism from CKAN; it doesn't seem to work in 1.8 with ROK.
   
 ### RO Family Mods
 9. Download and install:
-* ROLib, from `1.8` branch: https://github.com/KSP-RO/ROLibrary/tree/1.8
-* ROEngines, from `master`: https://github.com/KSP-RO/ROEngines
-* ROCapsules, from `master`: https://github.com/KSP-RO/ROCapsules
-* ROTanks, from `master`: https://github.com/KSP-RO/ROTanks
-* ROSolar, from `master`: https://github.com/KSP-RO/ROSolar
+    * ROLib, from `1.8` branch: https://github.com/KSP-RO/ROLibrary/tree/1.8
+    * ROEngines, from `master`: https://github.com/KSP-RO/ROEngines
+    * ROCapsules, from `master`: https://github.com/KSP-RO/ROCapsules
+    * ROTanks, from `master`: https://github.com/KSP-RO/ROTanks
+    * ROSolar, from `master`: https://github.com/KSP-RO/ROSolar
 
 ### Engine Reliability Models
 10. Read [this article](https://github.com/KSP-RO/RP-0/wiki/TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do __NOT__ install both.
-* TestFlight can be installed via CKAN.
-* TestLite can be installed from this link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza9Pm3ulkeKq7g
+    * TestFlight can be installed via CKAN.
+    * TestLite can be installed from this link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza9Pm3ulkeKq7g
 
 ### Other Optional Mods
 11. Download and install:
-* Principia, see the link at the top of the README: https://github.com/mockingbirdnest/Principia/blob/master/README.md
+    * Principia, see the link at the top of the README: https://github.com/mockingbirdnest/Principia/blob/master/README.md
 
 ### Visual & Sound Mods
 12. Download and install:
-* AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
-* Distanct Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
-* EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
-* PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
-* RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
-	* You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
-* RSS 16k textures, from this link: https://github.com/Vannadin/VaNnadin-s-16K-RSS-texture-pack/releases
-	* To install, do **NOT** remove the existing `RSS-Textures` folder in your `GameData` first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
-* Scatterer v0.055, from release: https://github.com/LGhassen/Scatterer/releases
-* TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
+    * AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
+    * Distanct Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
+    * EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
+    * PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
+    * RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
+      * You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
+    * RSS 16k textures, from this link: https://github.com/Vannadin/VaNnadin-s-16K-RSS-texture-pack/releases
+      * To install, do **NOT** remove the existing `RSS-Textures` folder in your `GameData` first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
+    * Scatterer v0.055, from release: https://github.com/LGhassen/Scatterer/releases
+    * TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
