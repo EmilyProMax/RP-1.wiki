@@ -56,7 +56,10 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.](#how-do-i-simulate-a-rocket-bigger-than-my-largest-pad-i-will-have-the-pad-ready-by-the-time-its-going-to-finish-building)
    1. [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
    1. [Is the admin building good for anything in RP-1?](#is-the-admin-building-good-for-anything-in-rp-1)
-   1. [Why can't I transfer samples in uncrewed vehicles?](#why-cant-i-transfer-samples-in-uncrewed-vehicles) (Kerbalism users)
+
+**7. Using Other Mods**
+   1. Kerbalism: [Why can't I transfer samples in uncrewed vehicles?](#kerbalism-why-cant-i-transfer-samples-in-uncrewed-vehicles)
+   1. kOS: [Why do my scripts always kill the throttle?](#kos-why-do-my-scripts-always-kill-the-throttle)
 
 ## §1: Installation & Troubleshooting
 
@@ -280,8 +283,11 @@ Never reroot radially attached procedural parts!
 ### Is the admin building good for anything in RP-1?
 Nope.
 
-### Why can't I transfer samples in uncrewed vehicles?
-This question is only relevant when using Kerbalism: Uncrewed sample transfer is an in-game difficulty setting
-It’s on by default and off in hard games.
+## §7: Using Other Mods
+### Kerbalism: Why can't I transfer samples in uncrewed vehicles?
+Uncrewed sample transfer is an in-game difficulty setting. It’s on by default and off in hard games.
+
+### kOS: Why do my scripts always kill the throttle?
+After a script ends, it resets the throttle to whatever it was originally. If you never manually put throttle up, it'll return it to 0 when it's done. Either remember to set the throttle up before starting your script or put something into the script to keep it running until the throttle can be set to 0. `WAIT UNTIL FALSE.` at the bottom of your script will do the trick. Other more advance methods would be waiting for the throttle to go to 0 (by some other method) or until you're in orbit/not accelerating/landed/whatever situation makes it safe to turn the engines off.
 
 _Got more questions? Head over the [RP-1 discord server](https://discord.gg/F9xNZFY) and ask them there._
