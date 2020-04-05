@@ -43,7 +43,7 @@ _Note: This is a guide for KSP 1.8.1. If you wish to install on a different vers
 ### Preparing for Installation
 
 1. Install a new copy of KSP 1.8.1. Do not try to install on top of your old modded KSP. 
-    * **NOTE**: If this is a Steam controlled copy rename or move the game directory (in `Steam/steamapps/common/`) so that Steam cannot find your modded installation and attempt to overwrite or chagne it.
+    * **NOTE**: If this is a Steam controlled copy rename or move the game directory (in `Steam/steamapps/common/`) so that Steam cannot find your modded installation and attempt to overwrite or change it.
 2. Delete all _files_ out of the `Ships` folder and subdirectories (including those inside `@thumbs`), but leave the _folders_. This is because CKAN is dumb, and we need to fix its stupid hangups about things that don't matter. 
 3. Install CKAN and point it at your new KSP 1.8.1 installation.
     * If you don't know how to install or use CKAN, read [CKAN 101](CKAN-101).
