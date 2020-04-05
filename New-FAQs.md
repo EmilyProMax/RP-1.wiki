@@ -290,4 +290,6 @@ Uncrewed sample transfer is an in-game difficulty setting. It’s on by default 
 ### kOS: Why do my scripts always kill the throttle?
 After a script ends, it resets the throttle to whatever it was originally. If you never manually put throttle up, it'll return it to 0 when it's done. Either remember to set the throttle up before starting your script or put something into the script to keep it running until the throttle can be set to 0. `WAIT UNTIL FALSE.` at the bottom of your script will do the trick. Other more advance methods would be waiting for the throttle to go to 0 (by some other method) or until you're in orbit/not accelerating/landed/whatever situation makes it safe to turn the engines off.
 
+This is described in the comment at the bottom of [this example script](https://ksp-kos.github.io/KOS_DOC/tutorials/quickstart.html#step-3-make-the-script-actually-do-something) from the kOS wiki (which is also linked in our sidebar).
+
 _Got more questions? Head over the [RP-1 discord server](https://discord.gg/F9xNZFY) and ask them there._
