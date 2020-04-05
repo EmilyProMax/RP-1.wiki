@@ -23,7 +23,7 @@ After choosing your new career settings and entering the KSC scene, select the R
 
 Go into the Tracking Station and select the launch site you wish to use (Brownsville is good for beginners), then pull up the main KCT window and spend the two upgrade points as desired. 
 
-![](https://imgur.com/7HKbkWt)
+![](https://i.imgur.com/7HKbkWt.png)
 
 How should you spend those two points?  The safest way which preserves the most options is to put one in the VAB, and the other in the SPH.  Each building will then have a build rate of 0.1.  However, if you're more of a rocket person, feel free to put both of the points in the VAB initially for a VAB build rate of 0.115.  The SPH will still jump up to a build rate of 0.1 whenever you invest the first upgrade point in it, even if that occurs months or years after your career has started.
 
@@ -31,7 +31,7 @@ How should you spend those two points?  The safest way which preserves the most 
 
 Before building any rockets, update the KRASH simulation costs from the KSC scene so you don't break the bank when testing your designs.  You can either turn the costs off entirely, or set them to something very low.  Here's one way to do it so there will still be a nominal cost for each simulation.
 
-![](https://imgur.com/026Qt6K)
+![](https://i.imgur.com/026Qt6K.png)
 
 ## Early rocket types
 
@@ -39,28 +39,28 @@ In my experience, there are four early rocket types that a new career needs.  Pl
 
 **Sounding Rocket Type 1 (0.3 m)** – similar to WAC-Corporal
 
-![](https://imgur.com/SEy2v0e)
+![](https://i.imgur.com/SEy2v0e.png)
 Typical Missions: First Flight, Sounding Rocket (Low), Karman Line
 
 This rocket is very similar to the one in the tutorial written for 1.6.1.  Major changes include changes to the nose shape, elimination of TestFlight research teams, and two different thrust profiles for the Tiny Tim.
 
 **Sounding Rocket Type 2 (0.38 m)** – similar to Aerobee
 
-![](https://imgur.com/mNEj9Tu)
+![](https://i.imgur.com/mNEj9Tu.png)
 Typical Missions: Suborbital Return, Early Intermediate Altitude, Low Space Bio Return
 
 This rocket is a larger version of the Type 1, with an increased diameter to allow use of the Aerobee Recovery Parachute and the early biological sample container.  To push this larger rocket with confidence, you'll need either the XASR or AJ10-27 engine upgrade.
   
 **Sounding Rocket Type 3 (1.65+ m)** – similar to A-4
 
-![](https://imgur.com/XLaoLYG)
+![](https://i.imgur.com/XLaoLYG.png)
 Typical Missions: Intermediate Downrange, Difficult Altitude, Low Space Film Return
 
 Based on WWII-era V-2 rockets, this larger sounding rocket has much more capability.  It also takes much longer to build, especially if a controllable probe core is fitted.  There's some flexibility in the rocket diameter, but larger sizes (such as 1.8 m) will provide better future growth opportunities.
 
 **Sounding Rocket Type 4 (1.65+ m)** – similar to Bumper-WAC 
 
-![](https://imgur.com/UY9MXSs)
+![](https://i.imgur.com/UY9MXSs.png)
 Typical Missions: 3000 km Downrange, Difficult Downrange, Late Difficult Altitude
 
 Essentially a combination of a Type 3 with a Type 1 or 2 as an upper stage, this two-stage rocket is the most capable of the early sounding rockets.  With just the first engine upgrades (XASR and RD-101) and the right profile, it should be possible to complete the 3000 km Downrange Contract.  A stretched and upgraded version of this rocket with a third stage added may be good enough to put your first satellite into orbit.  
