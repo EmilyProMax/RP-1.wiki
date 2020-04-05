@@ -1,11 +1,11 @@
-# WIP Unsupported Documentation
+## WIP Unsupported Documentation
 **NOTE: Do not consider these instructions official.  Installation should only be attempted if you already know what you are doing.**
 
 Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. This document is a work in progress. All content is likely to change once RP-1 & associated mods are properly released for 1.8.
 
 ### Table of Contents
 
-**0. [Known Issues](#0-known-issues)**
+**Disclaimer: [Known Issues](#0-known-issues)**
 
 **1. Main Installation Instructions**
 
@@ -27,7 +27,7 @@ Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. Thi
 * [Hide Unconfigured Parts](#hide-unconfigured-parts)
 * [Get the Latest Realism Overhaul](#get-the-latest-realism-overhaul)
 
-## §0: Known Issues
+## Disclaimer: Known Issues
 _Note: The following is an incomplete list Neph is putting together as he remembers things. These are the issues you will encounter if you follow this guide exactly. They are mostly harmless._
 
 * Proc tanks appear black in the editor sidebar.
