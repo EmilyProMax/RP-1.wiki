@@ -2,26 +2,26 @@
 
 With all the recent changes to RP-1, it's time for a new early game rocket tutorial.  This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type.  It will also look in detail at the first few missions from both the VAB, including which ones are critical and which ones are optional.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and set forth a reasonable path to get there.
 
-This tutorial is written based on the 1.8.1-TEST branch of RP-1 as it existed on April 2, 2020.  Key mods include Kerbalism, RealAntennas, TestLite, ROEngines, and Taerobee.  The intended audience for this tutorial is those who are either new to the current version of RP-1, or find themselves struggling a bit to progress as quickly as they'd like.  
+This tutorial is written based on the 1.8.1-TEST branch of RP-1 as it existed on April 2, 2020.  Key mods include Kerbalism, RealAntennas, TestLite, ROEngines, and Taerobee.  The intended audience for this tutorial is anyone who is new to RP-1, or simply wants to speed up their early game and beat some historical dates. 
 
-Early Career Walkthrough
+## Selecting a Difficulty Setting
 
 So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, interesting, and satisfying gameplay ahead of you.  Start a new career and select your desired difficulty: 
 
 * **Moderate** for experienced players
 * **Normal** for those new to this version of RP-1
 * **Easy** for those who are completely new to RP-1/RSS/RO and still learning the mechanics
-* **Hard** is only for masochists who have played many careers on moderate and find it too easy
+* **Hard** for masochists who have played many careers on moderate and want more challenge
 
-Note that the primary thing affected the difficulty setting is funds – most other settings are unaffected.  This walkthrough is written based on moderate difficulty, but will point out where things will be different for those on easier settings.
+Note that the primary thing affected by the difficulty setting is funds – most other settings are unaffected.  This walkthrough is written based on moderate difficulty, but will point out where things will be different for those on easier settings.
 
-Choosing a Launch Site
+## Choosing a Launch Site and Investing KCT Points
 
 After choosing your new career settings and entering the KSC scene, select the RP-1 preset in KCT. However, do not spend your two initial KCT upgrade points unless you want to base your career out of Cape Canaveral, Florida.  You still have to press the second button on that initial KCT window to proceed, but then simply close the window.  Go into the Tracking Station and select the launch site you wish to use (Brownsville is good for beginners), then pull up the main KCT window and spend the two upgrade points as desired. 
 
 How should you spend those two points?  The safest way which preserves the most options is to put one in the VAB, and the other in the SPH.  Each building will then have a build rate of 0.1.  However, if you're more of a rocket person, feel free to put both of the points in the VAB initially for a VAB build rate of 0.115.  The SPH will still jump up to a build rate of 0.1 whenever you invest the first upgrade point in it, even if that occurs months or years after your career has started.
 
-Early rocket types
+## Early rocket types
 
 In my experience, there are four early rocket types that a new career needs.  Please note that the identifiers are my own and have no connection to any formal rocket naming scheme.
 
@@ -49,11 +49,10 @@ Typical Missions: 3000 km Downrange, Difficult Downrange, Late Difficult Altitud
 
 Essentially a combination of a Type 3 with a Type 1 or 2 as an upper stage, this two-stage rocket is the most capable of the early sounding rockets.  With just the first engine upgrades (XASR and RD-101) and the right profile, it should be possible to complete the 3000 km Downrange Contract.  A stretched and upgraded version of this rocket with a third stage added may be good enough to put your first satellite into orbit.  
 
-[OLD STUFF PAST THIS POINT] 
+Before we get started building and launching these rockets, please understand that this walkthrough is offered merely as one way of progressing at a healthy pace when starting a new RP-1 career.  Many will have different ideas, and that's great!  There are many roads to success!  
 
- offered merely as one way of progressing at a healthy pace when starting a new RP-1 career.  Many will have different ideas, and that's great!  There are many roads to success!  
 
-This tutorial will contain some concrete suggestions about how you may want to design your first handful of rockets, discuss some of the considerations which affect those designs, explore certain strategic decisions which affect the trajectory of your career, and offer some modest min-maxing advice to help your program get ahead and stay solvent.  The goal is to help you, the new RP-1 player, to stay on your feet while proceeding at a healthy pace in the right general direction, while avoiding some of the common missteps which have the potential to derail a new RP-1 career.  
+[OLD STUFF PAST THIS POINT]
 
 ### Table of Contents
 **1. Designing Your First Sounding Rocket**
