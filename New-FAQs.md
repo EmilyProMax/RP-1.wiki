@@ -173,6 +173,8 @@ Go to the action groups screen, select the parachute, and set "spare chutes" to 
 ### How do I add the payload I need for a contract?
 Some Contracts now require payloads. Sounding Rockets, Weather Satellites and Communications Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure Tank I, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
 
+While you _can_ put sounding payload in service modules, if you're putting sounding payload in anything more fancy thank Tank-I-HP, I'd say you've probably gone the wrong way. Sevice modules are very expensive, especially for the contracts that require sounding payload. If you're are the point where you can upgrade your sounding rockets payload modules from Tank-I-HP to SM-I or SM-II, you can probably go to orbit. Maybe do that instead? It pays a lot better.
+
 ### How do I complete the 3000 km downrange contract?
 You need about 6000 m/s dV to complete this one. You can manually fly it (remember, 45 degrees is the optimal trajectory for range on a flat plane, around 40-30 is better when considering the curvature of the earth), use Mechjeb's classic (not PVG) ascent control, or use a spin-stabilized unguided gravity turn. Because it does not require heavy avionics, the latter is often preferred. 
 
