@@ -189,7 +189,7 @@ Note that the funds balance is now over 25,000, and that we gathered over six po
 
 **But what if something went wrong?**
 
-Maybe TestLite decided that your rocket engine would have a bad day.  Maybe staging was incorrect, or maybe the experiments weren't on.  That's OK!  It's why we built a backup rocket.  If something happened to your rocket and you didn't pass the Karman Line (100 km in altitude), then go back into the VAB and launch another copy of your first rocket.  You'll also be offered an additional contract for "Altitude Sounding Rocket (Low)" to gain a bit more funds on your next launch.  But for now, let's start researching some science.
+Maybe TestLite decided that your rocket engine would have a bad day.  Maybe staging was incorrect, or maybe the experiments weren't on.  That's OK!  It's why we built a backup rocket.  If something happened to your rocket and you didn't pass the Karman Line (100 km in altitude), then go back into the VAB and add another copy of your first rocket to the build queue.  You'll also be offered an additional contract for "Altitude Sounding Rocket (Low)" to gain a bit more funds on your next launch.  But for now, let's start researching some science.
 
 ### Buying Tech Nodes
 
@@ -202,6 +202,16 @@ After exiting the R&D complex, head back into Mission Control and look at the av
 
 The next key contract to accept is "Karman Line".  Not only does it have a large payout, but it can be completed by the rocket you already have under construction.  It will also open up other lucrative contract opportunities once you complete it.  
 
-After accepting Karman Line, go ahead and accept the "Downrange Milestone (3000km)" contract.  You won't be completing this for a little while, but the 19,000 fund advance and the lack of a deadline make it free money at this point.
+After accepting Karman Line, go ahead and accept the "Downrange Milestone (3000km)" contract.  You won't be completing this for a little while, but the 19,000 fund advance and the lack of a deadline make it free money at this point. _(Advances and payouts for all these contracts will be higher if playing on normal or easy.)_
 
+If your first rocket didn't break 100 km due to an engine failure or other reason, then the "Altitude Sounding Rocket (Low)" contract should also be available.  Accept it if offered.
 
+### Purchasing More KCT Upgrade Points
+
+Between the rewards earned from the first flight and the advances for the newly accepted contracts, you should now have well over 40,000 funds.  Purchase two KCT upgrade points (or more if playing on normal or easy), and spend them on improving the VAB and/or the R&D complex. Let's discuss the options:
+
+* **Two points into R&D.** Putting a lot of points into R&D early will speed up your initial research, bringing new techs like the XASR engine and the X-1 cockpit to your door sooner.
+* **Two points into VAB.** Further speeding up the VAB will increase the pace of new rocket construction, allowing you to fly more missions (and possible more complex missions) in the same amount of time.
+* **One point each into R&D and VAB.**  Splitting the baby, speeding up each a little bit.
+
+While the choice is up to you, I'd recommend putting at least one point into R&D.  Bringing new tech online is important to progressing quickly.  Note that this gets into areas of personal play style and preferences, so players may have strongly held differences of opinion regarding what should be prioritized in the first year.  Whatever you do, don't let your funds balance just sit there doing nothing.  Invest in your program!  
