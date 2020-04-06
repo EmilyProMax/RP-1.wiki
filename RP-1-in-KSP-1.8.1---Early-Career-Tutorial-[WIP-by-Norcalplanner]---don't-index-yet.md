@@ -87,11 +87,7 @@ Before we get started building and launching these rockets to complete various c
 * [Tooling and Building a Copy](#tooling-and-building-a-copy)
 * [Speeding Up the VAB](#speeding-up-the-vab)
 
-**3. Additional Thoughts**
-* [To Rush or Not To Rush](#to-rush-or-not-to-rush)
-* [Stacking Tanks and Overburning](#stacking-tanks-and-overburning)
-
-**4. [Go For Launch](#4-go-for-launch)**
+**3. [Go For Launch](#3-go-for-launch)**
 
 ## §1: Designing Your First Sounding Rocket
 
@@ -163,7 +159,7 @@ Exit the VAB.  If you've followed these instructions, you should have between 20
 Rushing builds, which was a valid tactic in older versions of RP-1, is now much more expensive and therefore no longer as appealing of an option.  While there may still be a limited role for rushing in a competitive race into space, its use in a typical career should be reserved for those rare occasions when you're in danger of missing a contract deadline. 
 
 
-## §4: Go For Launch!
+## §3: Go For Launch!
 
 Press “Warp to Complete” to fast forward to when your rocket is done, then press the green “Rollout” button next to your completed rocket.  Warp to Complete again to fast forward to the rocket being on the pad.  If it's night time, warp to morning so you can enjoy the visuals of your first RP-1 rocket launch.  Press the green “Launch” button to get this party started!  Here's what the demonstration rocket looks like on the pad, with info windows showing:
 
@@ -179,4 +175,33 @@ Your nosecone and fins will likely burn off and explode as you enter the lower a
 
 ![](https://i.imgur.com/BdTvLPn.png)
 
-Congratulations!  Your first flight is complete!  You're on your way! 
+Congratulations!  Your first flight is complete!
+
+### Launch 1 After Action Review 
+
+If everything went well, then the rocket should have reached space and you've completed a lot of milestone contracts.  This example rocket broke all speed milestones up to 1,500 m/s:
+![](https://i.imgur.com/RJxvkbb.png)
+
+Because of a slight bobble during initial staging from the SRB, this rocket didn't break 160 km.  It did, however, complete all altitude milestones up to 140 km:
+![](https://i.imgur.com/QzlkmwL.png)
+
+Note that the funds balance is now over 25,000, and that we gathered over six points worth of science.  
+
+**But what if something went wrong?**
+
+Maybe TestLite decided that your rocket engine would have a bad day.  Maybe staging was incorrect, or maybe the experiments weren't on.  That's OK!  It's why we built a backup rocket.  If something happened to your rocket and you didn't pass the Karman Line (100 km in altitude), then go back into the VAB and launch another copy of your first rocket.  You'll also be offered an additional contract for "Altitude Sounding Rocket (Low)" to gain a bit more funds on your next launch.  But for now, let's start researching some science.
+
+### Buying Tech Nodes
+
+Head into the R&D complex.  If you gathered at least five science points on the first flight, you can now purchase every starting technology.  I strongly recommend purchasing Post-War Rocketry Testing first (located in the middle of the tree) followed by Supersonic Plane Development (up at the top of the tree), then the other starting technologies.  These two will be immediately helpful in your quest to obtain more science and funds at the beginning of your career.
+
+### Accepting More Contracts
+
+After exiting the R&D complex, head back into Mission Control and look at the available contracts.  The screen should look something like this:
+![](https://i.imgur.com/V4vOMe7.png)
+
+The next key contract to accept is "Karman Line".  Not only does it have a large payout, but it can be completed by the rocket you already have under construction.  It will also open up other lucrative contract opportunities once you complete it.  
+
+After accepting Karman Line, go ahead and accept the "Downrange Milestone (3000km)" contract.  You won't be completing this for a little while, but the 19,000 fund advance and the lack of a deadline make it free money at this point.
+
+
