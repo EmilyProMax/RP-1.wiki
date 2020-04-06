@@ -156,7 +156,7 @@ Exit the VAB.  If you've followed these instructions, you should have between 20
 
 ![](https://i.imgur.com/TIHZVaA.png)
 
-Rushing builds, which was a valid tactic in older versions of RP-1, is now much more expensive and therefore no longer as appealing of an option.  While there may still be a limited role for rushing in a competitive race into space, its use in a typical career should be reserved for those rare occasions when you're in danger of missing a contract deadline. 
+Rushing rocket builds, which was a valid tactic in older versions of RP-1, is now much more expensive and therefore no longer as appealing of an option.  While there may still be a limited role for rushing in a competitive race into space, its use in a typical career should be reserved for those rare occasions when you're in danger of missing a contract deadline. 
 
 
 ## §3: Go For Launch!
@@ -208,10 +208,12 @@ If your first rocket didn't break 100 km due to an engine failure or other reaso
 
 ### Purchasing More KCT Upgrade Points
 
-Between the rewards earned from the first flight and the advances for the newly accepted contracts, you should now have well over 40,000 funds.  Purchase two KCT upgrade points (or more if playing on normal or easy), and spend them on improving the VAB and/or the R&D complex. Let's discuss the options:
+Between the rewards earned from the first flight and the advances for the newly accepted contracts, you should now have well over 40,000 funds.  Exit Mission Control and go into the KCT window.  Purchase two KCT upgrade points (or more if playing on normal or easy), and spend them on improving the VAB and/or the R&D complex. Let's discuss the options:
 
 * **Two points into R&D.** Putting a lot of points into R&D early will speed up your initial research, bringing new techs like the XASR engine and the X-1 cockpit to your door sooner.
 * **Two points into VAB.** Further speeding up the VAB will increase the pace of new rocket construction, allowing you to fly more missions (and possible more complex missions) in the same amount of time.
 * **One point each into R&D and VAB.**  Splitting the baby, speeding up each a little bit.
 
 While the choice is up to you, I'd recommend putting at least one point into R&D.  Bringing new tech online is important to progressing quickly.  Note that this gets into areas of personal play style and preferences, so players may have strongly held differences of opinion regarding what should be prioritized in the first year.  Whatever you do, don't let your funds balance just sit there doing nothing.  Invest in your program!  
+
+[to be continued, including a discussion of what the SPH should be doing]
