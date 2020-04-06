@@ -15,7 +15,7 @@ Unlike previous guides, this is a complete guide to install not only core RO/RP-
 * [Main Installation](#main-installation)
 * [Updating Broken Mods](#updating-broken-mods)
 
-**2. Extra Mod Installation**
+**2. Additional Mod Installation**
 * [Mods From CKAN](#mods-from-ckan)
 * [Kerbalism Components](#kerbalism-components)
 * [RO Family Mods](#ro-family-mods)
