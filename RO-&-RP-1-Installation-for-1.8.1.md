@@ -34,6 +34,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 
 * Proc tanks appear black in the editor sidebar.
 * ROTanks are missing their top in the editor sidebar.
+* Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.
 * __FIXED__: Proc fairings have broken shaders/lighting.
 
 ## §1: Main Installation Instructions
