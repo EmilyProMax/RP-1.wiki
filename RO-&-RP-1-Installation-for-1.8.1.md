@@ -18,7 +18,6 @@ Unlike previous guides, this is a complete guide to install not only core RO/RP-
 **2. Additional Mod Installation**
 * [Mods From CKAN](#mods-from-ckan)
 * [Kerbalism Components](#kerbalism-components)
-* [RO Family Mods](#ro-family-mods)
 * [Engine Reliability Models](#engine-reliability-modelse)
 * [Other Optional Mods](#other-optional-mods)
 * [Visual Mods](#visual--sound-mods)
@@ -71,7 +70,7 @@ _Note: These steps are only because RP-1 and its dependencies are still in devel
 
 9. Once all mods are installed, close CKAN, then go into your `GameData` folder and **COMPLETELY DELETE** the `RP-0` folder.
 10. Install RP-1 dev build for 1.8 from Github branch: https://github.com/KSP-RO/RP-0/tree/1.8-TEST
-	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
+	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](How-To-Install-a-Mod-From-Github).
 	* **NOTE**: Updating RP-1 from Github is required for now, but once RP-1 is released for 1.8 it will be strictly optional.
 11. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
 	* This is required for now because otherwise current DRE will randomly crash your game before the main menu.
@@ -79,8 +78,6 @@ _Note: These steps are only because RP-1 and its dependencies are still in devel
 13. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
 	* This is required for now because current FAR release has a drag bug that makes maintaining proper ullage in some sounding rockets impossible.
 14. Launch KSP and make sure everything works.
-
-_Congrats. You're done._
 
 ## §2: Additional Mod Installation
 _Note: Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones._
@@ -92,35 +89,34 @@ _Note: Just RO/RP-1 is never enough. You probably want some more mods. This sect
 4. Close settings and press the refresh button.
 5. select the following mods:
     * B9 Aerospace Procedural Wings (Fork)
-    * B9 Partswitch
     * KRASH
     * KSP Wheel
     * Kerbal Engineer Redux
     * Mechjeb 2 - DEV RELEASE
-    * PatchManager
-    * Persistent Rotation
+    * Persistent Rotation (do not install if you intend on using Principia)
     * Procedural Fairings
     * Procedural Parts
     * RealAntennas
+    * ROEngines
+    * ROCapsules
+    * ROTanks
+    * ROSolar
     * RSS DateTime Formatter
     * Semi-Saturable Reaction Wheels
-    * Textures Unlimited
     * Ven's New Parts
 6. Install the selected mods. Ignore the suggestions & recommendations for now.
 
 ### Kerbalism Components
-7. Are you _suuuure_ you know how to install from Github? If not, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
+7. Are you _suuuure_ you know how to install from Github? If not, read this article: [How to Install a Mod From Github](How-To-Install-a-Mod-From-Github).
 8. Download and install:
     * Kerbalism and ROKerbalism, from master: https://github.com/Standecco/ROKerbalism
       * You need both the `Kerbalism` and the `KerbalismConfig` folder from this source. Don't install Kerbalism from CKAN; it doesn't seem to work in 1.8 with ROK.
-  
-### RO Family Mods
-9. Download and install:
-    * ROLib, from `1.8` branch: https://github.com/KSP-RO/ROLibrary/tree/1.8
-    * ROEngines, from `master`: https://github.com/KSP-RO/ROEngines
-    * ROCapsules, from `master`: https://github.com/KSP-RO/ROCapsules
-    * ROTanks, from `master`: https://github.com/KSP-RO/ROTanks
-    * ROSolar, from `master`: https://github.com/KSP-RO/ROSolar
+
+### Engine Reliability Models
+10. Read [this biased comparison](TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do NOT install both.
+    * TestFlight can be installed via CKAN.
+    * TestLite can be installed from this link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza9Pm3ulkeKq7g
+
 
 ### Other Optional Mods
 11. Download and install:
@@ -156,7 +152,7 @@ If you want to clean up your parts list in the VAB, do the following:
 1. Make empty folders called `NoNonRO`, `NoNonRP0`, and `NoNonProc` in your `GameData` folder.
     * _Empty folders?? But Neph, how does that work?_ You see, it's quite simple, really. It's magic and we're wizards.
 
-## Get the Latest Realism Overhaul
+### Get the Latest Realism Overhaul
 If you want to use the latest updates to RO, do the following: 
 
 2. Go into your `GameData` folder and **COMPLETELY DELETE** the `RealismOverhaul` folder.
