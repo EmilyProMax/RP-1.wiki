@@ -46,7 +46,7 @@ There are generally four early rocket types that a new career needs.  Please not
 
 Typical Missions: First Flight, Sounding Rocket (Low), Karman Line
 
-This rocket is very similar to the one in the tutorial written for 1.6.1.  Major changes include changes to the nose shape, elimination of TestFlight research teams, and two different thrust profiles for the Tiny Tim.
+This rocket is very similar to the one in the tutorial written for 1.6.1.  Major changes include a pointier nose shape, elimination of TestFlight research teams, and two different thrust profiles for the Tiny Tim.
 
 
 ![](https://i.imgur.com/mNEj9Tu.png)
@@ -107,7 +107,7 @@ Unlock the Aerobee engine and add that to the bottom of the sounding rocket.  Ri
 
 _Note: Engine burn times and reliability are key considerations in RP-1.  Engine choice and rocket design heavily influence each other, since many early engines have no throttling capability and short burn times.  Many designs, particularly early in career, involve firing the engine longer than the rated burn time._ 
 
-Now stretch the top and bottom tanks until you get a burn time in the MJ or KER window of around 55 seconds.  The important thing here is that both tanks on this rocket have the same maximum diameter (0.3 m) and length, so we only have to tool one part.  Before we leave the tanks, set their priority in the PAW so that they will drain bottom to top – this will help keep the CoM higher up in the rocket, making it more stable during launch.  The rocket should look something like this: 
+Now stretch the top and bottom tanks until you get a burn time in the MJ or KER window of around 55 seconds (reflecting an actual overburn of only 3 seconds, since TestLite gives each engine 5 seconds of extra burn time for free).  The important thing here is that both tanks on this rocket have the same maximum diameter (0.3 m) and length, so we only have to tool one part.  Before we leave the tanks, set their priority in the PAW so that they will drain bottom to top – this will help keep the CoM higher up in the rocket, making it more stable during launch.  The rocket should look something like this: 
 ![](https://i.imgur.com/Su25Tqg.png)
 
 Minimizing tooling costs is important, particularly in the early career.  However, it's still important to tool most of the procedural parts you're going to build, as it greatly reduces cost and speeds up construction time of your rockets.  Also note that the diameter of a part for tooling purposes is the maximum diameter, so the smooth cone and the cylindrical tank are considered the same part as long as they're the same length.
