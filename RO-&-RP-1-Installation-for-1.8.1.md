@@ -58,7 +58,7 @@ _Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
    * Be sure to select FAR Continued. (This should now be an automatic dependency)
    * Be sure to select SmokeScreen Extended (non-RO version).
 
-_Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NOW**. Install the mods you have selected in CKAN. You are almost done. Jump ahead to step 11 and continue from there, where you will fix FAR and Deadly Reentry by installing the development versions of thos mods. Otherwise, continue with step 6 to install RP-1._
+_Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NOW**. Install the mods you have selected in CKAN. You are done. You may now [jump to the next section](#2-additional-mod-installation, where you have the option to install essential extra mods. Otherwise, continue reading.
 
 6. Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6, 1.5, 1.4.
 7. Via CKAN, select Realistic Progression One and its dependencies. 
@@ -79,9 +79,10 @@ _Note: These steps are only because RP-1 and its dependencies are still in devel
 	* This is required for now because current FAR release has a drag bug that makes maintaining proper ullage in some sounding rockets impossible.
 14. Launch KSP and make sure everything works.
 
-_Congrats. You're done. You probably want some more mods though. The next section contains detailed installation instructions for the most essential oens._
+_Congrats. You're done._
 
 ## §2: Additional Mod Installation
+_Note: Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones._
 
 ### Mods From CKAN
 1. Open CKAN and go to Settings → CKAN Settings. 
