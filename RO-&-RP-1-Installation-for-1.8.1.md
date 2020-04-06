@@ -16,7 +16,7 @@ Unlike previous guides, this is a complete guide to install not only core RO/RP-
 * [Updating Broken Mods](#updating-broken-mods)
 
 **2. Extra Mod Installation**
-* [Mods From CKAN](#essential-mods-from-ckan)
+* [Mods From CKAN](#mods-from-ckan)
 * [Kerbalism Components](#kerbalism-components)
 * [RO Family Mods](#ro-family-mods)
 * [Engine Reliability Models](#engine-reliability-modelse)
@@ -58,7 +58,7 @@ _Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
    * Be sure to select FAR Continued. (This should now be an automatic dependency)
    * Be sure to select SmokeScreen Extended (non-RO version).
 
-_Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NOW**. Install the mods you have selected in CKAN. You are done. You may now go look through the [recommended extra mod list](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods-v1.8.1). Otherwise, continue reading._
+_Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NOW**. Install the mods you have selected in CKAN. You are almost done. Jump ahead to step 11 and continue from there. Otherwise, continue with step 6 to install RP-1._
 
 6. Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6, 1.5, 1.4.
 7. Via CKAN, select Realistic Progression One and its dependencies. 
@@ -79,9 +79,11 @@ _Note: These steps are only because RP-1 and its dependencies are still in devel
 	* This is required for now because current FAR release has a drag bug that makes maintaining proper ullage in some sounding rockets impossible.
 14. Launch KSP and make sure everything works.
 
+_Congrats. You're done. You probably want some more mods though. The next section contains detailed installation instructions for the most essential oens._
+
 ## §2: Additional Mod Installation
 
-### Mods from CKAN
+### Mods From CKAN
 1. Open CKAN and go to Settings → CKAN Settings. 
 2. Locate the list of Metadata Repositories and press New.
 3. Select the one called `MechJeb2-dev` and confirm it is added to the list. 
