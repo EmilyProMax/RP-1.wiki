@@ -1,4 +1,4 @@
-[Note: The following tutorial is an updated and expanded version of the first launch tutorial originally written for 1.6.1.]
+_[Note: The following tutorial is an updated and expanded version of the first launch tutorial originally written for 1.6.1.]_
 
 With all the recent changes to RP-1, it's time for a new early game rocket tutorial.  This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type.  It will also look in detail at the first few missions from both the VAB, including which ones are critical and which ones are optional.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and set forth a reasonable path to get there.
 
@@ -37,35 +37,38 @@ Before building any rockets, update the KRASH simulation costs from the KSC scen
 
 In my experience, there are four early rocket types that a new career needs.  Please note that the identifiers are arbitrary and have no connection to any formal rocket naming scheme.
 
+![](https://i.imgur.com/SEy2v0e.png)
 **Sounding Rocket Type 1 (0.3 m)** – similar to WAC-Corporal
 
-![](https://i.imgur.com/SEy2v0e.png)
 Typical Missions: First Flight, Sounding Rocket (Low), Karman Line
 
 This rocket is very similar to the one in the tutorial written for 1.6.1.  Major changes include changes to the nose shape, elimination of TestFlight research teams, and two different thrust profiles for the Tiny Tim.
 
-**Sounding Rocket Type 2 (0.38 m)** – similar to Aerobee
 
 ![](https://i.imgur.com/mNEj9Tu.png)
+**Sounding Rocket Type 2 (0.38 m)** – similar to Aerobee
+
 Typical Missions: Suborbital Return, Early Intermediate Altitude, Low Space Bio Return
 
 This rocket is a larger version of the Type 1, with an increased diameter to allow use of the Aerobee Recovery Parachute and the early biological sample container.  To push this larger rocket with confidence, you'll need either the XASR or AJ10-27 engine upgrade.
-  
+
+ 
+![](https://i.imgur.com/XLaoLYG.png) 
 **Sounding Rocket Type 3 (1.65+ m)** – similar to A-4
 
-![](https://i.imgur.com/XLaoLYG.png)
 Typical Missions: Intermediate Downrange, Difficult Altitude, Low Space Film Return
 
 Based on WWII-era V-2 rockets, this larger sounding rocket has much more capability.  It also takes much longer to build, especially if a controllable probe core is fitted.  There's some flexibility in the rocket diameter, but larger sizes (such as 1.8 m) will provide better future growth opportunities.
 
-**Sounding Rocket Type 4 (1.65+ m)** – similar to Bumper-WAC 
 
 ![](https://i.imgur.com/UY9MXSs.png)
+**Sounding Rocket Type 4 (1.65+ m)** – similar to Bumper-WAC 
+
 Typical Missions: 3000 km Downrange, Difficult Downrange, Late Difficult Altitude
 
 Essentially a combination of a Type 3 with a Type 1 or 2 as an upper stage, this two-stage rocket is the most capable of the early sounding rockets.  With just the first engine upgrades (XASR and RD-101) and the right profile, it should be possible to complete the 3000 km Downrange Contract.  A stretched and upgraded version of this rocket with a third stage added may be good enough to put your first satellite into orbit.  
 
-Before we get started building and launching these rockets, please understand that this walkthrough is offered merely as one way of progressing at a healthy pace when starting a new RP-1 career.  Many will have different ideas, and that's great!  There are many roads to success!  
+Before we get started building and launching these rockets to complete various contracts, please understand that this walkthrough is offered merely as one way of progressing at a healthy pace when starting a new RP-1 career.  Many will have different ideas, and that's great!  There are many roads to success!  
 
 ### Table of Contents
 **1. Designing Your First Sounding Rocket**
@@ -88,27 +91,21 @@ Before we get started building and launching these rockets, please understand th
 
 ## §1: Designing Your First Sounding Rocket
 
-We're going to start with a Type 1 sounding rocket. Like many good designs, it will be based on a real-life rocket, in this case, the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal) sounding rocket. 
+We're going to start with a Type 1 sounding rocket, based on the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal). 
 
-First, go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 3,600 funds, but we're going to earn a lot more.  Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
+First, go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 3,600 funds, but we're going to earn a lot more.  _(Note: Players on normal or easy will have larger advances and contract completion payouts.)_ Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
 
 ### Probe Core and Tanks
 
-Enter the VAB, then unlock and select one of the starting sounding rocket probe cores.  The 0.3 m core will always be available, and you may also have a 0.38 m core available if you have Taerobee installed.  Either core will work, but things will be a tiny bit easier with the 0.3 m core to start with, so we'll select that as the root part of our rocket for demonstration purposes.  Next, select Tank I and attach it beneath the probe core.  Right click the tank to bring up the Part Action Window (“PAW”), then select the high pressure variant (“Tank-I-HP”) and use the sliders to match the diameter of the 0.3 m probe core.
+Enter the VAB, then unlock and select one of the starting 0.3 m sounding rocket probe cores.  Next, select a procedural "separate" tank and attach it beneath the probe core.  Right click the tank to bring up the Part Action Window (“PAW”), then select the high pressure variant (“Tank-I-HP”) and use the sliders to match the diameter of the 0.3 m probe core.  
 
-_Note: procedural parts are a big thing in RP-1.  You'll spend a lot of time with the PAW open as you design your rockets._
+_Note: Procedural parts are a big thing in RP-1.  You'll spend a lot of time with the PAW open as you design your rockets._
 
-Copy the tank and attach the copy on top of the probe core, then bring up the PAW and choose the “Rounded Cone” shape.  Cycle through the different cone shapes and pick one that looks nice and pointy.  (Spoiler alert: “Peaked #2” is probably going to be the best cone shape from an aerodynamic perspective, so you may wish to choose that.)  Your progress should look something like this:
-
-![](https://i.imgur.com/MsTCGbu.jpg)  
-
-If you want to dive deeper, open up the FAR menu and pull up the Transonic Design tab, and see how the different shapes affect things.  You're looking to make the yellow line (curvature cross-sectional area curve) as smooth as possible.  Here's an example of the FAR window from a bit further along in the rocket's design:  
-
-![](https://i.imgur.com/4hbyO5w.jpg)
+Copy the tank and attach the copy on top of the probe core, then bring up the PAW and choose the “Smooth Cone” shape.  Cycle through the different cone shapes and pick one that looks nice and pointy.  “Peaked #1” or “Sharp #1” are probably going to be the best cone shapes from an aerodynamic perspective, so you may wish to choose one of those.  _(Tip: You may want to get in the habit of specifying all tanks as smooth cones, even if the top and bottom are the same diameter, as it will make modifying existing designs easier in the future.)_
 
 ### Engines and Burn Times
 
-Unlock the Aerobee engine (also referred to as the WAC-Corporal) and add that to the bottom of the sounding rocket.  Right click each tank and choose the fuel mixture for that engine (which should be Aniline/Furfuryl/IRFNA-III).  Middle-click on the engine to bring up the reliability data from TestFlight, and note the rated burn time of 42 seconds for this engine and 2000 data units (du).  You can always burn five seconds over the rated time without any concern, and can frequently burn longer than that with minimal risk.  If you want to increase the reliability of the engine a bit more, select R&D from the PAW for the Aerobee, then choose the cheapest research option (the top one out of the three).  Note that the maximum du an engine can earn from research is 2500, so your research team is only going to research for a few days then automatically stop.  
+Unlock the Aerobee engine and add that to the bottom of the sounding rocket.  Right click each tank and choose the fuel mixture for that engine (which should be Aniline/Furfuryl/IRFNA-III).  Right click on the engine to bring up the reliability data from TestLite (currently at 0 du), and note the rated burn time of 47 seconds for this engine.  You can always burn five seconds over the rated time without any concern, and can frequently burn longer than that with minimal risk.   
 
 _Note: engine burn times and reliability are key considerations in RP-1.  Engine choice and rocket design heavily influence each other, since many early engines have no throttling capability and short burn times.  Many designs, particularly early in career, involve firing the engine longer than the rated burn time._ 
 
