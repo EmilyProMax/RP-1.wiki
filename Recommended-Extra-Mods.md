@@ -210,7 +210,6 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 ## §8: The Blacklist: Mods to Avoid
 Don't install these mods. Don't let CKAN install these mods.
 * Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Vens or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times. 
-* KSP Engine Light or Engine Lighting Relit - Both massive sources of log spam. Again, soft blacklist. Install if you think it's worth it.
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it. 
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
 * RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
