@@ -4,7 +4,7 @@ With all the recent changes to RP-1, it's time for a new early game rocket tutor
 
 This tutorial is written based on the 1.8.1-TEST branch of RP-1 as it existed on April 2, 2020.  Key mods include Kerbalism, RealAntennas, TestLite, ROEngines, and Taerobee.  The intended audience for this tutorial is anyone who is new to RP-1, or simply wants to speed up their early game and beat some historical dates. 
 
-## Selecting a Difficulty Setting
+### Selecting a Difficulty Setting
 
 So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, interesting, and satisfying gameplay ahead of you.  Start a new career and select your desired difficulty: 
 
@@ -15,7 +15,7 @@ So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, 
 
 Note that the primary thing affected by the difficulty setting is funds – most other settings are unaffected.  This walkthrough is written based on moderate difficulty, but will point out where things will be different for those on easier settings.
 
-## Choosing a Launch Site and Investing KCT Points
+### Choosing a Launch Site and Investing KCT Points
 
 After choosing your new career settings and entering the KSC scene, select the RP-1 preset in KCT. However, do not spend your two initial KCT upgrade points unless you want to base your career out of Cape Canaveral, Florida.  You still have to press the second button on that initial KCT window to proceed, but then simply close the window.  
 
@@ -27,11 +27,15 @@ Go into the Tracking Station and select the launch site you wish to use (Brownsv
 
 How should you spend those two points?  The safest way which preserves the most options is to put one in the VAB, and the other in the SPH.  Each building will then have a build rate of 0.1.  However, if you're more of a rocket person, feel free to put both of the points in the VAB initially for a VAB build rate of 0.115.  The SPH will still jump up to a build rate of 0.1 whenever you invest the first upgrade point in it, even if that occurs months or years after your career has started.
 
-## KRASH Settings
+### KRASH Settings
 
 Before building any rockets, update the KRASH simulation costs from the KSC scene so you don't break the bank when testing your designs.  You can either turn the costs off entirely, or set them to something very low.  Here's one way to do it so there will still be a nominal cost for each simulation.
 
 ![](https://i.imgur.com/026Qt6K.png)
+
+### Accept Your First Contract
+
+Go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 3,600 funds, but we're going to earn a lot more.  _(Note: Players on normal or easy will have larger advances and contract completion payouts.)_ Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
 
 ## Early rocket types
 
@@ -91,13 +95,13 @@ Before we get started building and launching these rockets to complete various c
 
 ## §1: Designing Your First Sounding Rocket
 
-We're going to start with a Type 1 sounding rocket, based on the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal). 
 
-First, go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 3,600 funds, but we're going to earn a lot more.  _(Note: Players on normal or easy will have larger advances and contract completion payouts.)_ Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
+
+We're going to start with a Type 1 sounding rocket, based loosely on the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal).  Note that this and the other example rockets all use the legacy Redstone texture, as the dark horizontal band near the top of each tank makes it easier to see how the tanks are configured and assembled. 
 
 ### Probe Core and Tanks
 
-Enter the VAB, then unlock and select one of the starting 0.3 m sounding rocket probe cores.  Next, select a procedural "separate" tank and attach it beneath the probe core.  Right click the tank to bring up the Part Action Window (“PAW”), then select the high pressure variant (“Tank-I-HP”) and use the sliders to match the diameter of the 0.3 m probe core.  
+Enter the VAB, then unlock and select one of starting 0.3 m sounding rocket probe cores.  Next, select a procedural "separate" tank and attach it beneath the probe core.  Right click the tank to bring up the Part Action Window (“PAW”), then select the high pressure variant (“Tank-Sep Steel-HP”) and use the sliders to match the diameter of the 0.3 m probe core.  
 
 _Note: Procedural parts are a big thing in RP-1.  You'll spend a lot of time with the PAW open as you design your rockets._
 
@@ -109,9 +113,10 @@ Unlock the Aerobee engine and add that to the bottom of the sounding rocket.  Ri
 
 _Note: engine burn times and reliability are key considerations in RP-1.  Engine choice and rocket design heavily influence each other, since many early engines have no throttling capability and short burn times.  Many designs, particularly early in career, involve firing the engine longer than the rated burn time._ 
 
-Now either copy the bottom tank and add the copy to the bottom of the rocket, or simply stretch the top and bottom tanks until you get a burn time in the MJ or KER window of around 58 or 59 seconds. (See the Additional Thoughts entry further down for additional discussion of overburning the engine.)  The important thing here is that all tanks on this rocket have the same maximum diameter (0.3 m) and length, so we only have to tool one part.  Before we leave the tanks, set their priority in the PAW so that they will drain bottom to top – this will help keep the CoM higher up in the rocket, making it more stable during launch.
+Now stretch the top and bottom tanks until you get a burn time in the MJ or KER window of around 55 seconds.  The important thing here is that both tanks on this rocket have the same maximum diameter (0.3 m) and length, so we only have to tool one part.  Before we leave the tanks, set their priority in the PAW so that they will drain bottom to top – this will help keep the CoM higher up in the rocket, making it more stable during launch.  The rocket should look something like this: 
+![](https://i.imgur.com/Su25Tqg.png)
 
-_Note: minimizing tooling costs is important, particularly in the early career.  However, it's still important to tool nearly all of the procedural parts you're going to build, as it greatly reduces cost and speeds up construction time of your rockets.  Also note that the diameter of a part for tooling purposes is the maximum diameter, so the rounded cone and the cylindrical tank are considered the same for tooling purposes._
+_Note: Minimizing tooling costs is important, particularly in the early career.  However, it's still important to tool most of the procedural parts you're going to build, as it greatly reduces cost and speeds up construction time of your rockets.  Also note that the diameter of a part for tooling purposes is the maximum diameter, so the rounded cone and the cylindrical tank are considered the same for tooling purposes._
 
 ### Fins and Drag
 
