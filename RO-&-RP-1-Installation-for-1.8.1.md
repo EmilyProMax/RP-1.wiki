@@ -18,9 +18,9 @@ Unlike previous guides, this is a complete guide to install not only core RO/RP-
 **2. Additional Mod Installation**
 * [Mods From CKAN](#mods-from-ckan)
 * [Kerbalism Components](#kerbalism-components)
-* [Engine Reliability Models](#engine-reliability-modelse)
+* [Engine Reliability Models](#engine-reliability-models)
 * [Other Optional Mods](#other-optional-mods)
-* [Visual Mods](#visual--sound-mods)
+* [Visual & Sound Mods](#visual--sound-mods)
 
 **3. [Next Steps](#3-next-steps)**
 
