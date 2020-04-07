@@ -102,14 +102,7 @@ If you want to have the most up to date changes for Realism Overhaul, then follo
  17. Download the Master Branch of RO from here: https://github.com/KSP-RO/RealismOverhaul
  18. Inside the downloaded zip, navigate to the GameData folder and copy the RealismOverhaul folder into your installed GameData folder.
 
-### Install In-Development RP-1
-If you want to try the in-development build of RP-1, then follow these steps:
-
- 19. Delete the RP-0 folder out of your GameData folder
- 20. Download the master branch of RP-1 from here: https://github.com/KSP-RO/RP-0
- 21. Inside the downloaded zip, navigate to the GameData folder and copy the RP-0 folder into your installed GameData folder.
-
 ### Hide Unconfigured Parts
 If you want to clean up your parts list in the VAB, follow these steps:
 
- 22. Make empty folders called NoNonRO and NoNonRP0 in your GameData folder. This will hide parts not configured, respectively, for RO and RP-1 in the VAB/SPH while in career mode. Non-configured parts will still be visible in sandbox mode.
+ 19. Make empty folders called NoNonRO and NoNonRP0 in your GameData folder. This will hide parts not configured, respectively, for RO and RP-1 in the VAB/SPH while in career mode. Non-configured parts will still be visible in sandbox mode.
