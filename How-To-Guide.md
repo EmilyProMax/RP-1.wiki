@@ -13,3 +13,7 @@ This is not a how-to guide. This is a landing page to ensure that you, the reade
 * [Get to Geostationary Orbit](Getting-to-Geostationary-Orbit)
 * ↙ [Enter a Molniya Orbit](New-FAQs#whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
 * [Land (Softly) on the Moon](Apollo-Landing-Tutorial)
+
+Some good general advice...
+
+![: I'd generalize this to "If you want to do something your rocket currently can't quite do, just decide which upper stage you can remove guidance from." ](https://media.discordapp.net/attachments/320197886614700033/697879194335707146/unknown.png?width=491&height=54)
