@@ -10,9 +10,9 @@ _If you are unfamiliar with CKAN, it may be informative to read our [CKAN 101](C
 
 ### Current Installation Guides
 
-**[KSP v1.8.1 (RO/RP-1 v1.4) Installation Guide](RO-&-RP-1-Installation-for-1.8.1)**: Experimental. Some details are still a work in progress and there may be some compatibility issues.
+**[KSP v1.8.1 (RO/RP-1 v1.4.1) Installation Guide](RO-&-RP-1-Installation-for-1.8.1)**: This is the latest version of KSP for RP-1 supported by the newest RP-1 release (v1.4.1, released April 2020).
 
-**[KSP v1.7.3 (RO/RP-1 v1.3) Installation Guide](RO-&-RP-1-Installation-for-1.7.3)**: This is the latest version of KSP for RP-1 supported by the newest RP-1 release (v1.3, released Feb 2020).
+**[KSP v1.7.3 (RO/RP-1 v1.4) Installation Guide](RO-&-RP-1-Installation-for-1.7.3)**
  
 ### Deprecated Installation Guides
 
