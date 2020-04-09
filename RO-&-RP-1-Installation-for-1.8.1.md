@@ -71,16 +71,12 @@ _Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NO
 ### Updating Broken Mods
 _Note: These steps are only because RP-1 and its dependencies are still in development for v1.8.1._
 
-9. Once all mods are installed, close CKAN, then go into your `GameData` folder and **COMPLETELY DELETE** the `RP-0` folder.
-10. Install RP-1 dev build for 1.8 from Github branch: https://github.com/KSP-RO/RP-0/tree/1.8-TEST
-	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](How-To-Install-a-Mod-From-Github).
-	* **NOTE**: Updating RP-1 from Github is required for now, but once RP-1 is released for 1.8 it will be strictly optional.
-11. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
+9. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
 	* This is required for now because otherwise current DRE will randomly crash your game before the main menu.
-12. Go into your GameData folder and COMPLETELY DELETE the `FerramAerospaceResearch` folder.
-13. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
+10. Go into your GameData folder and COMPLETELY DELETE the `FerramAerospaceResearch` folder.
+11. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
 	* This is required for now because current FAR release has a drag bug that makes maintaining proper ullage in some sounding rockets impossible.
-14. Launch KSP and make sure everything works.
+12. Launch KSP and make sure everything works.
 
 ## §2: Additional Mod Installation
 _Note: Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones._
