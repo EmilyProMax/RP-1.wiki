@@ -1,6 +1,6 @@
-Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. This document is a work in progress. All content is likely to change once RP-1 & associated mods are properly released for 1.8.
+Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. Unlike previous guides, this is a complete guide to install not only core RO/RP-1 but also the essential extra mods used alongside it. As a result, it is _LONG_. 
 
-Unlike previous guides, this is a complete guide to install not only core RO/RP-1 but also the essential extra mods used alongside it. As a result, it is _LONG_. Don't be intimidated by the length; the extra words are to better hold your hand through the process.
+Don't be intimidated by the length; the extra words are to better hold your hand through the process.
 
 ### Table of Contents
 
@@ -32,6 +32,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 * ROTanks are missing their top in the editor sidebar.
 * Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.
 * Scatter doesn't load clouds over Earth as displayed in the main menu.
+* NoNonProc doesn't do anything yet.
 * __FIXED__: Proc fairings have broken shaders/lighting.
 
 ## §1: Main Installation Instructions
