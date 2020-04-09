@@ -1,9 +1,3 @@
-## WIP Unsupported Documentation
-**NOTE: Do not consider these instructions official.  Installation should only be attempted if you already know what you are doing.**
-
-**This needs updating as RP1 V. 1.4.1 has been released and is compatible with KSP 1.8.1 which should simplify the procedure below.**
-
-
 Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. This document is a work in progress. All content is likely to change once RP-1 & associated mods are properly released for 1.8.
 
 Unlike previous guides, this is a complete guide to install not only core RO/RP-1 but also the essential extra mods used alongside it. As a result, it is _LONG_. Don't be intimidated by the length; the extra words are to better hold your hand through the process.
@@ -37,6 +31,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 * Proc tanks appear black in the editor sidebar.
 * ROTanks are missing their top in the editor sidebar.
 * Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.
+* Scatter doesn't load clouds over Earth as displayed in the main menu.
 * __FIXED__: Proc fairings have broken shaders/lighting.
 
 ## §1: Main Installation Instructions
@@ -64,12 +59,12 @@ _Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
 _Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NOW**. Install the mods you have selected in CKAN. You are done. You may now [jump to the next section](#2-additional-mod-installation), where you have the option to install essential extra mods. Otherwise, continue reading.
 
 6. Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6, 1.5, 1.4.
-7. Via CKAN, select Realistic Progression One and its dependencies. 
+7. Via CKAN, select Realistic Progression One v1.4.1 and its dependencies. 
    * Be sure to select Custom Barn Kit (non-RO version).
 8. Press install to install all the mods in your change set now. Do **NOT** let CKAN install any "Recommendations" or "Suggestions". Deselect all those before you continue.
 
 ### Updating Broken Mods
-_Note: These steps are only because RP-1 and its dependencies are still in development for v1.8.1._
+_Note: These steps are only because some of RP-1's dependencies are still in development for v1.8.1._
 
 9. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
 	* This is required for now because otherwise current DRE will randomly crash your game before the main menu.
