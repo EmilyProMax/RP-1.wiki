@@ -143,6 +143,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 ## §6: Other High-Quality Parts Mods
 
 ### Engine Mods
+_Note: Here's a VERY frequently asked question: How do I play with the BE-4/Raptor & other modern engines? Answer: you install ROMods. Review the [Essential Parts Mods](#2-essential-parts-mods) section before you start installing other part mods & bloating your installation needlessly.
 * RealEngines - Very good selection of high quality Russian, Ukranian and US engines. All of those have been integrated into ROEngines.
   * 🚧 Untested in 1.8.
 * FASA - US mod with many parts that cover the era from Explorer to Apollo (one of the best supported mods, has basically every part added into RP-1)
