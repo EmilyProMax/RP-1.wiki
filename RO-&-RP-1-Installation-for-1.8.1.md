@@ -1,7 +1,7 @@
 ## WIP Unsupported Documentation
 **NOTE: Do not consider these instructions official.  Installation should only be attempted if you already know what you are doing.**
 
-**This needs updating as RP1 V. 1.4.1 has been released and is compatible with KSP 1.8.1 which should simplify the procedure below. **
+**This needs updating as RP1 V. 1.4.1 has been released and is compatible with KSP 1.8.1 which should simplify the procedure below.**
 
 
 Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. This document is a work in progress. All content is likely to change once RP-1 & associated mods are properly released for 1.8.
