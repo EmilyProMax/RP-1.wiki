@@ -98,7 +98,8 @@ _Note: Just RO/RP-1 is never enough. You probably want some more mods. This sect
     * ROSolar
     * RSS DateTime Formatter
     * Semi-Saturable Reaction Wheels
-    * Ven's New Parts
+    * _Optional:_ Kerbal Renamer
+    * _Optional:_ Ven's New Parts
 6. Install the selected mods. Ignore the suggestions & recommendations for now.
 
 ### Kerbalism Components
