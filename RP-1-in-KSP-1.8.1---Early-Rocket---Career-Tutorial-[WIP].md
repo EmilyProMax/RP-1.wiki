@@ -154,6 +154,8 @@ While this tutorial focuses more on rockets and the VAB, recent changes to RP-1 
 
 There's also a decision to be made whether a camera should be included on your plane.  Without a camera, a Cessna analog will typically finish construction before your first sounding rocket, and will therefore be your first launch.  With a camera, you'll gain even more science on your flight, but the sounding rocket will finish construction first.  
 
+Regardless, start building your first plane now if you've invested one of your two starting KCT upgrade points in the SPH.  Having both production facilities working simultaneously will help keep your fledgling career progressing at a good pace.
+
 ### Speeding Up the VAB (Optional)
 
 If you've followed these instructions and haven't yet started building a plane in the SPH, you should have between 20,500 and 20,700 funds in your account.  If you _are_ building a plane in the SPH, you may have less than 20,000 funds in your account, in which case you should skip this step.   Bring up the Upgrades tab in KCT, and [gulp] spend 20,000 funds on an upgrade point, leaving you almost broke.  Use the upgrade point to increase the build rate of the VAB.  Your sounding rocket should now take less than 60 days to build.  _(Those playing on normal or easy can purchase another upgrade point or two and increase the speed further, if desired.)_ Your KCT build menu after buying the VAB upgrade should look something like this:
