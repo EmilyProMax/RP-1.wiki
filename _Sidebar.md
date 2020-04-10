@@ -18,7 +18,8 @@
 
 ### Getting Started
 * **[FAQs](New-FAQs)**
-* **[First Launch Tutorial](First-Launch-Tutorial)**
+* **[1.8.1 Early Rocket / Career Tutorial](https://github.com/KSP-RO/RP-0/wiki/RP-1-in-KSP-1.8.1---Early-Rocket---Career-Tutorial-%5BWIP%5D)**
+* **[First Launch Tutorial - 1.7.3 and Older](First-Launch-Tutorial)**
 * **[New Player Advice](new-player-advice)**
 * **[The How-To Guide](How-To-Guide)**
 * ↱ **[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
