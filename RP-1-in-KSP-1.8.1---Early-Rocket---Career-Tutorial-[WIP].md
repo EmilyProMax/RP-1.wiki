@@ -13,7 +13,7 @@ So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, 
 * **Easy** for those who are completely new to RP-1/RSS/RO and still learning the mechanics
 * **Hard** for masochists who have played many careers on moderate and want more challenge
 
-Note that the primary thing affected by the difficulty setting is funds – most other settings are unaffected.  This walkthrough is written based on moderate difficulty, but will point out where things will be different for those on easier settings.
+Note that the primary thing affected by the difficulty setting is funds – most other settings are unaffected.  This walkthrough is written based on moderate difficulty, but will point out where things will be different for those on easier settings.  Also make sure to disable all contracts in the Contract Configurator screen other than the official RP-0/1 contracts.  This includes disabling Scansat contracts, as RP-1 has its own Scansat contracts built. 
 
 ### Choosing a Launch Site and Investing KCT Points
 
@@ -29,9 +29,7 @@ How should you spend those two points?  The safest way which preserves the most 
 
 ### KRASH Settings
 
-Before building any rockets, update the KRASH simulation costs from the KSC scene so you don't break the bank when testing your designs.  You can either turn the costs off entirely, or set them to something very low.  Here's one way to do it so there will still be a nominal cost for each simulation.
-
-![](https://i.imgur.com/026Qt6K.png)
+Before building any rockets, update the KRASH simulation costs from the KSC scene so you don't break the bank when testing your designs.  You can either turn the costs off entirely, or set them to something very low, such as the recommended [RP-1 Config](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).  
 
 ### Accept Your First Contract
 
@@ -58,19 +56,19 @@ This rocket is a larger version of the Type 1, with an increased diameter to all
 
  
 ![](https://i.imgur.com/XLaoLYG.png) 
-**Sounding Rocket Type 3 (1.65+ m)** – similar to A-4
+**Sounding Rocket Type 3 (1.65+/- m)** – similar to A-4
 
 Typical Missions: Intermediate Downrange, Difficult Altitude, Low Space Film Return
 
-Based on WWII-era V-2 rockets, this larger sounding rocket has much more capability.  It also takes much longer to build, especially if a controllable probe core is fitted.  There's some flexibility in the rocket diameter, but larger sizes (such as 1.8 m, used in the example rocket) will provide better future growth opportunities.
+Based on WWII-era V-2 rockets, this larger sounding rocket has much more capability.  It also takes much longer to build, especially if a controllable probe core is fitted.  There's some flexibility in the rocket diameter - smaller sizes (such as 1.5 m) offer cheaper tooling and less drag, but larger sizes (such as 1.8 m, used in the example rocket) will provide better future growth opportunities.
 
 
 ![](https://i.imgur.com/UY9MXSs.png)
-**Sounding Rocket Type 4 (1.65+ m)** – similar to Bumper-WAC 
+**Sounding Rocket Type 4 (1.65+/- m)** – similar to Bumper-WAC 
 
 Typical Missions: 3000 km Downrange, Difficult Downrange, Late Difficult Altitude
 
-Essentially a combination of a Type 3 with a Type 1 or 2 as an upper stage, this two-stage rocket is the most capable of the early sounding rockets.  With just the first engine upgrades (XASR and RD-101) and the right profile, it should be possible to complete the 3000 km Downrange Contract.  A stretched and upgraded version of this rocket, with a third stage added on top, may be good enough to put your first satellite into orbit.  
+Essentially a combination of a Type 3 with a Type 1 or 2 as an upper stage, this two-stage rocket is the most capable of the early sounding rockets.  With just the first engine upgrades (RD-101 / XASR) and the right profile, it should be possible to complete the 3000 km Downrange Contract.  (Experienced RP-1 cavemen may also achieve success with a three-stage RD-100 / WAC / WAC design.)  A stretched and upgraded version of this rocket, with better engines, lighter tanks, and a third stage added on top (as well as some other bits), may be good enough to put your first satellite into orbit.  
 
 Before we get started building and launching these rockets to complete various contracts, please understand that this walkthrough is offered merely as one way of progressing at a healthy pace when starting a new RP-1 career.  Many will have different ideas, and that's great!  There are many roads to success!  
 
@@ -95,7 +93,7 @@ We're going to start with a Type 1 sounding rocket, based loosely on the [WAC Co
 
 ### Probe Core and Tanks
 
-Enter the VAB, then unlock and select one of starting 0.3 m sounding rocket probe cores.  Next, select a procedural "separate" tank and attach it beneath the probe core.  Right click the tank to bring up the Part Action Window (“PAW”), then select the high pressure variant (“Tank-Sep Steel-HP”) and use the sliders to match the diameter of the 0.3 m probe core.  
+Enter the VAB, then unlock and select one of starting 0.3 m sounding rocket probe cores.  (You can also select a procedural probe core if you wish, but tooling costs mean that a procedural core is generally a better choice for future rockets, especially after the first avionics upgrade is purchased.)  Next, select a procedural "separate" tank and attach it beneath the probe core.  Right click the tank to bring up the Part Action Window (“PAW”), then select the high pressure variant (“Tank-Sep Steel-HP”) and use the sliders to match the diameter of the 0.3 m probe core.  
 
 _Note: Procedural parts are a big thing in RP-1.  You'll spend a lot of time with the PAW open as you design your rockets._
 
@@ -128,7 +126,7 @@ We're almost done.  The rocket should look something like the image above.
 
 ### Scientific Experiments
 
-Lastly, let's put on some science gear.  To keep the cost down on this first rocket and get it built and launched sooner, we're only going to add the thermometer and barometer, which each weigh just one kilo and cost only 1 fund.  Since they have the same weight, place them on either side of the probe core, then use the offset tool to move them to the inside of the probe core.  
+Lastly, let's put on some science gear.  To keep the cost down on this first rocket and get it built and launched sooner, we're only going to add the thermometer and barometer, which each weigh less than a kilo and cost only 1 fund.  Since they have the same weight, place them on either side of the probe core, then use the offset tool to move them to the inside of the probe core.  (On future rockets with procedural cores, it will be possible to configure the core to include certain experiments, resulting in fewer parts and a cleaner design, but we'll cover that in a later part of the tutorial.)
 
 _Tip: With Kerbalism it's a good idea to turn on all science experiments, including those on the probe core, while in the VAB._
 
@@ -146,13 +144,19 @@ Once you're satisfied, enter the RP-1 window and go to Tooling.  Choose “Tool 
 ![](https://i.imgur.com/4UCvbQv.png)
 Thanks to tooling, the rocket above drops from 323 funds to 82 funds, and the time to construct it improves from 94 days to 66 days.
  
-Hit the launch button to start construction on the rocket.  Before leaving the VAB, we're going to do one more thing.  Save the rocket under a different name, then grab the root part and rotate it 180 degrees so that the rocket is heading the other direction.  Increase or decrease the angle as desired (and do another sim if you want), then launch it as well.
+Hit the launch button to start construction on the rocket.  Before leaving the VAB, we're going to do one more thing.  Save the rocket under a different name, then grab the root part and rotate it 180 degrees so that the rocket is heading the other direction.  Increase or decrease the angle as desired (and do another sim if you want), then launch it as well and exit the VAB.
 
 _Note: Building multiple copies of a rocket is common in RP-1, especially with new designs when engine reliability may not be the best, or when you're trying to launch during a certain transfer window.  It's also important to keep the VAB busy all the time to maximize your career's progress.  In this case, we want the VAB to start building the second rocket while the first one is being rolled out to the launch pad._  
 
-### Speeding Up the VAB
+### What about the SPH?
 
-Exit the VAB.  If you've followed these instructions, you should have between 20,500 and 20,700 funds in your account.  Bring up the Upgrades tab in KCT, and [gulp] spend 20,000 funds on an upgrade point, leaving you almost broke.  Use the upgrade point to increase the build rate of the VAB.  Your sounding rocket should now take less than 60 days to build.  _(Those playing on normal or easy can purchase another upgrade point or two and increase the speed further, if desired.)_ Your KCT build menu after buying the VAB upgrade should look something like this:
+While this tutorial focuses more on rockets and the VAB, recent changes to RP-1 strongly encourage using the SPH to build planes in addition to your rockets.  There are different schools of thought whether your first plane should be a Cessna analog for lower cost science gathering, or something more creative and high-performance like siimav's SuperJunkers design, which can break the sound barrier using starting node plane parts.  Whatever you build, make sure that you include the same science instruments on the plane that you placed on the sounding rocket.  
+
+There's also a decision to be made whether a camera should be included on your plane.  Without a camera, a Cessna analog will typically finish construction before your first sounding rocket, and will therefore be your first launch.  With a camera, you'll gain even more science on your flight, but the sounding rocket will finish construction first.  
+
+### Speeding Up the VAB (Optional)
+
+If you've followed these instructions and haven't yet started building a plane in the SPH, you should have between 20,500 and 20,700 funds in your account.  If you _are_ building a plane in the SPH, you may have less than 20,000 funds in your account, in which case you should skip this step.   Bring up the Upgrades tab in KCT, and [gulp] spend 20,000 funds on an upgrade point, leaving you almost broke.  Use the upgrade point to increase the build rate of the VAB.  Your sounding rocket should now take less than 60 days to build.  _(Those playing on normal or easy can purchase another upgrade point or two and increase the speed further, if desired.)_ Your KCT build menu after buying the VAB upgrade should look something like this:
 
 ![](https://i.imgur.com/TIHZVaA.png)
 
@@ -189,11 +193,11 @@ Note that the funds balance is now over 25,000, and that we gathered over six po
 
 **But what if something went wrong?**
 
-Maybe TestLite decided that your rocket engine would have a bad day.  Maybe staging was incorrect, or maybe the experiments weren't on.  That's OK!  It's why we built a backup rocket.  If something happened to your rocket and you didn't pass the Karman Line (100 km in altitude), then go back into the VAB and add another copy of your first rocket to the build queue.  You'll also be offered an additional contract for "Altitude Sounding Rocket (Low)" to gain a bit more funds on your next launch.  But for now, let's start researching some science.
+Maybe TestLite decided that your rocket engine would have a bad day.  Maybe staging was incorrect, or maybe the experiments weren't on.  That's OK!  It's why we built a backup rocket.  If something happened to your rocket and you didn't pass the Karman Line (100 km in altitude), then you'll be offered an additional contract for "Altitude Sounding Rocket (Low)" to gain a bit more funds on your next launch.  Add another rocket the queue if you wish as insurance for the second flight, or simply roll the dice and hope that the second launch will work better than the first.  But for now, let's start researching some science.
 
 ### Buying Tech Nodes
 
-Head into the R&D complex.  If you gathered at least five science points on the first flight, you can now purchase every starting technology.  I strongly recommend purchasing Post-War Rocketry Testing first (located in the middle of the tree) followed by Supersonic Plane Development (up at the top of the tree), then the other starting technologies.  These two will be immediately helpful in your quest to obtain more science and funds at the beginning of your career.
+Head into the R&D complex.  If you gathered at least five science points on the first flight, you can now purchase every starting technology.  I strongly recommend purchasing Post-War Rocketry Testing first (located in the middle of the tree) followed by Supersonic Plane Development (up at the top of the tree), then the other starting technologies.  These two will be immediately helpful in your quest to obtain more science and funds at the beginning of your career.  The first nodes for avionics and materials science can also be helpful, as they have the effect of opening up lighter probe cores and fuel tanks, respectively.  Purchasing one or both of these nodes will make the 3000 km downrange contract easier to complete.
 
 ### Accepting More Contracts
 
@@ -208,12 +212,12 @@ If your first rocket didn't break 100 km due to an engine failure or other reaso
 
 ### Purchasing More KCT Upgrade Points
 
-Between the rewards earned from the first flight and the advances for the newly accepted contracts, you should now have well over 40,000 funds.  Exit Mission Control and go into the KCT window.  Purchase two KCT upgrade points (or more if playing on normal or easy), and spend them on improving the VAB and/or the R&D complex. Let's discuss the options:
+Between the rewards earned from the first flight (if it went well) and the advances for the newly accepted contracts, you should now have well over 40,000 funds.  Exit Mission Control and go into the KCT window.  Purchase two KCT upgrade points (or more if playing on normal or easy), and spend them on improving the VAB and/or the R&D complex. Let's discuss the options:
 
 * **Two points into R&D.** Putting a lot of points into R&D early will speed up your initial research, bringing new techs like the XASR engine and the X-1 cockpit to your door sooner.
-* **Two points into VAB.** Further speeding up the VAB will increase the pace of new rocket construction, allowing you to fly more missions (and possible more complex missions) in the same amount of time.
+* **Two points into VAB.** Further speeding up the VAB will increase the pace of new rocket construction, allowing you to fly more missions (and possiby more complex missions) in the same amount of time.
 * **One point each into R&D and VAB.**  Splitting the baby, speeding up each a little bit.
 
-While the choice is up to you, I'd recommend putting at least one point into R&D.  Bringing new tech online is important to progressing quickly.  Note that this gets into areas of personal play style and preferences, so players may have strongly held differences of opinion regarding what should be prioritized in the first year.  Whatever you do, don't let your funds balance just sit there doing nothing.  Invest in your program!  
+While the choice is up to you, I'd recommend putting at least one point into R&D, especially if you already have two or three points invested in the VAB.  Bringing new tech online is important to progressing quickly.  Note that this gets into areas of personal play style and preferences, so players may have strongly held differences of opinion regarding what should be prioritized in the first year.  Whatever you do, don't let your funds balance just sit there doing nothing.  Invest in your program!  
 
-[to be continued, including a discussion of what the SPH should be doing]
+[to be continued]
