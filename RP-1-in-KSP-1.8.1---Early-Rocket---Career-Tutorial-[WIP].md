@@ -13,7 +13,7 @@ So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, 
 * **Easy** for those who are completely new to RP-1/RSS/RO and still learning the mechanics
 * **Hard** for masochists who have played many careers on moderate and want more challenge
 
-Note that the primary thing affected by the difficulty setting is funds – most other settings are unaffected.  This walkthrough is written based on moderate difficulty, but will point out where things will be different for those on easier settings.  Also make sure to disable all contracts in the Contract Configurator screen other than the official RP-0/1 contracts.  This includes disabling Scansat contracts, as RP-1 has its own Scansat contracts built. 
+Note that the primary thing affected by the difficulty setting is funds – most other settings are unaffected.  This walkthrough is written based on moderate difficulty, but will point out where things will be different for those on easier settings.  Also make sure to disable all contracts in the Contract Configurator screen other than the official RP-0/1 contracts.  This includes disabling Scansat contracts, as RP-1 has its own Scansat contracts built in. 
 
 ### Choosing a Launch Site and Investing KCT Points
 
