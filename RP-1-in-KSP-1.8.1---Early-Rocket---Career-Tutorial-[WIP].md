@@ -83,7 +83,6 @@ Before we get started building and launching these rockets to complete various c
 
 **2. Building a Rocket**
 * [Tooling and Building a Copy](#tooling-and-building-a-copy)
-* [Speeding Up the VAB](#speeding-up-the-vab)
 
 **3. [Go For Launch](#3-go-for-launch)**
 
@@ -132,7 +131,7 @@ _Tip: With Kerbalism it's a good idea to turn on all science experiments, includ
 
 ### Flight Profile and Testing
 
-We're going to try to hit multiple biomes on the initial launch.  Angle the rocket a few degrees (no more than 5) to the east (if at Brownsville) or west (if at Cape Canaveral) to head toward the nearest biome.  Precise flight paths aren't as critical with the Kerbalism Science system, since it's no longer possible to gain an experiment's entire value by dipping into a particular biome for a few seconds.  
+We're going to try to hit multiple biomes on the initial launch.  Angle the rocket a few degrees (no more than 3 or 4) to the east or west to head towards a nearby biome.  Precise flight paths aren't as critical with the Kerbalism Science system, since it's no longer possible to gain an experiment's entire value by dipping into a particular biome for a few seconds.  
 
 Now it's time to test your creation.  Save the design, then click the KRASH button to enter a simulation.  If everything works well, your rocket should leave the atmosphere.  Adjust the angle in the VAB slightly if you're either going too far sideways and missing space, or not far enough sideways and missing a new biome.
 
@@ -195,7 +194,7 @@ Note that the funds balance is now over 25,000, and that we gathered over six po
 
 **But what if something went wrong?**
 
-Maybe TestLite decided that your rocket engine would have a bad day.  Maybe staging was incorrect, or maybe the experiments weren't on.  That's OK!  It's why we built a backup rocket.  If something happened to your rocket and you didn't pass the Karman Line (100 km in altitude), then you'll be offered an additional contract for "Altitude Sounding Rocket (Low)" to gain a bit more funds on your next launch.  Add another rocket the queue if you wish as insurance for the second flight, or simply roll the dice and hope that the second launch will work better than the first.  But for now, let's start researching some science.
+Maybe TestLite decided that your rocket engine would have a bad day.  Maybe staging was incorrect, or maybe the experiments weren't on.  That's OK!  It's why we built a backup rocket.  If something happened to your rocket and you didn't pass the Karman Line (100 km in altitude), then you'll be offered an additional contract for "Altitude Sounding Rocket (Low)" to gain a bit more funds on your next launch.  Add another rocket to the queue as insurance for the second flight if desired, or simply roll the dice and hope that the second launch will work better than the first.  But first, let's start researching some science.
 
 ### Buying Tech Nodes
 
