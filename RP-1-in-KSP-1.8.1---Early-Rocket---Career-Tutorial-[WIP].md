@@ -6,7 +6,7 @@ This tutorial is written based on the 1.8.1-TEST branch of RP-1 as it existed on
 
 ### Selecting a Difficulty Setting
 
-So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, interesting, and satisfying gameplay ahead of you.  Full instructions and recommending settings for a new career can be found [HERE](https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings) but we're going to review a few key items here as well.  Start a new career and select your desired difficulty: 
+So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, interesting, and satisfying gameplay ahead of you.  Full instructions and recommended settings for a new career can be found [HERE](https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings) but we're going to review a few key items in this tutorial as well.  Start a new career and select your desired difficulty: 
 
 * **Moderate** for experienced players
 * **Normal** for those new to this version of RP-1
@@ -52,7 +52,7 @@ This rocket is very similar to the one in the tutorial written for 1.6.1.  Major
 
 Typical Missions: Suborbital Return, Early Intermediate Altitude, Low Space Bio Return
 
-This rocket is a larger version of the Type 1, with an increased diameter to allow use of the Aerobee Recovery Parachute and the early biological sample container.  To push this larger rocket with confidence, you'll need either the XASR or AJ10-27 engine upgrade.
+This rocket is a larger version of the Type 1, with an increased diameter to allow use of the Aerobee Recovery Parachute and the early biological sample container.  To push this larger rocket with confidence, you'll need either the XASR or AJ10-27 engine upgrade.  Note that some players choose to skip this diameter, choosing instead to put the 0.38 m biological sample capsule and Taerobee parachute parts into a 0.3 m rocket and pay the aerodynamic penalty.
 
  
 ![](https://i.imgur.com/XLaoLYG.png) 
