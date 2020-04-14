@@ -104,9 +104,9 @@ _Note: Just RO/RP-1 is never enough. You probably want some more mods. This sect
 7. Read [this biased comparison](TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do NOT install both.
     * TestFlight can be installed via CKAN.
     * TestLite can be installed from this link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza9Pm3ulkeKq7g
-8. (Optional) Install Principia. _What is Principia and why should I care?_ It's a brilliant, incredible mod that makes gravitation and rotation MUCH more realistic. In this author's opinion, Principia is the single greatest mod ever written for KSP. Read [this overview (also linked in the sidebar)](https://github.com/mockingbirdnest/Principia/wiki/Concepts) for more info. 
-    * See the link at the top of the README to download: https://github.com/mockingbirdnest/Principia/blob/master/README.md
-    * _Note: Principia and Persistent Rotation conflict, as Principia provides & implements a more realistic model for rotation during timewarp._
+8. (Optional) Install Principia. See the link at the top of this README to download: https://github.com/mockingbirdnest/Principia/blob/master/README.md
+    * _What is Principia and why should I care?_ It's a brilliant, incredible mod that makes gravitation and rotation MUCH more realistic. In this author's opinion, Principia is the single greatest mod ever written for KSP. Read [this overview (also linked in the sidebar)](https://github.com/mockingbirdnest/Principia/wiki/Concepts) for more info. 
+    * __NOTE__: Principia and Persistent Rotation conflict, as Principia provides & implements a more realistic model for rotation during timewarp.
 
 ### Visual & Sound Mods
 9. Download and install:
