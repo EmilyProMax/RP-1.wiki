@@ -13,10 +13,7 @@ Don't be intimidated by the length; the extra words are to better hold your hand
 * [Updating Broken Mods](#updating-broken-mods)
 
 **2. Additional Mod Installation**
-* [Mods From CKAN](#mods-from-ckan)
-* [Kerbalism Components](#kerbalism-components)
-* [Engine Reliability Models](#engine-reliability-models)
-* [Other Optional Mods](#other-optional-mods)
+* [Essential Extra Mods](#essential-extra-mods)
 * [Visual & Sound Mods](#visual--sound-mods)
 
 **3. [Next Steps](#3-next-steps)**
@@ -32,7 +29,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 * Proc tanks appear black in the editor sidebar.
 * ROTanks are missing their top in the editor sidebar.
 * Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.
-* Scatter doesn't load clouds over Earth as displayed in the main menu.
+* Scatterer doesn't load clouds over Earth as displayed in the main menu (but it never did in previous versions either).
 * NoNonProc doesn't do anything yet.
 * __FIXED__: Proc fairings have broken shaders/lighting.
 
@@ -78,16 +75,17 @@ _Note: These steps are only because some of RP-1's dependencies are still in dev
 ## §2: Additional Mod Installation
 _Note: Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones._
 
-### Mods From CKAN
+### Essential Extra Mods
 1. Open CKAN and go to Settings → CKAN Settings. 
 2. Locate the list of Metadata Repositories and press New.
 3. Select the one called `MechJeb2-dev` and confirm it is added to the list. 
 4. Close settings and press the refresh button.
-5. select the following mods:
+5. Select the following mods:
     * B9 Aerospace Procedural Wings (Fork)
     * KRASH
     * KSP Wheel
     * Kerbal Engineer Redux
+    * Kerbalism - Realism Overhaul Configs
     * Mechjeb 2 - DEV RELEASE
     * Persistent Rotation (do not install if you intend on using Principia)
     * Procedural Fairings
@@ -103,25 +101,15 @@ _Note: Just RO/RP-1 is never enough. You probably want some more mods. This sect
     * _Optional:_ Kerbal Renamer
     * _Optional:_ Ven's New Parts
 6. Install the selected mods. Ignore the suggestions & recommendations for now.
-
-### Kerbalism Components
-7. Are you _suuuure_ you know how to install from Github? If not, read this article: [How to Install a Mod From Github](How-To-Install-a-Mod-From-Github).
-8. Download and install:
-    * Kerbalism and ROKerbalism, from master: https://github.com/Standecco/ROKerbalism
-      * You need both the `Kerbalism` and the `KerbalismConfig` folder from this source. Don't install Kerbalism from CKAN; it doesn't seem to work in 1.8 with ROK.
-
-### Engine Reliability Models
-10. Read [this biased comparison](TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do NOT install both.
+7. Read [this biased comparison](TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do NOT install both.
     * TestFlight can be installed via CKAN.
     * TestLite can be installed from this link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza9Pm3ulkeKq7g
-
-
-### Other Optional Mods
-11. Download and install:
-    * Principia, see the link at the top of the README: https://github.com/mockingbirdnest/Principia/blob/master/README.md
+8. (Optional) Install Principia. _What is Principia and why should I care?_ It's a brilliant, incredible mod that makes gravitation and rotation MUCH more realistic. In this author's opinion, Principia is the single greatest mod ever written for KSP. Read [this overview (also linked in the sidebar)](https://github.com/mockingbirdnest/Principia/wiki/Concepts) for more info. 
+    * See the link at the top of the README to download: https://github.com/mockingbirdnest/Principia/blob/master/README.md
+    * _Note: Principia and Persistent Rotation conflict, as Principia provides & implements a more realistic model for rotation during timewarp._
 
 ### Visual & Sound Mods
-12. Download and install:
+9. Download and install:
     * AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
     * Distanct Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
     * EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
