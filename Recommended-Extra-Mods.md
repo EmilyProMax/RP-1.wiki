@@ -38,9 +38,11 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
 
 * RSS DateTime Formatter - Displays dates as properly-formatted dates, e.g. "4 October, 1957". Without this, dates will be displayed in the stock "Day 23 Year 3" format.
 
+* [KSPWheel](https://github.com/shadowmage45/KSPWheel/releases), *from github release* - Make wheels work better.
+
 * Persistent Rotation - Persistent rotation through timewarp and for unloaded vessels. Doesn't just add challenge, it's fairly critical for executing some historical missions (and thus, can be very helpful in the early game). Examples include spin-stabilized lunar orbiters like the US launched in the early 1960s.
 
-  * Note: Principia users shouldn't install this because rotation is handled by Principia itself.
+  * __NOTE__: Principia users shouldn't install this because rotation is handled by Principia itself.
 
 * Mechjeb - Besides the CRITICALLY ESSENTIAL dV/staging readouts in the VAB (both stock and KER's dV calculations fail when modeling real fuels), Mechjeb's PVG (Primer Vector Guidance), developed for RSSRO/RP-1, is an extremely powerful tool for optimally guiding your rockets into orbit. PVG isn't perfect, but it's close to it. 
   * For best results, install the Mechjeb PVG Dev version by [going in your CKAN settings](https://github.com/MuMech/MechJeb2#via-ckan) and adding Mechjeb-Dev as a metadata source before installing it.
@@ -48,7 +50,7 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
 
 * KRASH - Test fly your rockets without using precious time and money to build them. KRASH lets you simulate your designs from the VAB. 
 
-  * Note: Default simulation prices are far too expensive for RP-1 balance. Either set them to free or copy over the [RP-1 recommendations](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).
+  * __NOTE__: Default simulation prices are far too expensive for RP-1 balance. Either set them to free or copy over the [RP-1 recommendations](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).
 
 ## §2: Essential Parts Mods
 _Note: while none of these are required, the game is balanced around using procedural parts rather than prebuilt ones. Installing at least the first three mods is strongly encouraged. Most of the remainder are new additions by the KSP-RO team for 1.6.1 that make your procedural spacecraft very very pretty looking without having to hunt down myriad conflicting mods._
@@ -58,7 +60,7 @@ _Note: while none of these are required, the game is balanced around using proce
 * B9 Aerospace Procedural Wings (Fork) - Very important for building sounding rockets with good fins. (tip: when resizing, right-click on slider buttons for finer control).
 
 * Procedural Fairings - Virtually required to get your payload into space through the realistic FAR-modeled atmosphere. Fairing shapes can be fully customized and now you can configure fairing colors and textures just as you could in ROTanks.
-  * Note: DON'T install Procedural Fairings - For Everything!
+  * __NOTE__: DON'T install Procedural Fairings - For Everything!
 
 * ROTanks - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
     * If modular tanks are invisible in the VAB, it's probably because TexturesUnlimited was installed incorrectly through CKAN. Reinstall it [from the github](https://github.com/shadowmage45/TexturesUnlimited).
@@ -66,12 +68,12 @@ _Note: while none of these are required, the game is balanced around using proce
 * ROCapsules - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
 
 * ROEngines - Provides a good selection of engines with nice models borrowed from other mods; hides duplicate engines from other installed mods. 
-    * Note: you will need B9PartSwitch and Patch Manager; it is easiest to install them via CKAN.
+    * __NOTE__: You will need B9PartSwitch and Patch Manager; it is easiest to install them via CKAN.
     * Wait, [I don't want to remove all my engines](https://github.com/KSP-RO/ROEngines#where-are-my-parts)!
 
 * [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from github release* - Remodels all stock-derived parts, looks way better. **Note the proper versions below**.
 
-   * _Note: Conflicts with Ven's Stock Revamp, a dependency of RP-1; so some hoops are involved._
+   * __NOTE__: Conflicts with Ven's Stock Revamp, a dependency of RP-1; so some hoops are involved.
    * For KSP 1.6: install **ReStock 0.1.3** from Github. Then delete GameData/VenStockRevamp and replace by [this version](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) (🚧 FIXME: dead link! 🚧)
    * For KSP 1.7: install **ReStock 0.1.4** from Github. You should already have VSR 1.13.0 from CKAN; delete GameData/VenStockRevamp/PathPatches and GameData/VenStockRevamp/Squad/data
    * Restock versions meant for KSP 1.8+ are currently unsupported by RO.
@@ -113,19 +115,21 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 * [SPE](https://github.com/ec429/SPEngine), *from master branch* - Simple Procedural Engines. Much more significant than just a parts mod. Basically allows you to make bigger (and more expensive) or smaller (and cheaper) versions of about two dozen engine classes. Helps to avoid being railroaded into the same set of rocket designs every game by the launchpad tonnage limits. A few configs (notably the peroxide engines) go in a slightly alt-hist direction later in the tech tree.
   * 🚧 Untested in 1.8.
 * SCANsat - Create maps for the planetary bodies to find biomes and see height maps. More information can be found in the sidebar.
-  * Note: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
+  * __NOTE__: SCANsat adds a slew of extraneous contracts to your game. RP-1 will add its own when it detects that SCANsat has been installed. To avoid duplicates, make sure you disable the SCANsat contract pack in the difficulty settings for your new game.
 * kOS - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 * KSC Switcher - Allows you to change your launch site from the default (Kennedy Space Center).
 * Semi-Saturable Reaction Wheels - Nerfs reaction wheels to be more realistic.
 
 ## §5: Pretty Graphics & Sound Mods
-* Scatterer + RSSVE, For 1.7.3 follow the instructions at [this link](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide).  For 1.8 follow the instructions in the [1.8 RP1 install guide](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.8.1#visual--sound-mods). - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
-   * RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install. The guide is in the sidebar if you need to find it later.
+* Scatterer + RSSVE.
+   * __NOTE__: RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install. The guide is in the sidebar if you need to find it later. 
+      * For 1.7.3 follow the instructions at [this link](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide). 
+      * For 1.8 follow the instructions in the [1.8 RP1 install guide](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.8.1#visual--sound-mods). - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
 * PlanetShine - Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
 * [KSP-EngineLight](https://github.com/tatjam/KSP-EngineLight/releases), *from github release* - Makes engines light up nearby surfaces when firing. Don't use Engine Lighting Relit, it produces terrible log spam. 
   * 🚧 Seems to produce horrible log spam in 1.8 for either version.  
 * [KS3P](https://github.com/c1usta/KS3P/releases), *from c1usta's fork, v6.1 patch 1* - Beautiful, lightweight post-processing. Press Alt+3 to access the in-depth options menu.
-  * 🚧 Doesn't work well in 1.8, use [TUFX](https://forum.kerbalspaceprogram.com/index.php?/topic/192212-19x-tufx-post-processing/) instead.
+  * __NOTE__: Doesn't work well in 1.8, use [TUFX](https://forum.kerbalspaceprogram.com/index.php?/topic/192212-19x-tufx-post-processing/) instead.
 * Distant Object Enhancement, RSS Conf: Makes ships and distant planets look better.
 * CollisionFX-Updated - Sparks and stuff when you bash into things. Can be a source of log spam.
   * 🚧 Untested in 1.8.
@@ -183,11 +187,9 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
 * [Hyperspace](https://forum.kerbalspaceprogram.com/index.php?/topic/172841-14-16-hyperspace-load-ksp-faster-on-hdd-or-not/), *from github release, read the link* - Can improve KSP startup time if you have slow storage or not much memory.
 * Janitors Closet - RO and RP-1 have a LOT of parts when you have the parts mods. Use this to clean up your VAB and SPH to make building your crafts easier. Use Alt+click to hide specific parts, such as hiding all propeller engines in the VAB.
   * 🚧 Untested in 1.8.
-* [KSPWheel](https://github.com/shadowmage45/KSPWheel/releases), *from github release* - Make wheels work better.
 * Kronal Vessel Viewer - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right.
   * 🚧 Untested in 1.8.
 * NEBULA Decals - A nice decal mod. Requires only a little bit of configuration to add custom decals. You'll need Tweakscale to make full use of it. Tweakscale isn't generally recommended for use with RO, but if you're cautious about what you tweak you should be fine.
-  * 🚧 Untested in 1.8.
 * Project Manager - Automatically numbers your missions and renames vessels to match. (Note: this breaks MechJeb's per-Vessel settings)
   * 🚧 Untested in 1.8.
 * RCS Build Aid - Balance of thrusters is even more important at this scale. RCS Build Aid helps visualize the forces and torques your RCS and engines exert on your rocket.
