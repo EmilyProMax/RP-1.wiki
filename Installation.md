@@ -1,12 +1,8 @@
-This is not an installation guide. This is a landing page to ensure that you, the reader, follow the correct installation guide. 
+![ceci n'est pas une pipe](https://upload.wikimedia.org/wikipedia/en/b/b9/MagrittePipe.jpg)
 
-Realism Overhaul and Realistic Progression One are available for several versions of KSP. Please choose an appropriate link from the list below.
+This is not an installation guide. This is a landing page to ensure that you, the reader, follow the correct installation guide. Realism Overhaul and Realistic Progression One are available for several versions of KSP. Please choose an appropriate link from the list below.
 
-## RO/RP-1 Installation Guides
-
-_Note: All installation instructions use CKAN as a tool to assist in the installation process. Unless you are intimately familiar with the RO/RP-1 mod ecosystem, **you will have a VERY BAD TIME** if you insist upon installing without CKAN._
-
-_If you are unfamiliar with CKAN, it may be informative to read our [CKAN 101](CKAN-101) article before proceeding._
+_Note: All installation instructions use CKAN as a tool to assist in the installation process. Unless you are intimately familiar with the RO/RP-1 mod ecosystem, **you will have a VERY BAD TIME** if you insist upon installing without CKAN. If you are unfamiliar with CKAN, it may be informative to read our [CKAN 101](CKAN-101) article before proceeding._
 
 ### Current Installation Guides
 
