@@ -1,4 +1,4 @@
-![ceci n'est pas une pipe](https://upload.wikimedia.org/wikipedia/en/b/b9/MagrittePipe.jpg)
+![ceci n'est pas une peep](https://i.imgur.com/vSyVMW8.jpg)
 
 This is not a how-to guide. This is a landing page to ensure that you, the reader, can find our how-to guides. Because they're a bit scattered between FAQs, other articles, and their own pages, we have collected them here. 
 
