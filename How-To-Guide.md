@@ -2,7 +2,7 @@
 
 This is not a how-to guide. This is a landing page to ensure that you, the reader, can find our how-to guides. Because they're a bit scattered between FAQs, other articles, and their own pages, we have collected them here. 
 
-### How to: 
+### How to...
 * [Install a Mod From Github](How-To-Install-a-Mod-From-Github)
 * [Build Your First Rocket](https://github.com/KSP-RO/RP-0/wiki/First-Launch-Tutorial)
 * ↙ [Fly a Sounding Rocket](New-FAQS#why-wont-my-sounding-rocket-engine-light)
