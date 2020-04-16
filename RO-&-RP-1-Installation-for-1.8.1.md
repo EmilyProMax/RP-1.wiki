@@ -50,7 +50,7 @@ _Note: This is a guide for KSP 1.8.1. If you wish to install on a different vers
 _Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** allow CKAN to install recommendations/suggestions._
 
 4. Via CKAN, select Real Solar System and its dependencies. Don't install yet.
-   * Select the texture set you want. If you intend on replacing textures with UHD ones later, just grab the lowest-resolution pack. 
+   * Select the texture set you want (2k, 4k, 8k or 16k).
 5. Via CKAN, select Realism Overhaul and its dependencies. 
    * Be sure to select FAR Continued. (This should now be an automatic dependency)
    * Be sure to select SmokeScreen Extended (non-RO version).
@@ -117,9 +117,7 @@ _Note: Just RO/RP-1 is never enough. You probably want some more mods. This sect
     * EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
     * PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
     * RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
-      * You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
-    * RSS 16k textures, from this link: https://github.com/Vannadin/VaNnadin-s-16K-RSS-texture-pack/releases
-      * To install, do **NOT** remove the existing `RSS-Textures` folder in your `GameData` first. Just overwrite it with the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
+      * You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
     * Scatterer v0.055, from release: https://github.com/LGhassen/Scatterer/releases
     * TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
 
