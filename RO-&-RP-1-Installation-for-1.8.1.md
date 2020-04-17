@@ -57,7 +57,7 @@ _Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
 
 _Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NOW**. Install the mods you have selected in CKAN. You are done. You may now [jump to the next section](#2-additional-mod-installation), where you have the option to install essential extra mods. Otherwise, continue reading._
 
-6. Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6, 1.5, 1.4.
+6. Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6.
 7. Via CKAN, select Realistic Progression One v1.4.1 and its dependencies. 
    * Be sure to select Custom Barn Kit (non-RO version).
 8. Press install to install all the mods in your change set now. Do **NOT** let CKAN install any "Recommendations" or "Suggestions". Deselect all those before you continue.
