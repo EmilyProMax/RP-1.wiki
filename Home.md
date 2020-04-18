@@ -7,7 +7,7 @@ Welcome to the Realistic Progression One wiki! You can:
 * Read the comprehensive [early career tutorial](First-Rocket-&-Early-Career-Tutorial).
 * Or go read the [FAQs](New-FAQs). 
 
-The sidebar is your launchpad to lots of helpful resources and thoughtful guides. If you're new to RP-1, reading the "getting started" section of the sidebar from top to bottom will prepare you well for your first career.
+The sidebar is your launchpad to lots of helpful resources and thoughtful guides. If you're new to RP-1, reading the "__Getting Started__" section of the sidebar from top to bottom will prepare you well for your first career.
 
 Don't skim-read our guides unless you want to miss important details. The [tortoise wins](http://www.read.gov/aesop/025.html) around here.
 
