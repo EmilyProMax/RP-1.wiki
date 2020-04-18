@@ -1,8 +1,8 @@
+*Note: while this tutorial was written for an earlier version of RP-1 (v1.1), it is an excellent read and introduces a large amount of very important information. Some details may be inaccurate, but all major points are still highly relevant. Nevertheless, the [updated version](First-Rocket-&-Early-Career-Tutorial) is likely the superior document for modern installs (KSP v1.8.1 and higher).*
+
 The following tutorial is offered merely as one way of progressing at a healthy pace when starting a new RP-1 career.  Many will have different ideas, and that's great!  There are many roads to success!  
 
 This tutorial will contain some concrete suggestions about how you may want to design your first handful of rockets, discuss some of the considerations which affect those designs, explore certain strategic decisions which affect the trajectory of your career, and offer some modest min-maxing advice to help your program get ahead and stay solvent.  The goal is to help you, the new RP-1 player, to stay on your feet while proceeding at a healthy pace in the right general direction, while avoiding some of the common missteps which have the potential to derail a new RP-1 career.  
-
-*Note: while this tutorial was written for an earlier version of RP-1 (v1.1), it is an excellent read and introduces a large amount of very important information. Some details may be inaccurate, but all major points are still highly relevant. Nevertheless, the [updated version](RP-1-in-KSP-1.8.1---Early-Rocket---Career-Tutorial-%5BWIP%5D) is likely the superior document for modern installs (KSP v1.8.1 and higher).*
 
 ### Table of Contents
 **1. Designing Your First Sounding Rocket**
