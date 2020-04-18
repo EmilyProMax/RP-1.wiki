@@ -1,11 +1,42 @@
-_[Note: The following tutorial is an updated and expanded version of the first launch tutorial originally written for 1.6.1.]_
-
 With all the recent changes to RP-1, it's time for a new early game rocket tutorial.  This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type.  It will also look in detail at the first few missions from the VAB (and the SPH), including which ones are critical and which ones are optional.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and set forth a reasonable path to get there.
 
-This tutorial is written based on the 1.8.1-TEST branch of RP-1 as it existed on April 2, 2020.  Key mods include Kerbalism, RealAntennas, TestLite, ROEngines, and Taerobee.  The intended audience for this tutorial is anyone who is new to RP-1, or simply wants to speed up their early game and beat some historical dates. 
+_Note: This tutorial is written based on RP-1 v1.4.  Key mods include Kerbalism, RealAntennas, TestLite, ROEngines, and Taerobee.  The intended audience for this tutorial is anyone who is new to RP-1, or simply wants to speed up their early game and beat some historical dates._
+
+### Table of Contents
+**1. New RP-1 Career Settings**
+* [Selecting a Difficulty Setting](#selecting-a-difficulty-setting)
+* [Choosing a Launch Site & Investing KCT Points](#choosing-a-launch-site-and-investing-kct-points)
+* [KRASH Settings](#krash-settings)
+* [Accept Your First Contract](#accept-your-first-contract)
+
+**2. [Overview of Early Rocket Archtypes](#overview-of-early-rocket-archtypes)**
+
+**3. Designing Your First Sounding Rocket**
+* [Probe Core and Tanks](#probe-core-and-tanks)
+* [Engines and Burn Times](#engines-and-burn-times)
+* [Fins and Drag](#fins-and-drag)
+* [Decoupler, Booster, and Clamps](#decoupler-booster-and-clamps)
+* [Scientific Experiments](#scientific-experiments)
+* [Flight Profile and Testing](#flight-profile-and-testing)
+
+**4. Building a Rocket**
+* [Tooling and Building a Copy](#tooling-and-building-a-copy)
+* [What about the SPH?](#what-about-the-sph)
+* [Speeding Up the VAB (Optional)](#speeding-up-the-vab-optional)
+
+**5. [Go For Launch](#5-go-for-launch)**
+
+**6. Next Steps**
+* [First Launch After Action Review](#first-launch-after-action-review)
+* [But What If Something Went Wrong?](#but-what-if-something-went-wrong)
+* [Buying Tech Nodes](#buying-tech-nodes)
+* [Accepting More Contracts](#accepting-more-contracts)
+* [Purchasing More KCT Upgrade Points](#purchasing-more-kct-upgrade-points)
+
+## §1: New RP-1 Career Settings
+_Note: This section may need to be merged with the [existing article](new-rp-1-career-settings)._
 
 ### Selecting a Difficulty Setting
-
 So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, interesting, and satisfying gameplay ahead of you.  Full instructions and recommended settings for a new career can be found [HERE](https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings) but we're going to review a few key items in this tutorial as well.  Start a new career and select your desired difficulty: 
 
 * **Moderate** for experienced players
@@ -16,14 +47,9 @@ So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, 
 Note that the primary thing affected by the difficulty setting is funds – most other settings are unaffected.  This walkthrough is written based on moderate difficulty, but will point out where things will be different for those on easier settings.  Also make sure to disable all contracts in the Contract Configurator screen other than the official RP-0/1 contracts.  This includes disabling Scansat contracts, as RP-1 has its own Scansat contracts built in. 
 
 ### Choosing a Launch Site and Investing KCT Points
+After choosing your new career settings and entering the KSC scene, select the RP-1 preset in KCT. However, __DO NOT__ spend your two initial KCT upgrade points _unless_ you want to base your career out of Cape Canaveral, Florida. You still have to press the second button on that initial KCT window to proceed, but then simply close the window. [(Screenshot)](https://i.imgur.com/XgDHaFC.png)
 
-After choosing your new career settings and entering the KSC scene, select the RP-1 preset in KCT. However, do not spend your two initial KCT upgrade points unless you want to base your career out of Cape Canaveral, Florida.  You still have to press the second button on that initial KCT window to proceed, but then simply close the window.  
-
-![](https://i.imgur.com/XgDHaFC.png)
-
-Go into the Tracking Station and select the launch site you wish to use (Brownsville is good for beginners), then pull up the main KCT window and spend the two upgrade points as desired. 
-
-![](https://i.imgur.com/7HKbkWt.png)
+Go into the Tracking Station and select the launch site you wish to use (Brownsville is good for beginners), then pull up the main KCT window and spend the two upgrade points as desired. [(Screenshot)](https://i.imgur.com/7HKbkWt.png)
 
 How should you spend those two points?  The safest way which preserves the most options is to put one in the VAB, and the other in the SPH.  Each building will then have a build rate of 0.1.  However, if you're more of a rocket person, feel free to put both of the points in the VAB initially for a VAB build rate of 0.115.  The SPH will still jump up to a build rate of 0.1 whenever you invest the first upgrade point in it, even if that occurs months or years after your career has started.
 
@@ -32,66 +58,37 @@ How should you spend those two points?  The safest way which preserves the most 
 Before building any rockets, update the KRASH simulation costs from the KSC scene so you don't break the bank when testing your designs.  You can either turn the costs off entirely, or set them to something very low, such as the recommended [RP-1 Config](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).  
 
 ### Accept Your First Contract
-
 Go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 3,600 funds, but we're going to earn a lot more.  _(Note: Players on normal or easy will have larger advances and contract completion payouts.)_ Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
 
-## Early rocket types
-
+## §2: Overview of Early Rocket Archtypes
 There are generally four early rocket types that a new career needs.  Please note that the identifiers are arbitrary and have no connection to any formal rocket naming scheme.
 
-![](https://i.imgur.com/SEy2v0e.png)
-**Sounding Rocket Type 1 (0.3 m)** – similar to WAC-Corporal
+* [**Sounding Rocket Type 1**](https://i.imgur.com/SEy2v0e.png)
+  * __Construction__: 0.30 m diameter – similar to [WAC-Corporal](https://en.wikipedia.org/wiki/WAC_Corporal)
+  * __Typical Missions__: First Flight, Sounding Rocket (Low), Karman Line
+  * This rocket is very similar to the one in the tutorial written for 1.6.1.  Major changes include a pointier nose shape, elimination of TestFlight research teams, and two different thrust profiles for the Tiny Tim.
 
-Typical Missions: First Flight, Sounding Rocket (Low), Karman Line
+* [**Sounding Rocket Type 2**](https://i.imgur.com/mNEj9Tu.png)
+  * __Construction__: 0.38 m diameter – similar to [Aerobee](https://en.wikipedia.org/wiki/Aerobee)
+  * __Typical Missions__: Suborbital Return, Early Intermediate Altitude, Low Space Bio Return
+  * This rocket is a larger version of the Type 1, with an increased diameter to allow use of the Aerobee Recovery Parachute and the early biological sample container.  To push this larger rocket with confidence, you'll need either the XASR or AJ10-27 engine upgrade.  Note that some players choose to skip this diameter, choosing instead to put the 0.38 m biological sample capsule and Taerobee parachute parts into a 0.3 m rocket and pay the aerodynamic penalty.
 
-This rocket is very similar to the one in the tutorial written for 1.6.1.  Major changes include a pointier nose shape, elimination of TestFlight research teams, and two different thrust profiles for the Tiny Tim.
+* [**Sounding Rocket Type 3**](https://i.imgur.com/XLaoLYG.png)
+  * __Construction__: 1.65± m diameter – similar to [A-4](https://en.wikipedia.org/wiki/V-2_rocket)
+  * __Typical Missions__: Intermediate Downrange, Difficult Altitude, Low Space Film Return
+  * Based on WWII-era V-2 rockets, this larger sounding rocket has much more capability.  It also takes much longer to build, especially if a controllable probe core is fitted.  There's some flexibility in the rocket diameter - smaller sizes (such as 1.5 m) offer cheaper tooling and less drag, but larger sizes (such as 1.8 m, used in the example rocket) will provide better future growth opportunities.
 
+* [**Sounding Rocket Type 4**](https://i.imgur.com/UY9MXSs.png)
+  * __Construction__: 1.65± m diameter – similar to [WAC-Bumper](https://en.wikipedia.org/wiki/RTV-G-4_Bumper)
+  * __Typical Missions__: 3000 km Downrange, Difficult Downrange, Late Difficult Altitude
+  * Essentially a combination of a Type 3 with a Type 1 or 2 as an upper stage, this two-stage rocket is the most capable of the early sounding rockets.  With just the first engine upgrades (RD-101 / XASR) and the right profile, it should be possible to complete the 3000 km Downrange Contract.  (Experienced RP-1 cavemen may also achieve success with a three-stage RD-100 / WAC / WAC design.)  A stretched and upgraded version of this rocket, with better engines, lighter tanks, and a third stage added on top (as well as some other bits), may be good enough to put your first satellite into orbit.  
 
-![](https://i.imgur.com/mNEj9Tu.png)
-**Sounding Rocket Type 2 (0.38 m)** – similar to Aerobee
-
-Typical Missions: Suborbital Return, Early Intermediate Altitude, Low Space Bio Return
-
-This rocket is a larger version of the Type 1, with an increased diameter to allow use of the Aerobee Recovery Parachute and the early biological sample container.  To push this larger rocket with confidence, you'll need either the XASR or AJ10-27 engine upgrade.  Note that some players choose to skip this diameter, choosing instead to put the 0.38 m biological sample capsule and Taerobee parachute parts into a 0.3 m rocket and pay the aerodynamic penalty.
-
- 
-![](https://i.imgur.com/XLaoLYG.png) 
-**Sounding Rocket Type 3 (1.65+/- m)** – similar to A-4
-
-Typical Missions: Intermediate Downrange, Difficult Altitude, Low Space Film Return
-
-Based on WWII-era V-2 rockets, this larger sounding rocket has much more capability.  It also takes much longer to build, especially if a controllable probe core is fitted.  There's some flexibility in the rocket diameter - smaller sizes (such as 1.5 m) offer cheaper tooling and less drag, but larger sizes (such as 1.8 m, used in the example rocket) will provide better future growth opportunities.
-
-
-![](https://i.imgur.com/UY9MXSs.png)
-**Sounding Rocket Type 4 (1.65+/- m)** – similar to Bumper-WAC 
-
-Typical Missions: 3000 km Downrange, Difficult Downrange, Late Difficult Altitude
-
-Essentially a combination of a Type 3 with a Type 1 or 2 as an upper stage, this two-stage rocket is the most capable of the early sounding rockets.  With just the first engine upgrades (RD-101 / XASR) and the right profile, it should be possible to complete the 3000 km Downrange Contract.  (Experienced RP-1 cavemen may also achieve success with a three-stage RD-100 / WAC / WAC design.)  A stretched and upgraded version of this rocket, with better engines, lighter tanks, and a third stage added on top (as well as some other bits), may be good enough to put your first satellite into orbit.  
-
-Before we get started building and launching these rockets to complete various contracts, please understand that this walkthrough is offered merely as one way of progressing at a healthy pace when starting a new RP-1 career.  Many will have different ideas, and that's great!  There are many roads to success!  
-
-### Table of Contents
-**1. Designing Your First Sounding Rocket**
-* [Probe Core and Tanks](#probe-core-and-tanks)
-* [Engines and Burn Times](#engines-and-burn-times)
-* [Fins and Drag](#fins-and-drag)
-* [Decoupler, Booster, and Clamps](#decoupler-booster-and-clamps)
-* [Scientific Experiments](#scientific-experiments)
-* [Flight Profile and Testing](#flight-profile-and-testing)
-
-**2. Building a Rocket**
-* [Tooling and Building a Copy](#tooling-and-building-a-copy)
-
-**3. [Go For Launch](#3-go-for-launch)**
-
-## §1: Designing Your First Sounding Rocket
+## §3: Designing Your First Sounding Rocket
+_Note: Before we get started building and launching these rockets to complete various contracts, please understand that this walkthrough is offered merely as one way of progressing at a healthy pace when starting a new RP-1 career.  Many will have different ideas, and that's great!  There are many roads to success!_
 
 We're going to start with a Type 1 sounding rocket, based loosely on the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal).  Note that this and the other example rockets all use the legacy Redstone texture, as the dark horizontal band near the top of each tank makes it easier to see how the tanks are configured and assembled. 
 
 ### Probe Core and Tanks
-
 Enter the VAB, then unlock and select one of starting 0.3 m sounding rocket probe cores.  (You can also select a procedural probe core if you wish, but tooling costs mean that a procedural core is generally a better choice for future rockets, especially after the first avionics upgrade is purchased.)  Next, select a procedural "separate" tank and attach it beneath the probe core.  Right click the tank to bring up the Part Action Window (“PAW”), then select the high pressure variant (“Tank-Sep Steel-HP”) and use the sliders to match the diameter of the 0.3 m probe core.  
 
 _Note: Procedural parts are a big thing in RP-1.  You'll spend a lot of time with the PAW open as you design your rockets._
@@ -99,48 +96,39 @@ _Note: Procedural parts are a big thing in RP-1.  You'll spend a lot of time wit
 Copy the tank and attach the copy on top of the probe core, then bring up the PAW and choose the “Smooth Cone” shape.  Cycle through the different cone shapes and pick one that looks nice and pointy.  “Peaked #1” or “Sharp #1” are probably going to be the best cone shapes from an aerodynamic perspective, so you may wish to choose one of those.  _(Tip: You may want to get in the habit of specifying all tanks as smooth cones, even if the top and bottom are the same diameter, as it will make modifying existing designs easier in the future.)_
 
 ### Engines and Burn Times
-
 Unlock the Aerobee engine and add that to the bottom of the sounding rocket.  Right click each tank and choose the fuel mixture for that engine (which should be Aniline/Furfuryl/IRFNA-III).  Right click on the engine to bring up the reliability data from TestLite (currently at 0 du), and note the rated burn time of 47 seconds for this engine.  You can always burn five seconds over the rated time without any concern, and can frequently burn longer than that with minimal risk.   
 
 _Note: Engine burn times and reliability are key considerations in RP-1.  Engine choice and rocket design heavily influence each other, since many early engines have no throttling capability and short burn times.  Many designs, particularly early in career, involve firing the engine longer than the rated burn time._ 
 
-Now stretch the top and bottom tanks until you get a burn time in the MJ or KER window of around 55 seconds (reflecting an actual overburn of only 3 seconds, since TestLite gives each engine 5 seconds of extra burn time for free).  The important thing here is that both tanks on this rocket have the same maximum diameter (0.3 m) and length, so we only have to tool one part.  Before we leave the tanks, set their priority in the PAW so that they will drain bottom to top – this will help keep the CoM higher up in the rocket, making it more stable during launch.  The rocket should look something like this: 
-![](https://i.imgur.com/Su25Tqg.png)
+Now stretch the top and bottom tanks until you get a burn time in the MJ or KER window of around 55 seconds (reflecting an actual overburn of only 3 seconds, since TestLite gives each engine 5 seconds of extra burn time for free).  The important thing here is that both tanks on this rocket have the same maximum diameter (0.3 m) and length, so we only have to tool one part.  Before we leave the tanks, set their priority in the PAW so that they will drain bottom to top – this will help keep the CoM higher up in the rocket, making it more stable during launch.  The rocket should look something like this: [(Screenshot)](https://i.imgur.com/Su25Tqg.png)
 
 Minimizing tooling costs is important, particularly in the early career.  However, it's still important to tool most of the procedural parts you're going to build, as it greatly reduces cost and speeds up construction time of your rockets.  Also note that the diameter of a part for tooling purposes is the maximum diameter, so the smooth cone and the cylindrical tank are considered the same part as long as they're the same length.
 
 ### Fins and Drag
-
-Now unlock and select the early fixed B9 procedural wing part.  Place four of them around the base of the tank just above the engine.  Press J while over the wing to access the B9 tweakables menu, and make them into small, thin, and very swept fins.  The leading edge should be swept around 60 degrees and the trailing edge swept around 45 degrees.  When you have the shape right, right click on the fins and reduce the strength down to 0.15 or so to save weight.  Here's a screenshot showing what the fins should look like from a bit further along, after we've added the solid booster:
-
-![](https://i.imgur.com/OPQHWVT.png)
+Now unlock and select the early fixed B9 procedural wing part.  Place four of them around the base of the tank just above the engine.  Press J while over the wing to access the B9 tweakables menu, and make them into small, thin, and very swept fins.  The leading edge should be swept around 60 degrees and the trailing edge swept around 45 degrees.  When you have the shape right, right click on the fins and reduce the strength down to 0.15 or so to save weight.  Here's a screenshot showing what the fins should look like from a bit further along, after we've added the solid booster: [(Screenshot)](https://i.imgur.com/OPQHWVT.png)
 
 Minimizing drag, particularly transonic drag, is a key part of this (or any) rocket design, particularly if it will go supersonic deep in the atmosphere.  If the fins are too large or not swept enough, the rocket won't go as high as it otherwise would.  For this early sounding rocket, it can mean the difference between reaching space or not. If you're looking for feedback on your fin design, open up the FAR window and select Transonic Design as shown above, then look at the "Mach 1 Wave Drag-Area" figure as you fine-tune things.
 
 ### Decoupler, Booster, and Clamps
-
 Add a 0.3m procedural decoupler below the engine (be sure to reduce the impulse and force to zero so staging doesn't knock your rocket off course), then add a Tiny Tim booster beneath that.  Copy and paste another set of your fins to the bottom of the solid booster, possibly making the fins a bit larger or putting them in 6x symmetry if more stability is needed on launch.  Add a launch clamp, and use the offset tool to position it so that it doesn't interfere with the fins.  Then adjust the staging so that both engines ignite at the same time the launch clamp is released, with the procedural decoupler in the next stage above.  Note that the Tiny Tim only burns for around a second, so you'll need to stage almost immediately after launching. The Tiny Tim also has thrust curve and two variants with different thrust in 1.8.1, so try both out and see what works better for you.
 
 We're almost done.  The rocket should look something like the image above.
 
 ### Scientific Experiments
-
 Lastly, let's put on some science gear.  To keep the cost down on this first rocket and get it built and launched sooner, we're only going to add the thermometer and barometer, which each weigh less than a kilo and cost only 1 fund.  Since they have the same weight, place them on either side of the probe core, then use the offset tool to move them to the inside of the probe core.  (On future rockets with procedural cores, it will be possible to configure the core to include certain experiments, resulting in fewer parts and a cleaner design, but we'll cover that in a later part of the tutorial.)
 
 _Tip: With Kerbalism it's a good idea to turn on all science experiments, including those on the probe core, while in the VAB._
 
 ### Flight Profile and Testing
-
 We're going to try to hit multiple biomes on the initial launch.  Angle the rocket a few degrees (no more than 3 or 4) to the east or west to head towards a nearby biome.  Precise flight paths aren't as critical with the Kerbalism Science system, since it's no longer possible to gain an experiment's entire value by dipping into a particular biome for a few seconds.  
 
 Now it's time to test your creation.  Save the design, then click the KRASH button to enter a simulation.  If everything works well, your rocket should leave the atmosphere.  Adjust the angle in the VAB slightly if you're either going too far sideways and missing space, or not far enough sideways and missing a new biome.
 
-## §2: Building a Rocket
+## §4: Building a Rocket
 
 ### Tooling and Building a Copy
+Once you're satisfied, enter the RP-1 window and go to Tooling.  Choose “Tool all” and watch how the cost and build time of the rocket both plummet. [(Screenshot)](https://i.imgur.com/4UCvbQv.png)
 
-Once you're satisfied, enter the RP-1 window and go to Tooling.  Choose “Tool all” and watch how the cost and build time of the rocket both plummet.  
-![](https://i.imgur.com/4UCvbQv.png)
 Thanks to tooling, the rocket above drops from 323 funds to 82 funds, and the time to construct it improves from 94 days to 66 days.
  
 Hit the launch button to start construction on the rocket.  Before leaving the VAB, we're going to do one more thing.  Save the rocket under a different name, then grab the root part and rotate it 180 degrees so that the rocket is heading the other direction.  Increase or decrease the angle as desired (and do another sim if you want), then launch it as well and exit the VAB.
@@ -148,7 +136,6 @@ Hit the launch button to start construction on the rocket.  Before leaving the V
 _Note: Building multiple copies of a rocket is common in RP-1, especially with new designs when engine reliability may not be the best, or when you're trying to launch during a certain transfer window.  It's also important to keep the VAB busy all the time to maximize your career's progress.  In this case, we want the VAB to start building the second rocket while the first one is being rolled out to the launch pad._  
 
 ### What about the SPH?
-
 While this tutorial focuses more on rockets and the VAB, recent changes to RP-1 strongly encourage using the SPH to build planes in addition to your rockets.  There are different schools of thought whether your first plane should be a Cessna analog for lower cost science gathering, or something more creative and high-performance like siimav's SuperJunkers design, which can break the sound barrier using starting node plane parts.  Whatever you build, make sure that you include the same science instruments on the plane that you placed on the sounding rocket.  
 
 There's also a decision to be made whether a camera should be included on your plane.  Without a camera, a Cessna analog will typically finish construction before your first sounding rocket, and will therefore be your first launch.  With a camera, you'll gain even more science on your flight, but the sounding rocket will finish construction first.  
@@ -156,62 +143,48 @@ There's also a decision to be made whether a camera should be included on your p
 Regardless, start building your first plane now if you've invested one of your two starting KCT upgrade points in the SPH.  Having both production facilities working simultaneously will help keep your fledgling career progressing at a good pace.
 
 ### Speeding Up the VAB (Optional)
-
-If you've followed these instructions and haven't yet started building a plane in the SPH, you should have between 20,500 and 20,700 funds in your account.  If you _are_ building a plane in the SPH, you may have less than 20,000 funds in your account, in which case you should skip this step.   Bring up the Upgrades tab in KCT, and [gulp] spend 20,000 funds on an upgrade point, leaving you almost broke.  Use the upgrade point to increase the build rate of the VAB.  Your sounding rocket should now take less than 60 days to build.  _(Those playing on normal or easy can purchase another upgrade point or two and increase the speed further, if desired.)_ Your KCT build menu after buying the VAB upgrade should look something like this:
-
-![](https://i.imgur.com/TIHZVaA.png)
+If you've followed these instructions and haven't yet started building a plane in the SPH, you should have between 20,500 and 20,700 funds in your account.  If you _are_ building a plane in the SPH, you may have less than 20,000 funds in your account, in which case you should skip this step.   Bring up the Upgrades tab in KCT, and [gulp] spend 20,000 funds on an upgrade point, leaving you almost broke.  Use the upgrade point to increase the build rate of the VAB.  Your sounding rocket should now take less than 60 days to build.  _(Those playing on normal or easy can purchase another upgrade point or two and increase the speed further, if desired.)_ Your KCT build menu after buying the VAB upgrade should look something like this: [(Screenshot)](https://i.imgur.com/TIHZVaA.png)
 
 Rushing rocket builds, which was a valid tactic in older versions of RP-1, is now much more expensive and therefore no longer as appealing of an option.  While there may still be a limited role for rushing in a competitive race into space, its use in a typical career should be reserved for those rare occasions when you're in danger of missing a contract deadline. 
 
+## §5: Go For Launch!
+Press “Warp to Complete” to fast forward to when your rocket is done, then press the green “Rollout” button next to your completed rocket.  Warp to Complete again to fast forward to the rocket being on the pad.  If it's night time, warp to morning so you can enjoy the visuals of your first RP-1 rocket launch.  Press the green “Launch” button to get this party started!  Here's what the demonstration rocket looks like on the pad, with info windows showing: [(Screenshot)](https://i.imgur.com/1ocHYjm.png)
 
-## §3: Go For Launch!
-
-Press “Warp to Complete” to fast forward to when your rocket is done, then press the green “Rollout” button next to your completed rocket.  Warp to Complete again to fast forward to the rocket being on the pad.  If it's night time, warp to morning so you can enjoy the visuals of your first RP-1 rocket launch.  Press the green “Launch” button to get this party started!  Here's what the demonstration rocket looks like on the pad, with info windows showing:
-
-![](https://i.imgur.com/1ocHYjm.png)
-
-Double check your staging, throttle up, take a screenshot or two for posterity, and double check the Kerbalism window (in the upper right) to make sure that all the science experiments are on.   Press the space bar to launch, then press it again to stage either the moment the SRB burns out, or right before the decoupler overheats.  If everything is going well you'll now be heading up at breakneck speed, passing Mach 1 approximately 10 seconds after launch.  
-
-![](https://i.imgur.com/XSh7YaS.png)
+Double check your staging, throttle up, take a screenshot or two for posterity, and double check the Kerbalism window (in the upper right) to make sure that all the science experiments are on.   Press the space bar to launch, then press it again to stage either the moment the SRB burns out, or right before the decoupler overheats.  If everything is going well you'll now be heading up at breakneck speed, passing Mach 1 approximately 10 seconds after launch. [(Screenshot)](https://i.imgur.com/XSh7YaS.png)
 
 Kerbalism will automatically collect and transmit science so you don't have to worry about setting action groups or clicking science instruments like a madman.  You'll see a number of notifications blinking in the corner; most of these are the auto-accepted contracts and milestones we mentioned earlier.  You'll be blowing through these, collecting lots of funds and setting many new records for height and speed during this launch.  If the angle is correct, you'll hit space and at least one other biome during your flight.
 
-Your nosecone and fins will likely burn off and explode as you enter the lower atmosphere, but stay with the rocket all the way to the ground - Kerbalism is still collecting and transmitting science right up to the point where it either loses signal or is destroyed due to lithobaking.
-
-![](https://i.imgur.com/BdTvLPn.png)
+Your nosecone and fins will likely burn off and explode as you enter the lower atmosphere, but stay with the rocket all the way to the ground - Kerbalism is still collecting and transmitting science right up to the point where it either loses signal or is destroyed due to lithobaking. [(Screenshot)](https://i.imgur.com/BdTvLPn.png)
 
 Congratulations!  Your first flight is complete!
 
-### Launch 1 After Action Review 
+## §5: Next Steps
+### First Launch After Action Review
+If everything went well, then the rocket should have reached space and you've completed a lot of milestone contracts.  This example rocket broke all speed milestones up to 1,500 m/s: [(Screenshot)](https://i.imgur.com/RJxvkbb.png)
 
-If everything went well, then the rocket should have reached space and you've completed a lot of milestone contracts.  This example rocket broke all speed milestones up to 1,500 m/s:
-![](https://i.imgur.com/RJxvkbb.png)
-
-Because of a slight bobble during initial staging from the SRB, this rocket didn't break 160 km.  It did, however, complete all altitude milestones up to 140 km:
-![](https://i.imgur.com/QzlkmwL.png)
+Because of a slight bobble during initial staging from the SRB, this rocket didn't break 160 km.  It did, however, complete all altitude milestones up to 140 km: [(Screenshot)](https://i.imgur.com/QzlkmwL.png)
 
 Note that the funds balance is now over 25,000, and that we gathered over six points worth of science.  
 
-**But what if something went wrong?**
-
+### But What If Something Went Wrong?
 Maybe TestLite decided that your rocket engine would have a bad day.  Maybe staging was incorrect, or maybe the experiments weren't on.  That's OK!  It's why we built a backup rocket.  If something happened to your rocket and you didn't pass the Karman Line (100 km in altitude), then you'll be offered an additional contract for "Altitude Sounding Rocket (Low)" to gain a bit more funds on your next launch.  Add another rocket to the queue as insurance for the second flight if desired, or simply roll the dice and hope that the second launch will work better than the first.  But first, let's start researching some science.
 
 ### Buying Tech Nodes
+_Note: This subsection may need to be merged with the [existing article](Researching-Technologies)._
 
 Head into the R&D complex.  If you gathered at least five science points on the first flight, you can now purchase every starting technology.  I strongly recommend purchasing Post-War Rocketry Testing first (located in the middle of the tree) followed by Supersonic Plane Development (up at the top of the tree), then the other starting technologies.  These two will be immediately helpful in your quest to obtain more science and funds at the beginning of your career.  The first nodes for avionics and materials science can also be helpful, as they have the effect of opening up lighter probe cores and fuel tanks, respectively.  Purchasing one or both of these nodes will make the 3000 km downrange contract easier to complete.
 
 ### Accepting More Contracts
-
-After exiting the R&D complex, head back into Mission Control and look at the available contracts.  The screen should look something like this:
-![](https://i.imgur.com/V4vOMe7.png)
+After exiting the R&D complex, head back into Mission Control and look at the available contracts.  The screen should look something like this: [(Screenshot)](https://i.imgur.com/V4vOMe7.png)
 
 The next key contract to accept is "Karman Line".  Not only does it have a large payout, but it can be completed by the rocket you already have under construction.  It will also open up other lucrative contract opportunities once you complete it.  
 
-After accepting Karman Line, go ahead and accept the "Downrange Milestone (3000km)" contract.  You won't be completing this for a little while, but the 19,000 fund advance and the lack of a deadline make it free money at this point. _(Advances and payouts for all these contracts will be higher if playing on normal or easy.)_
+After accepting Karman Line, go ahead and accept the "Downrange Milestone (3000km)" contract.  You won't be completing this for a little while, but the 19,000 fund advance and the lack of a deadline make it free money at this point. _Note: Advances and payouts for all these contracts will be higher if playing on normal or easy._
 
 If your first rocket didn't break 100 km due to an engine failure or other reason, then the "Altitude Sounding Rocket (Low)" contract should also be available.  Accept it if offered.
 
 ### Purchasing More KCT Upgrade Points
+_Note: This subsection may need to be merged with the [existing article](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)_
 
 Between the rewards earned from the first flight (if it went well) and the advances for the newly accepted contracts, you should now have well over 40,000 funds.  Exit Mission Control and go into the KCT window.  Purchase two KCT upgrade points (or more if playing on normal or easy), and spend them on improving the VAB and/or the R&D complex. Let's discuss the options:
 
