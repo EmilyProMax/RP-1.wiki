@@ -25,13 +25,13 @@ Don't be intimidated by the length; the extra words are to better hold your hand
 ## Disclaimer: Known Issues
 _Note: The following is an incomplete list Neph is putting together as he remembers things. These are the issues you will encounter if you follow this guide exactly. They are mostly harmless._
 
-* The "perfecly rigid clamps" option of KJR tends to break vehicles on the pad. Recommend disabling that option in the difficulty settings (it's on by default).
 * Proc tanks appear black in the editor sidebar.
 * ROTanks are missing their top in the editor sidebar.
 * Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.
 * Scatterer doesn't load clouds over Earth as displayed in the main menu (but it never did in previous versions either).
 * NoNonProc doesn't do anything yet.
 * __FIXED__: Proc fairings have broken shaders/lighting.
+* __FIXED__: The "perfectly rigid clamps" option of KJR tends to break vehicles on the pad.
 
 ## §1: Main Installation Instructions
 
