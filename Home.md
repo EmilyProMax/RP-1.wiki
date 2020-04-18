@@ -4,6 +4,7 @@ Welcome to the Realistic Progression One wiki! You can:
 * Learn about some of the [↱ real-life challenges](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons) Realism Overhaul adds to rocketry design.
 * See [what other mods](Recommended-Extra-Mods) you can add to RO/RP-1.
 * Get started with the [installation guides](Installation).
+* Read the comprehensive [early career tutorial](First-Rocket-&-Early-Career-Tutorial).
 * Or go read the [FAQs](New-FAQs). 
 
 The sidebar is your launchpad to lots of helpful resources and thoughtful guides. If you're new to RP-1, reading the entire sidebar from top to bottom will prepare you well for your first career.
