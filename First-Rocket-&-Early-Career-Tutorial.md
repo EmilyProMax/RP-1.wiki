@@ -56,14 +56,13 @@ Go into the Tracking Station and select the launch site you wish to use (Brownsv
 How should you spend those two points?  The safest way which preserves the most options is to put one in the VAB, and the other in the SPH.  Each building will then have a build rate of 0.1.  However, if you're more of a rocket person, feel free to put both of the points in the VAB initially for a VAB build rate of 0.115.  The SPH will still jump up to a build rate of 0.1 whenever you invest the first upgrade point in it, even if that occurs months or years after your career has started.
 
 ### KRASH Settings
-
 Before building any rockets, update the KRASH simulation costs from the KSC scene so you don't break the bank when testing your designs.  You can either turn the costs off entirely, or set them to something very low, such as the recommended [RP-1 Config](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).  
 
 ### Accept Your First Contract
 Go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 3,600 funds, but we're going to earn a lot more.  _(Note: Players on normal or easy will have larger advances and contract completion payouts.)_ Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
 
 ## §2: Overview of Early Rocket Archtypes
-There are generally four early rocket types that a new career needs.  Please note that the identifiers are arbitrary and have no connection to any formal rocket naming scheme.
+There are generally four early rocket types that a new career needs.  Please note that the identifiers are arbitrary and have no connection to any formal rocket naming scheme. Click the links for images and further information.
 
 * [**Sounding Rocket Type 1**](https://i.imgur.com/SEy2v0e.png)
   * __Construction__: 0.30 m diameter – similar to [WAC-Corporal](https://en.wikipedia.org/wiki/WAC_Corporal)
