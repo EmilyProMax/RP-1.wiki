@@ -158,7 +158,7 @@ Your nosecone and fins will likely burn off and explode as you enter the lower a
 
 Congratulations!  Your first flight is complete!
 
-## §5: Next Steps
+## §6: Next Steps
 ### First Launch After Action Review
 If everything went well, then the rocket should have reached space and you've completed a lot of milestone contracts.  This example rocket broke all speed milestones up to 1,500 m/s: [(Screenshot)](https://i.imgur.com/RJxvkbb.png)
 
