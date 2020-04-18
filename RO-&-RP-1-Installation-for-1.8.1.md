@@ -49,7 +49,7 @@ _Note: This is a guide for KSP 1.8.1. If you wish to install on a different vers
 ### Main Installation
 _Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** allow CKAN to install recommendations/suggestions._
 
-4. Via CKAN, select Real Solar System and its dependencies. Don't install yet.
+4. Via CKAN, select Real Solar System and its dependencies.
    * Select the texture set you want (2k, 4k, 8k or 16k).
 5. Via CKAN, select Realism Overhaul and its dependencies. 
    * Be sure to select FAR Continued. (This should now be an automatic dependency)
