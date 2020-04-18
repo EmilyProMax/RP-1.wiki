@@ -63,7 +63,7 @@ _Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NO
 8. Press install to install all the mods in your change set now. Do **NOT** let CKAN install any "Recommendations" or "Suggestions". Deselect all those before you continue.
 
 ### Updating Broken Mods
-_Note: These steps are only because some of RP-1's dependencies are still in development for v1.8.1._
+_Note: These steps are only required because some of RP-1's dependencies are still in development for v1.8.1._
 
 9. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
 	* This is required for now because otherwise current DRE will randomly crash your game before the main menu.
@@ -73,7 +73,7 @@ _Note: These steps are only because some of RP-1's dependencies are still in dev
 12. Launch KSP and make sure everything works.
 
 ## §2: Additional Mod Installation
-_Note: Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones._
+Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones.
 
 ### Essential Extra Mods
 1. Open CKAN and go to Settings → CKAN Settings. 
