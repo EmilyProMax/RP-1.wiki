@@ -6,12 +6,12 @@ _Note: All installation instructions use CKAN as a tool to assist in the install
 
 ### Current Installation Guides
 
-**[KSP v1.8.1 (RO/RP-1 v1.4.1) Installation Guide](RO-&-RP-1-Installation-for-1.8.1)**: This is the latest version of KSP for RP-1 supported by the newest RP-1 release (v1.4.1, released April 2020).
+**[KSP v1.8.1 (RO/RP-1 v1.4.1) Installation Guide](RO-&-RP-1-Installation-for-1.8.1)**: RP-1 v1.4.1, released April 2020, is the newest version of RP-1. KSP v1.8.1 is the latest version of KSP supported for use with RP-1.
 
-**[KSP v1.7.3 (RO/RP-1 v1.4) Installation Guide](RO-&-RP-1-Installation-for-1.7.3)**
+**[KSP v1.7.3 (RO/RP-1 v1.4) Installation Guide](RO-&-RP-1-Installation-for-1.7.3)** RP-1 v1.4, released April 2020, is the final version of RP-1 to support KSP v1.7.3. No further updates will be released for earlier versions. Development is complete.
  
 ### Deprecated Installation Guides
 
-**[KSP v1.6.1 (RO/RP-1 v1.2) Installation Guide](RO-&-RP-1-Installation-for-1.6.1)**: Documentation is complete. CKAN dependencies are currently broken. As a result, RP-1 for 1.6.1 has been sunsetted and is no longer officially supported. Please use 1.7.3. 
+**[KSP v1.6.1 (RO/RP-1 v1.2) Installation Guide](RO-&-RP-1-Installation-for-1.6.1)**: CKAN dependencies are currently broken. As a result, RP-1 for KSP v1.6.1 has been sunsetted. Please use v1.7.3 or later. RP-1 on KSP v1.6.1 is unsupported.
 
-**[KSP v1.3.1 (RO/RP-1 v1.1) Installation Guide](RP-1-v1.1-Installation-Instructions)**: This is the latest version of KSP supported by an older RP-1 release (v1.1, released May 2019). Documentation is complete.
+**[KSP v1.3.1 (RO/RP-1 v1.1) Installation Guide](RP-1-v1.1-Installation-Instructions)**: RP-1 v1.1, released May 2019, is the final version of RP-1 to support KSP v1.3.1. No further updates will be released for earlier versions. Development is complete.
