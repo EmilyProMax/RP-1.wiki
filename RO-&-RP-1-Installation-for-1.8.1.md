@@ -1,6 +1,8 @@
-Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. Unlike previous guides, this is a complete guide to install not only core RO/RP-1 but also the essential extra mods used alongside it. As a result, it is _LONG_. 
+Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. 
 
-Don't be intimidated by the length; the extra words are to better hold your hand through the process.
+RSS/RO/RP-1 is complex and fragile. __Please carefully read and follow every word of this detailed guide.__ 
+
+Not following this guide to the letter will break things and make you very frustrated. Unlike previous guides, this is a complete guide to install not only core RO/RP-1 but also the essential extra mods used alongside it. As a result, it is _LONG_. Don't be intimidated by the length; the extra words are to better hold your hand through the process.
 
 ### Table of Contents
 
