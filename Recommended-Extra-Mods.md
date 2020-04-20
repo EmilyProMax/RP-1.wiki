@@ -159,8 +159,6 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
 * Soviet Engines Pack - Old pack, but still has nice engines, might have been mostly replaced by RealEngines though.
 
 ### Rocket Parts
-* RaiderNick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. Some of them are not configured for full use with RP-1 (costs), but we especially recommend Soviet Probes and the US Probes packs.
-  * __NOTE__: It has been reported that using US Probes in 1.8 breaks RP-1's contract system ([related bug report](https://github.com/KSP-RO/RP-0/issues/1245)). Similar mods may do the same. Install with caution.
 * FASA - We mention it here again because of the large number of historical and beautiful rocket fuselages it adds to the game. 
   * __NOTE__: FASA will really increase your load times!
 * Real Scale Boosters - Replica versions of Saturn to modern era of real world rockets. Well done and features many rockets from US and India as well.
