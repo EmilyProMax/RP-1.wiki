@@ -201,9 +201,10 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
   * 🚧 Untested in 1.8.
 
 ## §8: The Blacklist: Mods to Avoid
-Don't install these mods. Don't let CKAN install these mods.
-* Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Vens or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times. 
-* Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it. 
-* SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
-* RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
+The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
+
 * RaiderNick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. Please consider using them if you are playing with RO only (no RP-1). However, RaiderNick has stated that he does not wish for his parts to be used in career, he has marked his mods as incompatible with ROCapsules and ROEngines, and it has been reported that using US Probes in 1.8 breaks RP-1's contract system ([related bug report](https://github.com/KSP-RO/RP-0/issues/1245)). Similar mods may do the same. Install with caution alongside RP-1.
+* RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
+* SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
+* Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
+* Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Vens or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.  
