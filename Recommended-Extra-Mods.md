@@ -153,7 +153,6 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
 * FASA - US mod with many parts that cover the era from Explorer to Apollo (one of the best supported mods, has basically every part added into RP-1)
 * Bluedog Design Bureau - Updated US mod that recreates the era from Explorer to Apollo with a more stockalike approach (large number of parts, not all supported yet, but the engines are).
 * Forgotten Real Engines - Some lesser known historical engines really well done.
-  * 🚧 Untested in 1.8.
 * Niche Parts - Very useful smaller engines that fit niche categories.
   * 🚧 Untested in 1.8.
 * Soviet Engines Pack - Old pack, but still has nice engines, might have been mostly replaced by RealEngines though.
@@ -167,11 +166,8 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
 
 ### Misc Parts
 * Coatl Areospace, aka ProbesPlus! - Adds a modest number of useful small parts suited for probes and unmanned landers.
-  * 🚧 Untested in 1.8.
 * Hullcam - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
-  * 🚧 Untested in 1.8.
 * InternalRCS - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
-  * 🚧 Untested in 1.8.
 
 ## §7: Quality-of-Life Mods
 * AtmosphereAutopilot - Makes flying planes a lot easier and more fun
@@ -185,12 +181,10 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
   * 🚧 Untested in 1.8.
 * [Hyperspace](https://forum.kerbalspaceprogram.com/index.php?/topic/172841-14-16-hyperspace-load-ksp-faster-on-hdd-or-not/), *from github release, read the link* - Can improve KSP startup time if you have slow storage or not much memory.
 * Janitors Closet - RO and RP-1 have a LOT of parts when you have the parts mods. Use this to clean up your VAB and SPH to make building your crafts easier. Use Alt+click to hide specific parts, such as hiding all propeller engines in the VAB.
-  * 🚧 Untested in 1.8.
 * Kronal Vessel Viewer - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right.
   * 🚧 Untested in 1.8.
 * NEBULA Decals - A nice decal mod. Requires only a little bit of configuration to add custom decals. You'll need Tweakscale to make full use of it. Tweakscale isn't generally recommended for use with RO, but if you're cautious about what you tweak you should be fine.
 * Project Manager - Automatically numbers your missions and renames vessels to match. (Note: this breaks MechJeb's per-Vessel settings)
-  * 🚧 Untested in 1.8.
 * RCS Build Aid - Balance of thrusters is even more important at this scale. RCS Build Aid helps visualize the forces and torques your RCS and engines exert on your rocket.
 * Science Situation Info - Very useful mod that tells you the different places the science parts can be used. With the new science system in RP-1, this is very useful. Not required if you're using Kerbalism, science parts will automatically collect science where it is available.
   * 🚧 Untested in 1.8.
@@ -200,12 +194,9 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
 * WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
   * 🚧 Untested in 1.8.
 * AECS Motion Suppressor - prevents your control surfaces and aerobrakes from moving in space, also engine gimbal would no longer work if the engine itself is turned off.
-  * 🚧 Untested in 1.8.
-* BetterBurnTime - when you create a node automatically adds a timer that calculates optimal countdown to start your burn, you don't need to manually divide the time to node by half and account for your specific burn times.
-  * 🚧 Untested in 1.8.
+* BetterBurnTime - adds a nice pack of additional functions such as: time to closest approach of the targeted ship, maneuver burn time (especially useful for low TWR stages and which have some fuel leftover), time until you hit the atmosphere of a planet, rough estimate until impact for vacuum bodies, the difference between Geostationary orbit and yours and some other.
 * Editor Extensions Redux - allows you to place up to 20 symmetric parts instead of standard 8, adds more different angles like 1/5/15/45/60/90 degrees instead of stock 25 degrees.
 * Warp Everywhere - adds additional really fast timewarp levels (physical timewarp stays the same, 4x maximum) as some people may consider stock timewarp too slow for RSS.
-  * 🚧 Untested in 1.8.
 * Werner Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you remember to add certain parts to your vessel such as solar panels, rcs, parachutes, and other parts before you launch and having to revert or scrub a launch.The RP1 config can check for example, if you have enough payload on your spacecraft for the contract you're aiming to do. The RP1 config is configured to work with RA,RT, and ROKerbalism. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config). 
   * 🚧 Untested in 1.8.
 
