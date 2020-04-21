@@ -87,7 +87,7 @@ It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two 
 
 ### The attachment nodes on my procedural parts are offset. How do I fix them?
 
-Make sure you have the [right version](https://github.com/KSP-RO/ProceduralParts/releases/tag/v1.4.0) of Procedural Parts installed.
+Make sure you have the latest version of Procedural Parts installed from CKAN, or [here](https://github.com/KSP-RO/ProceduralParts/releases).
 
 ### My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?
 
