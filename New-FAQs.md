@@ -11,6 +11,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [The attachment nodes on my procedural parts are offset. How do I fix them?](#the-attachment-nodes-on-my-procedural-parts-are-offset-how-do-i-fix-them)
    1. [My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?](#my-rocket-disappears-the-world-goes-dark-and-nans-are-everywhere-when-i-try-to-launch-a-rocket-what-mod-is-causing-this)
    1. [Where are procedural solids?](#where-are-procedural-solids)
+   1. [Why does my electric charge goes down so fast?](#why-does-my-electric-charge-goes-down-so-fast)
 
 **2. First Questions**
    1. [Why is it so dark?](#why-is-it-so-dark)
@@ -97,6 +98,9 @@ Try reinstalling FAR from the latest Github release and see if that fixes it: ht
 
 ### Where are procedural solids?
 Gone. We don't use them any more.
+
+### Why does my electric charge goes down so fast?
+You're probably using Real Antennas. You should enable the CommNet in the game settings, save and load the save you've just created.
 
 ## §2: First Questions
 ### Why is it so dark?
