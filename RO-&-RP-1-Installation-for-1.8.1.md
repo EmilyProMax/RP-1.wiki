@@ -98,7 +98,7 @@ Just RO/RP-1 is never enough. You probably want some more mods. This section con
     * ROTanks
     * ROSolar
     * RSS DateTime Formatter
-    * Semi-Saturable Reaction Wheels
+    * _Optional:_ Semi-Saturable Reaction Wheels
     * _Optional:_ Atmospheric Autopilot
     * _Optional:_ Editor Extensions
     * _Optional:_ Filter Extensions
