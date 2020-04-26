@@ -104,7 +104,7 @@ Gone. We don't use them any more.
 You're probably using Real Antennas. You should enable the CommNet in the game settings, save and load the save you've just created.
 
 ### I can't switch the KSC!
-Install KSC Switcher.
+Install KSC Switcher. If you already have, clear your input locks using F7.
 
 ## §2: First Questions
 ### Why is it so dark?
