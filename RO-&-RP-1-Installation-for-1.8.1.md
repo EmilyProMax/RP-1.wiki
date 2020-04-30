@@ -98,13 +98,13 @@ Just RO/RP-1 is never enough. You probably want some more mods. This section con
     * ROTanks
     * ROSolar
     * RSS DateTime Formatter
+    * Ven's New Parts
     * _Optional:_ Semi-Saturable Reaction Wheels
     * _Optional:_ Atmospheric Autopilot
     * _Optional:_ Editor Extensions
     * _Optional:_ Filter Extensions
     * _Optional:_ Kerbal Alarm Clock 
     * _Optional:_ Kerbal Renamer
-    * _Optional:_ Ven's New Parts
 6. Install the selected mods. Ignore the suggestions & recommendations for now.
 7. Read [this biased comparison](TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do NOT install both.
     * TestFlight can be installed via CKAN.
