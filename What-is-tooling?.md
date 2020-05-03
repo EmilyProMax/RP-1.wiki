@@ -1,4 +1,10 @@
-Unlike stock parts, procedural parts can come in many shapes and sizes. Tooling represents the cost of researching and building the machinery to build that part cheaply. Normal parts have unlock costs. Tooling is basically the unlock cost for procedural parts.
+![](https://i.stack.imgur.com/gJJ73.jpg)
+
+_Producing tooling means you don't have to hand-carve this for each rocket._
+
+Tooling are the parts that make your parts. 
+
+Unlike stock parts, procedural parts can come in many shapes and sizes. In RP-1, "tooling" represents the cost of researching and building the machinery to build that part cheaply. Normal parts have unlock costs. Tooling is basically the unlock cost for procedural parts.
 
 Tooling your parts can save you a lot of time and money. There is an RP-1 button in the VAB toolbar that will tell you what you have tooled already and the costs of tooling vs not tooling.
 
