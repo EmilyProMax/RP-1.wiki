@@ -6,7 +6,7 @@ Tooling are the parts that make your parts.
 
 Unlike stock parts, procedural parts can come in many shapes and sizes. In RP-1, "tooling" represents the cost of researching and building the machinery to build that part cheaply. Normal parts have unlock costs. Tooling is basically the unlock cost for procedural parts.
 
-Tooling your parts can save you a lot of time and money. There is an RP-1 button in the VAB toolbar that will tell you what you have tooled already and the costs of tooling vs not tooling.
+__Tooling your parts can save you a lot of money, but more importantly, *time*.__ The cheaper your parts are, the faster they are produced. There is an RP-1 button in the VAB toolbar that will tell you what you have tooled already and the costs of tooling vs not tooling.
 
 ## How does tooling work?
 * Tooling works in a range of 4%, so if you tool something at 1.00m you will have free tooling down to 0.960m and up to 1.04m.
