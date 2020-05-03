@@ -11,7 +11,6 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [The attachment nodes on my procedural parts are offset. How do I fix them?](#the-attachment-nodes-on-my-procedural-parts-are-offset-how-do-i-fix-them)
    1. [My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?](#my-rocket-disappears-the-world-goes-dark-and-nans-are-everywhere-when-i-try-to-launch-a-rocket-what-mod-is-causing-this)
    1. [Where are procedural solids?](#where-are-procedural-solids)
-   1. [Why does my electric charge goes down so fast?](#why-does-my-electric-charge-goes-down-so-fast)
    1. [I can't switch the KSC!](#i-cant-switch-the-ksc)
 
 **2. First Questions**
@@ -62,6 +61,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 **7. Using Other Mods**
    1. Kerbalism: [Why can't I transfer samples in uncrewed vehicles?](#kerbalism-why-cant-i-transfer-samples-in-uncrewed-vehicles)
    1. kOS: [Why do my scripts always kill the throttle?](#kos-why-do-my-scripts-always-kill-the-throttle)
+   1. RealAntennas [Why does my electric charge goes down so fast?](#realantennas-why-does-my-electric-charge-goes-down-so-fast)
 
 ## §1: Installation & Troubleshooting
 
@@ -99,9 +99,6 @@ Try reinstalling FAR from the latest Github release and see if that fixes it: ht
 
 ### Where are procedural solids?
 Gone. We don't use them any more.
-
-### Why does my electric charge goes down so fast?
-You're probably using Real Antennas. You should enable the CommNet in the game settings, save and load the save you've just created.
 
 ### I can't switch the KSC!
 Install KSC Switcher. If you already have, clear your input locks using F7.
@@ -303,5 +300,8 @@ Uncrewed sample transfer is an in-game difficulty setting. It’s on by default 
 After a script ends, it resets the throttle to whatever it was originally. If you never manually put throttle up, it'll return it to 0 when it's done. Either remember to set the throttle up before starting your script or put something into the script to keep it running until the throttle can be set to 0. `WAIT UNTIL FALSE.` at the bottom of your script will do the trick. Other more advance methods would be waiting for the throttle to go to 0 (by some other method) or until you're in orbit/not accelerating/landed/whatever situation makes it safe to turn the engines off.
 
 This is described in the comment at the bottom of [this example script](https://ksp-kos.github.io/KOS_DOC/tutorials/quickstart.html#step-3-make-the-script-actually-do-something) from the kOS wiki (which is also linked in our sidebar).
+
+### Real Antennas: Why does my electric charge goes down so fast?
+If you came from RemoteTech, you probably have CommNet still off. You must enable the CommNet in the game settings, then save and load the save you've just created. Don't forget to read the RA wiki--it's linked on the sidebar
 
 _Got more questions? Head over the [RP-1 discord server](https://discord.gg/F9xNZFY) and ask them there._
