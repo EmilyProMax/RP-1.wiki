@@ -32,7 +32,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 * Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.
 * Scatterer doesn't load clouds over Earth as displayed in the main menu (but it never did in previous versions either).
 * NoNonProc doesn't do anything yet.
-* __FIXED__: Proc fairings have broken shaders/lighting.
+* __SEMI-FIXED__: Proc fairings have broken shaders/lighting. Fixed _IF_ you install the [rework branch](https://github.com/KSP-RO/ProceduralFairings/tree/Rework).
 * __FIXED__: The "perfectly rigid clamps" option of KJR tends to break vehicles on the pad.
 
 ## §1: Main Installation Instructions
