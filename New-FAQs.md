@@ -47,6 +47,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [I recovered my plane but it says it's too big to fly again?](#i-recovered-my-plane-but-it-says-its-too-big-to-fly-again)
    1. [Why does KCT edit say I've made expensive changes when I haven't touched anything?](#why-does-kct-edit-say-ive-made-expensive-changes-when-i-havent-touched-anything)
    1. [I've heard about airlaunching my planes. How does that work?](#ive-heard-about-airlaunching-my-planes-how-does-that-work)
+   1. [Why can I recover to the SPH but not the VAB?](#why-can-i-recover-to-the-sph-but-not-the-vab)
 
 **6. Advanced Questions**
    1. [Why did I lose all avionics control on my lunar probe?](#why-did-i-lose-all-my-avionics-control-on-my-lunar-probe)
@@ -265,7 +266,9 @@ KCT airlaunch does not guarantee you won't tear your pilots apart with poorly-de
 
 [Here's a brief video demonstrating using use of the KCT Airlaunch function.](https://drive.google.com/file/d/1lt91tA-r3y1QaWFr3AA1forCAv8h-tQn/view)
 
-
+### Why can I recover to the SPH but not the VAB?
+You _can_ recover to the VAB... when you get 80s era Shuttle tech. That was the first time a vertically-stacked rocket was reflown. Limiting VAB recovery in the early game encourages min-maxers to place some points in SPH and learn planes. Otherwise, all points would go to the VAB only, and the SPH would be dull and boring. 
+If you are interested in alt-history, you eschew typical career strategy, place your faith in the SPH, and invest all points and upgrades there. Our more adventurous players report this makes for a very interesting career, as launch vehicle design constraints become very different (and very alt-history).
 
 ## §6: Advanced Questions
 ### Why did I lose all my avionics control on my lunar probe?
