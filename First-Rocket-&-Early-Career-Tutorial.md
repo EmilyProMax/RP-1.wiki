@@ -223,7 +223,7 @@ While the choice is up to you, I'd recommend putting at least one point into R&D
 
 One of the less obvious rewards known to veteran players is that the game provides bonus science when recovering craft.  The first craft to be recovered from an atmospheric flight will net 5 bonus science points, while the first craft recovered from a suborbital flight into space will net 8 bonus science points.  Use that parachute or land that plane earlier rather than later to earn bonus science!  Remember that every 20 science points earned results in a free KCT upgrade point, so each science point is effectively worth 1,000 funds worth of KCT upgrades in addition to its value in unlocking tech nodes.
 
-## Second launch - Karman Line
+## Second Contract – Karman Line
 
 This one is straight forward with a rocket-centric career – launch the second copy of your Sounding Rocket Type 1 rocket that's already under construction, using the opportunity to gain some additional science.  Some of these experiments take 10 or more minutes to complete, and so there's value in this instance flying the same mission profile again.  As with the previous mission, consider adding a backup rocket to the build queue for fastest progress just in case of an engine failure or other mishap.
 
@@ -231,7 +231,7 @@ If your first launch of your career was a plane from the SPH, then your first so
 
 As before, once this mission is complete, purchase a few more KCT upgrade points, then visit the R&D complex to put additional tech nodes into the research queue.
 
-## Third Launch – Sub-Orbital Return and Recovery
+## Third Contract – Sub-Orbital Return and Recovery
 
 Now we really start to get into different ways to proceed based on player preference.  Some will choose to build a 0.38 m Type 2 rocket to take advantage of the Taerobee parachute/decoupler part and the early bio sample container.  Note that this rocket, being a bit heavier than the Type 1, really needs at least the XASR engine, so hopefully that's the first tech node that you're researching if you're going this route.  Here's a picture of a Type 2 Rocket in the VAB, configured to complete the first suborbital bio sample mission:
 
@@ -247,7 +247,7 @@ Still others will take this opportunity to jump up to the much larger Type 3 roc
 
 And some players who are min-maxing hard and racing to orbit caveman-style will ignore this contract and go straight for the 3000 km downrange contract with a Type 4 rocket.  The thought with this option is that completing the downrange contract opens up the first orbit and first science satellite contracts, which have the largest fund advances in the early game.  This large early injection of funds allows for greater progress earlier; the downside is that your downrange rockets will have limited du and fail more often, making this a riskier approach.
 
-## Fourth Launch – 3000 km Downrange
+## Fourth Contract – 3000 km Downrange
 
 Once again, there are multiple routes to go forward.  Some players will choose to first fly a few of the bio sample missions or film missions for additional science, especially if the Post-War Rocketry Testing node isn't unlocked yet.  Others will gain du on newly unlocked engines a bit more cheaply with sounding rocket altitude contracts.  Still others may choose to build so-called “deathsticks” consisting of a cockpit on top of a Type 3 rocket, completing the Break the Sound Barrier contract that way.  (While still a somewhat viable if ahistoric option, make sure to watch the altitude rating of whatever cockpit you're using, and include enough parachutes so that your pilot survives the “landing”.)
 
