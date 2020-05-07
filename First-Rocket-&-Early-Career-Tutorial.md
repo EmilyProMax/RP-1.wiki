@@ -219,4 +219,62 @@ Between the rewards earned from the first flight (if it went well) and the advan
 
 While the choice is up to you, I'd recommend putting at least one point into R&D, especially if you already have two or three points invested in the VAB.  Bringing new tech online is important to progressing quickly.  Note that this gets into areas of personal play style and preferences, so players may have strongly held differences of opinion regarding what should be prioritized in the first year.  Whatever you do, don't let your funds balance just sit there doing nothing.  Invest in your program!  
 
-[to be continued]
+### Side Discussion – 13 Free Science Points?!?
+
+One of the less obvious rewards known to veteran players is that the game provides bonus science when recovering craft.  The first craft to be recovered from an atmospheric flight will net 5 bonus science points, while the first craft recovered from a suborbital flight into space will net 8 bonus science points.  Use that parachute or land that plane earlier rather than later to earn bonus science!  Remember that every 20 science points earned results in a free KCT upgrade point, so each science point is effectively worth 1,000 funds worth of KCT upgrades in addition to its value in unlocking tech nodes.
+
+## Second launch - Karman Line
+
+This one is straight forward with a rocket-centric career – launch the second copy of your Sounding Rocket Type 1 rocket that's already under construction, using the opportunity to gain some additional science.  Some of these experiments take 10 or more minutes to complete, and so there's value in this instance flying the same mission profile again.  As with the previous mission, consider adding a backup rocket to the build queue for fastest progress just in case of an engine failure or other mishap.
+
+If your first launch of your career was a plane from the SPH, then your first sounding rocket launch can complete the Karman Line contract.  Be sure to grab the Sounding Rocket (Low) contract from mission control before launch for some extra funds.   
+
+As before, once this mission is complete, purchase a few more KCT upgrade points, then visit the R&D complex to put additional tech nodes into the research queue.
+
+## Third Launch – Sub-Orbital Return and Recovery
+
+Now we really start to get into different ways to proceed based on player preference.  Some will choose to build a 0.38 m Type 2 rocket to take advantage of the Taerobee parachute/decoupler part and the early bio sample container.  Note that this rocket, being a bit heavier than the Type 1, really needs at least the XASR engine, so hopefully that's the first tech node that you're researching if you're going this route.  Here's a picture of a Type 2 Rocket in the VAB, configured to complete the first suborbital bio sample mission:
+
+![](https://i.imgur.com/n1DvtsX.png)
+
+Others may choose to stick with a modified Type 1 rocket, adding a resized 0.3 m inline RealChute part and decoupler, or simply accepting the aerodynamic penalty of having the 0.38 m Taerobee parachute jutting out further into the airstream compared to the rest of the rocket.  Here's a picture of a modified Type 1 Rocket with a 0.3 m parachute, which can be launched before you have access to any engine upgrades:
+
+![](https://i.imgur.com/UDmohBz.png)
+
+Still others will take this opportunity to jump up to the much larger Type 3 rocket, using an RD-100 or A-4.  This option will give you more capabilities in terms of flying cameras, larger sounding rocket payloads, and greater downrange distance, all at the cost of being more expensive and slower to build.  Here's a Type 3 Rocket with a parachute:
+
+![](https://i.imgur.com/CqLBLVC.png)
+
+And some players who are min-maxing hard and racing to orbit caveman-style will ignore this contract and go straight for the 3000 km downrange contract with a Type 4 rocket.  The thought with this option is that completing the downrange contract opens up the first orbit and first science satellite contracts, which have the largest fund advances in the early game.  This large early injection of funds allows for greater progress earlier; the downside is that your downrange rockets will have limited du and fail more often, making this a riskier approach.
+
+## Fourth Launch – 3000 km Downrange
+
+Once again, there are multiple routes to go forward.  Some players will choose to first fly a few of the bio sample missions or film missions for additional science, especially if the Post-War Rocketry Testing node isn't unlocked yet.  Others will gain du on newly unlocked engines a bit more cheaply with sounding rocket altitude contracts.  Still others may choose to build so-called “deathsticks” consisting of a cockpit on top of a Type 3 rocket, completing the Break the Sound Barrier contract that way.  (While still a somewhat viable if ahistoric option, make sure to watch the altitude rating of whatever cockpit you're using, and include enough parachutes so that your pilot survives the “landing”.)
+
+But whether you jump into it right away or you choose to fly some other contracts first, the 3000 km Downrange contract is the next big one to accomplish.  This will be the most difficult mission to date, and will likely require extensive simulation.  Hopefully by now you've unlocked the first rocketry node, so you have the RD-101 and XASR engines.  Things will get even easier if you've unlocked the first nodes for materials science (aluminum tanks) or tracking station (lighter procedural avionics). 
+
+[more details on building 3000 km Downrange rocket to follow]
+
+Also note that building your first Type 3 or Type 4 rocket will require spending additional funds in the VAB for tooling, and possibly engine unlocks if you've unlocked the RD-101 and XASR.  This is one of the first times in an RP-1 career when you should limit your purchase of KCT points to make sure you have enough funds while designing your rocket in the VAB.
+
+## When to Accept First Satellite and First Science Satellite Contracts?
+
+Access to these two contracts, and their large fund advances, is the biggest reward for completing the 3000 km Downrange contract.  The decision about when to accept these first two orbital contracts depends entirely on your experience, play style, and risk tolerance.  Whatever you decide, understand that there's a two-year clock ticking as soon as you accept either of these contracts, and that failure to meet the deadline runs the risk of bankrupting your space program.  It's the biggest decision to date in managing your career.
+
+My own personal rule of thumb is that there are two prerequisites for accepting these contracts.  First, I must have gathered enough science points to at least start researching all required nodes for the first science satellite.  In other words, the tech tree in the R&D complex should look something like this:
+
+![](https://i.imgur.com/qX1n5Ic.png)
+
+This allows you to focus mostly on accelerating your program rather than being concerned about whether you'll be able to gather enough science to unlock all needed nodes. 
+
+Second, it has to be an appropriate time on the calendar.  My own benchmark is April 1952 or later.  While it is possible for an experienced player to complete the 3000 km Downrange contract and accept the first two orbital contracts before 1951 is over, thereby committing to first orbit sometime in 1953, doing so will be a stressful experience with many opportunities for failure.  It's not recommended for those still figuring out RP-1.  
+
+If this is your first or second RP-1 career, consider waiting until 1954 or later to accept these contracts – doing so will give you a bit more latitude to recover from setbacks, while still potentially giving you the satisfaction of beating Sputnik.  Just make sure that you're using the time before accepting the contracts productively, completing other contracts to earn funds, science, rep, and du for your engines.  (This is also an opportunity for you, the player, to gain additional experience in running your program while the stakes are lower.)  
+
+Invest in your program during this time by purchasing KCT points and unlocking new hardware.  Keep your VAB busy constructing rockets to complete contracts, and use the SPH to fly manned supersonic planes (which is outside the focus of this tutorial).  However, it's best not to purchase any facility upgrades at this time – hold off on ordering a new launch pad until after you accept the first orbital contracts.  And don't even think of upgrading the tracking station or mission control until after you've completed one or both of those orbital contracts.
+
+When you do finally pull the trigger and accept the contracts, there are two things you should do.  First, order a 60-ton launch pad from the KCT menu.  While it's possible to get to orbit with a 20-ton rocket, things are much easier with the larger pad.  (Many of my first orbital rockets are between 25 and 30 tons.)
+
+Second, use most of your your remaining funds to purchase KCT upgrade points, and pump 2/3 or more of those points into the R&D rate.  While you'll still be flying additional missions to complete contracts while you're waiting for various tech nodes to unlock (which are needed for the First Science Satellite contract), it's critical that you prime the pump and speed up your research rate as soon as possible.  
+
+[more to follow]
