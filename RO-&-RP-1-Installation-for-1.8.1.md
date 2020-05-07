@@ -139,7 +139,7 @@ Congrats, you're done. Here's what you should do next:
 If you want to clean up your parts list in the VAB, do the following:
 
 1. Make empty folders called `NoNonRO`, `NoNonRP0`, and `NoNonProc` in your `GameData` folder.
-    * _Empty folders?? But Neph, how does that work?_ You see, it's quite simple, really. It's magic and we're wizards.
+    * _Empty folders?? But Neph, how does that work?_ You see, it's quite simple, really. It's magic and we're wizards. (but not very good wizards. you may need to delete ModuleManager.ConfigCache for this to take effect)
 
 ### Get the Latest Realism Overhaul
 If you want to use the latest updates to RO, do the following: 
