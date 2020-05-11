@@ -105,6 +105,8 @@ Just RO/RP-1 is never enough. You probably want some more mods. This section con
     * _Optional:_ Filter Extensions
     * _Optional:_ Kerbal Alarm Clock 
     * _Optional:_ Kerbal Renamer
+    * _Optional:_ Procedural Fairings for Everything (requires Procedural Fairings)
+
 6. Install the selected mods. Ignore the suggestions & recommendations for now.
 7. Read [this biased comparison](TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do NOT install both.
     * TestFlight can be installed via CKAN.
