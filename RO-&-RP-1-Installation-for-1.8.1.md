@@ -150,3 +150,10 @@ If you want to use the latest updates to RO, do the following:
 3. Install RO from Github branch: https://github.com/KSP-RO/RealismOverhaul
 	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
 	* You only need to put the `RealismOverhaul` folder into your `GameData`, not the `EngineGroupController` folder.
+
+### Install In-Development RP-1
+If you want to try the in-development build of RP-1, then follow these steps:
+
+4. Go into your `GameData` folder and **COMPLETELY DELETE** the `RP-0` folder
+5. Download the master branch of RP-1 from here: https://github.com/KSP-RO/RP-0
+6. Inside the downloaded zip, navigate to the `GameData` folder and copy the `RP-0` folder into your installed `GameData` folder.
