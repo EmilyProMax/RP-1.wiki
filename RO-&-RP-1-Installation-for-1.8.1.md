@@ -96,10 +96,10 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * ROTanks
     * ROSolar
     * RSS DateTime Formatter
-    * Ven's New Parts
+    * Hangar Extender
     * _Optional:_ Semi-Saturable Reaction Wheels
     * _Optional:_ Atmospheric Autopilot
-    * _Optional:_ Editor Extensions
+    * _Optional:_ Editor Extensions Redux
     * _Optional:_ Filter Extensions
     * _Optional:_ Kerbal Alarm Clock 
     * _Optional:_ Kerbal Renamer
