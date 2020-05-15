@@ -32,6 +32,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [Why does my throttle cut off after I disable PVG?](#why-does-my-throttle-cut-off-after-i-disable-pvg)
 * [Coasts, Target Conditions and Booster ∆v](#coasts-target-conditions-and-booster-v)
 * [Incorrect Staging:  Sep Motors in the Wrong Stage](#incorrect-staging--sep-motors-in-the-wrong-stage)
+* [Launch to Plane and Principia:  Rocket Sitting on Pad]()
 
 ## §1: Quick Start
 
@@ -190,3 +191,5 @@ In some cases, for elliptical orbits, it may be possible that the rocket can sti
 This is a variant of "your ∆v stats must be correct or PVG will not work right".  If you put your sep motors into the same stage as the engines (so that they fire at the same time) this will mess up the ∆v display which will mess up PVG.  What happens is that MechJeb's FuelFlowSimulation only gives back one number each for the thrust, burntime and ∆v of a KSP stage.  For a stage where the sep motors fires with the main engine the thrust returned is equal to the thrust of all the engines, including the sep motors.  It then sort of assumes the sep motors will fire for the whole time, returning the correct ∆v value, but a truncated burn time.  The result is that PVG thinks the TWR of the stage is wildly higher than it actually is, which will result in suboptimal flight, and a large pitch adjustment on staging after the misconfigured stage is dropped.
 
 To fix this, MechJeb would really need to be able to internally report on "sub-stages" of a KSP stage, and break the burn up.
+
+### Launch to Plane and Principia:  Rocket Sitting on Pad
