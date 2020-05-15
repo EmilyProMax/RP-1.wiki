@@ -54,28 +54,26 @@ _Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** a
 4. Via CKAN, select Real Solar System and its dependencies.
    * Select the texture set you want (2k, 4k, 8k or 16k).
 5. Via CKAN, select Realism Overhaul and its dependencies. 
-   * Be sure to select FAR Continued. (This should now be an automatic dependency)
-   * Be sure to select SmokeScreen Extended (non-RO version, yes the **non** RO version).
 
 _Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NOW**. Install the mods you have selected in CKAN. You are done. You may now [jump to the next section](#2-additional-mod-installation), where you have the option to install essential extra mods. Otherwise, continue reading._
 
-6. Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6.
-7. Via CKAN, select Realistic Progression One v1.4.1 and its dependencies. 
-   * Be sure to select Custom Barn Kit (non-RO version, yes the **non** RO version).
-8. Press install to install all the mods in your change set now. Do **NOT** let CKAN install any "Recommendations" or "Suggestions". Deselect all those before you continue.
+6. Via CKAN, select Realistic Progression One v1.4.1 and its dependencies. 
+7. Press install to install all the mods in your change set now. Do **NOT** let CKAN install any "Recommendations" or "Suggestions". Deselect all those before you continue.
 
 ### Updating Broken Mods
 _Note: These steps are only required because some of RP-1's dependencies are still in development for v1.8.1._
 
-9. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
+8. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
 	* This is required for now because otherwise current DRE will randomly crash your game before the main menu.
-10. Go into your GameData folder and COMPLETELY DELETE the `FerramAerospaceResearch` folder.
-11. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
+9. Go into your GameData folder and COMPLETELY DELETE the `FerramAerospaceResearch` folder.
+10. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
 	* This is required for now because current FAR release has a drag bug that makes maintaining proper ullage in some sounding rockets impossible.
-12. Launch KSP and make sure everything works.
+11. Launch KSP and make sure everything works.
 
 ## §2: Additional Mod Installation
 Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones.
+
+Some of these mods may only be for an older version of KSP but will still work.  To make sure you see them in CKAN, Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6.
 
 ### Essential Extra Mods
 1. Open CKAN and go to Settings → CKAN Settings. 
