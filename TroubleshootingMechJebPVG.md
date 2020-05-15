@@ -32,7 +32,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [Why does my throttle cut off after I disable PVG?](#why-does-my-throttle-cut-off-after-i-disable-pvg)
 * [Coasts, Target Conditions and Booster ∆v](#coasts-target-conditions-and-booster-v)
 * [Incorrect Staging:  Sep Motors in the Wrong Stage](#incorrect-staging--sep-motors-in-the-wrong-stage)
-* [Launch to Plane and Principia:  Rocket Sitting on Pad]()
+* [Launch to Plane and Principia:  Rocket Sitting on Pad](#launch-to-plane-and-principia--rocket-sitting-on-pad)
 
 ## §1: Quick Start
 
@@ -193,3 +193,13 @@ This is a variant of "your ∆v stats must be correct or PVG will not work right
 To fix this, MechJeb would really need to be able to internally report on "sub-stages" of a KSP stage, and break the burn up.
 
 ### Launch to Plane and Principia:  Rocket Sitting on Pad
+
+You generally can't launch to the plane of the moon with Principia, and you don't want to.  This is where stock RSS teaches us all the wrong practices.  The inclination of the Moon is substantially below the latitude of KSC and varies from 18°20′ to  28°36′.  RSS pins it at the highest value where it works to launch to plane, which is not what any Moon mission did.  It is sitting on the pad failing to compute a trajectory because one is actually not feasible, because you need to travel so far south to meet up with the plane.
+
+What you need to do is match LANs, and that can be done by aborting the launch and then doing a normal launch to 28.608 due East.  Or you can just use Kourou as a launch site.
+
+You will then not be in the plane of the Moon.  The problem there is then that the old coplanar Hohmann transfer function of MechJeb was only coplanar, so it cannot plot any sort of transfer that will impact/intersect the Moon.  That is what led me down the road of writing the bi-impulsive transfer planer that could do non-coplanar transfers.  That, however, has an issue where it still does not know how to Mid Course Correction burns, so the cost of a bi-impulsive transfer is actually somewhat more than plotting the transfer using a coplanar transfer and then inserting a (higher altitude) MCC in order to fix the inclination.
+
+What MJ really needs is an implementation of Jezewski's Optimal N-impulsive burn planner, but that is still just a figment of my imagination right now (although the Maneuver Planner does now support planning of multiple maneuver nodes).
+
+This also explains why RSS is so cheaty and teaches you all the wrong things, because doing it right is difficult.  You installed Principia though and decided you wanted to play in nightmare mode.
