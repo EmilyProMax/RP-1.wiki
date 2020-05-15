@@ -196,7 +196,7 @@ To fix this, MechJeb would really need to be able to internally report on "sub-s
 
 You generally can't launch to the plane of the moon with Principia, and you don't want to.  This is where stock RSS teaches us all the wrong practices.  The inclination of the Moon is substantially below the latitude of KSC and varies from 18°20′ to  28°36′.  RSS pins it at the highest value where it works to launch to plane, which is not what any Moon mission did.  It is sitting on the pad failing to compute a trajectory because one is actually not feasible, because you need to travel so far south to meet up with the plane.
 
-What you need to do is match LANs, and that can be done by aborting the launch and then doing a normal launch to 28.608 due East.  Or you can just use Kourou as a launch site.
+What you need to do is match LANs, not planes, and that can be done by aborting the launch and then doing a normal launch to 28.608 due East.  Or you can just use Kourou as a launch site, and launch to plane normally.
 
 You will then not be in the plane of the Moon.  The problem there is then that the old coplanar Hohmann transfer function of MechJeb was only coplanar, so it cannot plot any sort of transfer that will impact/intersect the Moon.  That is what led me down the road of writing the bi-impulsive transfer planer that could do non-coplanar transfers.  That, however, has an issue where it still does not know how to Mid Course Correction burns, so the cost of a bi-impulsive transfer is actually somewhat more than plotting the transfer using a coplanar transfer and then inserting a (higher altitude) MCC in order to fix the inclination.
 
