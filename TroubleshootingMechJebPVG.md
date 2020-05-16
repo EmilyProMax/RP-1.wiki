@@ -24,7 +24,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [For Best Results Do Not Adjust Staging During Ascent](#for-best-results-do-not-adjust-staging-during-ascent)
 
 **5. Diagnosing Issues**
-* [Excessive Short-Burning Boosters Causing Transition to Guidance too Early]
+* [Excessive Short-Burning Boosters Causing Transition to Guidance too Early](#excessive-short-burning-boosters-causing-transition-to-guidance-too-early)
 * [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * [Issues with Autostaging Fairings](#issues-with-autostaging-fairings)
