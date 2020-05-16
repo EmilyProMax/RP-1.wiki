@@ -12,7 +12,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?](#my-rocket-disappears-the-world-goes-dark-and-nans-are-everywhere-when-i-try-to-launch-a-rocket-what-mod-is-causing-this)
    1. [Where are procedural solids?](#where-are-procedural-solids)
    1. [I can't switch the KSC!](#i-cant-switch-the-ksc)
-   1. [I can't see any continents in Map View or the continents are really hard to see.](i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
+   1. [I can't see any continents in Map View or the continents are really hard to see.](#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
 
 **2. First Questions**
    1. [Why is it so dark?](#why-is-it-so-dark)
