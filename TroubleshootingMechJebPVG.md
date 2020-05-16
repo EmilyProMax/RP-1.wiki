@@ -24,6 +24,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [For Best Results Do Not Adjust Staging During Ascent](#for-best-results-do-not-adjust-staging-during-ascent)
 
 **5. Diagnosing Issues**
+* [Excessive Short-Burning Boosters Causing Transition to Guidance too Early]
 * [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * [Issues with Autostaging Fairings](#issues-with-autostaging-fairings)
@@ -139,6 +140,14 @@ Since PVG consumes the delta-V stats in order to predict the future performance 
 There is probably a next-gen algorithm that should be written which would simply avoid "tracking" staging at all, and would simply reanalyze the rocket on every guidance cycle.  All it would use to bootstrap the next guidance cycle would be the position / velocity / pointing direction splines from the last solution and throw away all the staging information that was last used and start from scratch.  By being optimally dumb about tracking and starting from zero every time, it should be immune to most issues caused by reordering staging problems.  Until that gets written though the stage tracking algorithm is not perfectly robust, and care should be taken to minimize how much strain you place on it by avoiding dynamic rearrangement of staging during flight.
 
 ## §5: Diagnosing Issues
+
+### Excessive Short-Burning Boosters Causing Transition to Guidance too Early
+
+This is caused by the logic that transitions to guidance after Q drops from 90-95 of Max Q.  If you put high TWR strap on boosters onto a rocket, you can slam it into the atmosphere hard, then the dynamic pressure drops off sharply before ramping up again.  Please just don't build rockets like this and expect them to fly properly.  They are likely not very realistic.
+
+You can successfully build a Delta III, but that vehicle does not exhibit the same kinds of dynamic pressure drops on staging (possibly because it transitions from the 6 booster stage to the 3 booster stage).  Not that MechJeb's stage analysis and the autostaging code cannot successfully airlight the second stage of solid boosters on a Delta III design.  You can use a kOS script or another mod though to control staging.
+
+If you lower the TWR of your solids, reduce the number of them, or extend the burntime of the solids through Max Q that should solve this issue.
 
 ### Throttle Limiters Killing Your Throttle
 
