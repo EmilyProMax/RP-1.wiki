@@ -32,7 +32,7 @@
 * __[RSS ∆v Maps](RSS-∆v-Maps)__
 * __[The MechJeb PVG Bible](TroubleshootingMechJebPVG)__
 * ↱ __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__
-* ↱ [RSSVE Installation Guide](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide)
+* ↱ [1.7.3 RSSVE Installation Guide](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide)
 * [TestFlight vs. TestLite](TestLiteVsTestFlight)
 * Using SCANsat
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
