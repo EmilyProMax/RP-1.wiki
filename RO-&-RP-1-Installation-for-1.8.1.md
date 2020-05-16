@@ -116,7 +116,7 @@ Some of these mods may only be for an older version of KSP but will still work. 
 9. Download and install:
     * AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
     * Distanct Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
-    * EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases
+    * EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
     * PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
     * RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
       * You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
