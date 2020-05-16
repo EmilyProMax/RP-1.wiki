@@ -49,7 +49,7 @@ So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, 
 Note that the primary thing affected by the difficulty setting is funds – most other settings are unaffected.  This walkthrough is written based on moderate difficulty, but will point out where things will be different for those on easier settings.  Also make sure to disable all contracts in the Contract Configurator screen other than the official RP-0/1 contracts.  This includes disabling Scansat contracts, as RP-1 has its own Scansat contracts built in. 
 
 ### Choosing a Launch Site and Investing KCT Points
-After choosing your new career settings and entering the KSC scene, select the RP-1 preset in KCT. However, __DO NOT__ spend your two initial KCT upgrade points _unless_ you want to base your career out of Cape Canaveral, Florida. You still have to press the second button on that initial KCT window to proceed, but then simply close the window. 
+After choosing your new career settings and entering the KSC scene, select the RP-1 preset in KCT. If you've installed KSCSwitcher, __DO NOT__ spend your two initial KCT upgrade points _unless_ you want to base your career out of Cape Canaveral, Florida. You still have to press the second button on that initial KCT window to proceed, but then simply close the window. If you don't have KSCSwitcher installed or simply prefer to stick with the Cape, go ahead and invest the points as suggested below.
 
 ![](https://i.imgur.com/XgDHaFC.png)
 
