@@ -145,7 +145,7 @@ There is probably a next-gen algorithm that should be written which would simply
 
 The G-limiter is not integrated with the optimizer.  If the insertion state is highly throttle limited, then accuracy will suffer, even if that stage has RCS enabled.  It is best for accuracy to do insertion on a stage with lower TWR which does not need thrust limiting for accuracy.  If possible, keep the amount of thrust limiting low and keep the max TWR of the stage near the throttle limit.
 
-The implementation is simply that the g-limiter will act like a loss-of-thrust failure and the optimizer will attempt to correct for it, which will result in suboptimal flight.
+The implementation is simply that the g-limiter will act like a loss-of-thrust failure and the optimizer will attempt to correct for it, which will result in suboptimal flight.  The rocket will pitch strangely when this happens, which is expected.
 
 The min throttle setting can be used to prevent the g-limiter from throttling down the engine beyond the min thrust limit and shutting down the engine.  Note that the zero of the throttle is not zero thrust, but relative to the minthrottle/maxthrottle range, so a minthrottle of 5% or so should always be used to prevent engine shutdown.
 
