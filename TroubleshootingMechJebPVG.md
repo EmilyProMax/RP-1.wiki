@@ -228,3 +228,7 @@ You will then not be in the plane of the Moon.  The problem there is then that t
 What MJ really needs is an implementation of Jezewski's Optimal N-impulsive burn planner, but that is still just a figment of my imagination right now (although the Maneuver Planner does now support planning of multiple maneuver nodes).
 
 This also explains why RSS is so cheaty and teaches you all the wrong things, because doing it right is difficult.  You installed Principia though and decided you wanted to play in nightmare mode.
+
+### Using MechJeb to execute Principia Manuever Nodes
+
+MechJeb now has the ability to execute Principia Maneuver Nodes.  The code technically has nothing to do with PVG, but this is probably a good place to document it for Principia players.  You should get a "Execute next Principia node" button in the Maneuver Planner + Node Editor.  You will want the maneuver to be in "inertially fixed" in order to avoid excessive warp-stuttering and slewing as MechJeb does its terminal warping to the node.
