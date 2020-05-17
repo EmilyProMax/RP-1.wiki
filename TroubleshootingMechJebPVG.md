@@ -25,6 +25,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 
 **5. Diagnosing Issues**
 * [Excessive Short-Burning Boosters Causing Transition to Guidance too Early](#excessive-short-burning-boosters-causing-transition-to-guidance-too-early)
+* [Converged Optimizer Iteration Failed Due to Engine Failure]()
 * [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * [Issues with Autostaging Fairings](#issues-with-autostaging-fairings)
@@ -148,6 +149,10 @@ This is caused by the logic that transitions to guidance after Q drops from 90-9
 You can successfully build a Delta III, but that vehicle does not exhibit the same kinds of dynamic pressure drops on staging (possibly because it transitions from the 6 booster stage to the 3 booster stage).  Not that MechJeb's stage analysis and the autostaging code cannot successfully airlight the second stage of solid boosters on a Delta III design.  You can use a kOS script or another mod though to control staging.
 
 If you lower the TWR of your solids, reduce the number of them, or extend the burntime of the solids through Max Q that should solve this issue.
+
+### Converged Optimizer Iteration Failed Due to Engine Failure
+
+If you get "Converged optimizer iteration failed" during a burn, and particularly if MechJeb suddenly stages when you don't expect it to, and then pitches (probably up), you probably had a failure.  Check the F4 logs and look for indications that you had your engine on the prior stage shutdown.  Because of the shutdown engine the optimizer can't find a solution and aborts hard.  Then it automatically re-bootstraps itself, meanwhile the autostaging code jettisons the now-useless stage, and it should then try to make it to orbit on the next stage.  The error message is preserved to show that something went wrong during the ascent.  The failure to find a solution is a symptom, though, the root cause would be the failure, which is only accessible through the F4 log.
 
 ### Throttle Limiters Killing Your Throttle
 
