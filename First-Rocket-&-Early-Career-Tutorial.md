@@ -107,7 +107,9 @@ Unlock the Aerobee engine and add that to the bottom of the sounding rocket.  Ri
 
 _Note: Engine burn times and reliability are key considerations in RP-1.  Engine choice and rocket design heavily influence each other, since many early engines have no throttling capability and short burn times.  Many designs, particularly early in career, involve firing the engine longer than the rated burn time._ 
 
-Now stretch the top and bottom tanks until you get a burn time in the MJ or KER window of around 55 seconds (reflecting an actual overburn of only 3 seconds, since TestLite gives each engine 5 seconds of extra burn time for free).  The important thing here is that both tanks on this rocket have the same maximum diameter (0.3 m) and length, so we only have to tool one part.  Before we leave the tanks, set their priority in the PAW so that they will drain bottom to top – this will help keep the CoM higher up in the rocket, making it more stable during launch.  The rocket should look something like this: 
+Now stretch the top and bottom tanks until you get a burn time in the MJ or KER window of around 55 seconds (reflecting an actual overburn of only 3 seconds, since TestLite gives each engine 5 seconds of extra burn time for free).  The important thing here is that both tanks on this rocket have the same maximum diameter (0.3 m) and length, so we only have to tool one part.  Before we leave the tanks, set their priority in the PAW so that they will drain bottom to top – this will help keep the CoM higher up in the rocket, making it more stable during launch. (tank priority controls need Advanced Tweakables enabled in game settings)
+
+The rocket should look something like this: 
 
 ![](https://i.imgur.com/Su25Tqg.png)
 
