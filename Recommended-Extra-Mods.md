@@ -60,7 +60,7 @@ _Note: while none of these are required, the game is balanced around using proce
 * B9 Aerospace Procedural Wings (Fork) - Very important for building sounding rockets with good fins. (tip: when resizing, right-click on slider buttons for finer control).
 
 * Procedural Fairings - Virtually required to get your payload into space through the realistic FAR-modeled atmosphere. Fairing shapes can be fully customized and now you can configure fairing colors and textures just as you could in ROTanks.
-  * __NOTE__: DON'T install Procedural Fairings - For Everything!
+  * You may want to add "Procedural Fairings - For Everything!" for some extra textures
 
 * ROTanks - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
     * If modular tanks are invisible in the VAB, it's probably because TexturesUnlimited was installed incorrectly through CKAN. Reinstall it [from the github](https://github.com/shadowmage45/TexturesUnlimited).
