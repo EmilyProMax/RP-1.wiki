@@ -25,7 +25,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 
 **5. Diagnosing Issues**
 * [Excessive Short-Burning Boosters Causing Transition to Guidance too Early](#excessive-short-burning-boosters-causing-transition-to-guidance-too-early)
-* [Converged Optimizer Iteration Failed Due to Engine Failure]()
+* [Converged Optimizer Iteration Failed Due to Engine Failure](#converged-optimizer-iteration-failed-due-to-engine-failure)
 * [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
 * [Insufficient Avionics](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
 * [Issues with Autostaging Fairings](#issues-with-autostaging-fairings)
