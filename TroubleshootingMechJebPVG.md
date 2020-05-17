@@ -22,6 +22,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [PVG Must Be Able To Predict The Future And Cannot Read Your Mind](#pvg-must-be-able-to-predict-the-future-and-cannot-read-your-mind)
 * [No Stage And A Half Support](#no-stage-and-a-half-support)
 * [For Best Results Do Not Adjust Staging During Ascent](#for-best-results-do-not-adjust-staging-during-ascent)
+* [Do Not Abuse the G-Limiter]()
 
 **5. Diagnosing Issues**
 * [Excessive Short-Burning Boosters Causing Transition to Guidance too Early](#excessive-short-burning-boosters-causing-transition-to-guidance-too-early)
@@ -139,6 +140,14 @@ The problem is that when you drag the staging around you're changing the propert
 Since PVG consumes the delta-V stats in order to predict the future performance of the rocket, any nonsense numbers, even transiently present in the delta-V window may cause it to hiccup and start producing nonsense guidance.  My STRONG recommendation is to check yo staging on the pad and fix it before enabling PVG.  If you fiddle with it after PVG is running on the pad then enable/disable PVG to reboot it (or Reset Guidance) after fiddling with staging.  If you MUST fiddle with staging on the way to orbit, then pay attention to what PVG's stage analysis plan is telling you, ensure that it still makes sense, DO NOT fiddle with staging during a coast, and you may need to press Reset Guidance after you are done fiddling.
 
 There is probably a next-gen algorithm that should be written which would simply avoid "tracking" staging at all, and would simply reanalyze the rocket on every guidance cycle.  All it would use to bootstrap the next guidance cycle would be the position / velocity / pointing direction splines from the last solution and throw away all the staging information that was last used and start from scratch.  By being optimally dumb about tracking and starting from zero every time, it should be immune to most issues caused by reordering staging problems.  Until that gets written though the stage tracking algorithm is not perfectly robust, and care should be taken to minimize how much strain you place on it by avoiding dynamic rearrangement of staging during flight.
+
+### Do Not Abuse the G-Limiter
+
+The G-limiter is not integrated with the optimizer.  If the insertion state is highly throttle limited, then accuracy will suffer, even if that stage has RCS enabled.  It is best for accuracy to do insertion on a stage with lower TWR which does not need thrust limiting for accuracy.  If possible, keep the amount of thrust limiting low and keep the max TWR of the stage near the throttle limit.
+
+The implementation is simply that the g-limiter will act like a loss-of-thrust failure and the optimizer will attempt to correct for it, which will result in suboptimal flight.
+
+The min throttle setting can be used to prevent the g-limiter from throttling down the engine beyond the min thrust limit and shutting down the engine.  Note that the zero of the throttle is not zero thrust, but relative to the minthrottle/maxthrottle range, so a minthrottle of 5% or so should always be used to prevent engine shutdown.
 
 ## §5: Diagnosing Issues
 
