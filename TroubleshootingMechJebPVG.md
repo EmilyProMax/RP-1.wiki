@@ -152,7 +152,7 @@ If you lower the TWR of your solids, reduce the number of them, or extend the bu
 
 ### Converged Optimizer Iteration Failed Due to Engine Failure
 
-If you get "Converged optimizer iteration failed" during a burn, and particularly if MechJeb suddenly stages when you don't expect it to, and then pitches (probably up), you probably had a failure.  Check the F4 logs and look for indications that you had your engine on the prior stage shutdown.  Because of the shutdown engine the optimizer can't find a solution and aborts hard.  Then it automatically re-bootstraps itself, meanwhile the autostaging code jettisons the now-useless stage, and it should then try to make it to orbit on the next stage.  The error message is preserved to show that something went wrong during the ascent.  The failure to find a solution is a symptom, though, the root cause would be the failure, which is only accessible through the F4 log.
+If you get "Converged optimizer iteration failed" during a burn, and particularly if MechJeb suddenly stages when you don't expect it to, and then pitches (probably up), you probably had a failure.  Check the F3 logs and look for indications that you had your engine on the prior stage shutdown.  Because of the shutdown engine the optimizer can't find a solution and aborts hard.  Then it automatically re-bootstraps itself, meanwhile the autostaging code jettisons the now-useless stage, and it should then try to make it to orbit on the next stage.  The error message is preserved to show that something went wrong during the ascent.  The failure to find a solution is a symptom, though, the root cause would be the failure, which is only accessible through the F3 log.
 
 ### Throttle Limiters Killing Your Throttle
 
