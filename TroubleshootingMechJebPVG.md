@@ -155,7 +155,7 @@ The min throttle setting can be used to prevent the g-limiter from throttling do
 
 This is caused by the logic that transitions to guidance after Q drops from 90-95 of Max Q.  If you put high TWR strap on boosters onto a rocket, you can slam it into the atmosphere hard, then the dynamic pressure drops off sharply before ramping up again.  Please just don't build rockets like this and expect them to fly properly.  They are likely not very realistic.
 
-You can successfully build a Delta III, but that vehicle does not exhibit the same kinds of dynamic pressure drops on staging (possibly because it transitions from the 6 booster stage to the 3 booster stage).  Not that MechJeb's stage analysis and the autostaging code cannot successfully airlight the second stage of solid boosters on a Delta III design.  You can use a kOS script or another mod though to control staging.
+You can successfully build a Delta III, but that vehicle does not exhibit the same kinds of dynamic pressure drops on staging (possibly because it transitions from the 6 booster stage to the 3 booster stage).  Note that MechJeb's stage analysis and the autostaging code cannot successfully airlight the second stage of solid boosters on a Delta III design.  You can use a kOS script or another mod though to control staging.
 
 If you lower the TWR of your solids, reduce the number of them, or extend the burntime of the solids through Max Q that should solve this issue.
 
