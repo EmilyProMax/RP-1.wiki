@@ -153,6 +153,20 @@ The min throttle setting can be used to prevent the g-limiter from throttling do
 
 ## §5: Diagnosing Issues
 
+### My Rocket Went Way Over My Apoapsis: Not A Problem
+
+Low TWR upper stages will loft well over their target apoapsis.  For a 0.10 TWR upper stage lofting into a 185x185 km LEO target orbit, the Apoapsis may go over 700km (with a 25 minute burn finishing insertion over the coast of Africa when launched from KSC).  This is how real rockets actually fly.  Look into the trajectories of Ariane V launches with the single RL-10 upper stage.  Issues around these lofted trajectories and the subsequent "black zones" of steep failure reentry trajectories are what killed the Ares I project.  This is also why the Boeing Starliner project is using dual RL-10 Centaur upper stages to flatten out the trajectory.
+
+You can work to fix this by increasing the TWR of the upper stage, but you may reduce your overall payload to orbit by decreasing the mass ratio by including more engine in the upper stage, particularly with hydrolox.  This is not in itself a problem to be solved though, if you get better results with less engines and more lofting, then you have found the more optimal solution.
+
+### My Rocket Is Burning Down: Not A Problem
+
+High TWR upper stages suffer the other problem, if your total burntime to orbit is low and the burnout TWR of the rocket is high, then the rocket has a competing problem where it needs to gain enough vertical velocity in order to get to the altitude it needs, then it needs to kill that vertical velocity in order to insert into the orbit in time.  Longer burning rockets and lower TWR rockets will remove this, but this trajectory is not an issue.  High TWR rockets are still more efficient.
+
+There is an issue that current versions of PVG have which is that they must do insertion into the periapsis of elliptical orbits, which introduces a certain amount of inefficiency and requires steeper terminal down-burning terminal trjectories compred to allowing the insertion on the upwards trajecgory of the terminal target orbit.  This is a known issue.
+
+This is also the #1 FAQ that everyone is tired of hearing about on the discord channel, please just don't bring it up.  This issue is either entirely due to your inability to understand rocket trajectories or in the case of the periapsis insertion issue it is difficult to fix.  It has been discussed to excessive length before and nobody wants to argue with another person about it again.
+
 ### Excessive Short-Burning Boosters Causing Transition to Guidance too Early
 
 This is caused by the logic that transitions to guidance after Q drops from 90-95 of Max Q.  If you put high TWR strap on boosters onto a rocket, you can slam it into the atmosphere hard, then the dynamic pressure drops off sharply before ramping up again.  Please just don't build rockets like this and expect them to fly properly.  They are likely not very realistic.
