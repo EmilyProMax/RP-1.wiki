@@ -199,6 +199,9 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
 * Warp Everywhere - adds additional really fast timewarp levels (physical timewarp stays the same, 4x maximum) as some people may consider stock timewarp too slow for RSS.
 * Werner Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you remember to add certain parts to your vessel such as solar panels, rcs, parachutes, and other parts before you launch and having to revert or scrub a launch.The RP1 config can check for example, if you have enough payload on your spacecraft for the contract you're aiming to do. The RP1 config is configured to work with RA,RT, and ROKerbalism. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config). 
   * 🚧 Untested in 1.8.
+* Precise Node - Adds a UI when you place a meneuver node allowing for a more precise node settings up to 1 hunderdth. KSP has it's own similar thing, but you may like this one more.
+  
+   *Note: Don't install Precise Node and Principia together. Principia completely replaces the function of this mod.*
 
 ## §8: The Blacklist: Mods to Avoid
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
