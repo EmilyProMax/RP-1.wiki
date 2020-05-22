@@ -55,7 +55,7 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
 ## §2: Essential Parts Mods
 _Note: while none of these are required, the game is balanced around using procedural parts rather than prebuilt ones. Installing at least the first three mods is strongly encouraged. Most of the remainder are new additions by the KSP-RO team for 1.6.1 that make your procedural spacecraft very very pretty looking without having to hunt down myriad conflicting mods._
 
-* Procedural Parts - (From CKAN) Procedural tanks, decouplers, and structures. Very important, even with ROTanks. New Procedural Parts works with Textures Unlimited but if you want to use legacy textures, some good texture packs include MainSailor's complete, Ven's Revamp Style, Saturn/Nova pack, Hazard Tanks, Freedom Textures, and Basic Procedural Textures (most available from CKAN).
+* Procedural Parts - Procedural tanks, decouplers, and structures. Very important, even with ROTanks. New Procedural Parts works with Textures Unlimited but if you want to use legacy textures, some good texture packs include MainSailor's complete, Ven's Revamp Style, Saturn/Nova pack, Hazard Tanks, Freedom Textures, and Basic Procedural Textures (most available from CKAN).
 
 * B9 Aerospace Procedural Wings (Fork) - Very important for building sounding rockets with good fins. (tip: when resizing, right-click on slider buttons for finer control).
 
