@@ -16,7 +16,7 @@ Not following this guide to the letter will break things and make you very frust
 
 **2. Additional Mod Installation**
 * [Essential Extra Mods](#essential-extra-mods)
-* [Visual & Sound Mods](#visual--sound-mods)
+* [Optional Visual & Sound Mods](#optional-visual--sound-mods)
 
 **3. [Next Steps](#3-next-steps)**
 
@@ -30,9 +30,9 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 * Proc tanks appear black in the editor sidebar.
 * ROTanks are missing their top in the editor sidebar.
 * Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.
-* Scatterer doesn't load clouds over Earth as displayed in the main menu (not new in 1.8).
+* Scatterer doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
 * NoNonProc doesn't do anything yet.
-* __FIXED__?: The "perfectly rigid clamps" option of KJR tends to break vehicles on the pad.
+* The "perfectly rigid clamps" option of Kerbal Joint Reinforcement can cause wobbly rockets.
 
 ## §1: Main Installation Instructions
 
@@ -48,26 +48,22 @@ _Note: This is a guide for KSP 1.8.1. If you wish to install on a different vers
     * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. 
 
 ### Main Installation
-_Note: Do **NOT** allow CKAN to install recommendations/suggestions. **NEVER** allow CKAN to install recommendations/suggestions._
+_Note: **NEVER** allow CKAN to install recommendations/suggestions. Always uncheck those._
 
-4. Via CKAN, select Real Solar System and its dependencies.
-   * Select the texture set you want (2k, 4k, 8k or 16k).
-5. Via CKAN, select Realism Overhaul and its dependencies. 
-
-_Note: If you do **NOT** wish to play RP-1, the career mod for RSS+RO, **STOP NOW**. Install the mods you have selected in CKAN. You are done. You may now [jump to the next section](#2-additional-mod-installation), where you have the option to install essential extra mods. Otherwise, continue reading._
-
-6. Via CKAN, select Realistic Progression One v1.4.1 and its dependencies. 
-7. Press install to install all the mods in your change set now. Do **NOT** let CKAN install any "Recommendations" or "Suggestions". Deselect all those before you continue.
+4. Via CKAN, select "Real Solar System"
+5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.  **Note**: For 16k textures, select "Real Solar System Textures - VaNnadin's 16384 x 8192"
+6. Via CKAN, select Realism Overhaul
+7. (**For RP1 Players**) Via CKAN, select Realistic Progression One.
+8. (**Optional**) If you are NOT playing RP1, but want more realistic re-entry heating, Via CKAN, select Deadly Reentry.
+9. Press "install" to start installing the selected mods and dependencies. Do **NOT** let CKAN install any "Recommendations" or "Suggestions".
 
 ### Updating Broken Mods
-_Note: These steps are only required because some of RP-1's dependencies are still in development for v1.8.1._
+_Note: These steps are currently required due to the fact that some important mods are still in development for v1.8.1._
 
-8. Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
-	* This is required for now because otherwise current DRE will randomly crash your game before the main menu.
-9. Go into your GameData folder and COMPLETELY DELETE the `FerramAerospaceResearch` folder.
-10. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
-	* This is required for now because current FAR release has a drag bug that makes maintaining proper ullage in some sounding rockets impossible.
-11. Launch KSP and make sure everything works.
+10. Go into your GameData folder and COMPLETELY DELETE the `FerramAerospaceResearch` folder.
+11. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
+12. (**For RP1 Players or if you installed Deadly Reentry**) Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
+13. Launch KSP to verify that the game runs.  Go into a new Sandbox or Career mode and just check that nothing looks obviously wrong or explodes.
 
 ## §2: Additional Mod Installation
 Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones.
@@ -82,7 +78,6 @@ Some of these mods may only be for an older version of KSP but will still work. 
 5. Select the following mods:
     * B9 Aerospace Procedural Wings (Fork)
     * KRASH
-    * KSP Wheel
     * Kerbal Engineer Redux
     * Kerbalism - Realism Overhaul Configs
     * Mechjeb 2 - DEV RELEASE
@@ -97,6 +92,7 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * RSS DateTime Formatter
     * Hangar Extender
     * Ven's Stock Revamp
+    * _Optional:_ KSP Wheel if you ware doing planes.  If you are not doing planes, it is probably best to avoid.
     * _Optional:_ Semi-Saturable Reaction Wheels
     * _Optional:_ Atmospheric Autopilot
     * _Optional:_ Editor Extensions Redux
@@ -113,22 +109,25 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * _What is Principia and why should I care?_ It's a brilliant, incredible mod that makes gravitation and rotation MUCH more realistic. In this author's opinion, Principia is the single greatest mod ever written for KSP. Read [this overview (also linked in the sidebar)](https://github.com/mockingbirdnest/Principia/wiki/Concepts) for more info. 
     * __NOTE__: Principia and Persistent Rotation conflict, as Principia provides & implements a more realistic model for rotation during timewarp.
 
-### Visual & Sound Mods
-9. Download and install:
-    * AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
-    * Distanct Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
-    * EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
-    * PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
-    * RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
-      * You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
-    * Scatterer v0.055, from release: https://github.com/LGhassen/Scatterer/releases
-    * TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
+### Optional Visual & Sound Mods
+_NOTE: For the visual pack of EVE/RSSVE/Scaterrer it is important to install the specific versions specified below, even if a new version is available, as these are known to work properly together._
+
+* EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
+* RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
+* You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
+* Scatterer v0.0610, from release: https://github.com/LGhassen/Scatterer/releases
+
+* Distant Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
+* PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
+* TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
+    * See also: [TUFX settings tweak](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
+* AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
 
 ## §3: Next Steps
 Congrats, you're done. Here's what you should do next: 
 
 1. Consider trying some of the optional installation steps below.
-2. Maybe install even more mods from our [Recommended Extra Mod List](Recommended-Extra-Mods).
+2. Maybe install even more mods from our [Recommended Extra Mod List](Recommended-Extra-Mods). Note that page is a mix of KSP versions and some of the information there might not be as up to date as this page.  Consider **this** page to be correct if the two contradict each other.
 3. Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
 4. Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
 5. Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. It is recommended that you start by reading through the FAQs and then work your way down through the tutorials and resources. 
@@ -138,8 +137,8 @@ Congrats, you're done. Here's what you should do next:
 ### Hide Unconfigured Parts
 If you want to clean up your parts list in the VAB, do the following:
 
-1. Make empty folders called `NoNonRO`, `NoNonRP0`, and `NoNonProc` in your `GameData` folder.
-    * _Empty folders?? But Neph, how does that work?_ You see, it's quite simple, really. It's magic and we're wizards. (but not very good wizards. you may need to delete ModuleManager.ConfigCache for this to take effect)
+1. Make empty folders called `NoNonRO`, `NoNonRP0` in your `GameData` folder to hide parts not properly setup for RO and RP1
+2. Make an empty folder called `NoNonProc` in your `GameData` if you want to hide many non-procedural parts that have procedural alternatives.  Be aware this is a bit flaky and the list of what is hidden and what isn't is somewhat personally biased.
 
 ### Get the Latest Realism Overhaul
 If you want to use the latest updates to RO, do the following: 
