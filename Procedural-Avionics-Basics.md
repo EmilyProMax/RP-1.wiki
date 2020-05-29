@@ -19,7 +19,18 @@ Each one of these gives different capabilities, and has different cost and mass:
 ### Science core ###
 The science core avionics is usually the first avionics type you will use, especially useful early game when you have unguided sounding rockets, and later on unguided spin-stabilized kick stages and probes/satellites. This type provides no avionics control, so it is only useful for unguided rockets/stages/probes. Still, given it is much lighter and consumes much less power than an avionics-capable part of the same tech level, it is incredibly useful early game.
 
-This part is very easy to set and get going: Change its size until the utilization is below 100%. As this part doesn't give avionics control, you don't need to 
+This part is very easy to understand and get going. It has a fixed mass and power consumption for the avionics, dependent on tech level, and a brief breakdown on how to use it is: 
+Change its size until the utilization is below 100%. As this part doesn't give avionics control, you don't need to worry about the controllable mass slider. Once the utilization is below 100% (which means all the telemetry equipment actually fits inside the part), you will have a Service Module tank occupying the remaining space. This is very useful to add a battery (open the tank UI and select electric charge). 
+
+You can choose the amount of the batteries based on the expected duration of the mission, either using kerbalism's planner, or simple Math. This SM tank can also be used to add the payload resources or propellants, but those are usually better in a dedicated tank for them.
+
+The main use cases are detailed below: 
+* **Unguided sounding rockets**: They will be the only avionics part in the rocket, and need enough battery and a built-in antenna, along with the experiments you will use.
+* **Spin-stabilized kick stages**: The last stage in an early orbital vehicle is often unguided. While the rest of the rocket is guided and uses other types of avionics, the last stage will be pointed in the direction it needs to be burned, and spun up using either RCS or a solid motor, and then orbital insertion is done by a high TWR stage that has only the payload and a Science Core.
+* **Unguided probes**: Similar to the kick stages, these are probes often used for lunar exploration (either impactors or orbiters). The rocket is guided, as before, but the last burn towards the moon can be guided or not. Regardless, after that the science core separates from the guided stage, so that the low power consumption of the Science core allows for a much longer life of the probe.
+
+### Near-Earth Avionics ###
+Near-Earth avionics is also available from the start of the game along with Science cores. This part allows you to have full control of the craft, in contrast to the limited control from the Science core. All the avionics mechanics apply to it, so that the mass and volume of avionics necessary to control a craft depends on the mass of the whole craft, as well as the tech level. 
 
 ## Tooling and reuse ##
 
