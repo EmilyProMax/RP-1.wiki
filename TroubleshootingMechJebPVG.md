@@ -6,6 +6,8 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 
 ### Table of Contents
 **1. Quick Start**
+
+* [Setting Up MechJeb](#setting-up-mechjeb)
 * [Controls](#controls)
 * [Status Display](#status-display)
 * Basic Launch
@@ -42,6 +44,23 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 ## §1: Quick Start
 
 TO DO: put a screenshot here of the menu
+
+### Setting Up MechJeb
+
+There are a few steps that everyone should take which are more general tips on using MechJeb with RSS/RO and not directly related to PVG launch guidance, but since many "PVG" issues turn out to be general setup issues, here are the first steps anyone should take with MechJeb for RSS/RO:
+
+* Currently you need to be on KSP 1.8 or 1.9, KSP 1.7 RSS/RO will be buggy and unsupported and backports are not possible.
+* You need to be on the most recent dev version of MJ:  https://ksp.sarbian.com/jenkins/job/MechJeb2-Dev/
+* In the utilities menu:
+  * The throttle limiters need to be all turned off after launch (or do not use them at all -- if you use the g-limiter you have to turn it off)
+  * Use RCS to ullage should always be set
+  * Prevent unstable ignitions CAN be set, but should be turned off for sounding rocket era.
+* In the settings menu select "module disabling does not kill throttle (RSS/RO)"
+* In the attitude adjustment menu make sure you are using the "hybrid controller"
+  * MaxStoppingTime should be 2, although it can be increased if vessels are not slewing fast enough (this is the waste fuel/be faster setting).
+* Ensure that you have enough avionics on all your stages
+* Ensure that your vessel is rooted to a part in the actual payload
+* Ensure that the delta-v stats of MJ make sense
 
 ### Controls
 
