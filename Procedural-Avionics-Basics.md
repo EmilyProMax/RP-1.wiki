@@ -30,7 +30,7 @@ Change its size until the utilization is below 100%. As this part doesn't give a
 
 *Fig. 3: Adding a battery*
 
-You can choose the amount of the batteries based on the expected duration of the mission, either using kerbalism's planner, or simple Math. This SM tank can also be used to add the payload resources or propellants, but those are usually better in a dedicated tank for them.
+You can choose the amount of the batteries based on the expected duration of the mission, either using kerbalism's planner, or simple Math. This SM tank can also be used to add the payload resources or propellants, but those are usually better in a dedicated tank for them. One useful way of always having some space for batteries, is to put the desired utilization slider lower than 100%, and when you click *Resize to Utilization* it will adjust the length of the part to fit that utilization.
 
 The main use cases are detailed below: 
 * **Unguided sounding rockets**: They will be the only avionics part in the rocket, and need enough battery and a built-in antenna, along with the experiments you will use.
