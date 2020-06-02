@@ -18,6 +18,7 @@ When you right click in a procedural avionics part, you can click in configure a
 *Fig. 1 - The Avionics config screen*
 
 Each one of these gives different capabilities, and has different cost and mass:
+
 ### Science core ###
 The science core avionics is usually the first avionics type you will use, especially useful early game when you have unguided sounding rockets, and later on unguided spin-stabilized kick stages and probes/satellites. This type provides no avionics control, so it is only useful for unguided rockets/stages/probes. Still, given it is much lighter and consumes much less power than an avionics-capable part of the same tech level, it is incredibly useful early game.
 
@@ -45,8 +46,21 @@ Configuring this part is slightly more involved than the science core, but still
 
 To be able to control a rocket/craft, you need a total controllable mass of at least the total mass of your craft. This is true for any stage you want to control, and it is not necessary for the avionics to be in a single part - you can have avionics in different stages, for example, and all the controllable mass in the different parts will be summed. You can check whether a craft has enough avionics in the RP-1 UI in the VAB, but keep in mind that the number shown there is for the whole craft, and you want to check whether some upper stage has enough avionics you need to have it isolated to show its numbers in the UI. 
 
-Finally, when designing a LV or probe, you need to keep in mind the non-linear increase in controllable mass with Avionics part mass, cost and power usage, it is not optimal to have separate avionics parts in all stages, as that increases the cost of the craft much more than having fewer separate avionics parts. The optimal balance between cost and mass fraction optimization will depend on the situation, but especially for more advanced tech levels, it's usually worth having a single avionics part for an LV, and then a separate one for a long-term upper stage or just the payload.
+Finally, when designing a LV or probe, you need to keep in mind the non-linear relationship between controllable mass and Avionics part mass, cost and power usage, it is not optimal to have separate avionics parts in all stages, as that increases the cost of the craft much more than having fewer separate avionics parts. The optimal balance between cost and mass fraction optimization will depend on the situation, but especially for more advanced tech levels, it's usually worth having a single avionics part for an LV, and then a separate one for a long-term upper stage or just the payload.
+
+### Deep space avionics ###
+Deep space avionics is the most advanced procedural avionics, and it only becomes available at ???? . It has two differences compared to to Near-Earth avionics: it works and offers control even when the probe is in deep space, and it can be put on hibernation mode to save power. Once this part is unlocked, it will be used for all lunar and interplanetary probes. By this point, unguided science core probes will be very niche, with really limited use). Additionally, deep space avionics can be used even for Earth satellites, when you want the hibernation feature.
+
+Configuring a Deep space avionics part is very similar to a Near-Earth one. You will note that under power usage, both the active and hibernating values will be shown. Additionally, deep-space avionics is much more expensive than Near-Earth, so only use it when you need it - namely, for long-term satellites that need to be shutdown and deep space probes. For any other use, including upper stages that will have a long coast, Near-Earth avionics with bigger batteries is more efficient.
 
 ## Tooling and reuse ##
+Procedural avionics need to be tooled. That means that each time you change the tech level, controllable mass or dimensions of a procedural avionics part, you will need to pay the tooling cost. Additionally, if you change the service module tank level of the part, you will need to retool that SM tank, which may be quite expensive.
+
+Given the above, it is not useful to tweak the Near-Earth avionics in your LVs too much - set it to a value that fits your LV with maximum payload, tool it, and use it for as long as possible. Additionally, if the Service Module in it is being used only for batteries during the ascent, it is very likely not worth it upgrading it to SM-II and up, as that will mean another new tooling. 
 
 ## Built-in experiments and antennas ##
+If you are playing with Kerbalism and Real Antennas, Procedural avionics parts include, in addition to the avionics and the service module tank, a built-in omnidirectional antenna, and the option to add up to four additional experiments. 
+
+Regarding the antenna, you don't need to add one to every avionics part in a rocket. It is usually optimal to disable the antenna in lower stages, keeping only the antenna in the LV upper stage avionics enabled. That antenna can be used in LEO for maneuvering even if your payload/probe has an antenna that needs to be activated, like the communotron-16, or a dish that may not work when in a lower orbit. Also, if a given probe has external antennas for all its needs, it is safe to disable the built-in antenna. That is especially true for Lunar probes that will have a Communotron-16 or something similar and do not need the additional built-in antenna.
+
+About the experiments, if you click *configure experiments*, an UI will open where you can select up to four experiments to be added. These can be almost any of the experiments that generate data (not samples) and were already unlocked. 
