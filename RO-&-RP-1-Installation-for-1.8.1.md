@@ -80,6 +80,7 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * KRASH
     * Kerbal Engineer Redux
     * Kerbalism - Realism Overhaul Configs
+    * KSP Wheel
     * Mechjeb 2 - DEV RELEASE
     * Persistent Rotation (do not install if you intend on using Principia)
     * Procedural Fairings
@@ -93,7 +94,6 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * RSS DateTime Formatter
     * Hangar Extender
     * Ven's Stock Revamp
-    * _Optional:_ KSP Wheel if you ware doing planes.  If you are not doing planes, it is probably best to avoid.
     * _Optional:_ Semi-Saturable Reaction Wheels
     * _Optional:_ Atmospheric Autopilot
     * _Optional:_ Editor Extensions Redux
