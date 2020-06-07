@@ -33,6 +33,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 * Scatterer doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
 * NoNonProc doesn't do anything yet.
 * The "perfectly rigid clamps" option of Kerbal Joint Reinforcement can cause wobbly rockets.
+* Principia doesn't play nicely with the newer airlaunch feature.  If you plan to fly a lot of X-planes, you may want to leave Principia out of your install.
 
 ## §1: Main Installation Instructions
 
@@ -108,11 +109,11 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * TestLite can be installed from this link: https://1drv.ms/u/s!ApWZXOEZJxA5gpRWza9Pm3ulkeKq7g
 8. _Optional_: Install Principia. See the link at the top of this README to download: https://github.com/mockingbirdnest/Principia/blob/master/README.md
     * **WARNING:** Principia is a complete modification of KSP, changing fundamentally how the game works. It may induce some bugs, and even when it works perfectly it makes learning the RP-1 mechanics even more difficult. Think twice or thrice before installing it if you never played both RP-1 and Principia.
-    * _What is Principia and why should I care?_ It's a brilliant, incredible mod that makes gravitation and rotation MUCH more realistic. In this author's opinion, Principia is the single greatest mod ever written for KSP. Read [this overview (also linked in the sidebar)](https://github.com/mockingbirdnest/Principia/wiki/Concepts) for more info. 
+    * _What is Principia and why should I care?_ If you're a hardcore orbital mechanics enthusiast and have lamented that KSP doesn't properly simulate orbital perturbations and Lagrange points, then Principia is for you.  If you're either new to RP-1 or are scratching your head and asking "What's a Lagrange point?" then you should probably pass on Principia and focus on mastering all the other the game mechanics.  Note that the physics calculations introduced by Principia which allow for its extremely realistic treatment of gravitation and rotation don't play nicely with certain parts of RP-1, particularly the airlaunch mechanic, so you should also leave it out if you plan on flying X-planes.  Read [this overview (also linked in the sidebar)](https://github.com/mockingbirdnest/Principia/wiki/Concepts) for more info. 
     * __NOTE__: Principia and Persistent Rotation conflict, as Principia provides & implements a more realistic model for rotation during timewarp.
 
 ### Optional Visual & Sound Mods
-_NOTE: For the visual pack of EVE/RSSVE/Scaterrer it is important to install the specific versions specified below, even if a new version is available, as these are known to work properly together._
+_NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the specific versions specified below, even if a new version is available, as these are known to work properly together._
 
 * EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
 * RSSVE v1.7.3-RC1, from release: https://github.com/KSP-RO/RSSVE/releases/
