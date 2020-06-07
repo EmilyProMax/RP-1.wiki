@@ -221,13 +221,13 @@ Between the rewards earned from the first flight (if it went well) and the advan
 * **Two points into VAB.** Further speeding up the VAB will increase the pace of new rocket construction, allowing you to fly more missions (and possiby more complex missions) in the same amount of time.
 * **One point each into R&D and VAB.**  Splitting the baby, speeding up each a little bit.
 
-While the choice is up to you, I'd recommend putting at least one point into R&D, especially if you already have two or three points invested in the VAB.  Bringing new tech online is important to progressing quickly.  Note that this gets into areas of personal play style and preferences, so players may have strongly held differences of opinion regarding what should be prioritized in the first year.  Whatever you do, don't let your funds balance just sit there doing nothing.  Invest in your program!  
+While the choice is up to you, I'd recommend putting at least one point into R&D, especially if you already have two or three points invested in the VAB.  While many players find the VAB more important initially, bringing new tech online is important to progressing quickly.  Note that this gets into areas of personal play style and preferences, so players may have strongly held differences of opinion regarding what should be prioritized in the first year.  Whatever you do, don't let your funds balance just sit there doing nothing.  Invest in your program!  
 
 ### Side Discussion – 13 Free Science Points?!?
 
 One of the less obvious rewards known to veteran players is that the game provides bonus science when recovering craft.  The first craft to be recovered from an atmospheric flight will net 5 bonus science points, while the first craft recovered from a suborbital flight into space will net 8 bonus science points.  Use that parachute or land that plane earlier rather than later to earn bonus science!  Remember that every 20 science points earned results in a free KCT upgrade point, so each science point is effectively worth 1,000 funds worth of KCT upgrades in addition to its value in unlocking tech nodes.
 
-## Second Contract – Karman Line
+## Second Milestone Contract – Karman Line
 
 This one is straight forward with a rocket-centric career – launch the second copy of your Sounding Rocket Type 1 rocket that's already under construction, using the opportunity to gain some additional science.  Some of these experiments take 10 or more minutes to complete, and so there's value in this instance flying the same mission profile again.  As with the previous mission, consider adding a backup rocket to the build queue for fastest progress just in case of an engine failure or other mishap.
 
@@ -235,7 +235,7 @@ If your first launch of your career was a plane from the SPH, then your first so
 
 As before, once this mission is complete, purchase a few more KCT upgrade points, then visit the R&D complex to put additional tech nodes into the research queue.
 
-## Third Contract – Sub-Orbital Return and Recovery
+## Third Milestone Contract – Sub-Orbital Return and Recovery
 
 Now we really start to get into different ways to proceed based on player preference.  Some will choose to build a 0.38 m Type 2 rocket to take advantage of the Taerobee parachute/decoupler part and the early bio sample container.  Note that this rocket, being a bit heavier than the Type 1, really needs at least the XASR engine, so hopefully that's the first tech node that you're researching if you're going this route.  Here's a picture of a Type 2 Rocket in the VAB, configured to complete the first suborbital bio sample mission:
 
@@ -251,15 +251,29 @@ Still others will take this opportunity to jump up to the much larger Type 3 roc
 
 And some players who are min-maxing hard and racing to orbit caveman-style will ignore this contract and go straight for the 3000 km downrange contract with a Type 4 rocket.  The thought with this option is that completing the downrange contract opens up the first orbit and first science satellite contracts, which have the largest fund advances in the early game.  This large early injection of funds allows for greater progress earlier; the downside is that your downrange rockets will have limited du and fail more often, making this a riskier approach.
 
-## Fourth Contract – 3000 km Downrange
+## Fourth Milestone Contract – 3000 km Downrange
 
 Once again, there are multiple routes to go forward.  Some players will choose to first fly a few of the bio sample missions or film missions for additional science, especially if the Post-War Rocketry Testing node isn't unlocked yet.  Others will gain du on newly unlocked engines a bit more cheaply with sounding rocket altitude contracts.  Still others may choose to build so-called “deathsticks” consisting of a cockpit on top of a Type 3 rocket, completing the Break the Sound Barrier contract that way.  (While still a somewhat viable if ahistoric option, make sure to watch the altitude rating of whatever cockpit you're using, and include enough parachutes so that your pilot survives the “landing”.)
 
 But whether you jump into it right away or you choose to fly some other contracts first, the 3000 km Downrange contract is the next big one to accomplish.  This will be the most difficult mission to date, and will likely require extensive simulation.  Hopefully by now you've unlocked the first rocketry node, so you have the RD-101 and XASR engines.  Things will get even easier if you've unlocked the first nodes for materials science (aluminum tanks) or tracking station (lighter procedural avionics). 
 
-[more details on building 3000 km Downrange rocket to follow]
+Here's an example showing one way of constructing a Type 4 rocket which can complete the 3000 km Downrange contract.  This requires the purchase of two science nodes, Post-War Rocketry Testing and the first Materials Science node.  In addition to the engines mentioned above, it also has the first fuel tank upgrade (Tank-Sep-Al).  The overall appearance looks like this:
 
-Also note that building your first Type 3 or Type 4 rocket will require spending additional funds in the VAB for tooling, and possibly engine unlocks if you've unlocked the RD-101 and XASR.  This is one of the first times in an RP-1 career when you should limit your purchase of KCT points to make sure you have enough funds while designing your rocket in the VAB.
+![](https://i.imgur.com/bqXxQC5.png)
+
+The upper stage is simply a stretched and upgraded variant of the first 0.3 m rocket we designed, but with two tiny separation motors angled to provide both ullage and spin stabilization.  Part details of the upper stage are shown below:
+
+![](https://i.imgur.com/oB7PX22.png)
+
+The first stage is a streamlined 1.5 m design, with a procedural avionics part in between the two tanks to allow full control of the first stage.  The streamlining is key, as this rocket has a high TWR and will be going very fast in the lower atmosphere.  I'd also note that the strength of the fins was adjusted from 0.65 down to 0.4 to reduce their mass and gain some additional delta V.  As before, part details are shown below:
+
+![](https://i.imgur.com/dX7ynzJ.png)
+
+MechJeb's SmartASS should be used with this rocket.  With the high TWR and associated "spicy" ascent, this design works best by cranking it over 15 degrees immediately after launch, then locking surface prograde with a -1 degree pitch adjustment.  The goal is to be pointed somewhere between 40 and 45 degrees above the horizon when the first stage burns out.  Wait a second or two for the altitude to go above 60 km (where the air is just a bit thinner), then quickly trigger the ullage motors followed by the XASR.  I've managed to get this as far as 3,800 km downrange, so it should be fairly tolerant of slightly suboptimal ascent profiles.  Here's a picture of it mid-staging as the ullage/spin motors are firing:
+
+![](https://i.imgur.com/1EU5yXy.png)
+ 
+Note that this rocket will require spending additional funds in the VAB for tooling the tanks and avionics, and possibly engine unlocks if you haven't already unlocked the RD-101 and XASR.  This is one of the first times in an RP-1 career when you should limit your purchase of KCT points to make sure you have enough funds while designing your rocket in the VAB.  Simply design, tool, and start constructing a few copies of the rocket first, then purchase any desired KCT points afterward.
 
 ## When to Accept First Satellite and First Science Satellite Contracts?
 
