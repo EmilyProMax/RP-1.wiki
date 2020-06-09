@@ -56,6 +56,7 @@ There are a few steps that everyone should take which are more general tips on u
   * Use RCS to ullage should always be set
   * Prevent unstable ignitions CAN be set, but should be turned off for sounding rocket era.
 * In the settings menu select "module disabling does not kill throttle (RSS/RO)"
+* In the main KSP settings menu you should set the default throttle to 1.0 (technically the above mechjeb setting winds up restoring the default throttle, so it needs to be 1.0)
 * In the attitude adjustment menu make sure you are using the "hybrid controller"
   * MaxStoppingTime should be 2, although it can be increased if vessels are not slewing fast enough (this is the waste fuel/be faster setting).
 * Ensure that you have enough avionics on all your stages
