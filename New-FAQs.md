@@ -70,10 +70,10 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 
 First: make sure you've read the installation guide _CAREFULLY_ and followed it exactly. Also make sure that none of the non-CKAN mods on the mod list were installed via CKAN or you're likely to have the wrong and outdated version of things. 
 
-Also, don't assume that everything got installed right--sometimes CKAN rolls installation back without the user noticing. Most of the time, if you can't find KRASH/StageRecovery/etc in your toolbar, it's because it's simply not installed. Check your GameData folder first.
+Also, don't assume that everything got installed right--sometimes CKAN rolls installation back without the user noticing. Most of the time, if you can't find a mod in your toolbar, it's because it's simply not installed. Check your GameData folder first.
 
 ### What versions of KSP are supported by RP-1? 
-RP-1 v1.2 supports 1.6.1 and 1.7.3. Documentation and support is best for 1.6.1 at the moment, although 1.7.3 is recommended for its better performance if you are willing to do some work and creative problem solving. RP-1 v1.1 supported 1.3.1.
+RP-1 v1.5 supports KSP 1.8.1, and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.7.3 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
 
 ### How do I properly install a mod from Github? 
 Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link in case you can't find it.
@@ -124,7 +124,7 @@ Because it's night. You can warp a few hours ahead to the next morning.
 ### Wait, where are my parts?
 They are unlocked in a separate node from the Starting Node. When you enter Mission Control (Contracts) building for the first time and exit, a contract will auto complete and it will unlock the node for you. You can then decide which parts you want to unlock. This helps to keep your parts list more uncluttered than it might normally be.
 
-If you've entered Mission Control and you still don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions (why?), it adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
+If you've entered Mission Control and you still don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions, it adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
 
 Conversely, if you're wondering where your favorite engines went, ROEngines might have cleaned them up for you. [Here's](https://github.com/KSP-RO/ROEngines#where-are-my-parts) how you can get them back.
 
@@ -167,20 +167,19 @@ You probably didn't [tool your parts](What-is-tooling%3F). Also, your VAB starts
 If you've tooled all your parts and you have a few points in the KCT and your rockets still seem like they're taking forever (more than 6 months is way too long), then either you're using horribly inefficient designs or you're trying to do contracts that you don't have the tech for level. Check out some real-life rocket designs & take note of which engines they used ([this Wikipedia page is a good start](https://en.wikipedia.org/wiki/List_of_United_States_rockets)) or attempt easier contracts while you await better tech.
 
 ### Why are these parts so costly to unlock?
-Entry costs are paid to unlock items for use in the VAB. Entry costs are modified by other items, for example, if you unlock a procedural Tank I, Tank II will be cheaper. This is true for many parts, especially for engines that were historically used together. Unlocking the RD108 will make the RD107 far far cheaper (180,000 funds down to 10,000), and vice-versa. Unlocking the LR-89 will make the LR-105 free. Sometimes, there is shared technology between multiple parts. the Nike, GCRC, and Castor solid rocket boosters all share an entry cost modifier for being hollow solid motors. Unlocking any one of those reduces the cost of the others.
+Entry costs are paid to unlock items for use in the VAB. Entry costs are modified by other items, for example, if you unlock a procedural Avionics Science Core Tech Level, Near Earth of the same level will be cheaper. This is true for many parts, especially for engines that were historically used together. Unlocking the RD108 will make the RD107 far far cheaper (180,000 funds down to 10,000), and vice-versa. Unlocking the LR-89 will make the LR-105 free. Sometimes, there is shared technology between multiple parts. the Nike, GCRC, and Castor solid rocket boosters all share an entry cost modifier for being hollow solid motors. Unlocking any one of those reduces the cost of the others.
 
-Entry Cost Modifiers (ECMs) are not currently displayed anywhere in game. We are working on trying to display this. They can be viewed in the code [here](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Tree/ECM-Engines.cfg).
+Entry Cost Modifiers (ECMs) are shown in the part description in the R&D/VAB (even though it's a bit complicated to understand).
 
 ### Why won't my sounding rocket engine light?
 If you're not using full avionics (you shouldn't be, they're incredibly heavy and unneeded if you're just trying to go straight up), then you cannot alter your throttle once in flight (besides turning it on/off with "X" and "Z"). Make sure you turn your throttle to max while you're still on the ground and have control.
 
-If you're doing this but getting vapor-in-the-fuel-line issues, you're suffering from ullage problems. Ullage is the bubble of vapor in the top of a tank of fluid. If you start accelerating backwards (as can happen from drag), your fuel will slosh to the top of your tank and the ullage will move backwards. If that ullage gets fed into your fuel lines, your engine will no longer be lit and you will have a problem. If you're building an Aerobee-esque rocket with a solid kick stage underneath it, as recommended in the [first launch guide](first-launch-tutorial), then there is a brief window after the solid rocket burns out when you can light your liquid fuel motor without having an ullage problem. 
+If you're doing this but getting vapor-in-the-fuel-line issues, you're suffering from ullage problems. Ullage is the bubble of vapor in the top of a tank of fluid. If you start accelerating backwards (as can happen from drag), your fuel will slosh to the top of your tank and the ullage will move backwards. If that ullage gets fed into your fuel lines, your engine will no longer be lit and you will have a problem. If you're building an Aerobee-esque rocket with a solid kick stage underneath it, as recommended in the [first launch guide](first-launch-tutorial), you should fire it still in the ground, along with the Tiny Tim.
 
-This period may be too brief for you to reliably light your rocket. To work around this, you can either a) use a kOS script to time staging it right for you b) light the Aerobee in the same stage as the solid booster or c) reduce your drag so it doesn't slow down as fast. Ways to reduce your drag include lengthening your nosecone, making your fins smaller and thinner, and reducing the diameter of your whole rocket (typically from 380 mm to 300 mm). As a bonus, doing any/all of these will also improve how high your rocket will fly. A simple Tiny Tim + Aerobee WAC rocket should be able to breach the Karman line if designed properly. While less important for orbital launch vehicles, drag is the most important design consideration for sounding rockets.
-
-Other, stupider reasons your rocket might not be working:
-* You're not using a high-pressure tank but you are using a pressure-fed engine (of which the Aerobee is one). If you don't know what this means you really really need to read the guide linked above.
-* There's no fuel in the tank. Hey, we said these were the stupid reasons.
+Other reasons your rocket might not be working:
+* You're not using a high-pressure tank but you are using a pressure-fed engine (of which the Aerobee is one). 
+* There's no fuel in the tank. 
+* You removed the EC of your procedural avionics accidentally
 
 ### How do I rescale my parachutes?
 Go to the action groups screen, select the parachute, and choose "next/prev size" from that big menu.
@@ -189,18 +188,16 @@ Go to the action groups screen, select the parachute, and choose "next/prev size
 Go to the action groups screen, select the parachute, and set "spare chutes" to 0. Unsure why it packs 5 extra by default, but it's very expensive to pack 6 chutes when you only need one. 
 
 ### How can I get more dV out of my rocket?
-"Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (Tank I) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. The first tank upgrade, from Tank I to Tank II will massively improve your rocket's performance.
+"Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. Many times it's much more efficient to minimize payload mass and mass fraction, or advance in the tech tree, than making a bigger rocket. The tanks that you will be able to build will improve with your research of Materials Science, and your avionics will improve with the Avionics technologies. The earliest tanks have a very poor mass ratio. Mass Ratio is the dry mass compared to the wet mass. Similarly for Avionics, you will be able to use much lighter avionics as you advance. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks and avionics as soon as you can to get more Delta-v from each stage. The first of these upgrades will massively improve your rocket's performance. However, as you go for more ambitious milestones, you will definitely need bigger rockets. These are usually better done with more advanced engines, with bigger thrust and better Isp, than trying to create monstruous designs with early engines.
 
 ## §4: Completing Contracts
 ### How do I add the payload I need for a contract?
-Some Contracts now require payloads. Sounding Rockets, Weather Satellites and Communications Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure Tank I, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
+Some Contracts require payloads. Sounding Rockets, Weather, Communications and Navigation Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure tank, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
 
-While you _can_ put sounding payload in service modules, if you're putting sounding payload in anything more fancy thank Tank-I-HP, I'd say you've probably gone the wrong way. Sevice modules are very expensive, especially for the contracts that require sounding payload. If you're are the point where you can upgrade your sounding rockets payload modules from Tank-I-HP to SM-I or SM-II, you can probably go to orbit. Maybe do that instead? It pays a lot better.
+While you _can_ put sounding payload in service modules, if you're putting sounding payload in anything more fancy thank Separate Tanks-HP, I'd say you've probably gone the wrong way. Sevice modules are very expensive, especially for the contracts that require sounding payload. 
 
 ### How do I complete the 3000 km downrange contract?
-You need about 6000 m/s dV to complete this one. You can manually fly it (remember, 45 degrees is the optimal trajectory for range on a flat plane, around 40-30 is better when considering the curvature of the earth), use Mechjeb's classic (not PVG) ascent control, or use a spin-stabilized unguided gravity turn. Because it does not require heavy avionics, the latter is often preferred. 
-
-To do this, _slightly_ angle your fins to give your rocket spin. Too much and it'll spin itself apart or horizontal--recall that long, thin spinning things like to become short, wide spinning things. Then, angle your rocket 2-4 degrees on the pad; there are several mods that can help you get this angle right. The heavier and larger your rocket, the more you'll need to tilt it. If you do this right, a humble RD101+Aerobee XASR two-stage [bumper](https://en.wikipedia.org/wiki/RTV-G-4_Bumper) can reach around 3300 km downrange.
+You need about 6000 m/s dV to complete this one. If you need help designing this rocket, follow the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial#fourth-milestone-contract--3000-km-downrange).
 
 ### How do I see how far downrange I am without accepting the contract?
 Open the Mechjeb menu in flight and turn on the Flight Recorder window--it'll say in there.
@@ -219,18 +216,18 @@ After you _accept_ the first orbit milestone, several orbital milestones become 
 Yes, this is intended. If you miss the moon (like many historical impactors did), you'll get the consolation prize of a flyby.
 
 ### I hit the moon with 40 kg of probe and the contract didn't complete. Why?
-Because of how ContractConfigurator updates, this contract in particular can be buggy. Use the Alt+F12 contracts menu to force it to complete. 
+Are you sure you had EC at impact? Otherwise, because of how ContractConfigurator updates, this contract in particular can be buggy. Use the Alt+F12 contracts menu to force it to complete if you fulfilled all the requirements. 
 
 ### What's the most efficient way to get into a Molniya or Tundra orbit?
-Molniya and Tundra orbits are very similar. Both are designed to linger over the northern latitudes, so they will require a burn while your probe is very deep in the southern hemisphere. As a result, they're much simpler to launch from super southern launch sites, but since there aren't many of those...
+Molniya and Tundra orbits are very similar. Both are designed to linger over the northern latitudes. In real life (and in Principia), an orbit with 63.4° of inclination will be more stable, and satellites in these orbits will play roles similar to the ones GEO satellites do at lower latitudes. 
 
-Launch into a low circular orbit (150 km) with the right inclination. Your [argument of periapsis](https://en.wikipedia.org/wiki/Argument_of_periapsis) means you'll want an apogee high above the north pole and an perigee near the south pole. Thus, when you're at the appropriate latitude in the southern hemisphere (usually just off the coast of Antarctica is a good time), burn to raise your apogee to something fairly high. Eyeball the example orbit in the tracking station/map to get an idea of the altitude you need. You're unlikely to have connection during this burn, so depending on your difficulty settings, you may have to time and script the burn with kOS or MJ. 
+Launch into a low circular orbit (150 km) with the right inclination. Your [argument of periapsis](https://en.wikipedia.org/wiki/Argument_of_periapsis) means you'll want an apogee high above the north pole and a perigee near the south pole. Thus, when you're at the maximum sourthern latitude you will reach (that would be 63.4° S), burn to raise your apogee to either just above GTO height (37-38Mm) for Molniya and slightly less than double of that for Tundra. You're unlikely to have connection during this burn, so create the maneuver node in advance and ask MJ to execute it.
 
-After that burn, you'll want to raise your perigee until your orbital period is half a sidereal day. A low-thrust motor makes this burn more accurate. Congrats, you've got a Molniya orbit.
+After that burn, you'll want to raise your perigee until your orbital period is half a sidereal day (or a whole for Tundra). A low-thrust motor/RCS makes this burn more accurate. Congrats, you've got a Molniya (Tundra) orbit.
 
 ## §5: KCT Recovery and Editing
 ### How do I recover a plane so I can fly it again?
-Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB.
+Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB. If you click the normal Recover button, you can also choose *"Recover to SPH"*.
 
 ### I recovered my plane but it says it's too big to fly again?
 Sometimes this happens when using parachutes. Use the edit function of KCT (in the * menu next to that vehicle) and press "B" to move it back down (this is a shortcut provided by Editor Extensions, which you should totally download if you haven't already). If your plane's pointing up, rotate it back to horizontal. Make sure to extend your landing gear if they're closed!
@@ -283,15 +280,14 @@ KCT airlaunch does not guarantee you won't tear your pilots apart with poorly-de
 [Here's a brief video demonstrating using use of the KCT Airlaunch function.](https://drive.google.com/file/d/1lt91tA-r3y1QaWFr3AA1forCAv8h-tQn/view)
 
 ### Why can I recover to the SPH but not the VAB?
-You _can_ recover to the VAB... when you get 80s era Shuttle tech. That was the first time a vertically-stacked rocket was reflown. Limiting VAB recovery in the early game encourages min-maxers to place some points in SPH and learn planes. Otherwise, all points would go to the VAB only, and the SPH would be dull and boring. 
-If you are interested in alt-history, you eschew typical career strategy, place your faith in the SPH, and invest all points and upgrades there. Our more adventurous players report this makes for a very interesting career, as launch vehicle design constraints become very different (and very alt-history).
+You _can_ recover to the VAB... when you get 80s era Shuttle tech. That was the first time a vertically-stacked rocket was reflown, and the reason we limit rocket reuse until it was feasible. 
 
 ## §6: Advanced Questions
 ### Why did I lose all my avionics control on my lunar probe?
-Some types of avionics are radio-based systems and only function near the earth, aka Space Low (GEO altitude and slightly above). Make sure you're using Deep Space or similar types of avionics if you're going further than that. 
+Some types of avionics are more simple and only function near the earth, (up to 2x GEO altitude - 72Mm). Make sure you're using Deep Space avionics if you're going further than that and want to keep control. 
 
-### How do I build another pad at the same VAB?
-At the bottom of the KCT menu there's an indicator that tells you what launch pad you're on. Press the new button next to it to build another. There is a long-standing visual-only bug where it estimates the time to build a new pad in _years_ instead of _days_. Ignore this, it won't take a century to build a new launch pad.
+### How do I build another pad at the same KSC?
+At the bottom of the KCT menu there's an indicator that tells you what launch pad you're on. Press the new button next to it to build another.
 
 ### Why are my rollout costs so high and/or taking so long?
 Bigger pads have bigger overhead for setup and cleanup after a launch, and thus rollout costs more and takes longer on them. If you're launching 20 ton rockets from a 300 ton pad, you're wasting a lot of money. It's a good idea to keep a number of differently-sized pads around to run the most efficient launch program.
