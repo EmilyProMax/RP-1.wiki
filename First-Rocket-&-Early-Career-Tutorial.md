@@ -273,7 +273,9 @@ MechJeb's SmartASS should be used with this rocket.  With the high TWR and assoc
 
 ![](https://i.imgur.com/1EU5yXy.png)
  
-Note that this rocket will require spending additional funds in the VAB for tooling the tanks and avionics, and possibly engine unlocks if you haven't already unlocked the RD-101 and XASR.  This is one of the first times in an RP-1 career when you should limit your purchase of KCT points to make sure you have enough funds while designing your rocket in the VAB.  Simply design, tool, and start constructing a few copies of the rocket first, then purchase any desired KCT points afterward.
+If you're finding it difficult to fly this high TWR design, try increasing the length of the first stage tanks to reduce the initial speed off of the pad.  For example, stretching the lower stage tanks to 6.5 m will increase that stage's burn time by 20 seconds and reduce the initial TWR from 2.45 to 2.  Note that you'll need to reduce the amount you tip over - I found that 9 degrees worked well with the revised design.  
+
+Also note that this rocket will require spending additional funds in the VAB for tooling the tanks and avionics, and possibly engine unlocks if you haven't already unlocked the RD-101 and XASR.  This is one of the first times in an RP-1 career when you should limit your purchase of KCT points to make sure you have enough funds while designing your rocket in the VAB.  Simply design, tool, and start constructing a few copies of the rocket first, then purchase any desired KCT points afterward.
 
 ## When to Accept First Satellite and First Science Satellite Contracts?
 
