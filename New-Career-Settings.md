@@ -4,7 +4,7 @@ So you have a stable install of RP-1, and want to start a new career.  What sett
 
 ### Select the Correct Difficulty
 
-In contrast to older versions of RP-0 and RP-1, the current version is balanced around Moderate difficulty, so that's what is recommended for experienced players. However, new players (including those who have not played RP-0 or RP-1) in a while are recommended to start on Easy or Normal due to a combination of the complexity of RP-1 and difficulties in properly managing spending (_e.g._ deciding whether to spend on rate upgrades, new facilities, tooling/unlocks, _etc._)
+In contrast to older versions of RP-0 and RP-1, the current version is balanced around Moderate difficulty, so that's what is recommended for experienced players. However, new players (including those who have not played RP-0 or RP-1 in a while) are recommended to start on Easy or Normal due to a combination of the complexity of RP-1 and difficulties in properly managing spending (_e.g._ deciding whether to spend on rate upgrades, new facilities, tooling/unlocks, _etc._)
 
 Hard is only recommended for masochists and those who have been near the top of the leaderboard in one of the Race Into Space competitions.  (NathanKell and Maxsimal, I'm looking at you.)
 
