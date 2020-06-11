@@ -63,8 +63,7 @@ _Note: These steps are currently required due to the fact that some important mo
 
 10. Go into your GameData folder and COMPLETELY DELETE the `FerramAerospaceResearch` folder.
 11. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
-12. (**For RP1 Players or if you installed Deadly Reentry**) Go into `GameData\DeadlyReentry\Plugins` and replace the .dll with this one: https://www.dropbox.com/s/swzx88yinwf4hqv/DeadlyReentry.dll?dl=1
-13. Launch KSP to verify that the game runs.  Go into a new Sandbox or Career mode and just check that nothing looks obviously wrong or explodes.
+12. Launch KSP to verify that the game runs.  Go into a new Sandbox or Career mode and just check that nothing looks obviously wrong or explodes.
 
 ## §2: Additional Mod Installation
 Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones.
