@@ -102,7 +102,8 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * _Optional:_ Filter Extensions
     * _Optional:_ Kerbal Alarm Clock 
     * _Optional:_ Kerbal Renamer
-    * _Optional:_ Procedural Fairings for Everything (requires Procedural Fairings - download the [1.7 release from GitHub](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases))
+    * _Optional:_ Procedural Fairings for Everything (download the [1.7 release from GitHub](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases))
+      - this depends on Procedural Fairings, listed above
 
 6. Install the selected mods. Ignore the suggestions & recommendations for now.
 7. Read [this biased comparison](TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do NOT install both.
