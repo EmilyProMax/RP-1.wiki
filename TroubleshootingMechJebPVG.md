@@ -184,8 +184,6 @@ You can work to fix this by increasing the TWR of the upper stage, but you may r
 
 High TWR upper stages suffer the other problem, if your total burntime to orbit is low and the burnout TWR of the rocket is high, then the rocket has a competing problem where it needs to gain enough vertical velocity in order to get to the altitude it needs, then it needs to kill that vertical velocity in order to insert into the orbit in time.  Longer burning rockets and lower TWR rockets will remove this, but this trajectory is not an issue.  High TWR rockets are still more efficient.
 
-There is an issue that current versions of PVG have which is that they must do insertion into the periapsis of elliptical orbits, which introduces a certain amount of inefficiency and requires steeper terminal down-burning terminal trjectories compred to allowing the insertion on the upwards trajecgory of the terminal target orbit.  This is a known issue.
-
 This is also the #1 FAQ that everyone is tired of hearing about on the discord channel, please just don't bring it up.  This issue is either entirely due to your inability to understand rocket trajectories or in the case of the periapsis insertion issue it is difficult to fix.  It has been discussed to excessive length before and nobody wants to argue with another person about it again.
 
 ### Excessive Short-Burning Boosters Causing Transition to Guidance too Early
