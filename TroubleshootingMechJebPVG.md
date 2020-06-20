@@ -69,6 +69,7 @@ There are a few steps that everyone should take which are more general tips on u
 
 * Target Periapsis, _km of altitude_ - Note that high periapsis targets become increasingly more and more difficult to achieve.
 * Target Apoapsis, _km of altitude_ - Values less than the periapsis down to zero result in circular orbits, negative values are hyperbolic.
+* Attach Altitude, _km of altitude_ - This can be used to pick a specific insertion altitude (useful mostly for shuttle style launches to e.g. 90x180 with attachment at 120km).
 * Orbit Inc, _degrees_ - Target inclination, note that inclination less than your launch site latitude rapidly becomes very expensive (broadly equivalent to a plane-change maneuver of the difference in degrees in low-Earth orbit).
 * Booster Pitch Start, _km/s_ - The initial pitch program is initiated after the rocket hits this speed after a vertical rise. Generally leave at 50 m/s (see discussion in section below).
 * Booster Pitch Rate, _deg/s_ - The rate at which to initially pitch over. This must be tuned broadly to the SLT (sea level thrust-to-weight ratio) of the rocket (see discussion in section below).
