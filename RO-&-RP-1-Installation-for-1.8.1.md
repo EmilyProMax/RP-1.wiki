@@ -34,6 +34,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 * NoNonProc doesn't do anything yet.
 * The "perfectly rigid clamps" option of Kerbal Joint Reinforcement can cause wobbly rockets.
 * Principia doesn't play nicely with the newer airlaunch feature.  If you plan to fly a lot of X-planes, you may want to leave Principia out of your install.
+* If your game freezes right before loading the main menu just close it and launch again.
 
 ## §1: Main Installation Instructions
 
