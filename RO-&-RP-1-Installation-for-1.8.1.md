@@ -31,7 +31,6 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 * ROTanks are missing their top in the editor sidebar.
 * Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.
 * Scatterer doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
-* NoNonProc doesn't do anything yet.
 * The "perfectly rigid clamps" option of Kerbal Joint Reinforcement can cause wobbly rockets.
 * Principia doesn't play nicely with the newer airlaunch feature.  If you plan to fly a lot of X-planes, you may want to leave Principia out of your install.
 * If your game freezes right before loading the main menu just close it and launch again.
@@ -141,10 +140,7 @@ Congrats, you're done. Here's what you should do next:
 ## §4: Optional Instructions
 
 ### Hide Unconfigured Parts
-If you want to clean up your parts list in the VAB, do the following:
-
-1. Make empty folders called `NoNonRO`, `NoNonRP0` in your `GameData` folder to hide parts not properly setup for RO and RP1
-2. Make an empty folder called `NoNonProc` in your `GameData` if you want to hide many non-procedural parts that have procedural alternatives.  Be aware this is a bit flaky and the list of what is hidden and what isn't is somewhat personally biased.
+If you want to clean up your parts list in the VAB, make empty folders called `NoNonRO`, `NoNonRP0` in your `GameData` folder to hide parts not properly setup for RO and RP1
 
 ### Get the Latest Realism Overhaul
 If you want to use the latest updates to RO, do the following: 
