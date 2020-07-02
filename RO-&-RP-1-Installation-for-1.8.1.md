@@ -90,7 +90,6 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * ROEngines
     * ROCapsules
     * ROTanks
-        - _Possible issue:_ if there are problems with reflective textures - pitch-black, or invisible, parts - it could mean that TexturesUnlimited was installed incorrectly by CKAN; reinstall via [GitHub](https://github.com/shadowmage45/TexturesUnlimited).
     * ROSolar
     * RSS DateTime Formatter
     * Hangar Extender
