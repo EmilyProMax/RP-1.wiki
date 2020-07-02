@@ -63,7 +63,6 @@ _Note: while none of these are required, the game is balanced around using proce
   * You may want to add "Procedural Fairings - For Everything!" for some extra textures
 
 * ROTanks - Implements the detailed, deeply-customizable SSTU tank models in RO. Uses TextureReplacer for full color configuration.
-    * If modular tanks are invisible in the VAB, it's probably because TexturesUnlimited was installed incorrectly through CKAN. Reinstall it [from the github](https://github.com/shadowmage45/TexturesUnlimited).
 
 * ROCapsules - Collects the best capsules together in one mod and ensures they are properly configured and balanced for RP-1.
 
