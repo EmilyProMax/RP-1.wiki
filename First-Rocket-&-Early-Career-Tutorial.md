@@ -36,7 +36,7 @@ This guide was authored by norcalplanner in April of 2020. Welcome to the new ca
 * [Purchasing More KCT Upgrade Points](#purchasing-more-kct-upgrade-points)
 
 ## §1: New RP-1 Career Settings
-_Note: This section may need to be merged with the [existing article](new-rp-1-career-settings)._
+_Note: This section may need to be merged with the [existing article](new-rp-1-career-setup)._
 
 ### Selecting a Difficulty Setting
 So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, interesting, and satisfying gameplay ahead of you.  Full instructions and recommended settings for a new career can be found [HERE](https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings) but we're going to review a few key items in this tutorial as well.  Start a new career and select your desired difficulty: 
