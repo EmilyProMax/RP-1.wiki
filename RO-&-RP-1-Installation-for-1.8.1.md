@@ -50,7 +50,7 @@ _Note: This is a guide for KSP 1.8.1. If you wish to install on a different vers
     * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. 
 
 ### Main Installation
-_Note: **NEVER** allow CKAN to install recommendations/suggestions. Always uncheck those._
+_Note: Pay attention when choosing to install a recommended or suggested mod.  Have an idea of what it does and if you want those features._
 
 4. Via CKAN, select "Real Solar System"
 5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.  **Note**: For 16k textures, select "Real Solar System Textures - VaNnadin's 16384 x 8192"
