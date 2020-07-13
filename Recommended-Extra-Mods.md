@@ -159,7 +159,6 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
 * FASA - We mention it here again because of the large number of historical and beautiful rocket fuselages it adds to the game. 
   * __NOTE__: FASA will really increase your load times!
 * Real Scale Boosters - Replica versions of Saturn to modern era of real world rockets. Well done and features many rockets from US and India as well.
-  * 🚧 Untested in 1.8.
 * Taerobee - Stockalike versions of Aerobee and V-2 Rockets. Useful for the early game.
 
 ### Misc Parts
