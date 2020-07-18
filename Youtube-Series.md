@@ -16,6 +16,10 @@ Also an RP-0 run, Cosmonaut Crash's career has produced an incredible and length
 
 A new and (as of Q4 2019) actively produced series based on getting through the early suborbital rocketry phase as rapidly as possible so you can get on to the good stuff. Based on [this guide](https://pastebin.com/Y3rTQm4g). This is an excellent and brief series for those trying to get their first or second career off the ground.
 
-### ↱ [Calvin Maclure's RP-1 Career](https://www.youtube.com/channel/UCIOOrx5kJhifM2UxCI7D84Q?view_as=subscriber)
+### ↱ [Calvin Maclure's RP-1 Career](https://www.youtube.com/channel/UCIOOrx5kJhifM2UxCI7D84Q)
 
 A fairly recent addition to the YouTube KSP community as of June 2020, but a long standing and seasoned KSP RO/RSS player, Calvin's RP-1 series is one of the most cinematic and visually stunning out there. Known for his relentless attention to detail when designing all manner of rockets, space planes or probes, Calvin showcases his unique artistic blend mixed in with his engineering background for a captivating and highly entertaining watch with an educational bend. The series begins at the very start of RP-1 in 1951 and delves heavily into the space plane portion of the game before branching out into orbital rocketry. Episodes are somewhat frequently produced, and he has no intention in stopping any time soon.
+
+### ↱ [Carnasa's RP-1 Career](https://www.youtube.com/playlist?list=PLsKs7VORRvdNbZCKriG5ty8vQIvGREISJ)
+
+Carnasa’s Kerbal Gets Real is a new current series (as of July 2020) using a blend of cinematic shots and time-lapses to take you through an RP1 career with relative efficiency. Carnasa employs an engaging fast paced voiceover full of helpful hints and design tips, as well as general commentary on the state of the career. Episodes are released very frequently (every other day) with each episode taking place over the course of an in game year. 
