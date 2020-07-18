@@ -15,3 +15,7 @@ Also an RP-0 run, Cosmonaut Crash's career has produced an incredible and length
 ### ↱ [Gazpachian's RP-1 Career](https://www.youtube.com/playlist?list=PLU7wQ4eJKCc-puwyRFE66f5azc0JoSTU7)
 
 A new and (as of Q4 2019) actively produced series based on getting through the early suborbital rocketry phase as rapidly as possible so you can get on to the good stuff. Based on [this guide](https://pastebin.com/Y3rTQm4g). This is an excellent and brief series for those trying to get their first or second career off the ground.
+
+### ↱ [Calvin Maclure's Realism Overhaul RP-1 Career](https://www.youtube.com/channel/UCIOOrx5kJhifM2UxCI7D84Q?view_as=subscriber)
+
+A fairly recent addition to the YouTube KSP community as of June 2020, but a long standing KSP RO/RSS player, Calvin's series is one of the most cinematic out there. Known for his relentless attention to detail when designing rockets, space planes or probes of any sort, Calvin brings unique artistic blend mixed in with his engineering background for an educational and highly entertaining watch. The series begins at the very start of RP-1 in 1951 and delves heavily into the space plane portion of the game before branching out into orbital rocketry. Episodes are somewhat frequently produced, and he has no intention in stopping any time soon.
