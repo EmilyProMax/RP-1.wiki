@@ -73,7 +73,7 @@ First: make sure you've read the installation guide _CAREFULLY_ and followed it 
 Also, don't assume that everything got installed right--sometimes CKAN rolls installation back without the user noticing. Most of the time, if you can't find a mod in your toolbar, it's because it's simply not installed. Check your GameData folder first.
 
 ### What versions of KSP are supported by RP-1? 
-RP-1 v1.5 supports KSP 1.8.1, and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.7.3 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
+RP-1 v1.6 supports KSP 1.8.1, and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.7.3 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
 
 ### How do I properly install a mod from Github? 
 Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link in case you can't find it.
@@ -167,19 +167,23 @@ You probably didn't [tool your parts](What-is-tooling%3F). Also, your VAB starts
 If you've tooled all your parts and you have a few points in the KCT and your rockets still seem like they're taking forever (more than 6 months is way too long), then either you're using horribly inefficient designs or you're trying to do contracts that you don't have the tech for level. Check out some real-life rocket designs & take note of which engines they used ([this Wikipedia page is a good start](https://en.wikipedia.org/wiki/List_of_United_States_rockets)) or attempt easier contracts while you await better tech.
 
 ### Why are these parts so costly to unlock?
-Entry costs are paid to unlock items for use in the VAB. Entry costs are modified by other items, for example, if you unlock a procedural Avionics Science Core Tech Level, Near Earth of the same level will be cheaper. This is true for many parts, especially for engines that were historically used together. Unlocking the RD108 will make the RD107 far far cheaper (180,000 funds down to 10,000), and vice-versa. Unlocking the LR-89 will make the LR-105 free. Sometimes, there is shared technology between multiple parts. the Nike, GCRC, and Castor solid rocket boosters all share an entry cost modifier for being hollow solid motors. Unlocking any one of those reduces the cost of the others.
+Entry costs are paid to unlock items for use in the VAB. Entry costs are modified by other items, for example, if you unlock a procedural Avionics Science Core Tech Level, Near Earth of the same level will be cheaper. This is true for many parts, especially for engines that were historically used together. Unlocking the RD108 will make the RD107 far far cheaper (180,000 funds down to 10,000), and vice-versa. Unlocking the LR-89 will make the LR-105 free. Sometimes, there is shared technology between multiple parts. The Nike, GCRC, and Castor solid rocket boosters all share an entry cost modifier for being hollow solid motors. Unlocking any one of those reduces the cost of the others.
 
 Entry Cost Modifiers (ECMs) are shown in the part description in the R&D/VAB (even though it's a bit complicated to understand).
 
 ### Why won't my sounding rocket engine light?
 If you're not using full avionics (you shouldn't be, they're incredibly heavy and unneeded if you're just trying to go straight up), then you cannot alter your throttle once in flight (besides turning it on/off with "X" and "Z"). Make sure you turn your throttle to max while you're still on the ground and have control.
 
-If you're doing this but getting vapor-in-the-fuel-line issues, you're suffering from ullage problems. Ullage is the bubble of vapor in the top of a tank of fluid. If you start accelerating backwards (as can happen from drag), your fuel will slosh to the top of your tank and the ullage will move backwards. If that ullage gets fed into your fuel lines, your engine will no longer be lit and you will have a problem. If you're building an Aerobee-esque rocket with a solid kick stage underneath it, as recommended in the [first launch guide](first-launch-tutorial), you should fire it still in the ground, along with the Tiny Tim.
-
 Other reasons your rocket might not be working:
 * You're not using a high-pressure tank but you are using a pressure-fed engine (of which the Aerobee is one). 
 * There's no fuel in the tank. 
 * You removed the EC of your procedural avionics accidentally
+
+If you've done those but get vapor-in-the-fuel-line issues, you're suffering from ullage problems. Ullage is the bubble of vapor in the top of a tank of fluid. If you start accelerating backwards (as can happen from drag), your fuel will slosh to the top of your tank and the ullage will move backwards. If that ullage gets fed into your fuel lines, your engine will no longer be lit and you will have a problem. In RO, this is represented as engines not igniting unless the fuel is settled. You can right click on an engine to see the fuel status (eg. unstable, risky, stable), or look at the engine icons in the staging display. Red and orange engines will not ignite as their fuel is not settled.
+
+There are a few methods you can use to stop ullage problems. The first, and perhaps the simplest, is to light the engine while the previous stage is firing, known as hotstaging. This is generally simpler and was used on rockets such as the R7. If you're building an Aerobee-esque rocket with a solid kick stage underneath it, as recommended in the [first launch guide](first-launch-tutorial), you should fire it still in the ground, along with the Tiny Tim. Then, once the Tiny Tim burns out, you can decouple it and continue on your way. For liquid fuelled engines with longer burn times, you will want to stage 1-2 seconds before burnout. The timing can take a little trial and error; mods like Better Time Warp which slow down time can also help you be more precise.
+
+If you need to ignite an engine after a coast and you can't hotstage, you can use either small solid separation motors or RCS. Be careful though - if you're low in the atmosphere, early RCS configs may not be powerful enough to overcome aerodynamic drag and maintain a positive acceleration. For this reason, hotstaging is recommended for early sounding rockets.
 
 ### How do I rescale my parachutes?
 Go to the action groups screen, select the parachute, and choose "next/prev size" from that big menu.
