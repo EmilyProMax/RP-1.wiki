@@ -27,7 +27,7 @@ Welcome to Realistic Progression One (RP-1), one of the most challenging and rew
 
 ### What is RP-1?
 
-Realistic Progression One is the modern (KSP versions 1.3.1 - 1.7.3) career mod for Realism Overhaul and the successor to RP-0. As before it is heavily dependent on a mod suite to provide changes to game play.
+Realistic Progression One is the modern (KSP versions 1.3.1 - 1.8.1) career mod for Realism Overhaul and the successor to RP-0. As before it is heavily dependent on a mod suite to provide changes to game play.
 
 RO revamps KSP to accurately reflect the properties and behavior of real rockets engines and rocketry materials, aerodynamics in planetary atmospheres, power generation and consumption, and much more. 
 
