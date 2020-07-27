@@ -95,7 +95,6 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * Hangar Extender
     * Ven's Stock Revamp _or_ ReStock
       - (not both! you'll already have Ven's Core and Ven's New Parts, those are fine either way)
-    * _Optional:_ Semi-Saturable Reaction Wheels
     * _Optional:_ Atmospheric Autopilot
     * _Optional:_ Editor Extensions Redux
     * _Optional:_ Filter Extensions
