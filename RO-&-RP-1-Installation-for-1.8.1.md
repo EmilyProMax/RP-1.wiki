@@ -29,7 +29,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 
 * Proc tanks appear black in the editor sidebar.
 * ROTanks are missing their top in the editor sidebar.
-* Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.
+* ~~Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.~~ (This is no longer an issue with the latest release of RSSVE for 1.8.)
 * Scatterer doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
 * The "perfectly rigid clamps" option of Kerbal Joint Reinforcement can cause wobbly rockets.
 * Principia doesn't play nicely with the newer airlaunch feature.  If you plan to fly a lot of X-planes, you may want to leave Principia out of your install.
@@ -37,7 +37,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 
 ## §1: Main Installation Instructions
 
-_Note: This is a guide for KSP 1.8.1. If you wish to install on a different version, you will need a different guide._
+_Note: This is a guide for **KSP 1.8.1**. If you wish to install on a different version, you will need a different guide._
 
 ### Preparing for Installation
 
@@ -50,7 +50,7 @@ _Note: This is a guide for KSP 1.8.1. If you wish to install on a different vers
     * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. 
 
 ### Main Installation
-_Note: Pay attention when choosing to install a recommended or suggested mod.  Have an idea of what it does and if you want those features._
+_Note: Pay attention when choosing to install a recommended or suggested mod.  Have an idea of what it does and if you want those features. Most mods will have a forum page that includes a brief description of their functionality._
 
 4. Via CKAN, select "Real Solar System"
 5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements. **Note**: For 16k textures, do NOT select "Real Solar System Textures - VaNnadin's 16384 x 8192". Pick something smaller, then get 16k from [the RSS-textures repo](https://github.com/KSP-RO/RSS-Textures/releases)
@@ -69,7 +69,7 @@ _Note: These steps are currently required due to the fact that some important mo
 ## §2: Additional Mod Installation
 Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones.
 
-Some of these mods may only be for an older version of KSP but will still work.  To make sure you see them in CKAN, Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, 1.6.
+Some of these mods may only be for an older version of KSP but will still work.  To make sure you see them in CKAN, Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, and 1.6.
 
 ### Essential Extra Mods
 1. Open CKAN and go to Settings → CKAN Settings. 
