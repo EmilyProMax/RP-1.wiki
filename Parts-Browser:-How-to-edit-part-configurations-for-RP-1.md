@@ -1,3 +1,29 @@
+**NOTE: this page is currently being edited and rewritten. In the meantime, it has not been verified for accuracy, and may lack important warnings.**
+
+The parts browser is a browser-based JSON interpreter tool included in the RP-1 source files that facilitates the editing and generation of RP-1 config files. It handles values including tech tree placement, costs, and entry cost modifiers.
+
+## 1. Initial setup
+
+The parts browser runs on Python 3, which you can install from [here](https://www.python.org/downloads/). Make sure that you select "Add Python 3.* to PATH" when running the installer, otherwise you will have to manually add it to PATH in the environment variables. You will then need to install pip by running `Python/Python3*-32/Tools/get-pip.py`. From there, you will also need Flask and slugify, so run `pip install flask` and `pip install slugify`. After that you can run `app.py` (located in `RP-0/Source/Tech Tree/Parts Browser`), and then go to [http://localhost:5000/dashboard](http://localhost:5000/dashboard).
+
+## 2. How to use the parts browser
+
+The full source code for the part browser can be found in the various `.py` files located at `RP-0/Source/Tech Tree/Parts Browser`. When run, the program loads the data from the JSON files in `RP-0/Source/Tech Tree/Parts Browser/json`, and displays the data at [http://localhost:5000/dashboard](http://localhost:5000/dashboard). Upon loading you will see a home screen - click on "Dashboard" in the top right to view the parts table.
+
+### 2.1. Parts Table
+
+The parts table displays a list of all the parts that have RP-1 configurations. At the bottom you can move through the pages and change the number of items per page. *Note: selecting a high number of items per page will make the page slow to a crawl.* Above, the parts can be filtered by a number of different categories. Most of these are self-evident but 
+|Category|Type|Description|
+|---|---|---|
+||||
+
+### 2.2. Part Editor Values
+
+### 
+
+# DEPRECATED CONTENT
+_Editor's note: everything below here is being rewritten._
+
 Part Browser is included in the source of the project and is a browser based JSON interpreter and converter.
 
 It can automatically create the full set of RP-0 configs for all things related to TREE, ECM and costs.
