@@ -13,24 +13,25 @@ The full source code for the part browser can be found in the various `.py` file
 ### 2.1. Parts Table & Editor
 
 The parts table displays a list of all the parts that have RP-1 configurations. At the bottom you can move through the pages and change the number of items per page. *Note that selecting a high number of items per page will make the page slow to a crawl.* In the header row of the table, the parts can be filtered by a number of different categories. These will allow you to find the parts you wish to change, and then you can then edit the configurations using the "edit" button in the far right column. Additionally, if you are making completely new configs (eg. for a new mod), you can add a new part using the button at the top.
-|Category|Description|
-|--------|-----------|
-|Name    |           |
-|Title   |           |
-|Mod     |           |
-|Cost      |           |
-|Entry Cost|           |
-|RO      |           |
-|RP-0    |           |
-|Category|           |
-|Year    |           |
-|Orphan  |           |
-|Name    |           |
-|Name    |           |
-|Name    |           |
-|Name    |           |
-|Name    |           |
-|Name    |           |
+|Category       |Description|
+|---------------|-----------|
+|Name           |Internal part name used for MM patching (found as `name = ***` in config files).|
+|Title          |Part title displayed in game.|
+|Mod            |Mod from which the part originates.|
+|Cost           |Purchase cost of the part in game.|
+|Entry Cost     |Cost of unlocking the part in game. May be affected by ECMs (see below).|
+|RO             |Value of the `RSSROConfig` field. Parts configured for RO should have this set in the RO config files. This should be left as what is in the RO config files. If it is not configured the first step is to submit a PR to RO before making RP-1 configs.|
+|RP-0           |Sets the value of the `RP0conf` field. This must be selected, otherwise parts will be marked as non-RP0 and may be either moved to another category (by Filter Extensions) or hidden entirely (by the `NoNonRP0` folder).|
+|Category       |One out of ```AVIONICS, COMMAND, COMMS, EDL, ELECTRONICS, FLIGHT, HYDROLOX, ION, LS, MATERIALS, NTR, NUCLEAR, ORBITAL, POWER, RCS, SCIENCE, SOLID, SPACEPLANES, STAGED, STATIONS``` from drop down menu. No effect in game but useful for filtering parts in the parts browser.|
+|Year           |Real-life year of part. No effect in game (see below for tech tree placement) but useful for filtering parts.|
+|Orphan         |Sets tech placement to Orphan node for unconfigured parts if checked. All placed parts should leave this _unchecked_.|
+|Upgrade        |Used to indicate an engine config upgrade instead of a physical part. Used only for engine configs (mod = `Engine_Config`) and should not be changed for individual parts.|
+|Entry Cost Mods|See ECM section below.|
+|Identical Part |See ECM section below.|
+|Engine Config  |Defines the engine type. This does not have any functionality in game, as engine config definitions and patches are applied from RO, but is useful for finding the same engine from different mods.|
+|Info           |Any additional notes about the part. No functionality.|
+|Technology     |Tech tree placement. Must be selected from drop down menu in order to be correctly placed by RP-1. May require research and/or community discussion as to an appropriate placement.|
+|Module Tags    |Used for KCT rollout cost multipliers. Valid options and their multipliers can be found at `RP-0/GameData/RP-0/KCT_Presets/RP1_KCT_Presets.cfg`.|
 
 # DEPRECATED CONTENT
 _Editor's note: everything below here is being rewritten._
