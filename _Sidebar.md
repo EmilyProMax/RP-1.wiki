@@ -24,6 +24,7 @@
 * [New Player Advice](new-player-advice)
 * [Tech Research Advice](Researching-Technologies)
 * [Procedural Avionics Basics](Procedural-Avionics-Basics)
+* [Tank Types](Tank-Types)
 * [Upgrading the VAB and R&D Complex](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
 * [What is Tooling?](What-is-tooling%3F)
 * [Youtube Career Tutorials](Youtube-Series)
