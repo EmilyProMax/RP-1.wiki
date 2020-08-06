@@ -1,4 +1,4 @@
-**NOTE: this page is currently being edited and rewritten. In the meantime, it has not been verified for accuracy, and may lack important warnings.**
+**NOTE: this page has recently been rewritten and it has not yet been verified for accuracy. Use at your own risk.**
 
 The parts browser is a browser-based JSON interpreter tool included in the RP-1 source files that facilitates the editing and generation of RP-1 config files. It handles values including tech tree placement, costs, and entry cost modifiers.
 
@@ -6,13 +6,19 @@ The parts browser is a browser-based JSON interpreter tool included in the RP-1 
 
 The parts browser runs on Python 3, which you can install from [here](https://www.python.org/downloads/). Make sure that you select "Add Python 3.* to PATH" when running the installer, otherwise you will have to manually add it to PATH in the environment variables. You will then need to install pip by running `Python/Python3*-32/Tools/get-pip.py`. From there, you will also need Flask and slugify, so run `pip install flask` and `pip install slugify`. After that you can run `app.py` (located in `RP-0/Source/Tech Tree/Parts Browser`), and then go to [http://localhost:5000/dashboard](http://localhost:5000/dashboard).
 
-## 2. How to use the parts browser
+![In browser (chrome)](https://cdn.discordapp.com/attachments/329685702247841792/528956010375675914/unknown.png)
 
-The full source code for the part browser can be found in the various `.py` files located at `RP-0/Source/Tech Tree/Parts Browser`. When run, the program loads the data from the JSON files in `RP-0/Source/Tech Tree/Parts Browser/json`, and displays the data at [http://localhost:5000/dashboard](http://localhost:5000/dashboard). Upon loading you will see a home screen - click on "Dashboard" in the top right to view the parts table.
+## 2. Editing configs
+
+The full source code for the part browser can be found in the various `.py` files located at `RP-0/Source/Tech Tree/Parts Browser`. When run, the program loads the data from the JSON files in `RP-0/Source/Tech Tree/Parts Browser/data`, and displays the data at [http://localhost:5000/dashboard](http://localhost:5000/dashboard). Upon loading you will see a home screen - click on "Dashboard" in the top right to view the parts table.
 
 ### 2.1. Parts Table & Editor
 
 The parts table displays a list of all the parts that have RP-1 configurations. At the bottom you can move through the pages and change the number of items per page. *Note that selecting a high number of items per page will make the page slow to a crawl.* In the header row of the table, the parts can be filtered by a number of different categories. These will allow you to find the parts you wish to change, and then you can then edit the configurations using the "edit" button in the far right column. Additionally, if you are making completely new configs (eg. for a new mod), you can add a new part using the button at the top.
+
+![add part](https://media.discordapp.net/attachments/329685702247841792/528943592979562506/unknown.png)
+
+This table lists the various fields and what they do.
 |Category       |Description|
 |---------------|-----------|
 |Name           |Internal part name used for MM patching (found as `name = ***` in config files).|
@@ -33,74 +39,18 @@ The parts table displays a list of all the parts that have RP-1 configurations. 
 |Technology     |Tech tree placement. Must be selected from drop down menu in order to be correctly placed by RP-1. May require research and/or community discussion as to an appropriate placement.|
 |Module Tags    |Used for KCT rollout cost multipliers. Valid options and their multipliers can be found at `RP-0/GameData/RP-0/KCT_Presets/RP1_KCT_Presets.cfg`.|
 
-# DEPRECATED CONTENT
-_Editor's note: everything below here is being rewritten._
+### 2.2. ECMs (Entry Cost Modifiers)
 
-Part Browser is included in the source of the project and is a browser based JSON interpreter and converter.
+RP-1 supports modifying entry costs for parts depending on what other parts are unlocked. This is done to allow the same part from different mods to become free to unlock if any one of them is unlocked, and also to reduce the cost of parts which share similar technology. For example, unlocking the RD-108 brings the cost of the RD-107 down from ~180,000 to ~10,000.
 
-It can automatically create the full set of RP-0 configs for all things related to TREE, ECM and costs.
+When writing configs for ECMs, the first thing to do is to find the identical part ID. This is used to identify the same part from different mods and treat them as if unlocking one apply the same ECMs for all. You will then need to define the ECMs for the part. The easiest way to do this is to find the same parts from other mods that are already configured and copying across the values. For example, to configure an engine part as an AJ10-Advanced, searching for all parts with an Engine Config of `AJ10_Adv` yields the following results: the Identical Part ID in this case is `AJ10 (Adv)` and the ECM is `AJ10-138`, so the new part should also use those values.
 
-After installing and loading up the [http://localhost:5000/dashboard](http://localhost:5000/dashboard)  you can sort and find the part you want to modify or add a new part.  Select either the "Edit" on the part or the "Add New Part" UI buttons.
+If there are no similar parts, you don't need to worry about Identical Part IDs, but you may have to write your own ECMs. *Be warned: the information on the [ECM wiki page](https://github.com/KSP-RO/RP-0/wiki/Entry-Cost-Modifiers) contains outdated and incorrect information.* Until one of the RP-1 devs comes along and edits this page with a more detailed explanation of the current implementation (*cough, cough*), it's a bit of a mystery black box. And besides, if you're writing configs for new parts, chances are you're a RP-1 dev and you know what you're doing.
 
-![In browser (chrome)](https://cdn.discordapp.com/attachments/329685702247841792/528956010375675914/unknown.png)
+## 3. Saving your changes
 
-Warning selecting a large number of part fields from the selection dropdown will slow the page to a crawl and at ~500 setting will make it appear to be locked up for a while.
- ![view number drop down](https://cdn.discordapp.com/attachments/329685702247841792/528956941104578563/unknown.png)
+Once you've made your changes, you will see a list appear at the bottom of the page with the queue of changed items.
 
-![add part](https://media.discordapp.net/attachments/329685702247841792/528943592979562506/unknown.png?width=382&height=563)
+![que up an entry](https://cdn.discordapp.com/attachments/329685702247841792/528958601981591553/unknown.png)
 
-After queing an entry  you will need to commit the changes to the JSON files or else they will be lost.
-
- ![que up an entry](https://cdn.discordapp.com/attachments/329685702247841792/528958601981591553/unknown.png)
-
-Once you are finished editing the parts you need to edit, Generate the configs and test them.  Then after successful testing submit the changed JSON files in your PR.  
-
-FROM READ ME
-
-***
-
-RP-0-Parts-Browser
-
-This is a browser/editor application for the RP-0 parts list (converted to json files per mod) that can also generate the needed configs from it.
-
-To get it working:
-
-1. It uses Python 3, so that needs to be installed.
-2. It uses flask, so: pip install flask
-3. Flask uses slugify (I think) so: pip install slugify
-4. Then you should be able to hit: python app.py
-5. Point your browser at: http://localhost:5000/dashboard
-
-RP-0 Needs
-For RP-0, every part used in the game must be configured in a few ways to be used in the career mode game.
-
-Need to define where it goes in the tech tree as well as an entry cost and a part cost.
-Need to declare any parts from any mods that represent the same part. (Identical Parts)
-Need to declare any entry cost modifiers (ECMs) that affect the entry cost of linked parts (for example, unlocking the LR-79 drastically reduces the entry cost of unlocking the LR-89)
-Need to link engines to their engine configs.
-Need to generate engine configs.
-In the past the files that govern these configs (TREE-Parts.cfg, TREE-Engines.cfg, ECM-Parts.cfg, ECM-Engines.cfg, and identicalParts.cfg) were generated from a google spreadsheet with formulas and whatnot. There were several issues with this, so after consulting with Pap and TidalStream I came up with the idea of instead building this browser/editor/config generator that would instead operate on JSON files which could be tracked and source controlled by git instead of relying on the google sheet.
-
-What the browser does
-Converted from sheet to JSON files per mod
-I originally read all the data in from the PartSheet.csv (generated from Pap's database) in /original_sheet_data.
-Then I converted it to JSON files per mod, which are now in the /data directory.
-Created a Part Browser/Editor that you can run locally as a webapp using Python 3
-
-Browser
-The Part Browser allows you to view all of the currently known parts in RP-0. Some of these parts have been configured, but by no means all of them. Some are partially configured. Some are 'orphaned' which is kind of a Work in Progress flag.
-The browser allows for filtering by any of the columns.
-Easy way to visualize and inspect the currently known parts.
-
-Editor
-The far right column contains an edit button that pops up a form for that part to be edited.
-The button at the bottom 'queue changes' will add any changes you make to a 'currently queued changes' list that shows up at the bottom of the page.
-
-http://localhost:5000/ecm-tree
-
-![](https://cdn.discordapp.com/attachments/512556346869284864/529712112717791242/unknown.png)
-
-When changes have been made, there will be a button at the bottom that says 'commit changes'. This button will actively make your changes in the JSON files in the /data directory, making them 'permanent'. It's then up to you to create a pull request to have them changes in the git repository.
-
-Config Generation
-The button at the top of the page will take the current data in the app (including any queued changes that have been committed), and regenerate the config files into the /output folder.
+To make the changes "permanent", you'll need to click "Commit Changes to JSON Files". This will edit the JSON files in `RP-0/Source/Tech Tree/Parts Browser/data` so that when you load the data from the JSON files next time, the changes will persist. Finally, you need to click "Generate Configs" in the top left. This edits four .cfg files in `RP-0/GameData/Tree` (`TREE-Parts.cfg`, `TREE-Engines.cfg`, `ECM-Parts.cfg`, and `ECM-Engines.cfg`) that will actually apply the changes in game. Once you've tested everything and are ready to submit your changes for review, make a fork of the RP-1 repository and then create a pull request.
