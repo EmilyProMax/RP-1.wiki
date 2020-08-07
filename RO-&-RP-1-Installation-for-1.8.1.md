@@ -81,7 +81,6 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * KRASH
     * Kerbal Engineer Redux
     * Kerbalism - Realism Overhaul Configs
-    * KSC Switcher
     * KSP Wheel
     * Mechjeb 2 - DEV RELEASE
     * Persistent Rotation (do not install if you intend on using Principia)
@@ -101,6 +100,7 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * _Optional:_ Filter Extensions
     * _Optional:_ Kerbal Alarm Clock 
     * _Optional:_ Kerbal Renamer
+    * _Optional:_ KSC Switcher
     * _Optional:_ Precise Maneuver
     * _Optional:_ Procedural Fairings for Everything (download the [1.7 release from GitHub](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases))
       - this depends on Procedural Fairings, listed above
