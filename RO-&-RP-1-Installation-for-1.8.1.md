@@ -82,7 +82,7 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * Kerbal Engineer Redux
     * Kerbalism - Realism Overhaul Configs
     * KSP Wheel
-    * Mechjeb 2 - DEV RELEASE
+    * Mechjeb 2 - DEV RELEASE  ( https://github.com/MuMech/MechJeb2#via-ckan )
     * Persistent Rotation (do not install if you intend on using Principia)
     * Procedural Fairings
     * Procedural Parts
