@@ -100,7 +100,7 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * _Optional:_ Filter Extensions
     * _Optional:_ Kerbal Alarm Clock 
     * _Optional:_ Kerbal Renamer
-    * _Optional:_ Kerbal Wind (https://github.com/KSP-RO/RealismOverhaul/pull/2354)
+    * _Optional:_ Kerbal Wind ([From GitHub](https://github.com/RCrockford/KerbalWind/releases/tag/v1.0))
     * _Optional:_ KSC Switcher
     * _Optional:_ Precise Maneuver
     * _Optional:_ Procedural Fairings for Everything (download the [1.7 release from GitHub](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases))
