@@ -316,7 +316,7 @@ Nope.
 Uncrewed sample transfer is an in-game difficulty setting. It’s on by default and off in hard games.
 
 ### kOS: Why do my scripts always kill the throttle?
-After a script ends, it resets the throttle to whatever it was originally. If you never manually put throttle up, it'll return it to 0 when it's done. Either remember to set the throttle up before starting your script or put something into the script to keep it running until the throttle can be set to 0. `WAIT UNTIL FALSE.` at the bottom of your script will do the trick. Other more advance methods would be waiting for the throttle to go to 0 (by some other method) or until you're in orbit/not accelerating/landed/whatever situation makes it safe to turn the engines off.
+After a script ends, it resets the throttle to whatever it was originally. If you never manually put throttle up, it'll return it to 0 when it's done. Either remember to set the throttle up before starting your script or put something into the script to keep it running until the throttle can be set to 0. `WAIT UNTIL FALSE.` at the bottom of your script will do the trick. Other more advance methods would be waiting for the throttle to go to 0 (by some other method) or until you're in orbit/not accelerating/landed/whatever situation makes it safe to turn the engines off. You can also change the "manual" throttle by using `SHIP:CONTROL:PILOTMAINTHROTTLE` - this is equivalent to setting the throttle yourself via the keyboard and will persist when the script finishes.
 
 This is described in the comment at the bottom of [this example script](https://ksp-kos.github.io/KOS_DOC/tutorials/quickstart.html#step-3-make-the-script-actually-do-something) from the kOS wiki (which is also linked in our sidebar).
 
