@@ -57,7 +57,7 @@ _Note: Pay attention when choosing to install a recommended or suggested mod.  H
 6. Via CKAN, select Realism Overhaul
 7. (**For RP1 Players**) Via CKAN, select Realistic Progression One.
 8. (**Optional**) If you are NOT playing RP1, but want more realistic re-entry heating, Via CKAN, select Deadly Reentry.
-9. Press "install" to start installing the selected mods and dependencies. Do **NOT** let CKAN install any "Recommendations" or "Suggestions".
+9. Press green "Apply changes" button to start installing the selected mods and dependencies. Do **NOT** let CKAN install any "Recommendations" or "Suggestions".
 
 ### Updating Broken Mods
 _Note: These steps are currently required due to the fact that some important mods are still in development for v1.8.1._
