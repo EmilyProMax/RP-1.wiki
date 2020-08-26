@@ -58,13 +58,7 @@ _Note: Pay attention when choosing to install a recommended or suggested mod.  H
 7. (**For RP1 Players**) Via CKAN, select Realistic Progression One.
 8. (**Optional**) If you are NOT playing RP1, but want more realistic re-entry heating, Via CKAN, select Deadly Reentry.
 9. Press green "Apply changes" button to start installing the selected mods and dependencies. Do **NOT** let CKAN install any "Recommendations" or "Suggestions".
-
-### Updating Broken Mods
-_Note: These steps are currently required due to the fact that some important mods are still in development for v1.8.1._
-
-10. Go into your GameData folder and COMPLETELY DELETE the `FerramAerospaceResearch` folder.
-11. Install FAR from Github dev branch: https://github.com/dkavolis/Ferram-Aerospace-Research/tree/dev
-12. Launch KSP to verify that the game runs.  Go into a new Sandbox or Career mode and just check that nothing looks obviously wrong or explodes.
+10. Launch KSP to verify that the game runs.  Go into a new Sandbox or Career mode and just check that nothing looks obviously wrong or explodes.
 
 ## §2: Additional Mod Installation
 Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones.
