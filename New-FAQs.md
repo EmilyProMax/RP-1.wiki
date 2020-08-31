@@ -1,3 +1,5 @@
+![](https://i.imgur.com/EYXgG6v.png)
+
 _Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](Introduction-and-Overview) first._
 
 ### Table of Contents
