@@ -1,4 +1,4 @@
-![](https://imgur.com/IhXTk7s)
+![](https://imgur.com/IhXTk7s.png)
 
 _Note: This tutorial is written based on RP-1 v1.4.  Key mods include Kerbalism, RealAntennas, TestLite, ROEngines, and Taerobee.  The intended audience for this tutorial is anyone who is new to RP-1, or simply wants to speed up their early game and beat some historical dates._
 
