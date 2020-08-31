@@ -1,4 +1,6 @@
-So you have a stable install of RP-1, and want to start a new career.  What settings should you use to experience RP-1 as it was intended by the devs?  
+![](http://i2.cdn.turner.com/cnn/dam/assets/130807150330-copenhagen-suborbitals-2-horizontal-gallery.jpg)
+
+Time to enter the sounding rocket business. So you have a stable install of RP-1, and want to start a new career.  What settings should you use to experience RP-1 as it was intended by the devs?  
 
 ## Set Up Your New Career
 
