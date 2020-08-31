@@ -1,3 +1,5 @@
+![](https://imgur.com/IhXTk7s)
+
 _Note: This tutorial is written based on RP-1 v1.4.  Key mods include Kerbalism, RealAntennas, TestLite, ROEngines, and Taerobee.  The intended audience for this tutorial is anyone who is new to RP-1, or simply wants to speed up their early game and beat some historical dates._
 
 With all the recent changes to RP-1, it's time for a new early game rocket tutorial.  This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type.  It will also look in detail at the first few missions from the VAB (and the SPH), including which ones are critical and which ones are optional.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and set forth a reasonable path to get there. 
