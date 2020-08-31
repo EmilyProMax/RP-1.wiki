@@ -154,3 +154,4 @@ If you want to try the in-development build of RP-1, then follow these steps:
 4. Go into your `GameData` folder and **COMPLETELY DELETE** the `RP-0` folder
 5. Download the master branch of RP-1 from here: https://github.com/KSP-RO/RP-0
 6. Inside the downloaded zip, navigate to the `GameData` folder and copy the `RP-0` folder into your installed `GameData` folder.
+7. Delete the KerbalConstructionTime folder from your `GameData`. KCT is now integrated into RP-1 and thus it can't be installed as a separate mod.
