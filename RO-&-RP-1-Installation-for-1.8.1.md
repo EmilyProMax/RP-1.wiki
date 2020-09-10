@@ -55,7 +55,7 @@ _Note: This is a guide for **KSP 1.8.1**. If you wish to install on a different 
 _Note: Pay attention when choosing to install a recommended or suggested mod.  Have an idea of what it does and if you want those features. Most mods will have a forum page that includes a brief description of their functionality._
 
 4. Via CKAN, select "Real Solar System"
-5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements. **Note**: For 16k textures, do NOT select "Real Solar System Textures - VaNnadin's 16384 x 8192". Pick something smaller, then get 16k from [the RSS-textures repo](https://github.com/KSP-RO/RSS-Textures/releases)
+5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.
 6. Via CKAN, select Realism Overhaul
 7. (**For RP1 Players**) Via CKAN, select Realistic Progression One.
 8. (**Optional**) If you are NOT playing RP1, but want more realistic re-entry heating, Via CKAN, select Deadly Reentry.
