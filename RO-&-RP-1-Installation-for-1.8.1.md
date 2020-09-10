@@ -34,7 +34,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 * ~~Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.~~ (This is no longer an issue with the latest release of RSSVE for 1.8.)
 * Scatterer doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
 * The "perfectly rigid clamps" option of Kerbal Joint Reinforcement can cause wobbly rockets.
-* Principia doesn't play nicely with the newer airlaunch feature.  If you plan to fly a lot of X-planes, you may want to leave Principia out of your install.
+* ~~Principia doesn't play nicely with the newer airlaunch feature.  If you plan to fly a lot of X-planes, you may want to leave Principia out of your install.~~
 * If your game freezes right before loading the main menu just close it and launch again.
 
 ## §1: Main Installation Instructions
