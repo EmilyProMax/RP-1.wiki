@@ -1,4 +1,4 @@
-If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods. If there's a link, use it; either it's not on ckan, or ckan will give you the wrong version.
+If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods. If there's a link, use it; either it's not on CKAN, or CKAN will give you the wrong version.
 
 This mod list was originally written for v1.6.1, and is up to date for v1.7.3. We are currently updating it for v1.8.1.
 
@@ -40,7 +40,7 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
 
 * [KSPWheel](https://github.com/shadowmage45/KSPWheel/releases), *from github release* - Make wheels work better.
 
-* Persistent Rotation - Persistent rotation through timewarp and for unloaded vessels. Doesn't just add challenge, it's fairly critical for executing some historical missions (and thus, can be very helpful in the early game). Examples include spin-stabilized lunar orbiters like the US launched in the early 1960s.
+* Persistent Rotation - Persistent rotation through time warp and for unloaded vessels. Doesn't just add challenge, it's fairly critical for executing some historical missions (and thus, can be very helpful in the early game). Examples include spin-stabilized lunar orbiters like the US launched in the early 1960s.
 
   * __NOTE__: Principia users shouldn't install this because rotation is handled by Principia itself.
 
@@ -70,7 +70,7 @@ _Note: while none of these are required, the game is balanced around using proce
     * __NOTE__: You will need B9PartSwitch and Patch Manager; it is easiest to install them via CKAN.
     * Wait, [I don't want to remove all my engines](https://github.com/KSP-RO/ROEngines#where-are-my-parts)!
 
-* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from github release* - Remodels all stock-derived parts, looks way better. **Note the proper versions below**.
+* [Restock](https://github.com/PorktoberRevolution/ReStocked/releases), *from GitHub release* - Remodels all stock-derived parts, looks way better. **Note the proper versions below**.
 
    * __NOTE__: Conflicts with Ven's Stock Revamp, a dependency of RP-1; so some hoops are involved.
    * For KSP 1.6: install **ReStock 0.1.3** from Github. Then delete GameData/VenStockRevamp and replace by [this version](https://github.com/PhineasFreak/DocBin/raw/5d8f2f8223fc40fffad6d58cda8c72b865b3ee54/DocBin/VenStockRevamp_v2.0.1.zip) (🚧 FIXME: dead link! 🚧)
@@ -82,10 +82,10 @@ _Note: while none of these are required, the game is balanced around using proce
 _Note: while Principia may be too big of a departure from the simple stock system for some to stomach, it is STRONGLY recommended that you decide on mods to handle communications, engine reliability, and life support. Playing without these restrictions is an entirely different game than is intended for RP-1._
 
 ### Gravitation
-* [Principia](https://github.com/mockingbirdnest/Principia#principia), *check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, syn-synchronous orbits, and perturbation due to mascons. 
+* [Principia](https://github.com/mockingbirdnest/Principia#principia), *check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, sun-synchronous orbits, and perturbation due to mascons. 
 
   * Reading the Principia wiki (linked in the sidebar) is highly recommended.
-  * Because Principia is written in C++, not in C#, you can't install it like other github mods. Click the link, scroll down to the readme, and follow the download instructions.
+  * Because Principia is written in C++, not in C#, you can't install it like other GitHub mods. Click the link, scroll down to the readme, and follow the download instructions.
 
 ### Communications
 *Do NOT install RemoteTech and RealAntennas together.*
@@ -99,7 +99,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 *Do not install both mods. Choose one. A deeper comparison of both can be found in the sidebar.*
 * TestFlight - Tracks rated engine burn times and enables engine failures. Engine reliability improves as you accumulate flight data (du). As you fly more engines and especially if they suffer failures, you gather flight data. TestFlight is older, somewhat more complex, and tends to be a greater source of lag. To gather additional data on engines you may hire research teams in the VAB. 
 
-* [TestLite](https://github.com/ec429/TestLite), *from master branch* - TestLite does the same things as TestFlight, but is newer and more lightweight with added features and slighly different balance. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks." 
+* [TestLite](https://github.com/ec429/TestLite), *from master branch* - TestLite does the same things as TestFlight, but is newer and more lightweight with added features and slightly different balance. Data can only be accumulated by flying engines, but you can enable "Extra Telemetry" to increase the data gathered during regular operation and in case of failure. Reliability can be improved on individual engines by enabling "Additional Pre-Flight Checks." 
 
 ### Life Support
 *Don't try to use both of these in one install.*
@@ -120,7 +120,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 ## §5: Pretty Graphics & Sound Mods
 * Scatterer + RSSVE.
-   * __NOTE__: RSSVE is special. You can't install it like other github mods, so make sure you **EXACTLY** follow the linked instructions to install. The guide is in the sidebar if you need to find it later. 
+   * __NOTE__: RSSVE is special. You can't install it like other GitHub mods, so make sure you **EXACTLY** follow the linked instructions to install. The guide is in the sidebar if you need to find it later. 
       * For 1.7.3 follow the instructions at [this link](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide). 
       * For 1.8 follow the instructions in the [1.8 RP1 install guide](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.8.1#visual--sound-mods). - Makes everything beautiful. Adds clouds, atmospheric effects, purdy sunrises/sunsets, etc. 
 * PlanetShine - Reflects light back onto your vessel from nearby planets, giving you that blue glow around the Earth and that red one around Mars.
@@ -146,7 +146,7 @@ _Note: while Principia may be too big of a departure from the simple stock syste
 
 ### Engine Mods
 _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Raptor & other modern engines? Answer: you install ROMods. Review the [Essential Parts Mods](#2-essential-parts-mods) section before you start installing other part mods & bloating your installation needlessly._
-* RealEngines - Very good selection of high quality Russian, Ukranian and US engines. All of those have been integrated into ROEngines.
+* RealEngines - Very good selection of high quality Russian, Ukrainian and US engines. All of those have been integrated into ROEngines.
   * 🚧 Untested in 1.8.
 * FASA - US mod with many parts that cover the era from Explorer to Apollo (one of the best supported mods, has basically every part added into RP-1)
 * Bluedog Design Bureau - Updated US mod that recreates the era from Explorer to Apollo with a more stockalike approach (large number of parts, not all supported yet, but the engines are).
@@ -193,10 +193,10 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
 * AECS Motion Suppressor - prevents your control surfaces and aerobrakes from moving in space, also engine gimbal would no longer work if the engine itself is turned off.
 * BetterBurnTime - adds a nice pack of additional functions such as: time to closest approach of the targeted ship, maneuver burn time (especially useful for low TWR stages and which have some fuel leftover), time until you hit the atmosphere of a planet, rough estimate until impact for vacuum bodies, the difference between Geostationary orbit and yours and some other.
 * Editor Extensions Redux - allows you to place up to 20 symmetric parts instead of standard 8, adds more different angles like 1/5/15/45/60/90 degrees instead of stock 25 degrees.
-* Warp Everywhere - adds additional really fast timewarp levels (physical timewarp stays the same, 4x maximum) as some people may consider stock timewarp too slow for RSS.
-* Werner Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you remember to add certain parts to your vessel such as solar panels, rcs, parachutes, and other parts before you launch and having to revert or scrub a launch.The RP1 config can check for example, if you have enough payload on your spacecraft for the contract you're aiming to do. The RP1 config is configured to work with RA,RT, and ROKerbalism. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config). 
+* Warp Everywhere - adds additional really fast time warp levels (physical time warp stays the same, 4x maximum) as some people may consider stock time warp too slow for RSS.
+* Werner Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you remember to add certain parts to your vessel such as solar panels, RCS, parachutes, and other parts before you launch and having to revert or scrub a launch. The RP1 config can check for example, if you have enough payload on your spacecraft for the contract you're aiming to do. The RP1 config is configured to work with RA,RT, and ROKerbalism. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config). 
   * 🚧 Untested in 1.8.
-* Precise Node - Adds a UI when you place a meneuver node allowing for a more precise node settings up to 1 hunderdth. KSP has it's own similar thing, but you may like this one more.
+* Precise Node - Adds a UI when you place a maneuver node allowing for a more precise node settings up to 1 hundredth. KSP has it's own similar thing, but you may like this one more.
   
    *Note: Don't install Precise Node and Principia together. Principia completely replaces the function of this mod.*
 
@@ -207,4 +207,4 @@ The following is a list of mods, which, despite being commonly recommended for u
 * RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
-* Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Vens or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.  
+* Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.  
