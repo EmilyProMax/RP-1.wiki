@@ -97,10 +97,17 @@ _Note: Before we get started building and launching these rockets to complete va
 
 We're going to start with a Type 1 sounding rocket, based loosely on the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal).  Note that this and the other example rockets all use the legacy Redstone texture, as the dark horizontal band near the top of each tank makes it easier to see how the tanks are configured and assembled. 
 
-### Probe Core and Tanks
-Enter the VAB, then unlock and select one of starting 0.3 m sounding rocket probe cores.  (You can also select a procedural probe core if you wish, but tooling costs mean that a procedural core is generally a better choice for future rockets, especially after the first avionics upgrade is purchased.)  Next, select a procedural "separate" tank and attach it beneath the probe core.  Right click the tank to bring up the Part Action Window (“PAW”), then select the high pressure variant (“Tank-Sep Steel-HP”) and use the sliders to match the diameter of the 0.3 m probe core.  
+### Avionics and Tanks
+Enter the VAB, then unlock and place procedural avionics (from the first tab). After you placed it, right click the avionics and the window that will pop up is pretty self-explanatory if you want to go into details and read all the info from it, however what you care right now is to select "Science Core" and apply it after. If you've done it right then the Part Action Window ("PAW", the window that appears when you right click parts) will mention avionics type as "Science Core".  Make sure to adjust the diameter to 0.3 meters, it's a standard diameter of small sounding rockets.
+
+Next, select a procedural "separate" tank and attach it beneath the science core.  Right click the tank to bring up the Part Action Window (“PAW”), then select the high pressure variant (“Tank-Sep Steel-HP”) and use the sliders to match the diameter of the 0.3 m science core.
+
+"Why do I need high pressure?" - you may ask. The reason is that the Aerobee engine (later on that) is pressure-fed and thus it requires Highly Pressurized (HP) tank, if it wasn't pressure-fed it wouldn't need such tank. To check whether an engine is pressure-fed or not you can check this way. ![](https://i.imgur.com/A6JbALe.png)  
+Alternatively you can right click the engine and click the blue button that says "Engine", there you can check the status of individual configs. Sometimes you can see that some configs of an engine can be pressure-fed and some aren't. Another way to say is to place an engine under a tank, fill up the **non-HP** tank and right click the engine - if it says "Propellant: Stable" then everything is fine, if the engine is pressure-fed it'll say "Propellant: Feed pressure too low", in which case you would need to switch to HP variant.
 
 _Note: Procedural parts are a big thing in RP-1.  You'll spend a lot of time with the PAW open as you design your rockets._
+
+_Another note: Don't use highly pressurized tanks if the engine doesn't need it. Althou it'll work with it, highly pressurized tanks are terribly heavy compared to their non-HP variants and will lower your performance significantly._
 
 Copy the tank and attach the copy on top of the probe core, then bring up the PAW and choose the “Smooth Cone” shape.  Cycle through the different cone shapes and pick one that looks nice and pointy.  “Peaked #1” or “Sharp #1” are probably going to be the best cone shapes from an aerodynamic perspective, so you may wish to choose one of those.  _(Tip: You may want to get in the habit of specifying all tanks as smooth cones, even if the top and bottom are the same diameter, as it will make modifying existing designs easier in the future.)_
 
