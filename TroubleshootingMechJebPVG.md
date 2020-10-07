@@ -266,4 +266,4 @@ This also explains why RSS is so cheaty and teaches you all the wrong things, be
 
 ### Using MechJeb to execute Principia Manuever Nodes
 
-MechJeb now has the ability to execute Principia Maneuver Nodes.  The code technically has nothing to do with PVG, but this is probably a good place to document it for Principia players.  You should get a "Execute next Principia node" button in the Maneuver Planner + Node Editor.  You will want the maneuver to be in "inertially fixed" in order to avoid excessive warp-stuttering and slewing as MechJeb does its terminal warping to the node (note there [an issue](https://github.com/mockingbirdnest/Principia/issues/2577) to fix this, so that sentence may become out of date).
+MechJeb now has the ability to execute Principia Maneuver Nodes.  The code technically has nothing to do with PVG, but this is probably a good place to document it for Principia players.  You should get a "Execute next Principia node" button in the Maneuver Planner + Node Editor.  Both inertially-fixed and tracking manœuvres are supported.
