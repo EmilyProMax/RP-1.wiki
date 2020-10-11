@@ -1,6 +1,6 @@
-## Introduction
-
 Fuel tanks in RO are fully procedural, meaning that their height, length, and material are fully customizable. These are provided through either Procedural Parts or RO Tanks. Their functionality is slightly different in terms of shape and aesthetic customization, but they both feature identical material selections that are similar to real life tanks. There are four main tank types, explained below. Additionally, as you unlock better technologies, you will gain access to lighter and better materials (Steel -> Al -> Al-Cu -> Al-Li -> composites). Separate and integral tanks 
+
+![](https://imgur.com/bxULnfp.png)
 
 ### Separate Tanks
 
