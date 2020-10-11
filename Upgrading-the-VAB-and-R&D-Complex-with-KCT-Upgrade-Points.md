@@ -1,4 +1,4 @@
-![](https://imgur.com/kv9QFlV)
+![](https://imgur.com/kv9QFlV.png)
 
 As mentioned in the introduction, managing time is one of the keys to success in an RP-1 career.  Two of the main factors affecting the progress of your space program are the rate at which new technologies are researched, and the rate at which new rockets are built in the VAB. (We'll leave the SPH out of this discussion for the moment.)  While purchasing an upgraded VAB or R&D Complex will speed up both of these activities, these KSC upgrades should occur only after your career is well-established.  In the early game, you'll be acquiring and spending Kerbal Construction Time (KCT) upgrade points to increase the pace of your space program's progress.  
 
