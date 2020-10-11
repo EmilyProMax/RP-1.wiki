@@ -1,6 +1,6 @@
-![](https://imgur.com/kv9QFlV.png)
-
 As mentioned in the introduction, managing time is one of the keys to success in an RP-1 career.  Two of the main factors affecting the progress of your space program are the rate at which new technologies are researched, and the rate at which new rockets are built in the VAB. (We'll leave the SPH out of this discussion for the moment.)  While purchasing an upgraded VAB or R&D Complex will speed up both of these activities, these KSC upgrades should occur only after your career is well-established.  In the early game, you'll be acquiring and spending Kerbal Construction Time (KCT) upgrade points to increase the pace of your space program's progress.  
+
+![](https://imgur.com/kv9QFlV.png)
 
 Each career starts with the player having no KCT upgrade points.  They're acquired in two ways: they can be purchased at a cost of 20,000 funds each; and the player will earn a KCT upgrade point for every 20 science points collected. (Note – This is different from the old RP-0 method, which started the player out with a pool of upgrade points, and awarded an upgrade point for each tech node unlocked.)   Once you've acquired some KCT upgrade points, be sure to spend them using the Upgrades button in the KCT menu.  In the early game, when there are only a few science experiments unlocked, and rockets are far from reaching orbit, most players will purchase the majority of their upgrade points.  **It is entirely normal and expected for a player to spend the majority of their early to mid-game funds on KCT upgrade points.** 
 
