@@ -6,6 +6,8 @@ Not following this guide to the letter will break things and make you very frust
 
 This same guide is also available in [video form, thanks to Carnasa.](https://www.youtube.com/watch?v=6glycvICehU)
 
+![](https://imgur.com/8sStQE5.png)
+
 ### Table of Contents
 
 **Disclaimer: [Known Issues](#0-known-issues)**
