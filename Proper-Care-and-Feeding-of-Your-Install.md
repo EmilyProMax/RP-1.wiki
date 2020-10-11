@@ -1,6 +1,6 @@
 ![](https://www.wikihow.com/images/0/0c/Care-for-a-Goldfish-Plant-Step-6-Version-3.jpg)
 
-RP-1 is a complex and glorious creation.  It's also a delicate being highly sensitive to different versions of mods and plugins, many of which don't play nicely within this highly customized KSP environment.  One incorrect version of a mod, a single DLL compiled against the wrong version of KSP, or an unsupported minor QoL mod that you've used in other careers and brought into the RP-1 install... each one of these can cause RP-1 to throw errors, bork your install, and wreak havoc on a career in progress.
+RP-1 is a complex and glorious creation.  It's also a delicate being, highly sensitive to different versions of mods and plugins, many of which don't play nicely in the highly customized KSP environment within which it dwells.  One incorrect version of a mod, a single DLL compiled against the wrong version of KSP, or an unsupported minor QoL mod that you've used in other careers and brought into the RP-1 install... each one of these can cause RP-1 to throw errors, bork your install, and wreak havoc on a career in progress.
 
 Therefore, **PLEASE FOLLOW THE RP-1 INSTALLATION INSTRUCTIONS IN THE WIKI TO THE LETTER**.  Don't take any shortcuts.  Use a fresh install.  Be prepared to slap CKAN around a bit and tell it “no” if it suggests something that's not supported or tries to upgrade the customized backports.  And be prepared to abstain from most newer mods coming out, since few of them will be compatible with RP-1.  
 
