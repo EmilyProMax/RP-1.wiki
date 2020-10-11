@@ -2,6 +2,8 @@
 
 Welcome to Realistic Progression One (RP-1), one of the most challenging and rewarding experiences available in KSP.  RP-1 provides a well-developed and carefully balanced career mode for use in conjunction with Real Solar System (RSS) and Realism Overhaul (RO), and comes closer to running a real space program than just about anything else available for KSP.
 
+![](https://imgur.com/OF5Q29Y.png)
+
 ### Table of Contents
 
 **1. Introduction to RP-1**
