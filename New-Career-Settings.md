@@ -36,4 +36,4 @@ Lastly, enter Mission Control briefly then exit back to the Space Center scene. 
 ## Parting Notes
 Familiarize yourself briefly with the various App icons, particularly the ones for KCT and for RP-1.  Much of the management of your space program will be through the windows accessed by these two icons.
 
-You're now ready to begin. [Let's go!](#First-Rocket-&-Early-Career-Tutorial)
+You're now ready to begin. [Let's go!](First-Rocket-&-Early-Career-Tutorial)
