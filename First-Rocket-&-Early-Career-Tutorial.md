@@ -55,11 +55,10 @@ After choosing your new career settings and entering the KSC scene, select the R
 
 ![](https://i.imgur.com/XgDHaFC.png)
 
-Go into the Tracking Station and select the launch site you wish to use (Brownsville is good for beginners), then pull up the main KCT window and spend the two upgrade points as desired.
+Go into the Tracking Station and select the launch site you wish to use (Brownsville is good for beginners), then pull up the main KCT window and spend the one upgrade point on the VAB
 
 ![](https://i.imgur.com/7HKbkWt.png)
 
-How should you spend those two points?  The safest way which preserves the most options is to put one in the VAB, and the other in the SPH.  Each building will then have a build rate of 0.1.  However, if you're more of a rocket person, feel free to put both of the points in the VAB initially for a VAB build rate of 0.115.  The SPH will still jump up to a build rate of 0.1 whenever you invest the first upgrade point in it, even if that occurs months or years after your career has started.
 
 If you don't spend any of your starting points in the VAB, your build rate will be near zero and even very small rockets will take 10s of thousands of days to complete. Make sure you put at least one point in the VAB.
 
