@@ -160,6 +160,8 @@ _Note: Here's a VERY frequently asked question: How do I play with the BE-4/Rapt
   * __NOTE__: FASA will really increase your load times!
 * Real Scale Boosters - Replica versions of Saturn to modern era of real world rockets. Well done and features many rockets from US and India as well.
 * Taerobee - Stockalike versions of Aerobee and V-2 Rockets. Useful for the early game.
+  * __NOTE__: The author of Tearobee has deleted the original link. This Mod can be downloaded here [Tareobee 1.4.0~1.7.3](https://github.com/Peter-JY/Taerobee/releases).
+  * 🚧 Untested in 1.8.
 
 ### Misc Parts
 * Coatl Areospace, aka ProbesPlus! - Adds a modest number of useful small parts suited for probes and unmanned landers.
