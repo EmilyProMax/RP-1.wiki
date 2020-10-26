@@ -76,6 +76,7 @@ Some of these mods may only be for an older version of KSP but will still work. 
 4. Close settings and press the refresh button.
 5. Select the following mods:
     * B9 Aerospace Procedural Wings (Fork)
+    * Hangar Extender
     * KRASH
     * Kerbal Engineer Redux
     * Kerbalism - Realism Overhaul Configs
@@ -85,12 +86,11 @@ Some of these mods may only be for an older version of KSP but will still work. 
     * Procedural Fairings
     * Procedural Parts
     * RealAntennas
-    * ROEngines
     * ROCapsules
-    * ROTanks
+    * ROEngines
     * ROSolar
+    * ROTanks
     * RSS DateTime Formatter
-    * Hangar Extender
     * Ven's Stock Revamp _or_ ReStock
       - (not both! you'll already have Ven's Core and Ven's New Parts, those are fine either way)
     * _Optional:_ Atmospheric Autopilot
