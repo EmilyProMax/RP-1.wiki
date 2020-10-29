@@ -3,14 +3,17 @@
 The parts browser is a browser-based JSON interpreter tool included in the RP-1 source files that facilitates the editing and generation of RP-1 config files. It handles values including tech tree placement, costs, and entry cost modifiers.
 
 ## 1. Initial setup
+The part browser has been recently packaged into an executable by mattwrobel. You can find it in the [RP-0/Source/Tech Tree/Parts Browser](https://github.com/KSP-RO/RP-0/tree/master/Source/Tech%20Tree/Parts%20Browser) folder under the name "app.exe". To run it, simply [download the RP-0 repo](https://i.imgur.com/1uwzpZj.png), double click on the executable, and then go go to [http://localhost:5000/dashboard](http://localhost:5000/dashboard). 
 
-The parts browser runs on Python 3, which you can install from [here](https://www.python.org/downloads/). Make sure that you select "Add Python 3.* to PATH" when running the installer, otherwise you will have to manually add it to PATH in the environment variables. You will then need to install pip by running `Python/Python3*-32/Tools/get-pip.py`. From there, you will also need Flask and slugify, so run `pip install flask` and `pip install slugify`. After that you need to download RP-0 master branch, unzip the whole archive in a separate folder, copy the **full path** to the file called `app.py`, which is located in `RP-0-master/Source/Tech Tree/Parts Browser`. The example of such adress can look like this `C:\Users\username\Desktop\my folder\RP-0-master\Source\Tech Tree\Parts Browser` (where `username` is your windows profile's username, `my folder` is the folder you've created). Next you type in the console `cd <path>` (where `<path>` is the path to the app.py file explained earlier **without brackets**), press enter, then type `app.py` in the console and press enter again, wait for the thing to finish the process. Congrats! Now go to [http://localhost:5000/dashboard](http://localhost:5000/dashboard).
-
+This is what it should look like:
+ 
 ![In browser (chrome)](https://cdn.discordapp.com/attachments/329685702247841792/528956010375675914/unknown.png)
+
+If you can't use the .exe, or want to edit the source code for the part browser itself (not configs!), you can read [this section](#alternative-setup).
 
 ## 2. Editing configs
 
-The full source code for the part browser can be found in the various `.py` files located at `RP-0/Source/Tech Tree/Parts Browser`. When run, the program loads the data from the JSON files in `RP-0/Source/Tech Tree/Parts Browser/data`, and displays the data at [http://localhost:5000/dashboard](http://localhost:5000/dashboard). Upon loading you will see a home screen - click on "Dashboard" in the top right to view the parts table.
+The full source code for the part browser can be found in the various `.py` files located at `RP-0/Source/Tech Tree/Parts Browser`. When run, the program loads the data from the JSON files in `RP-0/Source/Tech Tree/Parts Browser/data`, and displays the data at [http://localhost:5000/dashboard](http://localhost:5000/dashboard). Upon loading, you will see a home screen - click on "Dashboard" in the top right to view the parts table.
 
 ### 2.1. Parts Table & Editor
 
@@ -54,3 +57,7 @@ Once you've made your changes, you will see a list appear at the bottom of the p
 ![que up an entry](https://cdn.discordapp.com/attachments/329685702247841792/528958601981591553/unknown.png)
 
 To make the changes "permanent", you'll need to click "Commit Changes to JSON Files". This will edit the JSON files in `RP-0/Source/Tech Tree/Parts Browser/data` so that when you load the data from the JSON files next time, the changes will persist. Finally, you need to click "Generate Configs" in the top left. This edits four .cfg files in `RP-0/GameData/Tree` (`TREE-Parts.cfg`, `TREE-Engines.cfg`, `ECM-Parts.cfg`, and `ECM-Engines.cfg`) that will actually apply the changes in game. Once you've tested everything and are ready to submit your changes for review, make a fork of the RP-1 repository and then create a pull request.
+
+
+# Alternative setup
+If the executable doesn't work, you can try running the part browser by installing Python 3, which you can install from [here](https://www.python.org/downloads/). Make sure that you select "Add Python 3.* to PATH" when running the installer, otherwise you will have to manually add it to PATH in the environment variables. You will then need to install pip by running `Python/Python3*-32/Tools/get-pip.py`. From there, you will also need Flask and slugify, so run `pip install flask` and `pip install slugify`. After that you need to download RP-0 master branch, unzip the whole archive in a separate folder, copy the **full path** to the file called `app.py`, which is located in `RP-0-master/Source/Tech Tree/Parts Browser`. The example of such adress can look like this `C:\Users\username\Desktop\my folder\RP-0-master\Source\Tech Tree\Parts Browser` (where `username` is your windows profile's username, `my folder` is the folder you've created). Next you type in the console `cd <path>` (where `<path>` is the path to the app.py file explained earlier **without brackets**), press enter, then type `app.py` in the console and press enter again, wait for the thing to finish the process. Congrats! Now go to [http://localhost:5000/dashboard](http://localhost:5000/dashboard).
