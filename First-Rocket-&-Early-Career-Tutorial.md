@@ -66,7 +66,7 @@ Before building any rockets, update the KRASH simulation costs from the KSC scen
 Go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 6,000 funds, but we're going to earn a lot more.  _(Note: Players on normal or easy will have larger advances and contract completion payouts.)_  Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
 
 ## §2: Overview of Early Rocket Archetypes
-There are generally four early rocket types that a new career needs.  Please note that the identifiers are arbitrary and have no connection to any formal rocket naming scheme. Click the links for images and further information.
+There are generally four early rocket types that a new career needs.  Please note that the identifiers are arbitrary and have no connection to any formal rocket naming scheme. Click the links for further information.
 
 * **Sounding Rocket Type 1**
 ![](https://i.imgur.com/pbVhpci.png)
@@ -74,17 +74,20 @@ There are generally four early rocket types that a new career needs.  Please not
   * __Typical Missions__: First Flight, Sounding Rocket (Low), Karman Line, Suborbital Return
   * This rocket remains relatively unchanged from prior versions of the tutorial, although the engine now weighs a bit more so performance will be reduced somewhat.
 
-* [**Sounding Rocket Type 2**](https://i.imgur.com/mNEj9Tu.png)
+* **Sounding Rocket Type 2**
+![](https://i.imgur.com/MyNDF6V.png)
   * __Construction__: 0.38 m diameter – similar to [Aerobee](https://en.wikipedia.org/wiki/Aerobee)
   * __Typical Missions__: Suborbital Return, Early Intermediate Altitude, Low Space Bio Return
   * This rocket is a larger version of the Type 1, with an increased diameter to allow use of the early biological sample container.  To push this larger rocket with confidence, you'll need either the XASR or AJ10-27 engine upgrade.  Note that some players choose to skip this diameter, choosing instead to either put the biological sample capsule onto a 0.30 m rocket and pay the aerodynamic penalty, or place it on a larger Type 3 rocket.
 
-* [**Sounding Rocket Type 3**](https://i.imgur.com/XLaoLYG.png)
+* **Sounding Rocket Type 3**
+![](https://i.imgur.com/Gqoa7yK.png)
   * __Construction__: 1.65± m diameter – similar to [A-4](https://en.wikipedia.org/wiki/V-2_rocket)
   * __Typical Missions__: Intermediate Downrange LV, Difficult Altitude, Low Space Film Return
   * Based on WWII-era V-2 rockets with either an RD-100 series or A-4 series engine, this larger sounding rocket has much more capability.  It also takes much longer to build, especially if a controllable probe core is fitted.  There's some flexibility in the rocket diameter - smaller sizes (such as 1.5 m, used in the example rocket) offer cheaper tooling and less drag, but larger sizes (such as 1.8 m) will provide better future growth opportunities.
 
-* [**Sounding Rocket Type 4**](https://i.imgur.com/UY9MXSs.png)
+* **Sounding Rocket Type 4**
+![](https://i.imgur.com/qFjYyF7.png)
   * __Construction__: 1.65± m diameter – similar to [WAC-Bumper](https://en.wikipedia.org/wiki/RTV-G-4_Bumper)
   * __Typical Missions__: 3000 km Downrange, Difficult Downrange LV, Late Difficult Altitude
   * Essentially a combination of a Type 3 with a Type 1 or 2 as an upper stage, this two-stage rocket is the most capable of the early sounding rockets.  With just a few early upgrades to engines, tanks, and possibly avionics, it should be possible to easily complete the 3000 km Downrange Contract.  Experienced RP-1 cavemen may also achieve success with a three-stage RD-100 / WAC / WAC design without the upgrades, but it's not recommended.  A stretched and upgraded version of a Type 4 rocket, with better engines, lighter tanks, some RCS, and a third stage added on top, may be good enough to put your first satellite into orbit.  
