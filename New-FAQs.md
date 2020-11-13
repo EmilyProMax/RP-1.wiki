@@ -135,7 +135,7 @@ Many parts are included by mods (or stock) that are not configured for RO, meani
 
 If you wish to add back certain parts, add this to a .cfg file somewhere. If you add configs like this, good practice is to create a folder in GameData and put your personal configs there, instead of attempting to write over other mods' configs directly.
 
-`@PART[yourPart]:NEEDS[RP-0]:FINAL {`
+`@PART[yourPart]:BEFORE[zzzRP-0] {`
     `%RSSROConfig = true`
     `%RP0conf = true`
 `}`
