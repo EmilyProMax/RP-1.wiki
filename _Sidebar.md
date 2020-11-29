@@ -15,7 +15,7 @@
 * __[Recommended Extra Mods](Recommended-Extra-Mods)__
 * [New RP-1 Career Setup](New-Career-Settings)
 * [Proper Care and Feeding of Your Install](Proper-Care-and-Feeding-of-Your-Install)
-* [What mods have RP 0 Configurations?](What-mods-have-RP-0-Configurations?)
+* [What mods have RP 0 Configurations?](What-mods-have-RP-0-Configurations)
 
 ### Getting Started
 * __[FAQs](New-FAQs)__
