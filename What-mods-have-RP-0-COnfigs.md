@@ -1,5 +1,9 @@
-Not all mods are compatible with each other Do not just install all of them. Also note that some older mods are configed but newer support is lacking
+Not all mods are compatible with each other Do not just install all of them. 
 
+Also note that some older mods are configed but newer support is lacking
+
+
+NAME :: # of configs in TREE-Parts.cfg
 * Advanced Jet Engines	9
 * AIES	69
 * ALCOR	1
