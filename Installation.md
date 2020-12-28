@@ -8,7 +8,7 @@ _Note: All installation instructions use CKAN as a tool to assist in the install
 
 **KSP v1.9.1 & v1.10.1**: Are awaiting stable Kopernicus support. RSS, RO, and RP-1 are not supported on KSP v1.9 or higher.
 
-**[KSP v1.8.1 (RO/RP-1 v1.5-v1.7) Installation Guide](RO-&-RP-1-Installation-for-1.8.1)**: RP-1 v1.7 ~~v1.6, released July 2020,~~ is the newest version of RP-1. KSP v1.8.1 is the latest version of KSP supported for use with RP-1. 
+**[KSP v1.8.1 (RO/RP-1 v1.5-v1.7) Installation Guide](RO-&-RP-1-Installation-for-1.8.1)**: RP-1 v1.7, released October 2020, is the newest version of RP-1. KSP v1.8.1 is the latest version of KSP supported for use with RP-1. 
 
 **[KSP v1.7.3 (RO/RP-1 v1.4) Installation Guide](RO-&-RP-1-Installation-for-1.7.3)** RP-1 v1.4, released April 2020, is the final version of RP-1 to support KSP v1.7.3. No further updates will be released for earlier versions. Development is complete.
  
