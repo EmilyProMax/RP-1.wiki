@@ -31,7 +31,7 @@ This same guide is also available in [video form, thanks to Carnasa.](https://ww
 ## Disclaimer: Known Issues
 _Note: The following is an incomplete list Neph is putting together as he remembers things. These are the issues you will encounter if you follow this guide exactly. They are mostly harmless._
 
-* ~~Proc tanks appear black in the editor sidebar.~~ (This is no longer an issue with the release of 1.5.10.25 version of Texture Unlimited)
+* ~~Proc tanks appear black in the editor sidebar.~~ (This is no longer an issue with the release of 1.5.10.25 version of Texture Unlimited, However this version of Texture Unlimited needs to be explicitly selected in CKAN as it is officially designated for versions beyond 1.8 only. It does work, however also on KSP 1.8.1)
 * ROTanks are missing their top in the editor sidebar.
 * ~~Even if you installed the right version of RSSVE, AVC will tell you that it's incompatible with your KSP and Unity version.~~ (This is no longer an issue with the latest release of RSSVE for 1.8.)
 * Scatterer doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
