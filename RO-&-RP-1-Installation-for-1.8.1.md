@@ -105,7 +105,7 @@ Some of these mods may only be for an older version of KSP but will still work. 
       - this depends on Procedural Fairings, listed above
     * _Optional:_ RCS Build Aid
     * _Optional:_ Trajectories
-    * _Optional:_ WASD Camera Editor
+    * _Optional:_ WASD Camera Editor (version 0.7.0.1)
 
 6. Install the selected mods. Ignore the suggestions & recommendations for now.
 7. Read [this biased comparison](TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do NOT install both.
