@@ -128,6 +128,7 @@ _NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the
 * PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
 * TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
     * See also: [TUFX settings tweak](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
+    * Don't copy ModuleManager.4.1.3.dll, that is contained in the zip-file. Will conflict with possible newer versions of ModuleManager
 * AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
 
 ## §3: Next Steps
