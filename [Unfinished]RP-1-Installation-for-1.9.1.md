@@ -66,9 +66,11 @@ Method 1: via CKAN (automatic installation)
 
 * [Real Fuels](https://github.com/NathanKell/ModularFuelSystem/releases/latest) v12.8.5 (here is _latest_)
 
+  * NOTE: _Real Fuels_ v12.8.5 will warn that it is incompatible with KSP 1.9.1, but we can use it normally in KSP 1.9.1.
+
 * [Community Resource Pack](https://github.com/BobPalmer/CommunityResourcePack/releases) v1.4.1.0~v1.4.2 (here is _all_)
 
-  * NOTE: According to CKAN, _Community Resource Pack_ v1.4.2 is compatible with KSP 1.9.1, but its GitHub page says that no version is compatible with KSP 1.9.1, v1.3.0.0 is compatible with KSP 1.8, v1.4.1.0 is compatible with KSP 1.10, v1.4.2 is for KSP 1.11. You should choose what version you would install. Besides, v1.4.1.0~v1.4.2 all can work normally under KSP 1.9.1.
+  * NOTE: According to CKAN and `CRP.version` (in `GameData\CommunityResourcePack`), _Community Resource Pack_ v1.4.2 is compatible with KSP 1.9.1, but its GitHub page doesn't say that there is a version that is compatible with KSP 1.9.1, v1.3.0.0 is compatible with KSP 1.8, v1.4.1.0 is compatible with KSP 1.10, v1.4.2 is for KSP 1.11. You should choose what version you would install. Besides, v1.4.1.0~v1.4.2 all can work normally under KSP 1.9.1.
 
 * [Real Heat](https://github.com/KSP-RO/RealHeat/releases/latest) v5.1 (here is _latest_)
 
@@ -81,3 +83,15 @@ Method 1: via CKAN (automatic installation)
   * [SmokeScreen-RO v2.8.12.0](https://ksp.sarbian.com/jenkins/job/SmokeScreen-RO/6/artifact/SmokeScreen-RO-2.8.12.0.zip)
 
   * NOTE: v2.8.12.0 is specifically for _Realism Overhaul_, but it's for KSP 1.7.3; v2.8.14.0 is for KSP 1.9.1, but not specifically for _Realism Overhaul_.
+
+7. Download these dependencies of _Realism Overhual_, but don't install them now:
+
+8. Follow these steps to install _dependencies_ in Step 7:
+
+  1, Copy `FAR_0_16_0_1_Mader.zip\Ships` into _KSP root directory_.
+
+  2, Just copy `FAR_0_16_0_1_Mader.zip\GameData\FerramAerospaceResearch` into `GameData`  folder, don't copy any other document.
+
+  3, Just copy `RealFuels_v12.8.5.zip\GameData\RealFuels` into `GameData` folder, don't copy any other document.
+
+9. Download [Realism Overhual](https://github.com/KSP-RO/RealismOverhaul/releases/latest), and copy _all folders_ in `RealismOverhaul-v12.8.1.zip` into _KSP root directory_.
