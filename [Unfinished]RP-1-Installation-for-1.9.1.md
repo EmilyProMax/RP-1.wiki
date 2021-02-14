@@ -95,3 +95,37 @@ Method 1: via CKAN (automatic installation)
   3, Just copy `RealFuels_v12.8.5.zip\GameData\RealFuels` into `GameData` folder, don't copy any other document.
 
 9. Download [Realism Overhual](https://github.com/KSP-RO/RealismOverhaul/releases/latest), and copy _all folders_ in `RealismOverhaul-v12.8.1.zip` into _KSP root directory_.
+
+### **§4 Install _Realistic Progression One_**
+
+**The steps from here are not necessarily done step by step. The next steps are based on the installation steps of RP-1 1.8.1, the Mod list of RP-0, the column of two Up Zhu (identity similar to Youtuber) on Bilibili, and my own experience.**
+
+10. Then, install these Mods:
+
+  * [Community Tech Tree](https://github.com/post-kerbin-mining-corporation/CommunityTechTree/latest) v1.3.4.1~1.3.4.3 (here is _latest_)
+
+  * [Retractable Lifting Surface](https://github.com/linuxgurugamer/RetractableLiftingSurface/releases/latest) v0.2.0~0.2.1.1 (here is _latest_)
+
+  * [Ven's Stock Part Revamp](https://github.com/Kerbas-ad-astra/Stock-Revamp/releases/latest) v1.15.1 (here is _latest_)
+
+  * [Contract Configurator](https://github.com/jrossignol/ContractConfigurator/releases/latest) v1.29.0~1.30.5 (here is _latest_)
+
+  * [Custom Barn Kit](https://ksp.sarbian.com/jenkins/job/CustomBarnKit/43/artifact/CustomBarnKit-1.1.20.0.zip)
+
+11. Download these _Mods_, but don’t install them now:
+
+  * [SXTContinued](https://github.com/linuxgurugamer/SXTContinued/releases/latest) v0.3.29.3~0.3.29.5 (here is _latest_)
+
+  * [Firespitter Core & FiresPitter Resource Config](https://github.com/snjo/Firespitter/releases/latest) v7.17 (here is _latest_)
+
+    Note: _Firespitter Core_ & _FiresPitter Resource Config_ are 2 parts of _Firespitter_ Mod, so you just need to download one document (that is `Firespitter_7.17.zip`).
+
+12. Follow these steps to install _Mods_ in step 11:
+
+    1,Just copy `SXTContinued-1.8.0-0.3.29.5.zip\GameData\SXT` folder into `GameData` folder, don’t copy any other document.
+
+    2,Just copy `Firespitter_7.17.zip\Firespitter\Plugins\Firespitter.dll` into `GameData\Firespitter\Plugins` folder, don’t copy any other document.
+
+    3,Just copy `Firespitter_7.17.zip\Firespitter\Resources` folder into `GameData\Firespitter` folder, don’t copy any other folder
+
+  * [Deadly Reentry Continued](https://github.com/Starwaster/DeadlyReentry/releases/latest) v7.8.0 (here is _latest_)
