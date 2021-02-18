@@ -131,6 +131,8 @@ _NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the
 * TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
     * See also: [TUFX settings tweak](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
     * Don't copy ModuleManager.4.1.3.dll, that is contained in the zip-file. Will conflict with possible newer versions of ModuleManager
+* RSS Correct Ultra High Resolution Unique Galaxy Background CubeMap for the best and most realistic skybox for RSS from here [Skybox KSP forum link](https://forum.kerbalspaceprogram.com/index.php?/topic/166476-rss-correct-ultra-high-resolution-unique-galaxy-background-cubemap/)
+Load with your preferred way of texture replacing (tested with CKAN TextureReplacer install on 1.8)
 * AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
 
 ## §3: Next Steps
