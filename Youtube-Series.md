@@ -23,3 +23,7 @@ A fairly recent addition to the YouTube KSP community as of June 2020, but a lon
 ### ↱ [Carnasa's RP-1 Career](https://www.youtube.com/playlist?list=PLsKs7VORRvdNbZCKriG5ty8vQIvGREISJ)
 
 Carnasa’s Kerbal Gets Real is a new current series (as of July 2020) using a blend of cinematic shots and time-lapses to take you through an RP1 career with relative efficiency. Carnasa employs an engaging fast paced voiceover full of helpful hints and design tips, as well as general commentary on the state of the career. Episodes are released very frequently (every other day) with each episode taking place over the course of an in game year. 
+
+### ↱ [The Destroyers RP-1 Career](https://www.youtube.com/watch?v=eOBeCB76mjI&list=PLXj7R4YGyh9lgRy2089wilNZmVJVXWLeE)
+
+Destroyers playthrough of RP-1 is one focused on speed, being one of the fastest at the time of writing (February 2021). Each episode is an edited cinematic roughly 10 minutes long.
