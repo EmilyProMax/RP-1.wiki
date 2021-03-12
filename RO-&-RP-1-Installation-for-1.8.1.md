@@ -39,6 +39,7 @@ _Note: The following is an incomplete list Neph is putting together as he rememb
 * ~~Principia doesn't play nicely with the newer airlaunch feature.  If you plan to fly a lot of X-planes, you may want to leave Principia out of your install.~~
 * If your game freezes right before loading the main menu just close it and launch again.
 * Using SCANsat v20+ will cause extreme memory usage, often in excess of 32 GB. This can be resolved by going to SCANSat/PluginData/Settings.cfg, and setting "VisibleMapsActive = False"
+* If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues)
 
 ## §1: Main Installation Instructions
 
