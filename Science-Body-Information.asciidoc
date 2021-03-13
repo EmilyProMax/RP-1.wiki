@@ -2,7 +2,7 @@
 
 |=====
 | *Body*  | *landed* | *flyLow* | *Border* | *flyHigh* | *Spclow* | *Border* | *SpcHigh* |*recovery*
-| *Mercury* |  40.0 |       |    |        | 9.0     | 2500km    | 5.0           | 4.5
+| *Mercury* |  40.0 |       |    |        | 9.0     | 2,500km    | 5.0           | 4.5
 | *Venus* |  20.0    |    12.0  | 50km    |   7.0        | 5.0      | 6,000km    | 4.0           |3.0
 | *Earth* |  0.00001 |     0.25 | 50km      | 0.5       | 0.75       | 35,786km   | 1.0           |1.0 
 | Moon |  4.0      |            |          |              | 1.5     | 150km     | 1.25           |2.5 
