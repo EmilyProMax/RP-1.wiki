@@ -2,9 +2,9 @@ WIP do not link yet
 
 # Early Orbital Rocket Tutorial
 
-After you've completed the 3000 km downrange contract, the next big step is to launch a satellite into orbit.  To demonstrate one way of accomplishing this important milestone, this tutorial will show you how to build an analog of a early American rocket, the Thor-Able.  As with the early career tutorial, please note that this is simply one way of progressing in an RP-1 career.  There are many paths to success!
+After you've completed the 3000 km downrange contract, the next big step is to launch a satellite into orbit.  To demonstrate one way of accomplishing this important milestone, this tutorial will show you how to build an analog of a early American rocket, the Thor-Able.  Please note that this is simply one way of progressing in an RP-1 career.  There are many paths to success!
 
-This will be a two-stage rocket, using an AJ10 (Early) upper stage and an LR-79 lower stage.  Both of these engines are unlocked in the 1956-57 Orbital Rocketry tech node.  The rocket will also use integral fuel tanks, which are lighter and more capacious compared to earlier conventional (separate structure) fuel tanks.  Since the finished rocket will mass around 45 tons, make sure to order a 60-ton launch pad early enough that it will be ready in time for your first orbital launch attempts.
+This will be a two-stage rocket, using an AJ10 (Early) upper stage and an LR-79 lower stage.  Both of these engines are unlocked in the 1956-57 Orbital Rocketry tech node.  The rocket will also use integral fuel tanks, which are lighter and more capacious compared to earlier conventional (separate structure) fuel tanks.  Continuing the visual theme established in the Early Career Tutorial, the example rocket will use the legacy Redstone texture for fuel tanks, and shiny metal avionics to to make it easier to understand how the pieces fit together.  Because the finished rocket will mass around 45 tons, make sure to order a 60-ton launch pad early enough that it will be ready in time for your first orbital launch attempts.  
 
 ## Payload
 
@@ -50,7 +50,7 @@ Once you've figured out a launch profile that works, go back into the VAB.  Tool
 
 ## Evolution
 
-After you've successfully launched this rocket to orbit and spent a moment basking in the associated feelings of satisfaction, you may wonder what comes next.  The answer, in a word, is "Evolution".  Go back into the VAB, and start tweaking your rocket design.  See how you can improve it.  Try to fly it more efficiently or bring up a heavier payload than you thought it could handle.  See if you can bring up an unguided payload with 3150 m/s or more of delta V (hint, hint...) and see just how far this rocket can take your space program.   
+After you've successfully launched this rocket to orbit and spent a few moments basking in the associated feelings of satisfaction, you may wonder what comes next.  The answer, in a word, is "Evolution".  Go back into the VAB, and start tweaking your rocket design.  See how you can improve it.  Try to fly it more efficiently or bring up a heavier payload than you thought it could handle.  See if you can bring up an unguided payload with 3150 m/s or more of delta V to orbit (hint, hint...), and see just how far this rocket can take your space program.   
 
 This evolution is one of the reasons the tutorial uses the Thor-Able.  Both engines have many upgraded variants become available as you progress down the tech tree, so this design is a great starting point.  You'll begin to see the utility of changes that were made historically, such as stretching fuel tanks, swapping out engines, adding SRBs to the first stage, and increasing the diameter of the upper stage.  Thor-Able eventually led to Thor-Delta, which eventually became just "Delta".  The Delta I and Delta II series of rockets flew for decades and lofted many noteworthy payloads, including GPS satellites and interplanetary probes, such as Mars Pathfinder. 
 
