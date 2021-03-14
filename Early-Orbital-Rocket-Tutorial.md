@@ -28,6 +28,18 @@ Adjust your staging, and see what sort of delta V this rocket has.  It should ha
 
 Remove the engine, and place a 2.4m boattail fairing on the bottom of the rocket.  Be sure to turn it over before attaching it, so the ghostly blue lines are heading down towards the ground.  Attach fairings to the side, and adjust their size and shape using the PAW, similar to the interstage.  You can keep the fairing straight, or you may be able to taper it a bit down to 2.3m or 2.2m, depending on the LR-79 engine model you're using.
 
-Lastly, choose a small vernier engine for roll control (either the LR-101 or S-3D exhaust) and place two of them down near the LR-79.  If you want a more Thor-alike appearance, select the LR-101 variant which is straight up and down (not angled), and tuck them up beneath the boat tail fairing.  You may need to use the offset tool to place them exactly where you want.  Finish by adding some launch clamps to provide stability, power, and fuel while the rocket is on the pad.  You can add small fins if you wish for an appearance that's closer to a historical Thor, but they're not really needed.  Here's the completed rocket.
+We're almost done.  Choose a small vernier engine for roll control (either the LR-101 or S-3D exhaust) and place two of them down near the LR-79.  If you want a more Thor-alike appearance, select the LR-101 variant which is straight up and down (not angled), and tuck them up beneath the boat tail fairing.  You may need to use the offset tool to place them exactly where you want.  Finish by adding some launch clamps to provide stability, power, and fuel while the rocket is on the pad.  You can add small fins if you wish for an appearance that's closer to a historical Thor, but they're not really needed.  Here's a picture of the completed rocket.
+
+Go For Launch (or simulation)
+
+Enter Krash or the KCTSim to test the rocket.  You can use MechJeb PVG with this rocket, but be sure to deselect "Omit Coast" and "Autostage".  A booster pitch start around 25 or 30 m/s using 0.5 deg/s should work well with this rocket.  Note that the latter half of the first stage burn will have very high TWR, so don't lighten the fairings in the nose too much or they might burn off.
+
+This demonstration rocket is launching into a 310 x 1550 km orbit, which should complete the First Science Satellite contract with delta V to spare.  Once the first stage has burned out, let the rocket coast upward until the coast timer in PVG is down to 30 seconds or less.  Then have the upper stage ditch the fairing, separate from the lower stage, and activate the RCS and AJ10-37.  PVG will take your satellite to the requested orbit.  You can also fly this manually if you wish - should you choose this route, make sure you tip over fairly aggressively.  Somewhere between seeing flames (good) and burning off the nose fairings (bad) is he sweet spot.
+
+Once you've figured out a launch profile that works, go back into the VAB.  Tool everything, then place two or more rockets into the KCT construction queue.  Hopefully the RNG will behave and your engines will function all the way to orbit.  If they don't, simply keep launching them (or maybe launch smaller test rockets to gain more du on the engines) until you succeed.
+
+
+
+
 
  
