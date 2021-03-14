@@ -54,5 +54,4 @@ After you've successfully launched this rocket to orbit and spent a moment baski
 
 This evolution is one of the reasons the tutorial uses the Thor-Able.  Both engines have many upgraded variants as you progress down the tech tree, so this design is a great starting point.  You'll begin to see the utility of changes that were made historically, such as stretching fuel tanks, swapping out engines, adding SRBs to the first stage, and increasing the diameter of the upper stage.  Thor-Able eventually led to Thor-Delta, which eventually became just "Delta".  The Delta series of rockets flew for decades and lofted many noteworthy payloads, including interplanetary probes (such as Mars Pathfinder) and GPS satellites. 
 
-But enough about real history - go play some RP-1 in KSP and make your own history!
- 
+But enough about real history.  Take the skills and concepts you've learned, fire up your RP-1 career, and go make your own history!
