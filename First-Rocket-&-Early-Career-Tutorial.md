@@ -305,6 +305,8 @@ Second, use most of your your remaining funds to purchase KCT upgrade points, an
 
 ### Contract Cooldown Timers
 
-As you're completing various early contracts, both before and after accepting the first satellite contracts, be aware that some of them are on "cooldown timers".  This newer game mechanic slowly increases the payout over time of a particular contract, such as the Difficult Sounding Rocket contracts, then resets it to zero after you complete it, encouraging you to complete different types of contracts rather than spamming the same one over and over again.  If you ignore a particular type of contract long enough, the payout can get quite high.  For example, an Intermediate Sounding Rocket contract might start with a total payout of X, but may increase up to 2X or 3X if you avoid it for long enough.  Be sure to check the different contract payouts in Mission Control as you're deciding which contracts to complete.   
+As you're completing various early contracts, both before and after accepting the first satellite contracts, be aware that some of them are on "cooldown timers".  This newer game mechanic slowly increases the payout over time of a particular contract, such as the Difficult Sounding Rocket contracts, then resets it to zero after you complete it, encouraging you to complete different types of contracts rather than spamming the same one over and over again.  If you ignore a particular type of contract long enough, the payout can get quite high.  For example, an Intermediate Sounding Rocket contract might start with a modest payout, but may increase up to two or three times that amount if you ignore it for long enough.  Be sure to check the different contract payouts in Mission Control as you're deciding which contracts to complete.   
 
-[more to follow]
+### What Now?
+
+Interested in getting to orbit?  Check out the new [Early Orbital Rocket Tutorial!](https://github.com/KSP-RO/RP-0/wiki/Early-Orbital-Rocket-Tutorial)
