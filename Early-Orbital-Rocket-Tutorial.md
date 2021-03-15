@@ -23,6 +23,7 @@ Next, we're going to add a fairing base and two fairing halves.  You can see tha
 
 ## Upper Stage
 
+![](https://i.imgur.com/xuaUdWN.png)
 _Figure 3 - Upper Stage Avionics_
 
 Once you've placed the fairing base and fairing halves, it's time for avionics which can actually control the upper stage.  Select another procedural avionics part and attach it beneath the fairing, adjusting it to 1.25m diameter.  Configure the avionics to use the Near-Earth TL2 "Early Avionics" configuration, and set the controllable mass to be around 2.5 tons.  Add a few hundred EC to power the avionics, and leave the RealAntenna stuff alone - the defaults are fine for this early rocket. 
@@ -40,6 +41,7 @@ The engine will need to be covered for proper aerodynamics, so select an interst
 
 ## Lower Stage
 
+![](https://i.imgur.com/ekTHY8C.png)
 _Figure 5 - Lower Stage Avionics_
 
 Start the lower (Thor) stage with a second procedural avionics unit, also using the TL-2 Near-Earth "Early Avionics" configuration.  Increase the controllable mass to around 43 tons, and give it a few hundred EC so it won't run out of power during the launch. 
