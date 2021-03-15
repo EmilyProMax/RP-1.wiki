@@ -28,8 +28,8 @@ _Figure 3 - Upper Stage Avionics_
 
 Once you've placed the fairing base and fairing halves, it's time for avionics which can actually control the upper stage.  Select another procedural avionics part and attach it beneath the fairing, adjusting it to 1.25m diameter.  Configure the avionics to use the Near-Earth TL2 "Early Avionics" configuration, and set the controllable mass to be around 2.5 tons.  Add a few hundred EC to power the avionics, and leave the RealAntenna stuff alone - the defaults are fine for this early rocket. 
 
-![](https://i.imgur.com/GpdIKx3.png)
-_Figure 4 - Upper Stage Tank, Engine, and Fairing_
+![](https://i.imgur.com/fwORsq7.png)
+_Figure 4 - Upper Stage Tank, RCS Thrusters, Engine, and Fairing Base_
 
 Next, select a procedural integral fuel tank, and place it beneath the avionics.  Increase the diameter to 1.25m and the length to around 1m, and select the HP (high pressure) variant in the tank's PAW (aka the right-click window).  Be sure to increase utilization to the maximum of 95 percent to take full advantage of the tank's capacity.  
 
