@@ -56,7 +56,7 @@ Adjust your staging, and see what sort of delta V this rocket has.  It should ha
 ## Finishing Touches
 
 ![](https://i.imgur.com/1gQDiXo.png)
-_Figure 7 - Lower Stage Verniers and Boattail Fairing
+_Figure 7 - Lower Stage Verniers and Boattail Fairing_
 
 Remove the engine, and place a 2.4m boattail fairing base on the bottom of the rocket.  Be sure to turn it over before attaching it, so the ghostly blue lines are heading down towards the ground.  Re-attach the engine, then attach fairings to the side, and adjust their size and shape using the PAW, similar to the interstage.  You can keep the fairing straight, or you may be able to taper it a bit down to 2.3m or 2.2m, depending on the LR79 engine model you're using.
 
@@ -77,7 +77,7 @@ _Figure 9 - Ascent_
 ![](https://i.imgur.com/eQczPji.png)
 _Figure 10 - Staging_
 
-This demonstration rocket is launching into a 310 x 1550 km orbit, which should complete the First Science Satellite contract with delta V to spare.  Once the first stage has burned out, let the rocket coast upward until the coast timer in PVG is down to 30 seconds or less.  Then ditch the fairing, separate from the lower stage, and activate the RCS and AJ10-37; or alternately, tick the Autostage box to turn it on.  PVG will take it from there, delivering your satellite to the requested orbit.  Detach the satellite from the upper stage (otherwise the upper stage avionics will drain the batteries quickly), and you're done!  You can also fly this manually if you wish - should you choose this route, make sure you tip over enough so that the majority of the speed gained is horizontal rather than vertical.  The sweet spot is somewhere between seeing aerodynamic heating flames (good) and burning off the nose fairings (bad).  If you're now in orbit for the first time (even just in a simulation), be sure to savor the moment.
+This demonstration rocket is launching into a 310 x 1550 km orbit, which should complete the First Science Satellite contract with delta V to spare.  Once the first stage has burned out, let the rocket coast upward until the coast timer in PVG is down to 30 seconds or less.  Then ditch the fairing, separate from the lower stage, and activate the RCS and AJ10-37; or alternately, tick the Autostage box to turn it on.  PVG will take it from there, delivering your satellite to the requested orbit.  Detach the satellite from the upper stage (otherwise the upper stage avionics will drain the batteries quickly), and you're done!  You can also fly this manually if you wish - should you choose this route, make sure you tip over enough so that the majority of the speed gained is horizontal rather than vertical.  The sweet spot is somewhere between seeing a little bit of aerodynamic heating flames (good) and burning off the nose fairings (bad).  If you're now in orbit for the first time (even just in a simulation), be sure to savor the moment.
 
 ![](https://i.imgur.com/qVitOoe.png)
 _Figure 11 - Satellite In Orbit_
