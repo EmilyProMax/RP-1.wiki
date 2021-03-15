@@ -7,7 +7,7 @@ After you've completed the 3000 km downrange contract, the next big step is to l
 ![](https://i.imgur.com/3IAM1CU.png)
 _Figure 1 - The Completed Thor-Able Analog_
 
-This will be a two-stage rocket, using an AJ10 (Early) upper stage and an LR79 lower stage.  Both of these engines are unlocked in the 1956-57 Orbital Rocketry tech node.  The rocket will also use integral fuel tanks, which are lighter and more capacious compared to earlier conventional (separate structure) fuel tanks.  Continuing the visual theme established in the Early Career Tutorial, the example rocket will use the legacy Redstone texture for fuel tanks, and shiny metal avionics to make it easier to understand how the pieces fit together.  Because the finished rocket will mass around 45 tons, make sure to order a 60-ton launch pad early enough that it will be ready in time for your first orbital launch attempts.  
+This will be a two-stage rocket, using an AJ10 (Early) upper stage and an LR79 lower stage.  Both of these engines are unlocked in the 1956-57 Orbital Rocketry tech node.  The rocket will also use integral fuel tanks, which are lighter and more capacious compared to earlier conventional (separate structure) fuel tanks.  Continuing the visual theme established in the [Early Career Tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial), the example rocket will use the legacy Redstone texture for fuel tanks, and shiny metal avionics to make it easier to understand how the pieces fit together.  Because the finished rocket will mass around 45 tons, make sure to order a 60-ton launch pad early enough that it will be ready in time for your first orbital launch attempts.  
 
 ## Payload
 
@@ -25,10 +25,10 @@ Next, we're going to add a fairing base and two fairing halves.  You can see tha
 
 _Figure 3 - Upper Stage Avionics_
 
+Once you've placed the fairing base and fairing halves, it's time for avionics which can actually control the upper stage.  Select another procedural avionics part and attach it beneath the fairing, adjusting it to 1.25m diameter.  Configure the avionics to use the Near-Earth TL2 "Early Avionics" configuration, and set the controllable mass to be around 2.5 tons.  Add a few hundred EC to power the avionics, and leave the RealAntenna stuff alone - the defaults are fine for this early rocket. 
+
 ![](https://i.imgur.com/GpdIKx3.png)
 _Figure 4 - Upper Stage Tank, Engine, and Fairing_
-
-Once you've placed the fairing base and fairing halves, it's time for avionics which can actually control the upper stage.  Select another procedural avionics part and attach it beneath the fairing, adjusting it to 1.25m diameter.  Configure the avionics to use the Near-Earth TL2 "Early Avionics" configuration, and set the controllable mass to be around 2.5 tons.  Add a few hundred EC to power the avionics, and leave the RealAntenna stuff alone - the defaults are fine for this early rocket. 
 
 Next, select a procedural integral fuel tank, and place it beneath the avionics.  Increase the diameter to 1.25m and the length to around 1m, and select the HP (high pressure) variant in the tank's PAW (aka the right-click window).  Be sure to increase utilization to the maximum of 95 percent to take full advantage of the tank's capacity.  
 
