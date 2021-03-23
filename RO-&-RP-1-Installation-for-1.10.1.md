@@ -1,4 +1,4 @@
-TODOWelcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.10.1. 
+Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.10.1. 
 
 RSS/RO/RP-1 is complex and fragile. __Please carefully read and follow every word of this detailed guide.__ 
 
