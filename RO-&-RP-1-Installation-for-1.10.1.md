@@ -73,7 +73,7 @@ Do **NOT** let CKAN install any "Suggestions", but most recommendations are inde
 ### Optional Visual & Sound Mods
 _NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the specific versions specified below, even if a new version is available, as these are known to work properly together._
 
-* [EVE v1.8.0-2](https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases/tag/EVE-1.8.0-2), from release (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
+* [EVE Redux 1.11.2.1](https://github.com/LGhassen/EnvironmentalVisualEnhancements/releases/tag/1.11.2.1), from release (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
 * [RSSVE 1.9+](https://github.com/KSP-RO/RSSVE/releases/tag/1.9+), from release. You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
 * [Scatterer v0.0723](https://github.com/LGhassen/Scatterer/releases/tag/0.0723), from release.
 
