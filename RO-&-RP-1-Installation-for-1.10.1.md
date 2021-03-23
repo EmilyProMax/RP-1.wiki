@@ -93,7 +93,8 @@ Congrats, you're done. Here's what you should do next:
 2. Maybe install even more mods from our [Recommended Extra Mod List](Recommended-Extra-Mods). Note that page is a mix of KSP versions and some of the information there might not be as up to date as this page.  Consider **this** page to be correct if the two contradict each other.
 3. Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
 4. Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
-5. Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. It is recommended that you start by reading through the FAQs and then work your way down through the tutorials and resources. 
+5. Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. 
+6. If it's your first time playing RP-1, read the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial) and the [FAQ](https://github.com/KSP-RO/RP-0/wiki/New-FAQs).
 
 ## §4: Optional Instructions
 
