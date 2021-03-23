@@ -50,11 +50,11 @@ _Note: This is a guide for **KSP 1.10.1**. If you wish to install on a different
 ### Main Installation
 _Note: Pay attention when choosing to install a suggested mod.  Have an idea of what it does and if you want those features. Most mods will have a forum page that includes a brief description of their functionality._
 
-6a. Via CKAN, select Realism Overhaul
-6b. (**For RP1 Players**) Via CKAN, select Realistic Progression One.
-9. Press green "Apply changes" button to start installing the selected mods and dependencies. Do **NOT** let CKAN install any "Suggestions".
-10. Launch KSP to verify that the game runs.  Go into a new Sandbox or Career mode and just check that nothing looks obviously wrong or explodes.
-5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.
+3. Via CKAN, select Realism Overhaul **OR For RP1 Players** Via CKAN, select Realistic Progression One.
+4. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.
+5. Press green "Apply changes" button to start installing the selected mods and dependencies. Do **NOT** let CKAN install any "Suggestions".
+6. Launch KSP to verify that the game runs.  Go into a new Sandbox or Career mode and just check that nothing looks obviously wrong or explodes.
+
 
 ## §2: Additional Mod Installation
 Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones.
