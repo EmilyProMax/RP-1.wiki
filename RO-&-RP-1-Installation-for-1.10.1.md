@@ -62,7 +62,7 @@ Do **NOT** let CKAN install any "Suggestions", but most recommendations are inde
     * RealAntennas _or_ RemoteTech: Similarly, RealAntennas was created more recently than RT and is the preferred communications mod. It integrates well with Kerbalism and has a much more realistic model of transmission power and antenna gain. By design it does not include signal delay or a flight computer though, RT is also still supported.
 
     * Ven's Stock Revamp _or_ ReStock: Both mods change the models of stock parts. This is pretty much a matter of preference. Just do not install both, and make sure you do not remove Ven's Core and Ven's New Parts.
-    * TestFlight _or_TestLite: Both implement engine failures and rated burn times, in slightly different ways. Read [this biased comparison](TestLiteVsTestFlight) and decide which you prefer. Do NOT install both.
+    * TestFlight _or_ TestLite: Both implement engine failures and rated burn times, in slightly different ways. Read [this biased comparison](TestLiteVsTestFlight) and decide which you prefer. Do NOT install both.
 
 5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.
 
@@ -76,10 +76,9 @@ Do **NOT** let CKAN install any "Suggestions", but most recommendations are inde
 ### Optional Visual & Sound Mods
 _NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the specific versions specified below, even if a new version is available, as these are known to work properly together._
 
-* EVE v1.8.0-2, from release: https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
-* RSSVE v1.8.1-RC1, from release: https://github.com/KSP-RO/RSSVE/releases
-* You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.the contents of the folder. (This is like, the one time you'll ever _not_ remove & replace instead of overwrite)
-* Scatterer v0.0621, from release: https://github.com/LGhassen/Scatterer/releases (if any problems occur with the latest release, fallback to 0.0610)
+* [EVE v1.8.0-2](https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases/tag/EVE-1.8.0-2), from release (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
+* [RSSVE 1.9+](https://github.com/KSP-RO/RSSVE/releases/tag/1.9+), from release. You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
+* [Scatterer v0.0723](https://github.com/LGhassen/Scatterer/releases/tag/0.0723), from release.
 
 * Distant Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
 * PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
