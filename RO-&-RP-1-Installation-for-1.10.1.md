@@ -4,8 +4,6 @@ RSS/RO/RP-1 is complex and fragile. __Please carefully read and follow every wor
 
 Not following this guide to the letter will break things and make you very frustrated. Following this guide is also a requirement to ask for support.
 
-![](https://imgur.com/8sStQE5.png)
-
 ### Table of Contents
 
 **Disclaimer: [Known Issues](#0-known-issues)**
@@ -15,9 +13,7 @@ Not following this guide to the letter will break things and make you very frust
 * [Preparing a New Install](#preparing-for-Installation)
 * [Main Installation](#main-installation)
 
-**2. Additional Mod Installation**
-* [Essential Extra Mods](#essential-extra-mods)
-* [Optional Visual & Sound Mods](#optional-visual--sound-mods)
+**2. [Optional Visual & Sound Mods](#optional-visual--sound-mods)**
 
 **3. [Next Steps](#3-next-steps)**
 
@@ -57,12 +53,13 @@ _Note: Pay attention when choosing to install a suggested mod.  Have an idea of 
 4. Press green "Apply changes" button to start installing the selected mods and dependencies. 
 Do **NOT** let CKAN install any "Suggestions", but most recommendations are indeed recommended and should be installed unless you know what you are doing. Do note that some of the recommended mods have to be chosen from 2 options:
 
-    * Kerbalism - RealismOverhaul Config _or_ TACLS: Kerbalism has pretty much superseded TACLS for life support purposes, while also adding more aspects like radiation and comfort. It also greatly improves the science system. Thus, Kerbalism is highly recommended, but TACLS is also supported. You have to choose one of these.
+    * Kerbalism - RealismOverhaul Config __or__ TACLS: Kerbalism has pretty much superseded TACLS for life support purposes, while also adding more aspects like radiation and comfort. It also greatly improves the science system. Thus, Kerbalism is highly recommended, but TACLS is also supported. You have to choose one of these.
  
-    * RealAntennas _or_ RemoteTech: Similarly, RealAntennas was created more recently than RT and is the preferred communications mod. It integrates well with Kerbalism and has a much more realistic model of transmission power and antenna gain. By design it does not include signal delay or a flight computer though, RT is also still supported.
+    * RealAntennas __or__ RemoteTech: Similarly, RealAntennas was created more recently than RT and is the preferred communications mod. It integrates well with Kerbalism and has a much more realistic model of transmission power and antenna gain. By design it does not include signal delay or a flight computer though, RT is also still supported.
 
-    * Ven's Stock Revamp _or_ ReStock: Both mods change the models of stock parts. This is pretty much a matter of preference. Just do not install both, and make sure you do not remove Ven's Core and Ven's New Parts.
-    * TestFlight _or_ TestLite: Both implement engine failures and rated burn times, in slightly different ways. Read [this biased comparison](TestLiteVsTestFlight) and decide which you prefer. Do NOT install both.
+    * Ven's Stock Revamp __or__ ReStock: Both mods change the models of stock parts. This is pretty much a matter of preference. Just do not install both, and make sure you do not remove Ven's Core and Ven's New Parts.
+
+    * TestFlight __or__ TestLite: Both implement engine failures and rated burn times, in slightly different ways. Read [this biased comparison](TestLiteVsTestFlight) and decide which you prefer. Do NOT install both.
 
 5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.
 
