@@ -2,7 +2,7 @@ Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.10.1.
 
 RSS/RO/RP-1 is complex and fragile. __Please carefully read and follow every word of this detailed guide.__ 
 
-Not following this guide to the letter will break things and make you very frustrated. Unlike previous guides, this is a complete guide to install not only core RO/RP-1 but also the essential extra mods used alongside it. As a result, it is _LONG_. Don't be intimidated by the length; the extra words are to better hold your hand through the process.
+Not following this guide to the letter will break things and make you very frustrated. Following this guide is also a requirement to ask for support.
 
 ![](https://imgur.com/8sStQE5.png)
 
@@ -14,7 +14,6 @@ Not following this guide to the letter will break things and make you very frust
 
 * [Preparing a New Install](#preparing-for-Installation)
 * [Main Installation](#main-installation)
-* [Updating Broken Mods](#updating-broken-mods)
 
 **2. Additional Mod Installation**
 * [Essential Extra Mods](#essential-extra-mods)
@@ -46,64 +45,30 @@ _Note: This is a guide for **KSP 1.10.1**. If you wish to install on a different
     * Go into Settings in the top left corner and click "Compatible KSP versions". Make sure to add a checkmark for 1.8 and 1.9 versions.
     * If you don't know how to install or use CKAN, read [CKAN 101](CKAN-101).
     * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. 
+    * Add the Mechjeb-dev Repository:
+    1. Open CKAN and go to Settings → CKAN Settings. 
+    2. Locate the list of Metadata Repositories and press New.
+    3. Select the one called `MechJeb2-dev` and confirm it is added to the list. 
 
 ### Main Installation
 _Note: Pay attention when choosing to install a suggested mod.  Have an idea of what it does and if you want those features. Most mods will have a forum page that includes a brief description of their functionality._
 
-3. Via CKAN, select Realism Overhaul **OR For RP1 Players** Via CKAN, select Realistic Progression One.
-4. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.
-5. Press green "Apply changes" button to start installing the selected mods and dependencies. Do **NOT** let CKAN install any "Suggestions".
+3. Via CKAN, select **Realism Overhaul** if you want to play sandbox, or **Realistic Progression One** if you want to play career.
+4. Press green "Apply changes" button to start installing the selected mods and dependencies. 
+Do **NOT** let CKAN install any "Suggestions", but most recommendations are indeed recommended and should be installed unless you know what you are doing. Do note that some of the recommended mods have to be chosen from 2 options:
+
+    * Kerbalism - RealismOverhaul Config _or_ TACLS: Kerbalism has pretty much superseded TACLS for life support purposes, while also adding more aspects like radiation and comfort. It also greatly improves the science system. Thus, Kerbalism is highly recommended, but TACLS is also supported. You have to choose one of these.
+ 
+    * RealAntennas _or_ RemoteTech: Similarly, RealAntennas was created more recently than RT and is the preferred communications mod. It integrates well with Kerbalism and has a much more realistic model of transmission power and antenna gain. By design it does not include signal delay or a flight computer though, RT is also still supported.
+
+    * Ven's Stock Revamp _or_ ReStock: Both mods change the models of stock parts. This is pretty much a matter of preference. Just do not install both, and make sure you do not remove Ven's Core and Ven's New Parts.
+    * TestFlight _or_TestLite: Both implement engine failures and rated burn times, in slightly different ways. Read [this biased comparison](TestLiteVsTestFlight) and decide which you prefer. Do NOT install both.
+
+5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.
+
 6. Launch KSP to verify that the game runs.  Go into a new Sandbox or Career mode and just check that nothing looks obviously wrong or explodes.
 
-
-## §2: Additional Mod Installation
-Just RO/RP-1 is never enough. You probably want some more mods. This section contains detailed installation instructions for the most essential ones.
-
-Some of these mods may only be for an older version of KSP but will still work.  To make sure you see them in CKAN, Tell CKAN to allow Compatible KSP Versions of 1.8, 1.7, and 1.6.
-
-### Essential Extra Mods
-1. Open CKAN and go to Settings → CKAN Settings. 
-2. Locate the list of Metadata Repositories and press New.
-3. Select the one called `MechJeb2-dev` and confirm it is added to the list. 
-4. Close settings and press the refresh button.
-5. Select the following mods:
-    * B9 Aerospace Procedural Wings (Fork)
-    * Hangar Extender
-    * KRASH
-    * Kerbal Engineer Redux
-    * Kerbalism - RealismOverhaul Config
-    * KSP Wheel
-    * Mechjeb 2 - DEV RELEASE  ( https://github.com/MuMech/MechJeb2#via-ckan )
-    * Persistent Rotation (do not install if you intend on using Principia)
-    * Procedural Fairings
-    * Procedural Parts
-    * RealAntennas
-    * ROCapsules
-    * ROEngines
-    * ROSolar
-    * ROTanks
-    * RSS DateTime Formatter
-    * Ven's Stock Revamp _or_ ReStock
-      - (not both! you'll already have Ven's Core and Ven's New Parts, those are fine either way)
-    * _Optional:_ Atmospheric Autopilot
-    * _Optional:_ Editor Extensions Redux
-    * _Optional:_ Filter Extensions
-    * _Optional:_ Kerbal Alarm Clock 
-    * _Optional:_ Kerbal Renamer
-    * _Optional:_ Kerbal Wind ([From GitHub](https://github.com/RCrockford/KerbalWind/releases/tag/v1.0))
-    * _Optional:_ KSC Switcher
-    * _Optional:_ Precise Maneuver
-    * _Optional:_ Procedural Fairings for Everything (download the [1.7 release from GitHub](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases))
-      - this depends on Procedural Fairings, listed above
-    * _Optional:_ RCS Build Aid
-    * _Optional:_ Trajectories
-    * _Optional:_ WASD Camera Editor (version 0.7.0.1)
-
-6. Install the selected mods. Ignore the suggestions & recommendations for now.
-7. Read [this biased comparison](TestLiteVsTestFlight) and decide if you'd rather play with TestFlight or TestLite. Do NOT install both.
-    * TestFlight can be installed via CKAN.
-    * TestLite can be installed via CKAN, or from github: https://github.com/ec429/TestLite/releases
-8. _Optional_: Install Principia. See the link at the top of this README to download: https://github.com/mockingbirdnest/Principia/blob/master/README.md
+7. _Optional_: Install Principia. See the link at the top of this README to download: https://github.com/mockingbirdnest/Principia/blob/master/README.md
     * **WARNING:** Principia is a complete modification of KSP, changing fundamentally how the game works. It may induce some bugs, and even when it works perfectly it makes learning the RP-1 mechanics even more difficult. Think twice or thrice before installing it if you never played both RP-1 and Principia.
     * _What is Principia and why should I care?_ If you're a hardcore orbital mechanics enthusiast and have lamented that KSP doesn't properly simulate orbital perturbations and Lagrange points, then Principia is for you.  If you're either new to RP-1 or are scratching your head and asking "What's a Lagrange point?" then you should probably pass on Principia and focus on mastering all the other the game mechanics. Only few orbits around the moon are stable, building comms network around moons is possible only for couple of months.  Read [this overview (also linked in the sidebar)](https://github.com/mockingbirdnest/Principia/wiki/Concepts) for more info. 
     * __NOTE__: Principia and Persistent Rotation conflict, as Principia provides & implements a more realistic model for rotation during timewarp.
