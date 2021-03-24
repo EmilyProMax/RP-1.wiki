@@ -6,7 +6,7 @@ Not following this guide to the letter will break things and make you very frust
 
 ### Table of Contents
 
-**Disclaimer: [Known Issues](#0-known-issues)**
+**Disclaimer: [Known Issues](#disclaimer-known-issues)**
 
 **1. Main Installation Instructions**
 
