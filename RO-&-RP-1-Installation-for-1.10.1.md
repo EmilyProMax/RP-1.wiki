@@ -62,6 +62,8 @@ Do **NOT** let CKAN install any "Suggestions", but most recommendations are inde
 
     * TestFlight __or__ TestLite: Both implement engine failures and rated burn times, in slightly different ways. Read [this biased comparison](TestLiteVsTestFlight) and decide which you prefer. Do NOT install both.
 
+    * RCS Build Aid __or__ RCS Build Aid Continued: either should be fine, flip a coin. The original was recently revived, and may or may not now be more advanced than its spinoff
+
 5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.
 
 6. Launch KSP to verify that the game runs.  Go into a new Sandbox or Career mode and just check that nothing looks obviously wrong or explodes.
