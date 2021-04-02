@@ -14,7 +14,7 @@ Also an RP-0 run, Cosmonaut Crash's career has produced an incredible and length
 
 ### ↱ [Gazpachian's RP-1 Career](https://www.youtube.com/playlist?list=PLU7wQ4eJKCc-puwyRFE66f5azc0JoSTU7)
 
-A new and (as of Q4 2019) actively produced series based on getting through the early suborbital rocketry phase as rapidly as possible so you can get on to the good stuff. Based on [this guide](https://pastebin.com/Y3rTQm4g). This is an excellent and brief series for those trying to get their first or second career off the ground.
+A brief series based on getting through the early suborbital rocketry phase as rapidly as possible so you can get on to the good stuff. Based on [this guide](https://pastebin.com/Y3rTQm4g). Many of the aspects of the guide are no longer applicable if playing more recent versions of RP-1 due to major overhauls of the pre-orbit contracts, and the production of the series ended abruptly due to hardware issues. Still, it may provide a beginner to intermediate player with some ideas on how to get through the early progression, but other resources are recommended to supplement your learning with more up to date information.
 
 ### ↱ [Calvin Maclure's RP-1 Career](https://www.youtube.com/channel/UCIOOrx5kJhifM2UxCI7D84Q)
 
