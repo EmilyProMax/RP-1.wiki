@@ -109,15 +109,7 @@ Gone. We don't use them any more.
 Install KSC Switcher. If you already have, clear your input locks using F7.
 
 ### I can't see any continents in Map View or the continents are really hard to see.
-If you are using TUFX, in Map View the Ambient Occlusion feature makes the land really hard to see.  You can fix this by using a profile that doesn't have Ambient Occlusion enabled when in the Map View but swapping manually is annoying.  You can set TUFX to do this automatically by editing the file `GameData\TUFX\TexturesUnlimitedFX.cfg` as follows:
-```
-TUFX_CONFIGURATION
-{
-	name = Default
-	MainMenuProfile = Default-MainMenu
-	MapSceneProfile = Default-Tracking
-}
-```
+If you are using TUFX, in Map View the Ambient Occlusion feature makes the land really hard to see.  You can fix this by using a profile that doesn't have Ambient Occlusion enabled when in the Map View; the built-in Default-Tracking profile is a good choice. This setting is stored in persistent.sfs, so will have to be changed for every new career.
 
 ## §2: First Questions
 ### Why is it so dark?
