@@ -23,7 +23,7 @@ Download CKAN and then point it at your KSP folder. [Here're some instructions i
 You click the checkbox(s) for the mod(s) you want. Then you press the big green "apply changes" button. It will say what mods it's going to install and why. 
 
 ### What if there's an `AD` instead of a checkbox?
-To prevent from overwriting your changes, CKAN will not overwrite a mod folder that you installed/modified manually. If you added or messed with a mod folder it will display `AD` ("Already Downloaded") instead and prevent you from modifying that mod through CKAN.
+To prevent from overwriting your changes, CKAN will not overwrite a mod folder that you installed/modified manually. If you added or messed with a mod folder it will display `AD` ("Auto Detected") instead and prevent you from modifying that mod through CKAN.
 
 ### I have more questions.
 There's a good CKAN wiki. Go read that.
