@@ -53,7 +53,7 @@ _Note: Pay attention when choosing to install a suggested mod.  Have an idea of 
 
 3. Via CKAN, select **Realism Overhaul** if you want to play sandbox, or **Realistic Progression One** if you want to play career.
 4. Press green "Apply changes" button to start installing the selected mods and dependencies. 
-Do **NOT** let CKAN install any "Suggestions", but most recommendations are indeed recommended and should be installed unless you know what you are doing. Do note that some of the recommended mods have to be chosen from 2 options:
+Do **NOT** let CKAN install any "Suggestions", but most "Recommendations" are indeed recommended and should be installed unless you know what you are doing. Do note that some of the recommended mods have to be chosen from 2 options:
 
     * Kerbalism - RealismOverhaul Config __or__ TACLS: Kerbalism has pretty much superseded TACLS for life support purposes, while also adding more aspects like radiation and comfort. It also greatly improves the science system. Thus, Kerbalism is highly recommended, but TACLS is also supported. You have to choose one of these.
  
