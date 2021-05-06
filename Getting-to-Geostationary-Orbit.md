@@ -3,9 +3,11 @@ These instructions are really geared towards early game designs before you have 
 ### General Advice
 * Design your ship from the top down for the delta-V you need for the maneuvers
 * The delta-V numbers used here are approximations from the KSC. The higher your latitude the more you will need. The closer to the equator you are, the less you will need.
-* 1850 m/s to Circularize and Change Inclination at Ap
-* 2500 m/s to enter into Geosynchronous Transfer Orbit
+* 4350 m/s Total Additional dV
+  * 1850 m/s to Circularize and Change Inclination at Ap
+  * 2500 m/s to enter into Geosynchronous Transfer Orbit
 * Normal amount for orbit, recommended budget 9200-9300 m/s
+* 13,650 m/s dV Total
 
 ### Maneuvering guide
 1) Burn due east and enter into the lowest circular orbit that you can. The goal is to get the PE on the equator, but it isn't necessary if your orbit is circular. (9300ish m/s dV)
