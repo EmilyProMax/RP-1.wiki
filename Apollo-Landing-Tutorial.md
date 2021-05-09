@@ -1,3 +1,23 @@
+## Designing a Probe to Soft Land on the Moon
+
+You will want to design the craft from the ending goal (the landing) backwards to the launch vehicle. This means you design the lander, then the braking stage, then the TLI stage, then the launch vehicle. At each stage, you want to make sure you have the right amount of dV for the job of the stage.
+
+Between your Landing Stage and Braking Stage, budgeting for around 2800 should give you plenty for safely landing.
+
+### 1. The Lander
+The amount of delta-V on your lander can vary a lot (depending on your braking stage), and so can your design options. If you want to go with a "caveman" landing, you don't even need landing legs. No matter what you decide to do, there are some things that you will need to make sure you have:
+* Comms Device
+* Power Generation / Storage (30 Days worth for most experiments)
+* Enough delta-V
+* Good enough TWR (Good goal is at least 2 TWR, the higher the better)
+
+### 2. The Braking Stage
+This stage can also vary a lot. A common approach is to use a high TWR solid rocket (or AJ10 stage) to perform the majority of the braking burn before allowing the lander to finish the final descent and touchdown.
+
+More coming soon!
+
+
+
 ## Apollo-style Landing Guide
 
 Written by SRBuchanan on the RO/RP-1 discord.
