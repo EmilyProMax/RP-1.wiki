@@ -2,6 +2,8 @@
 
 _(A blatant propaganda piece by the author of TestLite.)_
 
+# NOTE: This guide was written prior to Test Flight v2.0 which was a major rewrite addressing a lot of the performance issues and other bugs raised.
+
 ## Part failures in Realism Overhaul
 
 RO (and RP-1) limit the scope of part reliability and failure to one thing: engines.  Unlike stock TestFlight configs, which can make fuel tanks leak or antennas fail to deploy, RO only deals in engines either failing to ignite or in some way misbehaving during a burn.
