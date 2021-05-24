@@ -16,7 +16,6 @@
 * __[Recommended Extra Mods](Recommended-Extra-Mods)__
 * [New RP-1 Career Setup](New-Career-Settings)
 * [Proper Care and Feeding of Your Install](Proper-Care-and-Feeding-of-Your-Install)
-* [What mods have RP 0 Configurations?](What-mods-have-RP-0-Configurations)
 
 ### Getting Started
 * __[FAQs](New-FAQs)__
@@ -51,6 +50,7 @@
 
 ### Contribution and Development Notes
 * [Part Browser](./Parts-Browser:-How-to-edit-part-configurations-for-RP1)
+* [Which Mods Have RP0 Configurations?](Which-mods-have-RP0-Configurations)
 * [Entry Cost Modifiers](Entry-Cost-Modifiers)
 * [Procedural Avionics](Procedural-Avionics)
 * ↱ [Spacecraft/Rocket Reference Material](https://drive.google.com/open?id=1GZCJ14twrbjZol7agr3COdfIqzM_4Q1D)
