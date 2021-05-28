@@ -78,8 +78,8 @@ Do **NOT** let CKAN install any "Suggestions", but most "Recommendations" are in
 _NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the specific versions specified below, even if a new version is available, as these are known to work properly together._
 
 * [EVE Redux 1.11.2.1](https://github.com/LGhassen/EnvironmentalVisualEnhancements/releases/tag/1.11.2.1), from release (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
-* [RSSVE 1.9+](https://github.com/KSP-RO/RSSVE/releases/tag/1.9+), from release. You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
-* [Scatterer v0.0723](https://github.com/LGhassen/Scatterer/releases/tag/0.0723), from release.
+* [RSSVE 1.10](https://github.com/KSP-RO/RSSVE/releases/tag/2.1.2), from release. You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
+* [Scatterer v0.0770](https://github.com/LGhassen/Scatterer/releases/tag/0.0770), from release.
 
 * Distant Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
 * PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
@@ -87,7 +87,7 @@ _NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the
     * See also: [TUFX settings tweak](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
     * Don't copy ModuleManager.4.1.3.dll, that is contained in the zip-file. Will conflict with possible newer versions of ModuleManager
 * RSS Correct Ultra High Resolution Unique Galaxy Background CubeMap for the best and most realistic skybox for RSS from here [Skybox KSP forum link](https://forum.kerbalspaceprogram.com/index.php?/topic/166476-rss-correct-ultra-high-resolution-unique-galaxy-background-cubemap/)
-Load with your preferred way of texture replacing (tested with CKAN TextureReplacer install on 1.8)
+Load with your preferred way of texture replacing (tested with CKAN TextureReplacer install on 1.8 - 1.10)
 * AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
 
 ## §3: Next Steps
