@@ -75,7 +75,7 @@ First: make sure you've read the installation guide _CAREFULLY_ and followed it 
 Also, don't assume that everything got installed right--sometimes CKAN rolls installation back without the user noticing. Most of the time, if you can't find a mod in your toolbar, it's because it's simply not installed. Check your GameData folder first.
 
 ### What versions of KSP are supported by RP-1? 
-RP-1 v1.6 supports KSP 1.8.1, and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.7.3 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
+RP-1 v1.8.1 supports KSP 1.10.1, and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.8.1 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
 
 ### How do I properly install a mod from Github? 
 Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link in case you can't find it.
@@ -141,7 +141,7 @@ We used to have a bunch of different parts that were Tank-I, Tank-II, Tank-III, 
 Install [ROEngines](https://github.com/KSP-RO/ROEngines). It's in the mod list.
 
 ### Why is the tech tree full of empty nodes?
-The big blank ones are "blue sky" nodes, representing "pure research". Or, in game terms, shared prerequisites for  multiple downstream branches, with no parts of their own. Those are intended to be blank. Most of the late-tree blank ones are just 'nothing there yet'; chances you'll never get that far.
+The big blank ones are "[blue sky](https://en.wikipedia.org/wiki/Blue_skies_research)" nodes, representing "pure research". Or, in game terms, shared prerequisites for  multiple downstream branches, with no parts of their own. Those are intended to be blank. Most of the late-tree blank ones are just 'nothing there yet'; chances you'll never get that far.
 
 A few mid-tree nodes are blank by default but get some parts from optional mods; unless you feel like hunting some down, they can be treated like unofficial blue-sky nodes.
 
@@ -152,11 +152,11 @@ Your rocket was put into the KCT build queue, which you can see by clicking on t
 Use a launch clamp that has a generator and fuel pump. It'll keep your charge fresh until launch, and it'll keep your [cryogenics](https://en.wikipedia.org/wiki/Cryogenic_fuel) topped off from boiloff on the pad.
 
 ### Where do I get batteries from?
-Electric Charge (EC), can be added to Service Module (SM) tanks.  Procedural Avionics cores have SM tanks built into them as long as your Avionics Utilization (AKA the amount of the part taken up by avionics) is below 100%.  Make the part larger if necessary.
+Electric Charge (EC), can be added to Service Module (SM) tanks.  Procedural Avionics cores have SM tanks built into them as long as your Avionics Utilization (AKA the amount of the part taken up by avionics) is below 100%. The avionics configuration menu will let you add EC to a procedural avionics part.
 
 ## §3: Building Sounding Rockets
 ### Why is my tiny rocket so expensive and takes so long to build?
-You probably didn't [tool your parts](What-is-tooling%3F). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).
+You probably didn't [tool your parts](What-is-tooling%3F). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points). When starting a new game, you want to make sure that you put your starting KCT upgrade point into the VAB so that you can build rockets in months instead of decades.
 
 If you've tooled all your parts and you have a few points in the KCT and your rockets still seem like they're taking forever (more than 6 months is way too long), then either you're using horribly inefficient designs or you're trying to do contracts that you don't have the tech for level. Check out some real-life rocket designs & take note of which engines they used ([this Wikipedia page is a good start](https://en.wikipedia.org/wiki/List_of_United_States_rockets)) or attempt easier contracts while you await better tech.
 
@@ -171,7 +171,7 @@ If you're not using full avionics (you shouldn't be, they're incredibly heavy an
 Other reasons your rocket might not be working:
 * You're not using a high-pressure tank but you are using a pressure-fed engine (of which the Aerobee is one). 
 * There's no fuel in the tank. 
-* You removed the EC of your procedural avionics accidentally
+* You removed the EC of your procedural avionics accidentally.
 
 If you've done those but get vapor-in-the-fuel-line issues, you're suffering from ullage problems. Ullage is the bubble of vapor in the top of a tank of fluid. If you start accelerating backwards (as can happen from drag), your fuel will slosh to the top of your tank and the ullage will move backwards. If that ullage gets fed into your fuel lines, your engine will no longer be lit and you will have a problem. In RO, this is represented as engines not igniting unless the fuel is settled. You can right click on an engine to see the fuel status (eg. unstable, risky, stable), or look at the engine icons in the staging display. Red and orange engines will not ignite as their fuel is not settled.
 
@@ -198,17 +198,17 @@ While you _can_ put sounding payload in service modules, if you're putting sound
 You need about 6000 m/s dV to complete this one. If you need help designing this rocket, follow the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial#fourth-milestone-contract--3000-km-downrange).
 
 ### How do I see how far downrange I am without accepting the contract?
-Open the Mechjeb menu in flight and turn on the Flight Recorder window--it'll say in there.
+Open the Mechjeb menu in flight and turn on the Flight Recorder window - it'll say in there.
 
 ### Why is it so hard to get into orbit?
 ![: I'd generalize this to "If you want to do something your rocket currently can't quite do, just decide which upper stage you can remove guidance from." ](https://media.discordapp.net/attachments/320197886614700033/697879194335707146/unknown.png)
 
-Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account for drag and gravity losses during ascent. One thing that can help a lot is better and lighter tanks. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (Tank I) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. Upgrading from Tank I to Tank II will massively improve your dV. 
+Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account for drag and gravity losses during ascent. One thing that can help a lot is better and lighter tanks. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (conventional ) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. Upgrading your tank materials from `sep-steel` to `sep-al` and beyone will massively improve your dV. By the time you get to orbital rockets, you will probably want to move into integral tanks for even better performance. Take a look at the [tank types wiki page](https://github.com/KSP-RO/RP-0/wiki/Tank-Types) for more information.
 
 Other things that can help is not having to always push heavy avionics around. Using an unguided kick stage (a kick stage is a high-thrust, quick burning stage, such as an Aerobee or vacuum-optimized solid motor) can help you get a lot more dV out of your top stage of your rocket. After your last guided stage burns out, you will coast to a few seconds (~20/30) before apogee. Then, you will point your rocket at the horizon using RCS. To keep the kick stage pointing in the right direction, you will need to spin it up, just like space organizations did historically. Use RCS or small solid motors to spin your whole rocket before igniting your kick stage and releasing it. Hopefully, that will be enough to put your payload into orbit! [This graphic](https://i.redd.it/o1w2wdrde3e31.png) might also help you.
 
 ### How on earth do I afford everything I need to build an orbital rocket?
-After you _accept_ the first orbit milestone, several orbital milestones become available that can be completed at the same time. One of these, the First Scientific Satellite milestone, has a very large advance. You should accept this contract (be aware of the deadline!) and use the advance money to fund your orbital attempts. With a more capable rocket, you can even complete first orbit (FO) and first scientific orbit (FSO) at the same time!
+After you _accept_ the first orbit milestone, several orbital milestones become available that can be completed at the same time. One of these, the First Scientific Satellite milestone, has a very large advance. You should accept this contract (be aware of the deadline!) and use the advance money to fund your orbital attempts. With a more capable rocket, you can even complete first orbit (FO) and first scientific orbit (FSO) at the same time! Note that while a lot of this advance is intended to be invested in KCT upgrade points, make sure that you save enough funds to unlock, tool, and build your orbital rocket. If you are using new engines and tanks, this could be as high as 200,000 funds or so.
 
 ### Can I complete lunar flyby and impactor contracts with the same probe?
 Yes, this is intended. If you miss the moon (like many historical impactors did), you'll get the consolation prize of a flyby.
@@ -234,7 +234,7 @@ Sometimes this happens when using parachutes. Use the edit function of KCT (in t
 You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SPH to check what they are. Tooling all parts will make sure that a 0% edited vehicle is considered 0% edited. This is not intended behavior, and fixing this is on the to-do list.
 
 ### I've heard about airlaunching my planes. How does that work?
-It used to be you had to build a whole airplane to airlaunch your X-Plane, but those times are no more! KCT has a built-in airlaunch capability for vehicles built or recovered via the SPH. 
+It used to be you had to build a whole airplane to airlaunch your X-Plane, but those times are no more! KCT has a built-in airlaunch capability for vehicles built or recovered via the SPH. To simulate an aircraft, launch a regular simulation, and then click on the KCT button to bring up the airlaunch menu.
 
 Step 1: Research some plane nodes to unlock airlaunch tech. Note: despite there being an error in earlier versions that makes it look (falsely) like there is a ~32-35k buy-in cost, airlaunch tech is free and always has been. 
 
