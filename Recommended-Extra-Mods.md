@@ -48,10 +48,6 @@ _Note: you really ought to install all of these if you want the full RP-1 experi
   * For best results, install the Mechjeb PVG Dev version by [going in your CKAN settings](https://github.com/MuMech/MechJeb2#via-ckan) and adding Mechjeb-Dev as a metadata source before installing it.
   * Do read the article in the sidebar. It's clearly-written, quite comprehensive, and is designed to help you use PVG correctly and not ask it to do things it can't or shouldn't do.
 
-* KRASH - Test fly your rockets without using precious time and money to build them. KRASH lets you simulate your designs from the VAB. 
-
-  * __NOTE__: Default simulation prices are far too expensive for RP-1 balance. Either set them to free or copy over the [RP-1 recommendations](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).
-
 ## §2: Essential Parts Mods
 _Note: while none of these are required, the game is balanced around using procedural parts rather than prebuilt ones. Installing at least the first three mods is strongly encouraged. Most of the remainder are new additions by the KSP-RO team for 1.6.1 that make your procedural spacecraft very very pretty looking without having to hunt down myriad conflicting mods._
 
@@ -209,4 +205,5 @@ The following is a list of mods, which, despite being commonly recommended for u
 * RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
-* Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.  
+* Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
+* KRASH - simulations are now handled by KCT (which included in RP-1 from v1.8 onwards). KCT fixes a lot of the problems with KRASH and should have far fewer bugs.
