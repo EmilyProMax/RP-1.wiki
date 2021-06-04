@@ -25,10 +25,6 @@ When you first start RP-1 you have essentially zero infrastructure for construct
 
 Next, open the KCT window, go to Upgrades, then VAB, and **put at least one upgrade point** into the VAB.
 
-### Don't Let KRASH Spend All Your Money
-
-Go into KRASH (on the bottom toolbar in the space center) and either set all costs to free or copy over the settings from the [RP-1 config](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg) into a new custom setting, since those still won't automatically copy over for most players. 
-
 ### Get Ya Parts
 Lastly, enter Mission Control briefly then exit back to the Space Center scene.  (This will cause auto-acceptance and completion of a contract which unlocks all of your starting parts.)
 
