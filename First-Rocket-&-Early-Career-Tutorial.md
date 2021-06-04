@@ -10,7 +10,6 @@ This guide was updated by norcalplanner in November of 2020. Welcome to the newe
 **1. New RP-1 Career Settings**
 * [Selecting a Difficulty Setting](#selecting-a-difficulty-setting)
 * [Choosing a Launch Site & Investing Your KCT Point](#choosing-a-launch-site-and-investing-your-kct-point)
-* [KRASH Settings](#krash-settings)
 * [Accept Your First Contract](#accept-your-first-contract)
 
 **2. [Overview of Early Rocket Archetypes](#overview-of-early-rocket-archetypes)**
@@ -59,9 +58,6 @@ After choosing your new career settings and entering the KSC scene, select the R
 Go into the Tracking Station and select the launch site you wish to use (Brownsville is good for beginners), exit, then pull up the main KCT window and spend your single upgrade point on upgrading the VAB speed to 0.1.  Your first rocket will take years to build if you omit this step.  
 
 ![](https://i.imgur.com/hEagLug.png)
-
-### KRASH Settings
-Before building any rockets, update the KRASH simulation costs from the KSC scene so you don't break the bank when testing your designs.  You can either turn the costs off entirely, or set them to something very low, such as the recommended [RP-1 Config](https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/KRASH_Settings.cfg).  
 
 ### Accept Your First Contract
 Go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 6,000 funds, but we're going to earn a lot more.  _(Note: Players on normal or easy will have larger advances and contract completion payouts.)_  Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
@@ -152,7 +148,7 @@ _Tip: With Kerbalism it's a good idea to turn on all science experiments, includ
 ### Flight Profile and Testing
 We're going to try to reach space on the initial launch.  In contrast to previous versions of RP-1, launch the sounding rocket straight up at first.  Subsequent launches with more powerful engines can be angled a few degrees to the east or west to hit nearby biomes, but this first launch needs every advantage it can get.  Note that precise flight paths aren't as critical with the Kerbalism Science system, since it's no longer possible to gain an experiment's entire value by dipping into a particular biome for a few seconds.  
 
-Now it's time to test your creation.  Save the design, then click the KRASH button to enter a simulation.  If everything works well, your rocket should barely leave the atmosphere.  
+Now it's time to test your creation.  Save the design, then click the "simulate" button in the KCT window to enter a simulation.  If everything works well, your rocket should barely leave the atmosphere.  
 
 ## §4: Building a Rocket
 
