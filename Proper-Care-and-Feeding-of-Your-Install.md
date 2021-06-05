@@ -9,5 +9,6 @@ Once you have a stable install, guard it carefully.  If you choose to upgrade to
 _Note: while the devs are mum about whether getting your RP-1 install up and running is actually a test, there does appear to be a positive correlation between those who can create and troubleshoot their own install, and those who will enjoy and do well in RP-1.  More research is indicated._  
 
 **Using Symbolic links and Github desktop to manage mod folders.**
+
 Example of command line command to create a symbolic link between game data for the install and a Github destop app synced folder.
 ![image of command link example](https://i.imgur.com/kULWCC6.png)
