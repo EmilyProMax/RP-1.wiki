@@ -7,3 +7,7 @@ Therefore, **PLEASE FOLLOW THE RP-1 INSTALLATION INSTRUCTIONS IN THE WIKI TO THE
 Once you have a stable install, guard it carefully.  If you choose to upgrade to the new master versions of RP-1, RO, or any other compatible mod, save the previous mod folder from GameData and hang on to it as a backup until you know for certain that the new version is working.  And save often so you won't lose too much progress if you have to restore from your backups and revert your career to an earlier state. 
 
 _Note: while the devs are mum about whether getting your RP-1 install up and running is actually a test, there does appear to be a positive correlation between those who can create and troubleshoot their own install, and those who will enjoy and do well in RP-1.  More research is indicated._  
+
+**Using Symbolic links and Github desktop to manage mod folders.**
+Example of command line command to create a symbolic link between game data for the install and a Github destop app synced folder.
+![image of command link example](https://i.imgur.com/kULWCC6.png)
