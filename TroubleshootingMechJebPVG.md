@@ -154,7 +154,7 @@ The general recommendation is to restrict yourself to the rocket designs that PV
 If you have to ask about 1.5 stage the answer is going to be "No".  If you can figure it out for yourself, its still very much off-label and may have sharp edges.
 
 
-### Do Not Adjust Staging During Launch
+### Do Not Adjust Staging After Liftoff
 
 A long time ago circa KSP 0.18 the staging used to be fixed in flight, so whatever you setup in the VAB was what you got.  This was later changed so that players could rearrange their staging at will during flight, and lots of absent-minded game players started taking advantage of that.  NASA does not do this, and fiddling with staging dynamically, while the rocket is flying to orbit actually is more like doing brain surgery on a walking patient.  This is by FAR one of the hardest problems to solve in writing real-life guidance algorithms in KSP, and PVG is the 3rd or 4th iteration in trying to accurately do dynamic logical rocket stage tracking.
 
