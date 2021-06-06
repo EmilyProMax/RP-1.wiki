@@ -23,7 +23,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [Your Delta-V Stats Analysis Must Be Correct](#your-delta-v-stats-analysis-must-be-correct)
 * [PVG Must Be Able To Predict The Future And Cannot Read Your Mind](#pvg-must-be-able-to-predict-the-future-and-cannot-read-your-mind)
 * [No Stage And A Half Support](#no-stage-and-a-half-support)
-* [For Best Results Do Not Adjust Staging During Ascent](#for-best-results-do-not-adjust-staging-during-ascent)
+* [DO NOT ADJUST STAGING AFTER LIFTOFF](#do-not-adjust-staging-after-liftoff)
 * [Do Not Abuse the G-Limiter](#do-not-abuse-the-g-limiter)
 
 **5. Diagnosing Issues**
@@ -154,7 +154,7 @@ The general recommendation is to restrict yourself to the rocket designs that PV
 If you have to ask about 1.5 stage the answer is going to be "No".  If you can figure it out for yourself, its still very much off-label and may have sharp edges.
 
 
-### For Best Results Do Not Adjust Staging During Ascent
+### Do Not Adjust Staging During Launch
 
 A long time ago circa KSP 0.18 the staging used to be fixed in flight, so whatever you setup in the VAB was what you got.  This was later changed so that players could rearrange their staging at will during flight, and lots of absent-minded game players started taking advantage of that.  NASA does not do this, and fiddling with staging dynamically, while the rocket is flying to orbit actually is more like doing brain surgery on a walking patient.  This is by FAR one of the hardest problems to solve in writing real-life guidance algorithms in KSP, and PVG is the 3rd or 4th iteration in trying to accurately do dynamic logical rocket stage tracking.
 
@@ -162,7 +162,9 @@ The problem is that when you drag the staging around you're changing the propert
 
 Since PVG consumes the delta-V stats in order to predict the future performance of the rocket, any nonsense numbers, even transiently present in the delta-V window may cause it to hiccup and start producing nonsense guidance.  My STRONG recommendation is to check yo staging on the pad and fix it before enabling PVG.  If you fiddle with it after PVG is running on the pad then enable/disable PVG to reboot it (or Reset Guidance) after fiddling with staging.  If you MUST fiddle with staging on the way to orbit, then pay attention to what PVG's stage analysis plan is telling you, ensure that it still makes sense, DO NOT fiddle with staging during a coast, and you may need to press Reset Guidance after you are done fiddling.
 
-There is probably a next-gen algorithm that should be written which would simply avoid "tracking" staging at all, and would simply reanalyze the rocket on every guidance cycle.  All it would use to bootstrap the next guidance cycle would be the position / velocity / pointing direction splines from the last solution and throw away all the staging information that was last used and start from scratch.  By being optimally dumb about tracking and starting from zero every time, it should be immune to most issues caused by reordering staging problems.  Until that gets written though the stage tracking algorithm is not perfectly robust, and care should be taken to minimize how much strain you place on it by avoiding dynamic rearrangement of staging during flight.
+Note that earlier attempts to support more adjustment of staging during flight have now been completely abandoned.  The problem is largely too hard to solve since many events may or may not happen around staging events, complicated by things like TestFlight failures causing stages that previously had plenty of burntime to go to zero and need to be jettisoned.  MechJeb's pre and post staging delays mean that stages disappearing off the delta-V display and stages being dropped by the staging controller can be on very different ticks.  There is no good sequencing heuristic that can be used to sort out the possible complexity and edge conditions.  After having burned too much of my life on this problem, it is hereby NOTABUG.  If you mess with stages during ascent and it eats your launch that is on you.  If you "feel" that due to KSP being a game that _you_ "should" be able to do that, you're welcome to write your own launch optimizer and stop being entitled, I am done with that problem.
+
+Note that rearranging stages on the pad, in the flight scene before PVG is ever running will be fine, nothing is happening.  If PVG is running on the pad it may mess up, but Reset Guidance should fix it, or just disabling and reenabling.  Reset Guidance should work after you rearrange stages on the way to orbit, but it may not prevent the optimizer from submitting a bad solution and causing your rocket to flip and explode, etc.  No warranty.
 
 ### Do Not Abuse the G-Limiter
 
