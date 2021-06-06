@@ -61,7 +61,7 @@ Do **NOT** let CKAN install any "Suggestions", but most "Recommendations" are in
 
     * Ven's Stock Revamp __or__ ReStock: Both mods change the models of stock parts. This is pretty much a matter of preference. Just do not install both, and make sure you do not remove Ven's Core and Ven's New Parts.
 
-    * TestFlight __or__ TestLite: Both implement engine failures and rated burn times, in slightly different ways. Read [this biased comparison](TestLiteVsTestFlight) and decide which you prefer. Do NOT install both.
+    * TestFlight __or__ TestLite: Both implement engine failures and rated burn times, in slightly different ways. The difference is small enough that both can be considered equivalent.
 
     * RCS Build Aid __or__ RCS Build Aid Continued: either should be fine, flip a coin. The original was recently revived, and may or may not now be more advanced than its spinoff
 
