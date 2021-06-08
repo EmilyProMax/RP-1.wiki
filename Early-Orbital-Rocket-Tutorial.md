@@ -71,7 +71,7 @@ _Note: If you have ROTanks installed, you can also use a single 2.5m diameter in
 ![](https://i.imgur.com/S21dd5F.png)
 _Figure 8 - On Pad w/ MechJeb PVG Settings_
 
-Enter Krash or KCTSim to test the rocket.  You can use [MechJeb PVG](https://github.com/KSP-RO/RP-0/wiki/TroubleshootingMechJebPVG) with this design, but be sure to deselect the "Omit Coast" box.  You may also wish to deselect the "Autostage" box if your second stage ignites prior to leaving the atmosphere, and stage your rocket manually.  A booster pitch start around 25 or 30 m/s using 0.5 deg/s should work well.  Note that the latter half of the first stage burn will have very high TWR, so don't flatten out too much if it looks like the nose fairings are going to burn off.
+Enter KCTSim to test the rocket.  You can use [MechJeb PVG](https://github.com/KSP-RO/RP-0/wiki/TroubleshootingMechJebPVG) with this design, but be sure to deselect the "Omit Coast" box.  You may also wish to deselect the "Autostage" box if your second stage ignites prior to leaving the atmosphere, and stage your rocket manually.  A booster pitch start around 25 or 30 m/s using 0.5 deg/s should work well.  Note that the latter half of the first stage burn will have very high TWR, so don't flatten out too much if it looks like the nose fairings are going to burn off.
 
 ![](https://i.imgur.com/lyHe0qq.png)
 _Figure 9 - Ascent_
