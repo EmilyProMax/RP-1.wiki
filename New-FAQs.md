@@ -297,7 +297,7 @@ Make sure you've trained them first. You'll need to do proficiency training firs
 That's Waypoint Manager. It's useless with Principia and not super useful anyways. Removing it will get rid of the spam and likely bump up your FPS a good deal too.
 
 ### How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.
-You can empty the fuel tanks to reduce its mass so you can simulate it in KRASH and then wait for the simulated fuel clamps to fill it back up again. Note that doing this outside of KRASH to get around pad mass limits _**is an exploit**_. At the end of the day, nobody but you is watching to make sure you don't cheat, but if you wanted things to be easy, why would you be playing RP-1?
+This used to be an issue when KRASH was used for simulations.  With simulations being reincorporated into KCT, this is no longer an issue.  You can simulate a rocket of any size, but won't be able to launch it for real until you have a pad that's large enough.
 
 ### Why does KSP freeze and/or crash when I try to reroot parts in the VAB?
 Never reroot radially attached procedural parts!
