@@ -54,10 +54,8 @@ _Note: Pay attention when choosing to install a suggested mod.  Have an idea of 
 3. Via CKAN, select **Realism Overhaul** if you want to play sandbox, or **Realistic Progression One** if you want to play career.
 4. Press green "Apply changes" button to start installing the selected mods and dependencies. 
 Do **NOT** let CKAN install any "Suggestions", but most "Recommendations" are indeed recommended and should be installed unless you know what you are doing. Do note that some of the recommended mods have to be chosen from 2 options:
-
-    * Kerbalism - RealismOverhaul Config __or__ TACLS: Kerbalism has pretty much superseded TACLS for life support purposes, while also adding more aspects like radiation and comfort. It also greatly improves the science system. Thus, Kerbalism is highly recommended, but TACLS is also supported. You have to choose one of these.
  
-    * RealAntennas __or__ RemoteTech: Similarly, RealAntennas was created more recently than RT and is the preferred communications mod. It integrates well with Kerbalism and has a much more realistic model of transmission power and antenna gain. By design it does not include signal delay or a flight computer though, RT is also still supported. When installing RealAntennas, you will be prompted to choose a version of KSPBurst - either the full version (just KSPBurst) or KSPBurst lite. You are *strongly* advised to choose the full version, as that greatly improves performance.
+    * When installing RealAntennas, you will be prompted to choose a version of KSPBurst - either the full version (just KSPBurst) or KSPBurst lite. **Choose the full version**, as that greatly improves performance.
 
     * Ven's Stock Revamp __or__ ReStock: Both mods change the models of stock parts. This is pretty much a matter of preference. Just do not install both, and make sure you do not remove Ven's Core and Ven's New Parts.
 
