@@ -40,9 +40,9 @@
 
 Sources: https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodyScienceParams.cfg[BodyScienceParams.cfg] as of RP-0 v0.47 for science values and RSS v10.6.2 configs for boundaries
 ```
- Ariel	1	 Plains
- Ariel	2	 Chasmata
- Ariel	3	 Craters
+ Ariel	    1	 Plains
+ Ariel	    2	 Chasmata
+ Ariel	    3	 Craters
  Callisto	1	 Lowlands
  Callisto	2	 Cratered Midlands
  Callisto	3	 Cratered Highlands
@@ -52,60 +52,60 @@ Sources: https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodySc
  Callisto	7	 Old Craters
  Callisto	8	 Poles
  Callisto	9	 _Height
- Ceres	1	 White Spots
- Ceres	2	 Occator Crater
- Ceres	3	 Kerwan Plain
- Ceres	4	 Highlands
- Ceres	5	 Midlands
- Ceres	6	 Lowlands
- Ceres	7	 Zadeni Crater
- Ceres	8	 Urvara Crater
- Ceres	9	 Yalode Crater
- Ceres	10	 Highest Points
- Ceres	11	 Haulani Crater
- Charon	1	 Surface
- Charon	2	 Mordor Macula
- Charon	3	 Serenity Chasma
- Charon	4	 Alice Crater
- Charon	5	 Gallifrey Macula
- Charon	6	 Ripley Crater
- Charon	7	 Nasreddin Crater
- Charon	8	 Macross Chasma
- Charon	9	 Butler Mons
- Charon	10	 Argo Chasma
- Charon	11	 Kaguya-Hime Crater
- Charon	12	 Kubrick Mons
- Charon	13	 Vulcan Planum
- Deimos	1	 Craters
- Deimos	2	 Highlands
- Deimos	3	 Lowlands
- Dione	1	 Flatlands
- Dione	2	 Northern Polar Region
- Dione	3	 Southern Polar Region
- Dione	4	 Scarred Region
- Dione	5	 Crater
- Dione	6	 Ridge
- Earth	1	 Shores
- Earth	2	 Grasslands
- Earth	3	 Tundra
- Earth	4	 Mountains
- Earth	5	 Desert
- Earth	6	 Tropics
- Earth	7	 Ice Caps
- Earth	8	 Water
- Earth	9	 Taiga
- Earth	10	 Forest
- Earth	11	 Savanna
+ Ceres	    1	 White Spots
+ Ceres	    2	 Occator Crater
+ Ceres	    3	 Kerwan Plain
+ Ceres	    4	 Highlands
+ Ceres	    5	 Midlands
+ Ceres	    6	 Lowlands
+ Ceres	    7	 Zadeni Crater
+ Ceres	    8	 Urvara Crater
+ Ceres	    9	 Yalode Crater
+ Ceres	   10	 Highest Points
+ Ceres	   11	 Haulani Crater
+ Charon	    1	 Surface
+ Charon	    2	 Mordor Macula
+ Charon	    3	 Serenity Chasma
+ Charon	    4	 Alice Crater
+ Charon	    5	 Gallifrey Macula
+ Charon	    6	 Ripley Crater
+ Charon	    7	 Nasreddin Crater
+ Charon	    8	 Macross Chasma
+ Charon	    9	 Butler Mons
+ Charon	   10	 Argo Chasma
+ Charon	   11	 Kaguya-Hime Crater
+ Charon	   12	 Kubrick Mons
+ Charon	   13	 Vulcan Planum
+ Deimos	    1	 Craters
+ Deimos	    2	 Highlands
+ Deimos	    3	 Lowlands
+ Dione	    1	 Flatlands
+ Dione	    2	 Northern Polar Region
+ Dione	    3	 Southern Polar Region
+ Dione	    4	 Scarred Region
+ Dione	    5	 Crater
+ Dione	    6	 Ridge
+ Earth	    1	 Shores
+ Earth	    2	 Grasslands
+ Earth	    3	 Tundra
+ Earth	    4	 Mountains
+ Earth	    5	 Desert
+ Earth	    6	 Tropics
+ Earth	    7	 Ice Caps
+ Earth	    8 	 Water
+ Earth	    9	 Taiga
+ Earth	   10	 Forest
+ Earth	   11	 Savanna
  Enceladus	1	 Flatlands
  Enceladus	2	 Northern Polar Region
  Enceladus	3	 Southern Polar Region
  Enceladus	4	 Craterous
- Europa	1	 Ridged Plains
- Europa	2	 Argadnel Regio
- Europa	3	 Chaotic Plains
- Europa	4	 Crosscut Plains
- Europa	5	 Lineaments
- Europa	6	 Craters
+ Europa	    1	 Ridged Plains
+ Europa	    2	 Argadnel Regio
+ Europa	    3	 Chaotic Plains
+ Europa	    4	 Crosscut Plains
+ Europa	    5	 Lineaments
+ Europa	    6	 Craters
  Ganymede	1	 Lowlands
  Ganymede	2	 Midlands
  Ganymede	3	 Highlands
@@ -120,29 +120,29 @@ Sources: https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodySc
  Iapetus	4	 Crater
  Iapetus	5	 Turgis
  Iapetus	6	 Central Bulge
- Io	1	 Lowlands
- Io	2	 Midlands
- Io	3	 Highlands
- Io	4	 Pyroclastic Wastes
- Io	5	 Volcanic Snows
- Io	6	 Volcanic Flows
- Io	7	 Volcanic Hotspots
+ Io	        1	 Lowlands
+ Io	        2	 Midlands
+ Io	        3	 Highlands
+ Io	        4	 Pyroclastic Wastes
+ Io	        5	 Volcanic Snows
+ Io	        6	 Volcanic Flows
+ Io	        7	 Volcanic Hotspots
  Jupiter	1	 Great Red Spot
  Jupiter	2	 Equatorial Bands
  Jupiter	3	 South Temperate Bands
  Jupiter	4	 South Polar Bands
  Jupiter	5	 North Temperate Bands
  Jupiter	6	 North Polar Bands
- Mars	1	 Olympus Mons
- Mars	2	 Valles Marineris
- Mars	3	 Arean Mountains
- Mars	4	 Arean Canyons
- Mars	5	 North Ice Cap
- Mars	6	 South Ice Cap
- Mars	7	 Major Craters
- Mars	8	 Highlands
- Mars	9	 Midlands
- Mars	10	 Lowlands
+ Mars	    1	 Olympus Mons
+ Mars	    2	 Valles Marineris
+ Mars	    3	 Arean Mountains
+ Mars	    4	 Arean Canyons
+ Mars	    5	 North Ice Cap
+ Mars	    6	 South Ice Cap
+ Mars	    7	 Major Craters
+ Mars	    8	 Highlands
+ Mars	    9	 Midlands
+ Mars	   10	 Lowlands
  Mercury	1	 Lowlands
  Mercury	2	 Midlands
  Mercury	3	 Highlands
@@ -151,12 +151,12 @@ Sources: https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodySc
  Mercury	6	 Planitia
  Mercury	7	 Old Craters
  Mercury	8	 Young Craters
- Mimas	1	 Lowlands
- Mimas	2	 Northern Polar Region
- Mimas	3	 Southern Polar Region
- Mimas	4	 Herschel
- Mimas	5	 Crater
- Mimas	6	 Herschel Peak
+ Mimas	    1	 Lowlands
+ Mimas	    2	 Northern Polar Region
+ Mimas	    3	 Southern Polar Region
+ Mimas	    4	 Herschel
+ Mimas	    5	 Crater
+ Mimas	    6	 Herschel Peak
  Miranda	1	 Regio
  Miranda	2	 Craters
  Miranda	3	 Coronae
@@ -169,55 +169,55 @@ Sources: https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodySc
  Neptune	4	 Equatorial Bands
  Neptune	5	 South Temperate Bands
  Neptune	6	 South Polar Bands
- Oberon	1	 Plains
- Oberon	2	 Chasmata
- Oberon	3	 Craters
- Oberon	4	 Hamlet Crater
- Phobos	1	 Minor Craters
- Phobos	2	 Major Craters
- Phobos	3	 Stickney Crater
- Phobos	4	 Grooves
- Phobos	5	 Highlands
- Phobos	6	 Midlands
- Phobos	7	 Lowlands
- Pluto	1	 Surface
- Pluto	2	 al-Idrisi Montes
- Pluto	3	 Zheng He Montes
- Pluto	4	 Baré Montes
- Pluto	5	 Hillary Montes
- Pluto	6	 Norgay Montes
- Pluto	7	 Sputnik Planum
- Pluto	8	 Burney Crater
- Pluto	9	 Simonelli Crater
- Pluto	10	 Guest Crater
- Pluto	11	 Harrington Crater
- Pluto	12	 Elliot Crater
- Pluto	13	 K. Edgeworth Crater
- Pluto	14	 Oort Crater
- Pluto	15	 Tartarus Dorsa
- Pluto	16	 Hayabusa Terra
- Pluto	17	 Pioneer Terra
- Pluto	18	 Voyager Terra
- Pluto	19	 Viking Terra
- Pluto	20	 Venera Terra
- Rhea	1	 Flatlands
- Rhea	2	 Northern Polar Region
- Rhea	3	 Southern Polar Region
- Rhea	4	 Craterous
- Saturn	1	 North Pole Storms
- Saturn	2	 North Temperate Bands
- Saturn	3	 North Equatorial Bands
- Saturn	4	 Equatorial Bands
- Saturn	5	 South Equatorial Bands
- Saturn	6	 South Temperate Bands
- Saturn	7	 South Pole Storms
- Sun	1	 The Sun
- Tethys	1	 Flatlands
- Tethys	2	 Northern Polar Region
- Tethys	3	 Southern Polar Region
- Tethys	4	 Odysseus
- Tethys	5	 Ithaca Chasma
- Tethys	6	 Craterous
+ Oberon	    1	 Plains
+ Oberon	    2	 Chasmata
+ Oberon	    3	 Craters
+ Oberon	    4	 Hamlet Crater
+ Phobos	    1	 Minor Craters
+ Phobos	    2	 Major Craters
+ Phobos	    3	 Stickney Crater
+ Phobos	    4	 Grooves
+ Phobos	    5	 Highlands
+ Phobos	    6	 Midlands
+ Phobos	    7	 Lowlands
+ Pluto	    1	 Surface
+ Pluto	    2	 al-Idrisi Montes
+ Pluto	    3	 Zheng He Montes
+ Pluto	    4	 Baré Montes
+ Pluto	    5	 Hillary Montes
+ Pluto	    6	 Norgay Montes
+ Pluto	    7	 Sputnik Planum
+ Pluto	    8	 Burney Crater
+ Pluto	    9	 Simonelli Crater
+ Pluto	   10	 Guest Crater
+ Pluto	   11	 Harrington Crater
+ Pluto	   12	 Elliot Crater
+ Pluto	   13	 K. Edgeworth Crater
+ Pluto	   14	 Oort Crater
+ Pluto	   15	 Tartarus Dorsa
+ Pluto	   16	 Hayabusa Terra
+ Pluto	   17	 Pioneer Terra
+ Pluto	   18	 Voyager Terra
+ Pluto	   19	 Viking Terra
+ Pluto	   20	 Venera Terra
+ Rhea	    1	 Flatlands
+ Rhea	    2	 Northern Polar Region
+ Rhea	    3	 Southern Polar Region
+ Rhea	    4	 Craterous
+ Saturn	    1	 North Pole Storms
+ Saturn	    2	 North Temperate Bands
+ Saturn	    3	 North Equatorial Bands
+ Saturn	    4	 Equatorial Bands
+ Saturn	    5	 South Equatorial Bands
+ Saturn	    6	 South Temperate Bands
+ Saturn	    7	 South Pole Storms
+ Sun	    1	 The Sun
+ Tethys	    1	 Flatlands
+ Tethys	    2	 Northern Polar Region
+ Tethys	    3	 Southern Polar Region
+ Tethys	    4	 Odysseus
+ Tethys	    5	 Ithaca Chasma
+ Tethys	    6	 Craterous
  The Moon	1	 Lowlands
  The Moon	2	 Midlands
  The Moon	3	 Highlands
@@ -235,54 +235,54 @@ Sources: https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodySc
  The Moon	15	 Mare Nectaris
  The Moon	16	 Mare Frigoris
  The Moon	17	 Mare Crisium
- Titan	1	 Lowlands
- Titan	2	 Midlands
- Titan	3	 Highlands
- Titan	4	 Shores
- Titan	5	 Seas
- Titan	6	 Canyons
- Titan	7	 Poles
- Titania	1	 Gertrude Crater
- Titania	2	 Crater
- Titania	3	 Messina Chasmata
- Titania	4	 Ursula Crater
- Titania	5	 South Pole
- Titania	6	 North Pole
- Titania	7	 Midlands
- Triton	1	 Flatlands
- Triton	2	 Northern Polar Region
- Triton	3	 Southern Polar Region
- Umbriel	1	 North Crater
- Umbriel	2	 Midlands
- Umbriel	3	 Northpole
- Umbriel	4	 Southpole
- Umbriel	5	 Small Crater
- Uranus	1	 North Polar Bands
- Uranus	2	 North Temperate Bands
- Uranus	3	 North Equatorial Bands
- Uranus	4	 Equatorial Bands
- Uranus	5	 South Temperate Bands
- Uranus	6	 South Polar Bands
- Venus	1	 Mountains
- Venus	2	 Canyons
- Venus	3	 Lakshmi Planum
- Venus	4	 Fortuna Tessera
- Venus	5	 Volcanic Rise
- Venus	6	 Highlands
- Venus	7	 Midlands
- Venus	8	 Lowlands
- Vesta	1	 Marcia
- Vesta	2	 Calpurnia crater
- Vesta	3	 Minucia Crater
- Vesta	4	 Vestalia Terra
- Vesta	5	 Feralia Planitia
- Vesta	6	 Saturnalia Fossae
- Vesta	7	 Divalia Fossae
- Vesta	8	 Albana Crater
- Vesta	9	 Pomponia Crater
- Vesta	10	 Parentatio Rupes
- Vesta	11	 Rheasilvia
- Vesta	12	 South Craters
- Vesta	13	 North Pole
- Vesta	14	 Midlands
+ Titan	     1	 Lowlands
+ Titan	     2	 Midlands
+ Titan	     3	 Highlands
+ Titan	     4	 Shores
+ Titan	     5	 Seas
+ Titan	     6	 Canyons
+ Titan	     7	 Poles
+ Titania	 1	 Gertrude Crater
+ Titania	 2	 Crater
+ Titania	 3	 Messina Chasmata
+ Titania	 4	 Ursula Crater
+ Titania	 5	 South Pole
+ Titania	 6	 North Pole
+ Titania	 7	 Midlands
+ Triton	     1	 Flatlands
+ Triton	     2 	 Northern Polar Region
+ Triton	     3	 Southern Polar Region
+ Umbriel	 1	 North Crater
+ Umbriel	 2	 Midlands
+ Umbriel	 3	 Northpole
+ Umbriel	 4	 Southpole
+ Umbriel	 5	 Small Crater
+ Uranus	     1	 North Polar Bands
+ Uranus	     2	 North Temperate Bands
+ Uranus	     3	 North Equatorial Bands
+ Uranus	     4	 Equatorial Bands
+ Uranus	     5	 South Temperate Bands
+ Uranus	     6	 South Polar Bands
+ Venus	     1	 Mountains
+ Venus	     2	 Canyons
+ Venus	     3	 Lakshmi Planum
+ Venus	     4	 Fortuna Tessera
+ Venus	     5	 Volcanic Rise
+ Venus	     6	 Highlands
+ Venus	     7	 Midlands
+ Venus	     8	 Lowlands
+ Vesta	     1	 Marcia
+ Vesta	     2	 Calpurnia crater
+ Vesta	     3	 Minucia Crater
+ Vesta	     4	 Vestalia Terra
+ Vesta	     5	 Feralia Planitia
+ Vesta	     6	 Saturnalia Fossae
+ Vesta	     7	 Divalia Fossae
+ Vesta	     8	 Albana Crater
+ Vesta	     9	 Pomponia Crater
+ Vesta	    10	 Parentatio Rupes
+ Vesta	    11	 Rheasilvia
+ Vesta	    12	 South Craters
+ Vesta	    13	 North Pole
+ Vesta	    14	 Midlands
 ```
