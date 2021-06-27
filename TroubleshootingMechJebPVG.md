@@ -27,6 +27,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [Do Not Abuse the G-Limiter](#do-not-abuse-the-g-limiter)
 
 **5. Diagnosing Issues**
+* [Garbage In, Garbage Out]
 * [My Rocket Went Way Over My Apoapsis: Not A Problem]
 * [My Rocket Is Burning Down: Not A Problem]
 * [Excessive Short-Burning Boosters Causing Transition to Guidance too Early](#excessive-short-burning-boosters-causing-transition-to-guidance-too-early)
@@ -176,6 +177,10 @@ The implementation is simply that the g-limiter will act like a loss-of-thrust f
 The min throttle setting can be used to prevent the g-limiter from throttling down the engine beyond the min thrust limit and shutting down the engine.  Note that the zero of the throttle is not zero thrust, but relative to the minthrottle/maxthrottle range, so a minthrottle of 5% or so should always be used to prevent engine shutdown.
 
 ## §5: Diagnosing Issues
+
+### Garbage In, Garbage Out
+
+The fundamental rule of PVG is Garbage In, Garbage Out, and you are part of that system.  You cannot be garbage and assume that it'll work well.  If you can't conceptualize aerodynamics physics at all, if you don't understand that you need to watch your delta-V readouts and the PVG display, if you can't manage to tune your coast phases, or if you fiddle with your stages after you launch then you will not achieve good results.
 
 ### My Rocket Went Way Over My Apoapsis: Not A Problem
 
