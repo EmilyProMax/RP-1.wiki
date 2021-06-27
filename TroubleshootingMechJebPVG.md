@@ -27,7 +27,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [Do Not Abuse the G-Limiter](#do-not-abuse-the-g-limiter)
 
 **5. Diagnosing Issues**
-* [Garbage In, Garbage Out]
+* [Garbage In, Garbage Out](#garbage-in-garbage-out)
 * [My Rocket Went Way Over My Apoapsis: Not A Problem]
 * [My Rocket Is Burning Down: Not A Problem]
 * [Excessive Short-Burning Boosters Causing Transition to Guidance too Early](#excessive-short-burning-boosters-causing-transition-to-guidance-too-early)
