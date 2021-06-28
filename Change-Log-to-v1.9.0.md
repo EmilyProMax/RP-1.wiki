@@ -1,16 +1,15 @@
 RP-1 v1.9.0 for KSP 
 
 # Major Updates:
-*	Integral Kerbal Construction Time (KCT) functionality and VAB/SPH simulation replacing separate KCT and KRASH.
-
-* 	System configuration check boxes in “Settings” allowing disable of mission and proficiency training separately and disabling crew retirement. (please reduce reward levels slightly).
 
 * 	Integrate changes to Realism Overhaul.
+[RO 13.1.0](https://github.com/KSP-RO/RealismOverhaul/wiki/Change--Log-to-v13.1)
 	
 * 	Avionics will not stack!
 
 # Updates:
-* Large numbers of Entry Cost Modifiers (ECM), these are the entry costs and reductions for previously purchased and relevant items. 
+*	Integral Kerbal Construction Time (KCT) functionality and VAB/SPH simulation replacing separate KCT and KRASH updates and fixes
+*	Large numbers of Entry Cost Modifiers (ECM), these are the entry costs and reductions for previously purchased and relevant items. 
 * 	Updates to SCANSat contracts
 * 	Add more support for ROTanks, ReDIRECT, ROEngines, ROSolar, 
 * 	Un-pressurized cockpits have unconscious/death meter that is affected by altitude above limiting altitude.
@@ -72,9 +71,10 @@ RP-1 v1.9.0 for KSP
 * 	Clean up of how training works and excluding some parts.
 * 	Change heat shield items to use new RO heating limits
 * 	Fixed some gitignores
+* 	fixes to requiring control for more flights such as 50 seconds needed for distance/downrange.
 
 # Control Documents:
-* Kerbalism science data spreadsheet.
+* 	Kerbalism science data spreadsheet.
 * 	Milestone flow chart	
 
 # Contributors: 
