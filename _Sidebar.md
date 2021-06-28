@@ -57,3 +57,4 @@
 * ↱ [How to Configure Real Plume](https://www.youtube.com/watch?v=sNJubaaMTTE&list=PLwyb5lABjgUOk8srj5kA5FrWU7Fpa72vC&index=2)
 * ↱ [KCT Wiki](https://github.com/magico13/KCT/wiki)
 *[RO 13.0 Patch notes, delete this link when released](https://github.com/KSP-RO/RP-0/wiki/Change-Log-to-v1.9.0)
+*[RP-1 1.9.0 Patch notes, Delete this link when released](https://github.com/KSP-RO/RP-0/wiki/Change-Log-to-v1.9.0)
