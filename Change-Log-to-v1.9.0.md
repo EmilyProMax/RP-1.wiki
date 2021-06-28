@@ -1,12 +1,12 @@
 RP-1 v1.9.0 for KSP 
 
 # Major Updates:
-	* Integral Kerbal Construction Time (KCT) functionality and VAB/SPH simulation replacing separate KCT and KRASH.
+*	Integral Kerbal Construction Time (KCT) functionality and VAB/SPH simulation replacing separate KCT and KRASH.
 
 * 	System configuration check boxes in “Settings” allowing disable of mission and proficiency training separately and disabling crew retirement. (please reduce reward levels slightly).
 
 * 	Integrate changes to Realism Overhaul.
-* 	
+	
 * 	Avionics will not stack!
 
 # Updates:
