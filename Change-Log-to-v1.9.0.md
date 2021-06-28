@@ -72,6 +72,7 @@ RP-1 v1.9.0 for KSP
 * 	Change heat shield items to use new RO heating limits
 * 	Fixed some gitignores
 * 	fixes to requiring control for more flights such as 50 seconds needed for distance/downrange.
+* 	System configuration check boxes in “Settings” allowing disable of mission and proficiency training separately and disabling crew retirement. (please reduce reward levels slightly).
 
 # Control Documents:
 * 	Kerbalism science data spreadsheet.
