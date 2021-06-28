@@ -2,12 +2,11 @@
 
 ***
 
-Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.10.1. 
+Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.12.x
 
 RSS/RO/RP-1 is complex and fragile. __Please carefully read and follow every word of this detailed guide.__ 
 
 Not following this guide to the letter will break things and make you very frustrated. Following this guide is also a requirement to ask for support.
-_This 1.10.1 guide should also work with 1.11.x with additional setting to show that version in CKAN, your mileage may vary..._
 
 ### Table of Contents
 
@@ -31,20 +30,20 @@ _Note: These are the issues you will encounter if you follow this guide exactly.
 
 * Scatterer doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
 * If your game freezes right before loading the main menu just close it and launch again.
-* During startup, there will be a warning about DeadlyReentry not being compatible with 1.10. Ignore it.
+* During startup, there will be a warning about DeadlyReentry not being compatible with 1.12. Ignore it.
 * Using SCANsat v20+ will cause extreme memory usage, often in excess of 32 GB. This can be resolved by going to SCANSat/PluginData/Settings.cfg, and setting "VisibleMapsActive = False"
 * If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues)
 * The Toroidal and Radial tanks from ROTanks have some [texture issues](https://github.com/KSP-RO/ROTanks/issues/43).
 
 ## §1: Main Installation Instructions
 
-_Note: This is a guide for **KSP 1.10.1**. If you wish to install on a different version, you will need a different guide._
+_Note: This is a guide for **KSP 1.12.1**. If you wish to install on a different version, you will need a different guide._
 
 ### Preparing for Installation
 
-1. Install a new copy of KSP 1.10.1. Do not try to install on top of your old modded KSP. 
+1. Install a new copy of KSP 1.12.x. Do not try to install on top of your old modded KSP. 
     * **NOTE**: If this is a Steam controlled copy rename or move the game directory (in `Steam/steamapps/common/`) so that Steam cannot find your modded installation and attempt to overwrite or change it.
-2. Install [CKAN](https://github.com/KSP-CKAN/CKAN/releases) and point it at your new KSP 1.10.1 installation.
+2. Install [CKAN](https://github.com/KSP-CKAN/CKAN/releases) and point it at your new KSP 1.12.1 installation.
     * Go into Settings in the top left corner and click "Compatible KSP versions". Make sure to add a checkmark for 1.8 and 1.9 versions.
     * If you don't know how to install or use CKAN, read [CKAN 101](CKAN-101).
     * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. 
@@ -81,7 +80,7 @@ Do **NOT** let CKAN install any "Suggestions", but most "Recommendations" are in
 _NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the specific versions specified below, even if a new version is available, as these are known to work properly together._
 
 * [EVE Redux 1.11.2.1](https://github.com/LGhassen/EnvironmentalVisualEnhancements/releases/tag/1.11.2.1), from release (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
-* [RSSVE 1.10](https://github.com/KSP-RO/RSSVE/releases/tag/2.1.3), from release. You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
+* [RSSVE 1.12](https://github.com/KSP-RO/RSSVE/releases/tag/2.1.3), from release. You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
 * [Scatterer v0.0770](https://github.com/LGhassen/Scatterer/releases/tag/0.0770), from release.
 
 * Distant Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
@@ -90,7 +89,7 @@ _NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the
     * See also: [TUFX settings tweak](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
     * Don't copy ModuleManager.4.1.3.dll, that is contained in the zip-file. Will conflict with possible newer versions of ModuleManager
 * RSS Correct Ultra High Resolution Unique Galaxy Background CubeMap for the best and most realistic skybox for RSS from here [Skybox KSP forum link](https://forum.kerbalspaceprogram.com/index.php?/topic/166476-rss-correct-ultra-high-resolution-unique-galaxy-background-cubemap/)
-Load with your preferred way of texture replacing (tested with CKAN TextureReplacer install on 1.8 - 1.10)
+Load with your preferred way of texture replacing (tested with CKAN TextureReplacer install on 1.8 - 1.12)
 * AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
 
 ## §3: Next Steps
