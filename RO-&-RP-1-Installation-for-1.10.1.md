@@ -74,6 +74,9 @@ Do **NOT** let CKAN install any "Suggestions", but most "Recommendations" are in
     * __NOTE__: Principia and Persistent Rotation conflict, as Principia provides & implements a more realistic model for rotation during timewarp.
 
 ### Optional Visual & Sound Mods
+
+**RSSVE can be installed via CKAN, make sure to select either Low Resolution or High Resolution packages.**
+
 _NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the specific versions specified below, even if a new version is available, as these are known to work properly together._
 
 * [EVE Redux 1.11.2.1](https://github.com/LGhassen/EnvironmentalVisualEnhancements/releases/tag/1.11.2.1), from release (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
