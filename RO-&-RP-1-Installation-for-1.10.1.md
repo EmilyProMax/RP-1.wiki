@@ -3,7 +3,6 @@ Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.10.1.
 RSS/RO/RP-1 is complex and fragile. __Please carefully read and follow every word of this detailed guide.__ 
 
 Not following this guide to the letter will break things and make you very frustrated. Following this guide is also a requirement to ask for support.
-_This 1.10.1 guide should also work with 1.11.x with additional setting to show that version in CKAN, your mileage may vary..._
 
 ### Table of Contents
 
