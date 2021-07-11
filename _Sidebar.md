@@ -43,6 +43,7 @@
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
 * [Principia Videos](https://github.com/KSP-RO/RP-0/wiki/Principia-Video-Guides)
 * ↱ [kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)
+* [Space High/Low Science Body Information](https://github.com/KSP-RO/RP-0/wiki/Science-Body-Information)
 
 ### RP-1 v1.1 (KSP v1.3.1)
 * [Installation](RP-1-v1.1-Installation-Instructions)
