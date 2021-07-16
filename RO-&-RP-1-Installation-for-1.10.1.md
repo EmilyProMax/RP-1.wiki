@@ -54,6 +54,8 @@ _Note: Pay attention when choosing to install a suggested mod.  Have an idea of 
 3. Via CKAN, select **Realism Overhaul** if you want to play sandbox, or **Realistic Progression One** if you want to play career.
 4. Press green "Apply changes" button to start installing the selected mods and dependencies. 
 Do **NOT** let CKAN install any "Suggestions", but most "Recommendations" are indeed recommended and should be installed unless you know what you are doing. Do note that some of the recommended mods have to be chosen from 2 options:
+
+    * `MechJeb 2 2.11.0.0` will be selected by default. Uncheck it and instead select `MechJeb 2 - DEV RELEASE` right below it for the latest MJ updates.
  
     * When installing RealAntennas, you will be prompted to choose a version of KSPBurst - either the full version (just KSPBurst) or KSPBurst lite. **Choose the full version**, as that greatly improves performance.
 
