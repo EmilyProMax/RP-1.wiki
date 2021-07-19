@@ -24,9 +24,8 @@ Not following this guide to the letter will break things and make you very frust
 ## Disclaimer: Known Issues
 _Note: These are the issues you will encounter if you follow this guide exactly. They are mostly harmless._
 
-* Scatterer doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
-* If your game freezes right before loading the main menu just close it and launch again.
-* During startup, there will be a warning about DeadlyReentry not being compatible with 1.10. Ignore it.
+* EVE doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
+* If your game freezes right before loading the main menu, give it time. If it persists more than a few minutes just close it and launch again.
 * Using SCANsat v20+ will cause extreme memory usage, often in excess of 32 GB. This can be resolved by going to SCANSat/PluginData/Settings.cfg, and setting "VisibleMapsActive = False"
 * If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues)
 * The Toroidal and Radial tanks from ROTanks have some [texture issues](https://github.com/KSP-RO/ROTanks/issues/43).
@@ -40,7 +39,6 @@ _Note: This is a guide for **KSP 1.10.1**. If you wish to install on a different
 1. Install a new copy of KSP 1.10.1. Do not try to install on top of your old modded KSP. 
     * **NOTE**: If this is a Steam controlled copy rename or move the game directory (in `Steam/steamapps/common/`) so that Steam cannot find your modded installation and attempt to overwrite or change it.
 2. Install [CKAN](https://github.com/KSP-CKAN/CKAN/releases) and point it at your new KSP 1.10.1 installation.
-    * Go into Settings in the top left corner and click "Compatible KSP versions". Make sure to add a checkmark for 1.8 and 1.9 versions.
     * If you don't know how to install or use CKAN, read [CKAN 101](CKAN-101).
     * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. 
     * Add the Mechjeb-dev Repository:
