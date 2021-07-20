@@ -41,6 +41,7 @@ _Note: This is a guide for **KSP 1.10.1**. If you wish to install on a different
 2. Install [CKAN](https://github.com/KSP-CKAN/CKAN/releases) and point it at your new KSP 1.10.1 installation.
     * If you don't know how to install or use CKAN, read [CKAN 101](CKAN-101).
     * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. 
+    * Go into Settings in the top left corner and click "Compatible KSP versions". Make sure to add a checkmark for 1.8 and 1.9 versions but **no** other versions.
     * Add the Mechjeb-dev Repository:
     1. Open CKAN and go to Settings → CKAN Settings. 
     2. Locate the list of Metadata Repositories and press New.
