@@ -107,19 +107,3 @@ Congrats, you're done. Here's what you should do next:
 ### Hide Unconfigured Parts
 If you want to clean up your parts list in the VAB, make empty folders called `NoNonRO`, `NoNonRP0` in your `GameData` folder to hide parts not properly setup for RO and RP1
 
-### Get the Latest Realism Overhaul
-If you want to use the latest updates to RO, do the following: 
-
-2. Go into your `GameData` folder and **COMPLETELY DELETE** the `RealismOverhaul` folder.
-3. Install RO from Github branch: https://github.com/KSP-RO/RealismOverhaul
-	* If you are unsure how to do this, read this article: [How to Install a Mod From Github](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github).
-	* You only need to put the `RealismOverhaul` folder into your `GameData`, not the `EngineGroupController` folder.
-
-In the discord channel it was mentioned in March 2021, that the latest Realism Overhaul is actually necessary for some of the other mods. 
-
-### Install In-Development RP-1
-If you want to try the in-development build of RP-1, then follow these steps:
-
-4. Go into your `GameData` folder and **COMPLETELY DELETE** the `RP-0` folder
-5. Download the master branch of RP-1 from here: https://github.com/KSP-RO/RP-0
-6. Inside the downloaded zip, navigate to the `GameData` folder and copy the `RP-0` folder into your installed `GameData` folder.
