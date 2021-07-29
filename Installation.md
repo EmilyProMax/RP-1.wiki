@@ -9,6 +9,7 @@ _Note: All installation instructions use CKAN as a tool to assist in the install
 **[KSP v1.10.1 (RO/RP-1 v1.8) Installation Guide](RO-&-RP-1-Installation-for-1.10.1)**: RP-1 v1.8, released March 2021, is the newest version of RP-1. It runs on KSP 1.10 and is the current recommended install guide.
  
 ### Deprecated Installation Guides
+**Please note: Support will not be provided for deprecated installs.  While we understand there might be good reasons for staying on an older version of KSP, we simply don't have the resources to support both the current versions and older versions at the same time.**
 
 **[KSP v1.8.1 (RO/RP-1 v1.5-v1.8) Installation Guide](RO-&-RP-1-Installation-for-1.8.1)**: RP-1 v1.8, released March 2021, is the newest version of RP-1. It runs on KSP 1.8.1, but it is recommended to move on to 1.10 (above).
 
