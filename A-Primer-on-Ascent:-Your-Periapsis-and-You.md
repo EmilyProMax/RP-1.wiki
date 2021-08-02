@@ -1,6 +1,6 @@
 ## Required background reading: Myths 1 and 5 of [False KSP Lessons](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)
 
-TL;DR available at [the end](#G-The-TL-DR-Edition).
+TL;DR available at [the end](#G-The-TLDR-Edition).
 
 ## A. Introduction
 Learning to fly ascents in RO/RP-1 can be hard. If you've got enough delta V for a 2500 x 150km orbit, surely you have enough for 400 x 400km, right? It's not so simple. And why is PVG taking your rocket to a far higher apoapsis than you asked for? To get into why, first we have to talk about what the Apoapsis and Periapsis of an orbit actually are.
