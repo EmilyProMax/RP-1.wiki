@@ -42,6 +42,7 @@ When you think about it like that, it becomes clear why you need to use a low pe
 Given D above, the answer should be pretty clear. When you tell PVG to try to achieve a given orbit, it does exactly what you ask (assuming that's possible at all--a high enough periapsis won't be). Let's say you ask for 400 x 400km. If you have an early rocket (with a ~5 minute burn time), here's how that has to work: PVG has to make sure that, at the end of those 5 minutes, you are at 400km altitude, ~7.8km/sec orbital velocity, and 0 m/s vertical velocity. How it achieves that is by burning up lots (you will see a reported apoapsis well above 400km before it stops burning upward), and then burning down lots (apoapsis slowly lowers back down to 400km, and should hit 400km just as your rocket finishes ascending to 400km), all while burning sidewards lots (to get you that 7.8km/sec orbital velocity).
 
 ## F. Ok, That's Cool, So What Do I Do?
+
 You have three choices.
 (a) Design a different launch vehicle. We're going to discard that, because it's not a real solution, and it's especially not an optimal solution (a direct ascent to a 400 x 400km orbit is way more expensive than an ascent to a parking orbit).
 (b) Coast. This is an acceptable solution if you have a rocket design that can do so (it requires guidance and ullage and RCS for orientation, all on the coasting stage), but it is again not an optimal solution at all, because coasts lead to some pretty big gravity losses.
