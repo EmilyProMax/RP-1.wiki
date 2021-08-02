@@ -28,13 +28,13 @@ If you're coming from KSP, you're used to an ascent that involves burning upward
 We've seen, in B and C above, that in order to insert at periapsis (the common case for an ascent--either you're going to a circular orbit, or you're going to an eccentric orbit and it's much cheaper to insert at periapsis than apoapsis due to lower gravity losses) that you need to reach the altitude of your desired periapsis, and the horizontal velocity required for your orbit (i.e. your SMA, the combination of your periapsis and apoapsis), and lastly you need to reach that point at or very near zero vertical velocity.
 
 Modern launch vehicles, that take 10+ minutes to get to orbit, have great flexibility here. But early launch vehicles--things like Thor-Able, or Atlas, or R-7--well, they only have about 5 minutes of burn time. Why does burn time matter? Well, if you have a burn time of 5 minutes, you need to:
-a. reach your periapsis altitude, which means
-b. burning up a lot so you get there in time, but also
-c. burning down a lot near the end of the burn so you cancel all that excess vertical velocity that got you there fast.
+1. reach your periapsis altitude, which means
+2. burning up a lot so you get there in time, but also
+3. burning down a lot near the end of the burn so you cancel all that excess vertical velocity that got you there fast.
 
 And during all of that also build up all the horizontal velocity you need for orbit.
 
-Now, gravity helps you out here: it decelerates you vertically, aiding in (c). For a rocket with a long burn time, it helps you out so much you never have to burn downwards, but for those early launch vehicles you'll have to burn down some even with a super-low periapsis like 150km. Using a coast with an early rocket is effectively extending the time allowed to get to that target altitude, therefore removing component (c) and lower the speed needed to be applied in (b).
+Now, gravity helps you out here: it decelerates you vertically, aiding in (3). For a rocket with a long burn time, it helps you out so much you never have to burn downwards, but for those early launch vehicles you'll have to burn down some even with a super-low periapsis like 150km. Using a coast with an early rocket is effectively extending the time allowed to get to that target altitude, therefore removing component (3) and lower the speed needed to be applied in (2).
 
 When you think about it like that, it becomes clear why you need to use a low periapsis (or a long coast) with an early rocket: it's incredibly expensive to burn upwards so fast that you reach, say, 300km before 5 minutes are up and also burn downwards (slowing your vertical velocity on your way to 300km!) such that you end up at zero vertical velocity at 300km. Because the more delta V you spend burning upwards, the more delta V you'll have to spend later to cancel out (which means the longer you'll spend canceling it out, which means more time at slower-than-maximum vertical velocity, which needs even more upwards burning, etc.)
 
@@ -44,8 +44,8 @@ Given D above, the answer should be pretty clear. When you tell PVG to try to ac
 ## F. Ok, That's Cool, So What Do I Do?
 
 You have three choices.
-a. Design a different launch vehicle. We're going to discard that, because it's not a real solution, and it's especially not an optimal solution (a direct ascent to a 400 x 400km orbit is way more expensive than an ascent to a parking orbit).
-b. Coast. This is an acceptable solution if you have a rocket design that can do so (it requires guidance and ullage and RCS for orientation, all on the coasting stage), but it is again not an optimal solution at all, because coasts lead to some pretty big gravity losses.
-c. Launch to a parking orbit and then raise periapsis later.
+1. Design a different launch vehicle. We're going to discard that, because it's not a real solution, and it's especially not an optimal solution (a direct ascent to a 400 x 400km orbit is way more expensive than an ascent to a parking orbit).
+2. Coast. This is an acceptable solution if you have a rocket design that can do so (it requires guidance and ullage and RCS for orientation, all on the coasting stage), but it is again not an optimal solution at all, because coasts lead to some pretty big gravity losses.
+3. Launch to a parking orbit and then raise periapsis later.
 
-(c) is the preferred option, because it's the cheapest in terms of delta V. However, it requires either an extra stage or a relightable engine, and requires you to either not care too much about the final periapsis (say, an early Comsat contract where the requirement is just Ap above x value, Pe above y value) or have full guidance on that extra stage (or the relightable engine, again). Here's how it works. You tell PVG to launch to 150km as your periapsis and (whatever apoapsis you want). Then you make a maneuver node at apoapsis to change periapsis to whatever you want. If your last stage is unguided, aim at the node, spin up, and decouple the upper stage; if you have a relightable engine or a guided last stage, just execute the maneuver normally. Congratulations, you've saved hundreds (or, if high enough, thousands) of meters per second of delta V!
+(3) is the preferred option, because it's the cheapest in terms of delta V. However, it requires either an extra stage or a relightable engine, and requires you to either not care too much about the final periapsis (say, an early Comsat contract where the requirement is just Ap above x value, Pe above y value) or have full guidance on that extra stage (or the relightable engine, again). Here's how it works. You tell PVG to launch to 150km as your periapsis and (whatever apoapsis you want). Then you make a maneuver node at apoapsis to change periapsis to whatever you want. If your last stage is unguided, aim at the node, spin up, and decouple the upper stage; if you have a relightable engine or a guided last stage, just execute the maneuver normally. Congratulations, you've saved hundreds (or, if high enough, thousands) of meters per second of delta V!
