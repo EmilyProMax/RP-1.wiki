@@ -1,5 +1,7 @@
 ## Required background reading: Myths 1 and 5 of [False KSP Lessons](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)
 
+TL;DR available at [the end](#G-The-TL-DR-Edition).
+
 ## A. Introduction
 Learning to fly ascents in RO/RP-1 can be hard. If you've got enough delta V for a 2500 x 150km orbit, surely you have enough for 400 x 400km, right? It's not so simple. And why is PVG taking your rocket to a far higher apoapsis than you asked for? To get into why, first we have to talk about what the Apoapsis and Periapsis of an orbit actually are.
 
@@ -49,3 +51,22 @@ You have three choices.
 3. Launch to a parking orbit and then raise periapsis later.
 
 (3) is the preferred option, because it's the cheapest in terms of delta V. However, it requires either an extra stage or a relightable engine, and requires you to either not care too much about the final periapsis (say, an early Comsat contract where the requirement is just Ap above x value, Pe above y value) or have full guidance on that extra stage (or the relightable engine, again). Here's how it works. You tell PVG to launch to 150km as your periapsis and (whatever apoapsis you want). Then you make a maneuver node at apoapsis to change periapsis to whatever you want. If your last stage is unguided, aim at the node, spin up, and decouple the upper stage; if you have a relightable engine or a guided last stage, just execute the maneuver normally. Congratulations, you've saved hundreds (or, if high enough, thousands) of meters per second of delta V!
+
+---
+
+## G. The TL;DR Edition
+
+In one sentence: It’s not just about raw delta-V, it’s also about *burn time*.
+
+### Why?
+
+When you ask MechJeb to insert you into an orbit with some given periapsis, you’re in fact asking for several things:
+
+1. When you reach your requested periapsis, you are at orbital (*i.e.*, horizontal) velocity. 
+2. When you reach your requested periapsis, you have no vertical velocity. This is what makes your periapsis an apsis, by definition: It’s the lowest point on the orbit, so your vertical motion reverses (going down → going up) as you pass through it. This means:
+    1. First, you need to accelerate up to get to your periapsis altitude. 
+    2. Then, you need to accelerate *down* so that you stop going up once you get there.
+
+This point (2) is not necessarily immediately obvious and is why (i) MJ sends you to a higher apoapsis than you requested and then burns down; and (ii) you can get to a 200x1500 km orbit but *can’t* get to a 400x400 km orbit. 
+
+Points (a) and (b) both take *time and energy*. Think of it like an odd foot race where you need to be stopped at the finishing line: It takes a lot more effort to sprint and then slow down than to walk. An early LV needs to sprint to its periapsis, because that’s all the burn time it’s got (~5 minutes). This means expending a ludicrous amount of energy to go up — a high apoapsis — before expending an equally ludicrous amount of energy to slow down at the end — burning down. And at some point, the energy requirement becomes so ludicrous that your LV simply can’t make it.
