@@ -21,6 +21,7 @@
 * __[FAQs](New-FAQs)__
 * __[First Rocket & Early Career Tutorial](First-Rocket-&-Early-Career-Tutorial)__
 * __[Early Orbital Rocket Tutorial](Early-Orbital-Rocket-Tutorial)__
+* __[A Primer on Ascent](A-Primer-on-Ascent:-Your-Periapsis-and-You)__
 * __[The How-To Guide](How-To-Guide)__
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
 * [New Player Advice](new-player-advice)
