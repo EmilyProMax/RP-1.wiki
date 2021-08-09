@@ -1,6 +1,6 @@
 Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.8.1. 
 
-## **This version of KSP & KSP-RO is no longer supported.  Please move to KSP 1.10 and accompanying versions.  No support will be given for 1.8 installs.**
+## **This version of KSP & KSP-RO is no longer supported.  Please move to KSP 1.10 and accompanying versions.  No support will be given for 1.8 installs. _[New Guide Here!](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.10.1)_**
 
 RSS/RO/RP-1 is complex and fragile. __Please carefully read and follow every word of this detailed guide.__ 
 
