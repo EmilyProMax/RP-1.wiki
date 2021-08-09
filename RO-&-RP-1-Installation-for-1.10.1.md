@@ -1,6 +1,10 @@
-Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.10.1. 
+Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.10.1.
 
-RSS/RO/RP-1 is complex and fragile. __Please carefully read and follow every word of this detailed guide.__ 
+This guide will walk you through creating a fresh KSP 1.10.1 install (downgrading if necessary) and applying the RO/RP-1 suite of mods.
+
+_Note: This is a guide for **KSP 1.10.1**. If you have a later version of KSP, we'll walk you through downgrading. But if you wish to install on an earlier version, you will need a different guide._
+
+RSS/RO/RP-1 is complex and fragile, but installation has never been easier. For this reason, we offer this Express Guide. It's very short, so __please carefully read and follow every word of this detailed guide.__ If you're looking for a guide for an advanced, customized install, [see here](RO-&-RP-1-Advanced-Install-for-1.10.1). 
 
 Not following this guide to the letter will break things and make you very frustrated. Following this guide is also a requirement to ask for support.
 
@@ -8,102 +12,52 @@ Not following this guide to the letter will break things and make you very frust
 
 **Disclaimer: [Known Issues](#disclaimer-known-issues)**
 
-**1. Main Installation Instructions**
+**1. [Preparing a New Install](#preparing-for-Installation)**
 
-* [Preparing a New Install](#preparing-for-Installation)
-* [Main Installation](#main-installation)
+**2. [Main Installation](#main-installation)**
 
-**2. [Optional Visual & Sound Mods](#optional-visual--sound-mods)**
+**3. [First Launch of KSP](#first-launch-of-ksp)**
 
-**3. [Next Steps](#3-next-steps)**
-
-**4. Optional Instructions**
-* [Hide Unconfigured Parts](#hide-unconfigured-parts)
-* [Get the Latest Realism Overhaul](#get-the-latest-realism-overhaul)
+**4. [Next Steps](#3-next-steps)**
 
 ## Disclaimer: Known Issues
 _Note: These are the issues you will encounter if you follow this guide exactly. They are mostly harmless._
 
 * EVE doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
 * If your game freezes right before loading the main menu, give it time. If it persists more than a few minutes just close it and launch again.
-* Using SCANsat v20+ will cause extreme memory usage, often in excess of 32 GB. This can be resolved by going to SCANSat/PluginData/Settings.cfg, and setting "VisibleMapsActive = False"
 * If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues)
-* The Toroidal and Radial tanks from ROTanks have some [texture issues](https://github.com/KSP-RO/ROTanks/issues/43).
 
-## §1: Main Installation Instructions
+## §1: Preparing for Installation
 
-_Note: This is a guide for **KSP 1.10.1**. If you wish to install on a different version, you will need a different guide._
+1. Install a new copy of KSP 1.10.1. Do not try to install on top of your old modded KSP.
+    * Even if you have KSP 1.12, you can still install KPS 1.10.1. Here's how:
+      - If you have KSP via Steam, you will need to make a backup of your current install (KSP's entire folder can be copied anywhere to make a backup). Once you have done that, uninstall KSP completely via Steam (so all modded files are removed), and then reinstall. As KSP reinstalls, find it in your Steam Library and get to its Properties page (right click on the KSP listing). Go to the Betas tab, and click on the dropdown. In the dropdown, select KSP 1.10.1.
+      - If you have KSP via the Kerbal Store, log into your store account, and go to your KSP purchase. There will be an option to download previous versions of KSP. Choose the KSP 1.10.1 zip. Extract the archive somewhere; that is your new 1.10.1 install.
+    * **NOTE**: Whether you needed to downgrade or not, if this is a Steam controlled copy rename or move the game directory (in `Steam/steamapps/common/`) so that Steam cannot find your modded installation and attempt to overwrite or change it.
 
-### Preparing for Installation
-
-1. Install a new copy of KSP 1.10.1. Do not try to install on top of your old modded KSP. 
-    * **NOTE**: If this is a Steam controlled copy rename or move the game directory (in `Steam/steamapps/common/`) so that Steam cannot find your modded installation and attempt to overwrite or change it.
 2. Install [CKAN](https://github.com/KSP-CKAN/CKAN/releases) and point it at your new KSP 1.10.1 installation.
     * If you don't know how to install or use CKAN, read [CKAN 101](CKAN-101).
-    * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. 
-    * Go into Settings in the top left corner and click "Compatible KSP versions". Make sure to add a checkmark for 1.8 and 1.9 versions but **no** other versions.
-    * Add the Mechjeb-dev Repository:
-    1. Open CKAN and go to Settings → CKAN Settings. 
-    2. Locate the list of Metadata Repositories and press New.
-    3. Select the one called `MechJeb2-dev` and confirm it is added to the list. 
+    * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. (RO/RP-1 does not yet support the DLCs, so while it is safe to leave the SquadExpansions folder there, you may also remove it at this time.)
 
-### Main Installation
-_Note: Pay attention when choosing to install a suggested mod.  Have an idea of what it does and if you want those features. Most mods will have a forum page that includes a brief description of their functionality._
+## §2: Main Installation
 
-3. Via CKAN, select **Realism Overhaul** if you want to play sandbox, or **Realistic Progression One** if you want to play career.
-4. Press green "Apply changes" button to start installing the selected mods and dependencies. 
-Do **NOT** let CKAN install any "Suggestions", but most "Recommendations" are indeed recommended and should be installed unless you know what you are doing. Do note that some of the recommended mods have to be chosen from 2 options:
+1. Via CKAN, select search for and select **Realistic Progression One (RP-1) Express Install**.
+2. Press green "Apply changes" button to start installing.
+3. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Next.
 
-    * `MechJeb 2 2.11.0.0` will be selected by default. Uncheck it and instead select `MechJeb 2 - DEV RELEASE` right below it for the latest MJ updates.
- 
-    * When installing RealAntennas, you will be prompted to choose a version of KSPBurst - either the full version (just KSPBurst) or KSPBurst lite. **Choose the full version**, as that greatly improves performance.
+6. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 8GB of memory. If you have 16GB of memory or more and a reasonably fast CPU and GPU, select High. Click Apply and all your mods will download and install.
 
-    * Ven's Stock Revamp __or__ ReStock: Both mods change the models of stock parts. This is pretty much a matter of preference. Just do not install both, and make sure you do not remove Ven's Core and Ven's New Parts.
+## §3: First Launch of KSP
 
-    * TestFlight __or__ TestLite: Both implement engine failures and rated burn times, in slightly different ways. The difference is small enough that both can be considered equivalent.
+1. When CKAN is done installing, launch KSP.
+2. Your first launch of KSP will take a very long time, and will appear to hang a few times, especially when the progress bar says Loading Expansions. This is normal; a first launch involves creating cached versions of the new planets and various other first time tasks, along with ModuleManager creating a cached copy of all config changes.
+3. Once you make it to the main menu, go ahead and set up your settings the way you like. Lastly, create a test sandbox save and poke around to make sure that everything is working. If it is, quit out of KSP so the caches are preserved. Install complete!
 
-    * RCS Build Aid __or__ RCS Build Aid Continued: either should be fine, flip a coin. The original was recently revived, and may or may not now be more advanced than its spinoff
+## §4: Next Steps
 
-5. Via CKAN, Select **one** of the "Real Solar System Textures" in the resolution you want to play with.  Higher resolutions look better but at the cost of performance and higher RAM/GPU requirements.
-
-6. Launch KSP to verify that the game runs.  Go into a new Sandbox or Career mode and just check that nothing looks obviously wrong or explodes.
-
-7. _Optional_: Install Principia. See the link at the top of this README to download: https://github.com/mockingbirdnest/Principia/blob/master/README.md
-    * **WARNING:** Principia is a complete modification of KSP, changing fundamentally how the game works. It may induce some bugs, and even when it works perfectly it makes learning the RP-1 mechanics even more difficult. Think twice or thrice before installing it if you never played both RP-1 and Principia.
-    * _What is Principia and why should I care?_ If you're a hardcore orbital mechanics enthusiast and have lamented that KSP doesn't properly simulate orbital perturbations and Lagrange points, then Principia is for you.  If you're either new to RP-1 or are scratching your head and asking "What's a Lagrange point?" then you should probably pass on Principia and focus on mastering all the other the game mechanics. Only few orbits around the moon are stable, building comms network around moons is possible only for couple of months.  Read [this overview (also linked in the sidebar)](https://github.com/mockingbirdnest/Principia/wiki/Concepts) for more info. 
-    * __NOTE__: Principia and Persistent Rotation conflict, as Principia provides & implements a more realistic model for rotation during timewarp.
-
-### Optional Visual & Sound Mods
-
-**RSSVE can be installed via CKAN, make sure to select either Low Resolution or High Resolution packages.**
-
-_NOTE: For the visual pack of EVE/RSSVE/Scatterer it is important to install the specific versions specified below, even if a new version is available, as these are known to work properly together._
-
-* [EVE Redux 1.11.2.1](https://github.com/LGhassen/EnvironmentalVisualEnhancements/releases/tag/1.11.2.1), from release (Note EVE's instructions make mention of configs, just ignore those instructions and follow these)
-* [RSSVE 1.10](https://github.com/KSP-RO/RSSVE/releases/tag/2.1.3), from release. You'll need to choose between high res (HR) and low res (LR) when selecting a `.zip` to download.
-* [Scatterer v0.0770](https://github.com/LGhassen/Scatterer/releases/tag/0.0770), from release.
-
-* Distant Object Enhancement v2.0.0.2, from release: https://github.com/TheDarkBadger/DistantObject/releases
-* PlanetShine v0.2.6.3, from release: https://github.com/prestja/ksp-planetshine/releases/
-* TUFX v1.0.2.3, from release: https://github.com/shadowmage45/TUFX/releases
-    * See also: [TUFX settings tweak](https://github.com/KSP-RO/RP-0/wiki/New-FAQs#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
-    * Don't copy ModuleManager.4.1.3.dll, that is contained in the zip-file. Will conflict with possible newer versions of ModuleManager
-* RSS Correct Ultra High Resolution Unique Galaxy Background CubeMap for the best and most realistic skybox for RSS from here [Skybox KSP forum link](https://forum.kerbalspaceprogram.com/index.php?/topic/166476-rss-correct-ultra-high-resolution-unique-galaxy-background-cubemap/)
-Load with your preferred way of texture replacing (tested with CKAN TextureReplacer install on 1.8 - 1.10)
-* AudioMuffler v2.6.1, from release: https://github.com/SerTheGreat/Audio-Muffler-Redux/releases
-
-## §3: Next Steps
 Congrats, you're done. Here's what you should do next: 
 
-1. Consider trying some of the optional installation steps below.
-2. Maybe install even more mods from our [Recommended Extra Mod List](Recommended-Extra-Mods). Note that page is a mix of KSP versions and some of the information there might not be as up to date as this page.  Consider **this** page to be correct if the two contradict each other.
-3. Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
-4. Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
-5. Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. 
-6. If it's your first time playing RP-1, read the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial) and the [FAQ](https://github.com/KSP-RO/RP-0/wiki/New-FAQs).
-
-## §4: Optional Instructions
-
-### Hide Unconfigured Parts
-If you want to clean up your parts list in the VAB, make empty folders called `NoNonRO`, `NoNonRP0` in your `GameData` folder to hide parts not properly setup for RO and RP1
-
+1. Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
+2. Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
+3. Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. 
+4. If it's your first time playing RP-1, read the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial) and the [FAQ](https://github.com/KSP-RO/RP-0/wiki/New-FAQs).
