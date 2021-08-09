@@ -6,7 +6,7 @@ _Note: All installation instructions use CKAN as a tool to assist in the install
 
 ### Current Installation Guides
 
-**[KSP v1.10.1 (Latest RO/RP-1) Installation Guide](RO-&-RP-1-Installation-for-1.10.1)**
+**[KSP v1.10.1 (Latest RO/RP-1) Installation Guide](RO-&-RP-1-Installation-for-1.10.1)**. Note that you can downgrade your copy of KSP 1.12 to 1.10 for this install.
  
 ### Deprecated Installation Guides
 **Please note: Support will not be provided for deprecated installs.  While we understand there might be good reasons for staying on an older version of KSP, we simply don't have the resources to support both the current versions and older versions at the same time.**
