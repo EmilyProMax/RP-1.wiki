@@ -32,7 +32,7 @@ _Note: These are the issues you will encounter if you follow this guide exactly.
 1. Install a new copy of KSP 1.10.1. Do not try to install on top of your old modded KSP.
     * Even if you have KSP 1.12, you can still install KPS 1.10.1. Here's how:
       - If you have KSP via Steam, you will need to make a backup of your current install (KSP's entire folder can be copied anywhere to make a backup). Once you have done that, uninstall KSP completely via Steam (so all modded files are removed), and then reinstall. As KSP reinstalls, find it in your Steam Library and get to its Properties page (right click on the KSP listing). Go to the Betas tab, and click on the dropdown. In the dropdown, select KSP 1.10.1.
-      - If you have KSP via the Kerbal Store, log into your store account, and go to your KSP purchase. There will be an option to download previous versions of KSP. Choose the KSP 1.10.1 zip. Extract the archive somewhere; that is your new 1.10.1 install.
+      - If you have KSP via the Kerbal Store, log into your store account, and go to your KSP purchase. Scroll down to More Downloads and click on Legacy Versions, then download the correct installer and run it. This will give you your new 1.10.1 install. _Note that it useful to keep a local copy of the installer so that you can run it again to quickly and easily get a new, clean copy of KSP._
     * **NOTE**: Whether you needed to downgrade or not, if this is a Steam controlled copy rename or move the game directory (in `Steam/steamapps/common/`) so that Steam cannot find your modded installation and attempt to overwrite or change it.
 
 2. Install [CKAN](https://github.com/KSP-CKAN/CKAN/releases) and point it at your new KSP 1.10.1 installation.
