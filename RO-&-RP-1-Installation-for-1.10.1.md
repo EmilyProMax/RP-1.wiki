@@ -12,11 +12,11 @@ Not following this guide to the letter will break things and make you very frust
 
 **Disclaimer: [Known Issues](#disclaimer-known-issues)**
 
-**1. [Preparing a New Install](#preparing-for-Installation)**
+**1. [Preparing a New Install](#1-preparing-for-Installation)**
 
-**2. [Main Installation](#main-installation)**
+**2. [Main Installation](#2-main-installation)**
 
-**3. [First Launch of KSP](#first-launch-of-ksp)**
+**3. [First Launch of KSP](#3-first-launch-of-ksp)**
 
 **4. [Next Steps](#3-next-steps)**
 
