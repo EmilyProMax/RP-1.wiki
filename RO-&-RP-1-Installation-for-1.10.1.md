@@ -4,7 +4,7 @@ This guide will walk you through creating a fresh KSP 1.10.1 install (downgradin
 
 _Note: This is a guide for **KSP 1.10.1**. If you have a later version of KSP, we'll walk you through downgrading. But if you wish to install on an earlier version, you will need a different guide._
 
-RSS/RO/RP-1 is complex and fragile, but installation has never been easier. For this reason, we offer this Express Guide. It's very short, so __please carefully read and follow every word of this detailed guide.__ If you're looking for a guide for an advanced, customized install, [see here](RO-&-RP-1-Advanced-Install-for-1.10.1). 
+RSS/RO/RP-1 is complex and fragile, but installation has never been easier. For this reason, we offer this Express Guide. It's very short, so __please carefully read and follow every word of this detailed guide.__ If you're looking for a guide for an advanced, customized install, or you do not want career support, [see here](RO-&-RP-1-Advanced-Install-for-1.10.1). 
 
 Not following this guide to the letter will break things and make you very frustrated. Following this guide is also a requirement to ask for support.
 
