@@ -38,9 +38,9 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * Oinker's Skybox - Makes the sky dark and the stars pretty. Requires TextureReplacer (not TextureReplacerReplaced!). 
 * [Audio Muffler](https://github.com/SerTheGreat/Audio-Muffler-Redux), *from master branch* - Makes audio fade out as you enter vacuum. Can be very CPU-intensive.
 * Docking Port Sound FX - Adds sound effects to docking. Check the thread for alternative sounds.
-* ??? [Real Chatterer](https://forum.kerbalspaceprogram.com/index.php?/topic/183083-real-chatterer-v05-173-real-clips-for-chatterer-0997/), _from the forums_ - Replaces kerbal gibberish normally played from the Chatterer mod with recordings from real astronauts during their historical missions. Requires Chatterer by Athlonic, which should be installed through CKAN.
-* ??? [Soundtrack Editor](https://forum.kerbalspaceprogram.com/index.php?/topic/191467-173-18x-soundtrack-editor-forked/) _from the forums_ - Allows you to add and remove music from the game, and set up playlists which decide when each song plays. 
-  * ??? [RedStapler's music pack + playlist](https://spacedock.info/mod/2075/Red%20Stapler%27s%20Music%20Melomania%20Mod%20(RSMMM)) has a large variety of thematically appropriate tunes and ambient sounds ready to go. Be sure to read and follow the installation instructions. Use the latest version of SpaceTux Libraries (dependancy), the 1.8.x version is compatible with 1.7.3.
+* [Real Chatterer](https://forum.kerbalspaceprogram.com/index.php?/topic/183083-real-chatterer-v05-173-real-clips-for-chatterer-0997/), _from the forums_ - Replaces kerbal gibberish normally played from the Chatterer mod with recordings from real astronauts during their historical missions. Requires Chatterer by Athlonic, which should be installed through CKAN.
+* [Soundtrack Editor](https://forum.kerbalspaceprogram.com/index.php?/topic/191467-173-18x-soundtrack-editor-forked/) _from the forums_ - Allows you to add and remove music from the game, and set up playlists which decide when each song plays. 
+  * [RedStapler's music pack + playlist](https://spacedock.info/mod/2075/Red%20Stapler%27s%20Music%20Melomania%20Mod%20(RSMMM)) has a large variety of thematically appropriate tunes and ambient sounds ready to go. Be sure to read and follow the installation instructions. Use the latest version of SpaceTux Libraries (dependancy), the 1.8.x version is compatible with 1.7.3.
 
 ## §4: Other High-Quality Parts Mods
 
