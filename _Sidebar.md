@@ -9,7 +9,8 @@
 
 ### RO/RP-1 Setup
 * __[Installation Guides](Installation)__
-  * __[v1.10.1](RO-&-RP-1-Installation-for-1.10.1)__
+  * __[v1.10.1 Express](RO-&-RP-1-Installation-for-1.10.1)__
+    * [v1.10.1 Advanced](RO-&-RP-1-Advanced-Install-for-1.10.1)
   * __[v1.8.1](RO-&-RP-1-Installation-for-1.8.1)__
   * [v1.7.3](RO-&-RP-1-Installation-for-1.7.3)
   * [CKAN 101](ckan-101)
