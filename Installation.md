@@ -6,7 +6,11 @@ _Note: All installation instructions use CKAN as a tool to assist in the install
 
 ### Current Installation Guides
 
-**[KSP v1.10.1 (Latest RO/RP-1) Installation Guide](RO-&-RP-1-Installation-for-1.10.1)**. Note that you can downgrade your copy of KSP 1.12 to 1.10 for this install.
+There are two guides available for KSP 1.10.1; RP-1 Express Install is a one-click install with the standard mods, while the Advanced Installation Guide is for those who want more control over their install of RP-1, or those who want to play RO without RP-1. Note that you can downgrade your copy of KSP 1.12 to 1.10 for these install guides.
+
+**[KSP v1.10.1 (Latest RP-1) Express Installation Guide](RO-&-RP-1-Installation-for-1.10.1)**.
+
+**[KSP v1.10.1 (Latest RO/RP-1) Advanced Installation Guide](RO-&-RP-1-Advanced-Install-for-1.10.1)**.
  
 ### Deprecated Installation Guides
 **Please note: Support will not be provided for deprecated installs.  While we understand there might be good reasons for staying on an older version of KSP, we simply don't have the resources to support both the current versions and older versions at the same time.**
