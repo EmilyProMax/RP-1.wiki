@@ -183,7 +183,7 @@ If you need to ignite an engine after a coast and you can't hotstage, you can us
 Go to the action groups screen, select the parachute, and choose "next/prev size" from that big menu.
 
 ### Why are RealChutes so damn expensive?
-Go to the action groups screen, select the parachute, and set "spare chutes" to 0. Unsure why it packs 5 extra by default, but it's very expensive to pack 6 chutes when you only need one. 
+Go to the action groups screen, select the parachute, configure it _for the payload you want to recover_ and Apply the changes. Don't configure it while your entire rocket is attached
 
 ### How can I get more dV out of my rocket?
 "Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. Many times it's much more efficient to minimize payload mass and mass fraction, or advance in the tech tree, than making a bigger rocket. The tanks that you will be able to build will improve with your research of Materials Science, and your avionics will improve with the Avionics technologies. The earliest tanks have a very poor mass ratio. Mass Ratio is the dry mass compared to the wet mass. Similarly for Avionics, you will be able to use much lighter avionics as you advance. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks and avionics as soon as you can to get more Delta-v from each stage. The first of these upgrades will massively improve your rocket's performance. However, as you go for more ambitious milestones, you will definitely need bigger rockets. These are usually better done with more advanced engines, with bigger thrust and better Isp, than trying to create monstruous designs with early engines.
