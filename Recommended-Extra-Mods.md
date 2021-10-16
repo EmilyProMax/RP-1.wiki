@@ -32,6 +32,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 
 ## §2: Major Gameplay Additions
 * kOS - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
+* [Headlines](https://github.com/bongotastic/Headlines/wiki) - Introduce reputation management, elements of storytelling and crew careers. It adds a significant increase in gameplay complexity. 
 
 ## §3: Pretty Graphics & Sound Mods
 * [Conformal Decals](https://forum.kerbalspaceprogram.com/index.php?/topic/194802-18-111-conformal-decals-028-decals-done-the-right-way/) - shader-applied decals that conform to whatever part's surface they are placed on. Highly recommended, though it has some (avoidable) known issues around text (get your text looking the way you want it before applying it in symmetry).
