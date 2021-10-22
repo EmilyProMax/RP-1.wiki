@@ -71,7 +71,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 ## §6: The Blacklist: Mods to Avoid
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
 
-* RaiderNick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. Please consider using them if you are playing with RO only (no RP-1). However, RaiderNick has stated that he does not wish for his parts to be used in career, he has marked his mods as incompatible with ROCapsules and ROEngines, and it has been reported that using US Probes in 1.8 breaks RP-1's contract system ([related bug report](https://github.com/KSP-RO/RP-0/issues/1245)). Similar mods may do the same. Install with caution alongside RP-1.
+* RaiderNick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. Please consider using them if you are playing with RO only (no RP-1). However, RaiderNick has stated that he does not offer support when his parts are used in career mode. Install with caution alongside RP-1. Note that installing RN SovietSpacecraft mod is currently the only way to obtain Soyuz/Zond/LOK/LK.
 * RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
