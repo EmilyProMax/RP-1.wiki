@@ -1,5 +1,5 @@
 # **WORK IN PROGRESS!**
-**Only for the brave people interested in helping test. Probably has various issues.**
+**Not for general consumption. Very likely has various issues. Only follow these steps if you know what you're getting yourself into and want to provide useful feedback to the dev team. Otherwise please follow the [KSP v1.10.1 Express Installation Guide](RO-&-RP-1-Installation-for-1.10.1) instead.**
 
 ## §1: Preparing for Installation
 
