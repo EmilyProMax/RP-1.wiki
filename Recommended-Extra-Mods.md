@@ -76,4 +76,4 @@ The following is a list of mods, which, despite being commonly recommended for u
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
 * Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
-* KRASH - simulations are now handled by KCT (which is included in RP-1 from v1.8 onwards). KCT fixes a lot of the problems with KRASH and should have far fewer bugs.
+* KRASH - simulations are now handled by RP-1
