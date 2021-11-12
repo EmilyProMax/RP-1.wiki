@@ -7,7 +7,12 @@
 2. Install CKAN and point it at your new KSP 1.12.2 installation.
 3. Open CKAN settings and mark KSP versions 1.10 and 1.11 as compatible.
 
-## §2: Main Installation
+## §2: Known issues
+**This list contains bugs and issues reported by you, the community. Feel free to edit this section if you find bugs/issues.**
+
+This list is currently empty, but it will grow before shrinking.
+
+## §3: Main Installation
 
 1. Via CKAN, select search for and select **Realistic Progression One (RP-1) Express Install**.
 2. Press green "Apply changes" button to switch to the Changeset tab.
@@ -16,12 +21,12 @@
 5. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 8GB of memory. If you have 16GB of memory or more and a reasonably fast CPU and GPU, select High. Click Continue again and all your mods will download and install. **NOTE** this will take some time, especially for the High-Res choice which involves multiple GB of downloads.
 6. After the installation is complete, you will need to replace some mods with the versions linked below to get patches for KSP 1.12. Simply delete the current folder in `GameData` and replace with the patched version for each mod.
 
-## §3: Manual downloads
+## §4: Manual downloads
 
 1. https://github.com/KSP-RO/RealismOverhaul/archive/refs/heads/1.11/CrewMass.zip
 2. https://github.com/KSP-RO/ROKerbalism/archive/refs/heads/master.zip
 3. https://github.com/KSP-RO/RP-0/archive/refs/heads/KerbalInventory.zip
 
-## §4: First Launch of KSP
+## §5: First Launch of KSP
 
 1. Launch KSP.
