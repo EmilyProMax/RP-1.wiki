@@ -18,7 +18,7 @@ As your space program progresses, you will find that integral tanks will become 
 
 Balloon tanks are the most advanced type of tank. While they offer the lightest mass of any tank type and feature a utilization from 99-100%, balloon tanks are exorbitantly expensive to tool and manufacture (especially with larger diameters) due to their extremely thin walls, which can be less than one millimetre thick. They also need to be constantly pressurized in order to maintain their structural integrity (with potential [catastrophic results](https://www.youtube.com/watch?v=imkdz63agHY) should they lose pressure); in RO this means that they cannot be used for HP fuels.
 
-You will find that the need for balloon tanks will come up later in your career as you progress beyond LEO. These tanks should only be used on upper stages with high energy fuels like LOX/LH2 or LOX/LF2 (and corresponding engines such as the RL-10 or the XLR81-LF2) where every m/s of delta v per unit mass is crucial. Tanks larger than 4m in diameter will be on the order of hundreds of thousands of funds to tool and therefore should not be used for hydrolox engines that require large quantities of fuel such as the LR87-LH2 or J-2.
+You will find that the need for balloon tanks will come up later in your career as you progress beyond LEO. These tanks should only be used on upper stages with high energy fuels like LOX/LH2 or LF2/LH2 (and corresponding engines such as the RL-10 or the XLR81-LF2) where every m/s of delta v per unit mass is crucial. Tanks larger than 4m in diameter will be on the order of hundreds of thousands of funds to tool and therefore should not be used for hydrolox engines that require large quantities of fuel such as the LR87-LH2 or J-2.
 
 ### Service Module Tanks
 
