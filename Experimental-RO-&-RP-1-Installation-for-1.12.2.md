@@ -10,7 +10,7 @@
 ## §2: Known issues
 **This list contains bugs and issues reported by you, the community. Feel free to edit this section if you find bugs/issues.**
 
-This list is currently empty, but it will grow before shrinking.
+* SXT parts are [missing textures](https://media.discordapp.net/attachments/620690446540341261/908675790252699698/unknown.png), which can be fixed by running the Windows_CopyTextures.bat in the SXT folder
 
 ## §3: Main Installation
 
