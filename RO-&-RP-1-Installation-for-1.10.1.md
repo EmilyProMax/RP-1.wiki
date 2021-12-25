@@ -26,6 +26,8 @@ _Note: These are the issues you will encounter if you follow this guide exactly.
 * EVE doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
 * If your game freezes right before loading the main menu, give it time. If it persists more than a few minutes just close it and launch again.
 * If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues)
+* Persistent thrust can cause some engines to not produce any thrust. Avoid that mod.
+* KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam.
 
 ## §1: Preparing for Installation
 
