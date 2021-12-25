@@ -29,7 +29,7 @@ _Note: These are the issues you will encounter if you follow this guide exactly.
 * Using SCANsat v20+ will cause extreme memory usage, often in excess of 32 GB. This can be resolved by going to SCANSat/PluginData/Settings.cfg, and setting "VisibleMapsActive = False"
 * If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues)
 * The Toroidal and Radial tanks from ROTanks have some [texture issues](https://github.com/KSP-RO/ROTanks/issues/43).
-* Persistent thrust can cause some engines to not produce any thrust. Avoid that mod.
+* The Persistent Thrust mod can cause some engines to not produce any thrust. Avoid it.
 * KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam.
 
 ## §1: Main Installation Instructions
