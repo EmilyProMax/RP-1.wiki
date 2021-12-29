@@ -12,7 +12,7 @@
 **This list contains bugs and issues reported by you, the community. Feel free to edit this section if you find bugs/issues.**
 
 * SXT parts are [missing textures](https://media.discordapp.net/attachments/620690446540341261/908675790252699698/unknown.png), which can be fixed by running the Windows_CopyTextures.bat in the SXT folder
-* Stock thruster blocks are missing, which can be fixed by retrieving the rcsBlockRV-105_v1 folder from the zDeprecated parts folder and putting it back where it formerly was in Squad/Parts/Utility
+* ~~Stock thruster blocks are missing, which can be fixed by retrieving the rcsBlockRV-105_v1 folder from the zDeprecated parts folder and putting it back where it formerly was in Squad/Parts/Utility~~
 * RSSVE works better and without an error message if you retrieve the version file and dll from the [RSSVE Dev 1.12 branch](https://github.com/KSP-RO/RSSVE/tree/1.12) and overwrite their 1.10.1 equivalents
 
 ## §3: Main Installation
