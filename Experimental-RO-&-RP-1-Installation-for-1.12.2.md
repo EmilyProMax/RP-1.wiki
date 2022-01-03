@@ -27,8 +27,7 @@
 ## §4: Manual downloads
 
 1. https://github.com/KSP-RO/RealismOverhaul/archive/refs/heads/dev.zip
-2. https://github.com/KSP-RO/ROKerbalism/archive/refs/heads/master.zip
-3. https://github.com/KSP-RO/RP-0/archive/refs/heads/Developmental.zip
+2. https://github.com/KSP-RO/RP-0/archive/refs/heads/Developmental.zip
 
 ## §5: First Launch of KSP
 
