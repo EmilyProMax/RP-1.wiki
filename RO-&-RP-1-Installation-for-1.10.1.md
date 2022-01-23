@@ -41,11 +41,10 @@ _Note: These are the issues you will encounter if you follow this guide exactly.
     * If you don't know how to install or use CKAN, read [CKAN 101](CKAN-101).
     * **NOTE**: CKAN will not overwrite a mod folder that you installed/modified manually. Unless you already know what you're doing, make sure that your `GameData` folder ONLY contains the `Squad` folder. (RO/RP-1 does not yet support the DLCs, so while it is safe to leave the SquadExpansions folder there, you may also remove it at this time.)
 
-3. Go into Settings in the top left corner and click "Compatible KSP versions". Make sure to add a checkmark for 1.8 and 1.9 versions.
-
 ## §2: Main Installation
 
 1. Via CKAN, select search for and select **Realistic Progression One (RP-1) Express Install**.
+ * If there is no checkbox to select, go into Settings in the top left corner and click "Compatible KSP versions". Add a checkmark for 1.8 and 1.9 versions.
 2. Press green "Apply changes" button to switch to the Changeset tab.
 3. Click Apply again to confirm.
 4. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Continue.
