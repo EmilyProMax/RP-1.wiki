@@ -27,7 +27,7 @@
 
 ## §4: Manual downloads
 
-2. https://github.com/KSP-RO/RP-0/archive/refs/heads/master.zip
+1. https://github.com/KSP-RO/RP-0/archive/refs/heads/master.zip
 
 ## §5: First Launch of KSP
 
