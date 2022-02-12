@@ -44,7 +44,7 @@ _Note: These are the issues you will encounter if you follow this guide exactly.
 ## §2: Main Installation
 
 1. Via CKAN, select search for and select **Realistic Progression One (RP-1) Express Install**.
- * If there is no checkbox to select, go into Settings in the top left corner and click "Compatible KSP versions". Add a checkmark for 1.8 and 1.9 versions.
+ * If there is no checkbox to select, go into Settings in the top left corner and click "Compatible KSP versions". Check the boxes for 1.8 and 1.9 versions. _Do not check any other boxes._
 2. Press green "Apply changes" button to switch to the Changeset tab.
 3. Click Apply again to confirm.
 4. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Continue.
