@@ -29,6 +29,8 @@
 
 1. https://github.com/KSP-RO/RP-0/archive/refs/heads/master.zip
 
+2. https://github.com/KSP-RO/RealismOverhaul/archive/refs/heads/master.zip
+
 ## §5: First Launch of KSP
 
 1. Launch KSP.
