@@ -6,6 +6,12 @@ RP-1 continues to grow and evolve.  With all the changes between v1.4 and v1.7 o
 
 This guide was updated by norcalplanner in November of 2020. Welcome to the newest version of the career tutorial!
 
+_**Note: While many portions of this tutorial are still relevant, some portions are out of date.  For example, there are now pressurants (typically helium, required for high pressure tanks); there are many changes to the appearance of various interfaces and dialog boxes; TestFlight is now the preferred reliability/failure mod; and there has been much rebalancing of the tech tree, including a HOI-style research mechanic to make it more difficult to unlock techs depending on how much earlier you're researching the tech than its historical basis.**_
+
+_**One of the largest changes for a new career is the removal of all subsonic "flying low" science, which means that there is now little point in building and flying a Cessna analog.  If you're going to start with a plane, try to make an area-rule-optimized jet that can barely break the sound barrier.  And if you'd rather not fly planes at all, there's now a toggle you can set at the beginning of a career in the RP-1 settings to omit plane contracts.  If you choose this option, rewards for other early contracts will be increased in value to compensate.**_
+
+_**I hope to have the time and energy to rewrite significant portions of this tutorial soon.  In the meantime, please ask any questions in the rp-1-career-help channel in discord.  - Norcalplanner, February 2022**_
+
 ### Table of Contents
 **1. New RP-1 Career Settings**
 * [Selecting a Difficulty Setting](#selecting-a-difficulty-setting)
