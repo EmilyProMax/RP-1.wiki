@@ -6,7 +6,7 @@
 1. Install a new copy of KSP 1.12.3. Do not try to install on top of your old modded KSP.
    * in Steam, select 1.12.3 by selecting _None_ in the beta versions list, since 1.12.3 is the latest 
 2. Install CKAN and point it at your new KSP 1.12.3 installation.
-3. Open CKAN settings and mark KSP versions 1.10 and 1.11 as compatible.
+3. Open CKAN settings and mark KSP versions 1.10, 1.11, and 1.12 (needed for 1.12.2 mods!) as compatible.
 
 ## §2: Known issues
 **This list contains bugs and issues reported by you, the community. Feel free to edit this section if you find bugs/issues.**
