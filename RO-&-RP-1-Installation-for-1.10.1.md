@@ -18,7 +18,7 @@ Not following this guide to the letter will break things and make you very frust
 
 **3. [First Launch of KSP](#3-first-launch-of-ksp)**
 
-**4. [Next Steps](#3-next-steps)**
+**4. [Next Steps](#4-next-steps)**
 
 ## Disclaimer: Known Issues
 _Note: These are the issues you will encounter if you follow this guide exactly. They are mostly harmless._
