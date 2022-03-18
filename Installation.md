@@ -6,16 +6,19 @@ _Note: All installation instructions use CKAN as a tool to assist in the install
 
 ### Current Installation Guides
 
-There are two guides available for KSP 1.10.1; RP-1 Express Install is a one-click install with the standard mods, while the Advanced Installation Guide is for those who want more control over their install of RP-1, or those who want to play RO without RP-1. Note that you need to downgrade your copy of KSP 1.12 to 1.10 for these install guides.
+There is currently only an Express install guide specifically for KSP 1.12.3; RP-1 Express Install is a one-click install with the standard mods, while the Advanced Installation Guide (See the KSP 1.10 guide, it mostly still applies) is for those who want more control over their install of RP-1, or those who want to play RO without RP-1.
 
-**[KSP v1.10.1 (Latest RP-1) Express Installation Guide](RO-&-RP-1-Installation-for-1.10.1)**.
+**[KSP v1.12.3 (Latest RP-1) Express Installation Guide](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.3)**.
 
-**[KSP v1.10.1 (Latest RO/RP-1) Advanced Installation Guide](RO-&-RP-1-Advanced-Install-for-1.10.1)**.
  
 ### Deprecated Installation Guides
 **Please note: Support will not be provided for deprecated installs.  While we understand there might be good reasons for staying on an older version of KSP, we simply don't have the resources to support both the current versions and older versions at the same time.**
 
-**[KSP v1.8.1 (RO/RP-1 v1.5-v1.8) Installation Guide](RO-&-RP-1-Installation-for-1.8.1)**: RP-1 v1.8, released March 2021, is the newest version of RP-1. It runs on KSP 1.8.1, but it is recommended to move on to 1.10 (above).
+**[KSP v1.10.1 (RP-1 v1.11.6) Express Installation Guide](RO-&-RP-1-Installation-for-1.10.1)**: Express install for KSP 1.10.1. Version 1.11.6, released February 2022, is the last version of RP-1 for KSP 1.10.1.
+
+**[KSP v1.10.1 (RP-1 v1.11.6) Advanced Installation Guide](RO-&-RP-1-Advanced-Install-for-1.10.1)**: Advanced install for KSP 1.10.1. Version 1.11.6, released February 2022, is the last version of RP-1 for KSP 1.10.1.
+ 
+**[KSP v1.8.1 (RO/RP-1 v1.5-v1.8) Installation Guide](RO-&-RP-1-Installation-for-1.8.1)**: RP-1 v1.8, released March 2021, is the newest version of RP-1 for KSP 1.8.1.
 
 **[KSP v1.7.3 (RO/RP-1 v1.4) Installation Guide](RO-&-RP-1-Installation-for-1.7.3)** RP-1 v1.4, released April 2020, is the final version of RP-1 to support KSP v1.7.3. No further updates will be released for earlier versions. Development is complete.
 
