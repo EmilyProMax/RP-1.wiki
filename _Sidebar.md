@@ -9,6 +9,7 @@
 
 ### RO/RP-1 Setup
 * __[Installation Guides](Installation)__
+  * __[v1.12.3 Express](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.3)__
   * __[v1.10.1 Express](RO-&-RP-1-Installation-for-1.10.1)__
     * [v1.10.1 Advanced](RO-&-RP-1-Advanced-Install-for-1.10.1)
   * __[v1.8.1](RO-&-RP-1-Installation-for-1.8.1)__
