@@ -28,7 +28,7 @@
 
 1. When CKAN is done installing, launch KSP.
 2. Your first launch of KSP will take a very long time, and will appear to hang a few times, especially when the progress bar says Loading Expansions. This is normal; a first launch involves creating cached versions of the new planets and various other first time tasks, along with ModuleManager creating a cached copy of all config changes.
-3. Once you make it to the main menu, go ahead and set up your settings the way you like. Lastly, create a test sandbox save and poke around to make sure that everything is working. If it is, quit out of KSP so the caches are preserved. Install complete!
+3. Once you make it to the main menu, go ahead and set up your settings the way you like. Lastly, create a test sandbox save and poke around to make sure that everything is working.
 
 ## §5: Next Steps
 
