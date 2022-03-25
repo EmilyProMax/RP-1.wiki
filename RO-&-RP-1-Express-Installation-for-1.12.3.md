@@ -10,6 +10,11 @@
 
 * SXT parts are [missing textures](https://media.discordapp.net/attachments/620690446540341261/908675790252699698/unknown.png), which can be fixed by running the Windows_CopyTextures.bat in the SXT folder
 * Leave the version of Scatterer installed as part of the RP-1 Express install (0.0772) alone. A recent build of scatterer broke something that RSSVE leverages, so the Express Install installs the last compatible version.
+* EVE doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
+* If your game freezes right before loading the main menu, give it time. If it persists more than a few minutes just close it and launch again.
+* If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues)
+* The Persistent Thrust mod can cause some engines to not produce any thrust. Avoid it.
+* KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam.
 
 ## §3: Main Installation
 
@@ -19,6 +24,17 @@
 4. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Continue.
 5. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 8GB of memory. If you have 16GB of memory or more and a reasonably fast CPU and GPU, select High. Click Continue again and all your mods will download and install. **NOTE** this will take some time, especially for the High-Res choice which involves multiple GB of downloads.
 
-## §5: First Launch of KSP
+## §4: First Launch of KSP
 
-1. Launch KSP.
+1. When CKAN is done installing, launch KSP.
+2. Your first launch of KSP will take a very long time, and will appear to hang a few times, especially when the progress bar says Loading Expansions. This is normal; a first launch involves creating cached versions of the new planets and various other first time tasks, along with ModuleManager creating a cached copy of all config changes.
+3. Once you make it to the main menu, go ahead and set up your settings the way you like. Lastly, create a test sandbox save and poke around to make sure that everything is working. If it is, quit out of KSP so the caches are preserved. Install complete!
+
+## §5: Next Steps
+
+Congrats, you're done. Here's what you should do next: 
+
+1. Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
+2. Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
+3. Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. 
+4. If it's your first time playing RP-1, read the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial) and the [FAQ](https://github.com/KSP-RO/RP-0/wiki/New-FAQs).
