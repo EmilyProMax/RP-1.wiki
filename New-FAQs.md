@@ -219,9 +219,9 @@ Are you sure you had EC at impact? Otherwise, because of how ContractConfigurato
 ### What's the most efficient way to get into a Molniya or Tundra orbit?
 Molniya and Tundra orbits are very similar. Both are designed to linger over the northern latitudes. In real life (and in Principia), an orbit with 63.4° of inclination will be more stable, and satellites in these orbits will play roles similar to the ones GEO satellites do at lower latitudes. 
 
-Launch into a low circular orbit (150 km) with the right inclination. Your [argument of periapsis](https://en.wikipedia.org/wiki/Argument_of_periapsis) means you'll want an apogee high above the north pole and a perigee near the south pole. Thus, when you're at the maximum sourthern latitude you will reach (that would be 63.4° S), burn to raise your apogee to either just above GTO height (37-38Mm) for Molniya and slightly less than double of that for Tundra. You're unlikely to have connection during this burn, so create the maneuver node in advance and ask MJ to execute it.
+Launch into a low circular orbit (150 km) with the right inclination. Your [argument of periapsis](https://en.wikipedia.org/wiki/Argument_of_periapsis) means you'll want an apogee high above the north pole and a perigee near the south pole. Thus, when you're at the maximum sourthern latitude you will reach (that would be 63.4° S), burn to raise your apogee to either just above GTO height (37-38Mm) for Molniya (approximately 2,400m/sec) and slightly less than double of that for Tundra (67Mm, approximately 2,770m/sec). You're unlikely to have connection during this burn, so create the maneuver node in advance and ask MJ to execute it.
 
-After that burn, you'll want to raise your perigee until your orbital period is half a sidereal day (or a whole for Tundra). A low-thrust motor/RCS makes this burn more accurate. Congrats, you've got a Molniya (Tundra) orbit.
+After that burn, you'll want to raise your perigee until your orbital period is half a sidereal day (or a whole for Tundra). This should requires less than 200m/sec. A low-thrust motor/RCS makes this burn more accurate.  Congrats, you've got a Molniya (Tundra) orbit.
 
 ## §5: KCT Recovery and Editing
 ### How do I recover a plane so I can fly it again?
