@@ -11,6 +11,6 @@ This is not a how-to guide. This is a landing page to ensure that you, the reade
 * ↙ [Fly 3000 km Downrange](New-FAQs#how-do-i-complete-the-3000-km-downrange-contract)
 * ↙ [Make First Orbit](New-FAQs#why-is-it-so-hard-to-get-into-orbit)
 * [Get to Geostationary Orbit](Getting-to-Geostationary-Orbit)
-* ↙ [Enter a Molniya Orbit](New-FAQs#whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
+* ↙ [Enter a Molniya or Tundra Orbit](New-FAQs#whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
 * [Land (Softly) on the Moon](Apollo-Landing-Tutorial)
 * ↱ [Use Earth's gravity to reach Jupiter](https://github.com/NathanKell/RealSolarSystem/wiki/Earth-and-Jupiter-gravity-assist)
