@@ -73,6 +73,7 @@ The following is a list of mods, which, despite being commonly recommended for u
 
 * RaiderNick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. Please consider using them if you are playing with RO only (no RP-1). However, RaiderNick has stated that he does not offer support when his parts are used in career mode. Install with caution alongside RP-1. Note that installing RN SovietSpacecraft mod is currently the only way to obtain Soyuz/Zond/LOK/LK.
 * RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
+* SCANsat - The SCANsat "visual mapping" feature added in v20.x consumes an extreme amount of memory when used with RSS (Often in excess of 32 GB). If you are using SCANsat, you should disable visual maps by going to the Gamedata/SCANsat/PluginData/Settings.cfg and setting `VisibleMapsActive` to `false`.
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
 * Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
