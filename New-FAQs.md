@@ -176,6 +176,7 @@ Other reasons your rocket might not be working:
 * You're not using a high-pressure tank but you are using a pressure-fed engine (of which the Aerobee is one). 
 * There's no fuel in the tank. 
 * You removed the EC of your procedural avionics accidentally.
+* You have no launch clamps (some engines require launch clamps to start. Wait until the engine has reached full power before releasing the clamps)
 
 If you've done those but get vapor-in-the-fuel-line issues, you're suffering from ullage problems. Ullage is the bubble of vapor in the top of a tank of fluid. If you start accelerating backwards (as can happen from drag), your fuel will slosh to the top of your tank and the ullage will move backwards. If that ullage gets fed into your fuel lines, your engine will no longer be lit and you will have a problem. In RO, this is represented as engines not igniting unless the fuel is settled. You can right click on an engine to see the fuel status (eg. unstable, risky, stable), or look at the engine icons in the staging display. Red and orange engines will not ignite as their fuel is not settled.
 
