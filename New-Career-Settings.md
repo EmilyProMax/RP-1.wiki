@@ -9,7 +9,7 @@ In contrast to older versions of RP-0 and RP-1, the current version is balanced 
 
 Hard is only recommended for masochists and those who have been near the top of the leaderboard in one of the Race Into Space competitions.  (NathanKell and Maxsimal, I'm looking at you.)
 
-_Note: If you're a veteran of RP-0 or older versions of RP-1, this new version will seem to progress much more slowly.  This is a deliberate design choice, as it was possible in previous versions to advance far faster than happened historically, such as making orbit before the end of 1951.  While it's still possible to beat many historical milestones, it will be by smaller margins.  A well managed career may not reach orbit until 1957 or later, especially if one chooses to wait for access to the historically accurate parts (e.g. 1956-1957 orbital rocketry, Integral Tanks etc.)._
+_Note: If you're a veteran of RP-0 or older versions of RP-1, this new version will seem to progress much more slowly.  This is a deliberate design choice, as it was possible in previous versions to advance far faster than happened historically, such as making orbit before the end of 1951.  While it's still possible to beat many historical milestones, it will be by smaller margins.  A well managed career may not reach orbit until 1957 or later, especially if one chooses to wait for access to the historically accurate parts (e.g. 1956-1957 orbital rocketry, Isogrid Tanks etc.)._
 
 ### Disable All Other Contracts
 
