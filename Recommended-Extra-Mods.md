@@ -76,7 +76,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * Precise Node - Adds a UI when you place a maneuver node allowing for a more precise node settings up to 1 hundredth. KSP has it's own similar thing, but you may like this one more.
 * Project Manager - Automatically numbers your missions and renames vessels to match. (Note: this breaks MechJeb's per-Vessel settings)
 * Semi-Saturable Reaction Wheels - Makes reaction wheels behave slightly more realistically by allowing them to become saturated if they are used too much in one axis.
-* Texture Replacer - Allows kerbal skin and suit textures to be changed
+* Texture Replacer - Allows kerbal skin and suit textures to be changed, and is also required for the custom skybox textures listed above.
 * WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
 * Waypoint Manager - Display waypoints in flight and create custom waypoints.
 * Werner Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you remember to add certain parts to your vessel such as solar panels, RCS, parachutes, and other parts before you launch and having to revert or scrub a launch. The RP1 config can check for example, if you have enough payload on your spacecraft for the contract you're aiming to do. The RP1 config is configured to work with RA,RT, and ROKerbalism. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config). 
