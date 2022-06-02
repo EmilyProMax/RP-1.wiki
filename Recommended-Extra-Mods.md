@@ -51,7 +51,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * [Bluedog Design Bureau](https://forum.kerbalspaceprogram.com/index.php?/topic/122020-1123-bluedog-design-bureau-stockalike-saturn-apollo-and-more-v1102-%D0%BB%D1%83%D0%BD%D0%B0-14may2022/) - High quality stockalike American rockets, probes, space stations, and more. Unfortunately, due to it's size it is very hard on game performance, and only a small fraction of it's parts function properly with RP-1.
 * [Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds a few high-quality engine models and streamlined RCS pods.
 * [Near Future Propulsion](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds various ion, hall-effect, PIT, MPD and VASIMR engines.
-* Real Scale Boosters - Replica versions of Saturn to modern era of real world rockets. Well done and features many rockets from US and India as well.
+* [Real Scale Boosters](https://forum.kerbalspaceprogram.com/index.php?/topic/130776-12-14-real-scale-boosters-016-2018-03-12/) - Replica versions of Saturn to modern era of real world rockets. Well done and features many rockets from US and India as well.
 * Raidernick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. However, RaiderNick has stated that he does not offer support when his parts are used in career mode. Install with caution alongside RP-1. Note that installing RN SovietSpacecraft mod is currently the only way to obtain Soyuz/Zond/LOK/LK.
 
 
