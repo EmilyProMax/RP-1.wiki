@@ -197,7 +197,7 @@ Go to the action groups screen, select the parachute, configure it _for the payl
 ### How do I add the payload I need for a contract?
 Some Contracts require payloads. Sounding Rockets, Weather, Communications and Navigation Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure tank, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
 
-While you _can_ put sounding payload in service modules, if you're putting sounding payload in anything more fancy than Separate Tanks-HP, I'd say you've probably gone the wrong way. Service modules are very expensive, especially for the contracts that require sounding payload. 
+While you _can_ put sounding payload in service modules, if you're putting sounding payload in anything more fancy than Conventional Tanks-HP, I'd say you've probably gone the wrong way. Service modules are very expensive, especially for the contracts that require sounding payload. 
 
 ### How do I complete the 3000 km downrange contract?
 You need about 6000 m/s dV to complete this one. If you need help designing this rocket, follow the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial#fourth-milestone-contract--3000-km-downrange).
