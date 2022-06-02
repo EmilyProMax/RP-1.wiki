@@ -10,6 +10,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [Why are there shrouds hiding all my ROEngines parts models?](#why-are-there-shrouds-hiding-all-my-roengines-parts-models)
    1. [Why is my Aerobee telemetry core so massive?](#why-is-my-aerobee-telemetry-core-so-huge)
    1. [I just launched the game and the KSC is all jittery and weird. How do I fix this?](#i-just-launched-the-game-and-the-ksc-is-all-jittery-and-weird-how-do-i-fix-this)
+   1. [I can't enter any buildings, even with the sidebar buttons.](#i-cant-enter-any-buildings-even-with-the-sidebar-buttons)
    1. [The attachment nodes on my procedural parts are offset. How do I fix them?](#the-attachment-nodes-on-my-procedural-parts-are-offset-how-do-i-fix-them)
    1. [My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?](#my-rocket-disappears-the-world-goes-dark-and-nans-are-everywhere-when-i-try-to-launch-a-rocket-what-mod-is-causing-this)
    1. [Where are procedural solids?](#where-are-procedural-solids)
@@ -91,6 +92,9 @@ Your install is a little bit borked. Replace your SXT with [version 0.3.28.2](ht
 
 ### I just launched the game and the KSC is all [jittery and weird](https://media.discordapp.net/attachments/319857228905447436/648646186491838464/screenshot0.png). How do I fix this?
 It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two scene changes will fix it, so just pop into the tracking station twice (might need to use the sidebar on the bottom left because it's probably hard to click on the messed up buildings).
+
+### I can't enter any buildings, even with the sidebar buttons.
+Remove SSTU, SSTU Tools, and any other SSTU related mods from your game.
 
 ### The attachment nodes on my procedural parts are offset. How do I fix them?
 
