@@ -46,9 +46,9 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 ## §4: Other High-Quality Parts Mods
 
 ### Rocket Parts
-* Bluedog Design Bureau - High quality stockalike American rockets, probes, space stations, and more. Unfortunately, due to it's size it is very hard on game performance, and only a small fraction of it's parts function properly with RP-1.
-* Near Future Launch Vehicles - Adds a few high-quality engine models and streamlined RCS pods.
-* Near Future Propulsion - Adds various ion, hall-effect, PIT, MPD and VASIMR engines.
+* [Bluedog Design Bureau](https://forum.kerbalspaceprogram.com/index.php?/topic/122020-1123-bluedog-design-bureau-stockalike-saturn-apollo-and-more-v1102-%D0%BB%D1%83%D0%BD%D0%B0-14may2022/) - High quality stockalike American rockets, probes, space stations, and more. Unfortunately, due to it's size it is very hard on game performance, and only a small fraction of it's parts function properly with RP-1.
+* [Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds a few high-quality engine models and streamlined RCS pods.
+* [Near Future Propulsion](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds various ion, hall-effect, PIT, MPD and VASIMR engines.
 * Real Scale Boosters - Replica versions of Saturn to modern era of real world rockets. Well done and features many rockets from US and India as well.
 * Raidernick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. However, RaiderNick has stated that he does not offer support when his parts are used in career mode. Install with caution alongside RP-1. Note that installing RN SovietSpacecraft mod is currently the only way to obtain Soyuz/Zond/LOK/LK.
 
@@ -57,11 +57,11 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * Coatl Areospace, aka ProbesPlus! - Adds a modest number of useful small parts suited for probes and unmanned landers.
 * Hullcam - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
 * InternalRCS - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
-* Near Future Construction - Adds various constellation-inspired large structural parts for large ships or space stations.
-* Near Future Electrical - Adds nuclear reactors. Must be installed manually (for the moment), due to conflicts with Dynamic Battery Storage.
-* Near Future Exploration - Adds antennas and other probe parts, including some extremely large folding antennas.
-* Near Future Solar - Adds large solar panels, although it is largely made redundant by ROSolar.
-* SCANsat - Adds radar, optical, multispectral, and other observation equipment to make orbital maps of planets. However, it also consumes an extremely large amount of memory, particularly the visual maps. They should be disabled, by setting `VisibleMapsActive = False` in `Gamedata/SCANsat/PluginData/settings.cfg`
+* [Near Future Construction](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds various constellation-inspired large structural parts for large ships or space stations.
+* [Near Future Electrical](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds nuclear reactors. Must be installed manually (for the moment), due to conflicts with Dynamic Battery Storage.
+* [Near Future Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds antennas and other probe parts, including some extremely large folding antennas.
+* [Near Future Solar](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds large solar panels, although it is largely made redundant by ROSolar.
+* [SCANsat](https://forum.kerbalspaceprogram.com/index.php?/topic/72679-1101-scansat-v204-real-scanning-real-science-at-warp-speed-september-9-2020/#:~:text=What%20does%20SCANsat%20do%3F,map%20collection%20(Psycho8890%20onReddit).) - Adds radar, optical, multispectral, and other observation equipment to make orbital maps of planets. However, it also consumes an extremely large amount of memory, particularly the visual maps. They should be disabled, by setting `VisibleMapsActive = False` in `Gamedata/SCANsat/PluginData/settings.cfg`
 
 ## §5: Quality-of-Life Mods
 * BetterBurnTime - adds a nice pack of additional functions such as: time to closest approach of the targeted ship, maneuver burn time (especially useful for low TWR stages and which have some fuel leftover), time until you hit the atmosphere of a planet, rough estimate until impact for vacuum bodies, the difference between Geostationary orbit and yours and some other.
