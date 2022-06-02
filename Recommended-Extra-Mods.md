@@ -56,9 +56,9 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 
 
 ### Misc Parts
-* Coatl Areospace, aka ProbesPlus! - Adds a modest number of useful small parts suited for probes and unmanned landers.
-* Hullcam - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
-* InternalRCS - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
+* [Coatl Areospace, aka ProbesPlus!](https://forum.kerbalspaceprogram.com/index.php?/topic/131145-wip-coatl-aerospace-probesplus-dev-thread-beta-10192020-18-110/) - Adds a modest number of useful small parts suited for probes and unmanned landers.
+* [Hullcam](https://forum.kerbalspaceprogram.com/index.php?/topic/145633-1111-hullcam-vds-continued/) - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
+* [InternalRCS](https://forum.kerbalspaceprogram.com/index.php?/topic/172990-13x-14x-internal-rcs/) - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
 * [Near Future Construction](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds various constellation-inspired large structural parts for large ships or space stations.
 * [Near Future Electrical](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - *Requires Manual Install* Adds nuclear reactors. Must be installed manually (for the moment), due to conflicts with Dynamic Battery Storage.
 * [Near Future Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds antennas and other probe parts, including some extremely large folding antennas.
