@@ -14,7 +14,7 @@ This guide skips all mods that are installed by default when you [install RO/RP-
 
 **3. [Pretty Graphics & Sound Mods](#3-pretty-graphics--sound-mods)**
 
-**4. [Other High-Quality Parts Mods](#4-other-high-quality-mods)**
+**4. [Other High-Quality Parts Mods](#4-other-high-quality-parts-mods)**
 
 * [Rocket Parts](#Rocket-Parts)
 * [Misc Parts](#Misc-Parts)
@@ -48,9 +48,10 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 ## §4: Other High-Quality Parts Mods
 
 ### Rocket Parts
-* [Bluedog Design Bureau](https://forum.kerbalspaceprogram.com/index.php?/topic/122020-1123-bluedog-design-bureau-stockalike-saturn-apollo-and-more-v1102-%D0%BB%D1%83%D0%BD%D0%B0-14may2022/) - High quality stockalike American rockets, probes, space stations, and more. Unfortunately, due to it's size it is very hard on game performance, and only a small fraction of it's parts function properly with RP-1.
+* [Bluedog Design Bureau](https://forum.kerbalspaceprogram.com/index.php?/topic/122020-1123-bluedog-design-bureau-stockalike-saturn-apollo-and-more-v1102-%D0%BB%D1%83%D0%BD%D0%B0-14may2022/) - High quality stockalike American rockets, probes, space stations, and more. Unfortunately, due to its size it is very hard on game performance, and only a small fraction of it's parts function properly with RP-1.
 * [Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds a few high-quality engine models and streamlined RCS pods.
 * [Near Future Propulsion](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds various ion, hall-effect, PIT, MPD and VASIMR engines.
+* [Photon Corp.](https://forum.kerbalspaceprogram.com/index.php?/topic/195598-wip-photon-corp-stockalike-orbital-atk-mod/) - Adds Space Shuttle Reusable Solid Rocket Motors.
 * [Real Scale Boosters](https://forum.kerbalspaceprogram.com/index.php?/topic/130776-12-14-real-scale-boosters-016-2018-03-12/) - Replica versions of Saturn to modern era of real world rockets. Well done and features many rockets from US and India as well.
 * Raidernick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. However, RaiderNick has stated that he does not offer support when his parts are used in career mode. Install with caution alongside RP-1. Note that installing RN SovietSpacecraft mod is currently the only way to obtain Soyuz/Zond/LOK/LK.
 
@@ -64,6 +65,8 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * [Near Future Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds antennas and other probe parts, including some extremely large folding antennas.
 * [Near Future Solar](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds large solar panels, although it is largely made redundant by ROSolar.
 * [SCANsat](https://forum.kerbalspaceprogram.com/index.php?/topic/72679-1101-scansat-v204-real-scanning-real-science-at-warp-speed-september-9-2020/#:~:text=What%20does%20SCANsat%20do%3F,map%20collection%20(Psycho8890%20onReddit).) - Adds radar, optical, multispectral, and other observation equipment to make orbital maps of planets. However, it also consumes an extremely large amount of memory, particularly the visual maps. They should be disabled, by setting `VisibleMapsActive = False` in `Gamedata/SCANsat/PluginData/settings.cfg`
+* [Shuttle Orbiter Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-111-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v116/) - A high quality (but stockalike) Space Shuttle mod from benjee10
+* [Space Shuttle System](https://forum.kerbalspaceprogram.com/index.php?/topic/132975-122-space-shuttle-system-new-release-26012017/) *Manual Install Required* - A high quality, photorealistic Space Shuttle Mod from DECQ. Outdated, but still works fine on KSP 1.12.3
 
 ## §5: Quality-of-Life Mods
 * BetterBurnTime - adds a nice pack of additional functions such as: time to closest approach of the targeted ship, maneuver burn time (especially useful for low TWR stages and which have some fuel leftover), time until you hit the atmosphere of a planet, rough estimate until impact for vacuum bodies, the difference between Geostationary orbit and yours and some other.
