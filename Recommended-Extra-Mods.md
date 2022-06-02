@@ -27,7 +27,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 
 
 ## §1: Principia
-* [Principia](https://github.com/mockingbirdnest/Principia#principia), *check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, sun-synchronous orbits, and perturbation due to mascons. 
+* [Principia](https://github.com/mockingbirdnest/Principia#principia), *Requires Manual Install, check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, sun-synchronous orbits, and perturbation due to mascons. 
 
   * Reading the Principia wiki (linked in the sidebar) is highly recommended.
   * Because Principia is written in C++, not in C#, you can't install it like other GitHub mods. Click the link, scroll down to the readme, and follow the download instructions.
@@ -41,8 +41,8 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * Oinker's Skybox - Makes the sky dark and the stars pretty. Requires TextureReplacer (not TextureReplacerReplaced!). 
 * [Audio Muffler](https://github.com/SerTheGreat/Audio-Muffler-Redux), *from master branch* - Makes audio fade out as you enter vacuum. Can be very CPU-intensive.
 * Docking Port Sound FX - Adds sound effects to docking. Check the thread for alternative sounds.
-* [Real Chatterer](https://forum.kerbalspaceprogram.com/index.php?/topic/183083-real-chatterer-v05-173-real-clips-for-chatterer-0997/), _from the forums_ - Replaces kerbal gibberish normally played from the Chatterer mod with recordings from real astronauts during their historical missions. Requires Chatterer by Athlonic, which should be installed through CKAN.
-* [Soundtrack Editor](https://forum.kerbalspaceprogram.com/index.php?/topic/191467-173-18x-soundtrack-editor-forked/) _from the forums_ - Allows you to add and remove music from the game, and set up playlists which decide when each song plays. 
+* [Real Chatterer](https://forum.kerbalspaceprogram.com/index.php?/topic/183083-real-chatterer-v05-173-real-clips-for-chatterer-0997/), _Requires manual install from the forums_ - Replaces kerbal gibberish normally played from the Chatterer mod with recordings from real astronauts during their historical missions. Requires Chatterer by Athlonic, which should be installed through CKAN.
+* [Soundtrack Editor](https://forum.kerbalspaceprogram.com/index.php?/topic/191467-173-18x-soundtrack-editor-forked/) _Requires manual install from the forums_ - Allows you to add and remove music from the game, and set up playlists which decide when each song plays. 
   * [RedStapler's music pack + playlist](https://spacedock.info/mod/2075/Red%20Stapler%27s%20Music%20Melomania%20Mod%20(RSMMM)) has a large variety of thematically appropriate tunes and ambient sounds ready to go. Be sure to read and follow the installation instructions. Use the latest version of SpaceTux Libraries (dependancy), the 1.8.x version is compatible with 1.7.3.
 
 ## §4: Other High-Quality Parts Mods
@@ -60,7 +60,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * Hullcam - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
 * InternalRCS - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
 * [Near Future Construction](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds various constellation-inspired large structural parts for large ships or space stations.
-* [Near Future Electrical](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds nuclear reactors. Must be installed manually (for the moment), due to conflicts with Dynamic Battery Storage.
+* [Near Future Electrical](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - *Requires manual install* Adds nuclear reactors. Must be installed manually (for the moment), due to conflicts with Dynamic Battery Storage.
 * [Near Future Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds antennas and other probe parts, including some extremely large folding antennas.
 * [Near Future Solar](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds large solar panels, although it is largely made redundant by ROSolar.
 * [SCANsat](https://forum.kerbalspaceprogram.com/index.php?/topic/72679-1101-scansat-v204-real-scanning-real-science-at-warp-speed-september-9-2020/#:~:text=What%20does%20SCANsat%20do%3F,map%20collection%20(Psycho8890%20onReddit).) - Adds radar, optical, multispectral, and other observation equipment to make orbital maps of planets. However, it also consumes an extremely large amount of memory, particularly the visual maps. They should be disabled, by setting `VisibleMapsActive = False` in `Gamedata/SCANsat/PluginData/settings.cfg`
