@@ -1,8 +1,5 @@
 # TestFlight?  TestLite?  Which, why, how?
 
-_(A blatant propaganda piece by the author of TestLite.)_
-
-# NOTE: This guide was written prior to Test Flight v2.0 which was a major rewrite addressing a lot of the performance issues and other bugs raised.
 
 ## Part failures in Realism Overhaul
 
@@ -12,9 +9,9 @@ There are two choices of failure mod currently supported by the RO configs: [Tes
 
 ### TestFlight
 
-[TestFlight](https://github.com/KSP-RO/TestFlight/) by Agathorn is the 'original' failure mod, supporting a dizzying array of highly configurable failure types, part data recorders, etc.  However, for that breadth of scope it does pay a price in performance, and also in complexity: writing configs for 'TF' is daunting enough that most people rely on (quite large) 'libraries' of ModuleManager patchwork to expand shorter and simpler configs (such as RO's own `TESTFLIGHT` nodes) into the requisite mass of modules.
+[TestFlight](https://github.com/KSP-RO/TestFlight/) by Agathorn is the 'original' failure mod, supporting a dizzying array of highly configurable failure types, part data recorders, etc.  However, for that breadth of scope it does pay a price in complexity: writing configs for 'TF' is daunting enough that most people rely on (quite large) 'libraries' of ModuleManager patchwork to expand shorter and simpler configs (such as RO's own `TESTFLIGHT` nodes) into the requisite mass of modules.
 
-The complexity also seems to have been too much for the developer: TF has a number of known or suspected bugs (not good for a Random Number God whose propriety needs to be above question).
+This is currently the better supported mod. With a rewrite in version 2.0, it's performance impact is negligable, and it contains many features (such as continuous burn-time ratings, dynamic pressure failures, and restart timers) that TestLite currently lacks.
 
 ### TestLite
 
@@ -42,15 +39,13 @@ Extra Preflight is intended for those situations where you have a high-value pay
 
 ### Tech Transfer
 
-TF's tech transfer system worked on the 'throw some du into the pot' method, which meant that you needed to prod the system (typically by hiring and immediately firing an R&D team) to trigger it, and as long as you were still under the 2,500du R&D limit you could transfer the same data multiple times, as the system did not keep track of what transfers had already been done.  This also means that tech transfers can happen indirectly (i.e. data transferred from engine Mk I to Mk II can then feed the transfer to Mk III even if Mk III doesn't mention Mk I in its `techTransfer` config), which leads to trouble when the configs _also_ do multi-generation transfers directly.
+TF's tech transfer system worked on the 'throw some du into the pot' method, which means that tech transfers can happen indirectly (i.e. data transferred from engine Mk I to Mk II can then feed the transfer to Mk III even if Mk III doesn't mention Mk I in its `techTransfer` config), which leads to trouble when the configs _also_ do multi-generation transfers directly.
 
 TL changes this to store only _untransferred_ du in the save file; the transfer happens at the time the du is _read_ (either in the VAB to calculate failure probabilities for display, or on the launchpad to roll the failure times).  This avoids all the bugs in the TF system, and also means that the 'own' and 'total' (i.e. with transfer) du values can be displayed separately in the VAB.  Meanwhile, only the untransferred du in the 'source' part is used for calculating the amount to be transferred, meaning that only _direct_ transfers can happen.
 
-One weirdness from TF that _was_ kept is that the 'generations' in a `techTransfer` config string are written 'backwards' (i.e. newest generation first).  This was kept for config compatibility, even though quite a lot of existing configs' writers [didn't read the TF docs](https://github.com/KSP-RO/RealismOverhaul/issues/1968) and put the oldest engine first.
-
 ### GUI
 
-TF had its own GUI including a toolbar button, a Master Status Display and a Heads Up Display.  Reliabilities were always shown as MTBF (Mean Time Before Failure), and ignition failure rates were not visible at all.
+TF has its own GUI including a toolbar button, a Master Status Display and a Heads Up Display.  Reliabilities can be shown as MTBF (Mean Time Before Failure) or instantaneous failure rate.  Ignition failure rate is shown in the PAW, along with data about how long the engine has been burning, the total time the engine has burned, and time since last restart.
 
 In TL it was found that everything could be easily fit into the engine's PAW (right-click menu), so all extraneous GUI code was summarily removed.  Ignition failure is always shown as a %, while in the VAB so is the full-burn failure rate (i.e. the probability of a failure (other than ignition) before the Rated Burn Time).
 
