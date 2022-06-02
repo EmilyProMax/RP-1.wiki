@@ -12,7 +12,7 @@ This guide skips all mods that are installed by default when you [install RO/RP-
 
 **3. [Pretty Graphics & Sound Mods](#3-pretty-graphics--sound-mods)**
 
-**4. Other High-Quality Parts Mods**
+**4. [Other High-Quality Parts Mods](#4-other-high-quality-mods)**
 
 * [Rocket Parts](#Rocket-Parts)
 * [Misc Parts](#Misc-Parts)
