@@ -46,35 +46,50 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 ## §4: Other High-Quality Parts Mods
 
 ### Rocket Parts
+* Bluedog Design Bureau - High quality stockalike American rockets, probes, space stations, and more. Unfortunately, due to it's size it is very hard on game performance, and only a small fraction of it's parts function properly with RP-1.
+* Near Future Launch Vehicles - Adds a few high-quality engine models and streamlined RCS pods.
+* Near Future Propulsion - Adds various ion, hall-effect, PIT, MPD and VASIMR engines.
 * Real Scale Boosters - Replica versions of Saturn to modern era of real world rockets. Well done and features many rockets from US and India as well.
+* Raidernick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. However, RaiderNick has stated that he does not offer support when his parts are used in career mode. Install with caution alongside RP-1. Note that installing RN SovietSpacecraft mod is currently the only way to obtain Soyuz/Zond/LOK/LK.
+
 
 ### Misc Parts
 * Coatl Areospace, aka ProbesPlus! - Adds a modest number of useful small parts suited for probes and unmanned landers.
 * Hullcam - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
 * InternalRCS - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
+* Near Future Construction - Adds various constellation-inspired large structural parts for large ships or space stations.
+* Near Future Electrical - Adds nuclear reactors. Must be installed manually (for the moment), due to conflicts with Dynamic Battery Storage.
+* Near Future Exploration - Adds antennas and other probe parts, including some extremely large folding antennas.
+* Near Future Solar - Adds large solar panels, although it is largely made redundant by ROSolar.
+* SCANsat - Adds radar, optical, multispectral, and other observation equipment to make orbital maps of planets. However, it also consumes an extremely large amount of memory, particularly the visual maps. They should be disabled, by setting `VisibleMapsActive = False` in `Gamedata/SCANsat/PluginData/settings.cfg`
 
 ## §5: Quality-of-Life Mods
+* BetterBurnTime - adds a nice pack of additional functions such as: time to closest approach of the targeted ship, maneuver burn time (especially useful for low TWR stages and which have some fuel leftover), time until you hit the atmosphere of a planet, rough estimate until impact for vacuum bodies, the difference between Geostationary orbit and yours and some other.
+* Editor Extensions Redux - Gives more symmetry options, finer part angle control, and other VAB/SPH quality of life features.
+* Historian - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
+* HyperEdit - Same as stock, good for testing, debugging, and saving yourself from the occasional Kraken attack.
+* Janitors Closet - RO and RP-1 have a LOT of parts when you have the parts mods. Use this to clean up your VAB and SPH to make building your crafts easier. Use Alt+click to hide specific parts, such as hiding all propeller engines in the VAB.
 * Kerbal Alarm Clock - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
 * Kerbal Engineer Redux - Get all of the important readouts on your vessel. dV calculations are not as trustworthy as MechJeb, but KER adds a number of useful overlays to the VAB. 
-* Historian - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
-* Janitors Closet - RO and RP-1 have a LOT of parts when you have the parts mods. Use this to clean up your VAB and SPH to make building your crafts easier. Use Alt+click to hide specific parts, such as hiding all propeller engines in the VAB.
 * Kronal Vessel Viewer - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right.
-* Project Manager - Automatically numbers your missions and renames vessels to match. (Note: this breaks MechJeb's per-Vessel settings)
 * NavHud - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing and also has alignment indicator for docking.
-* WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
-* BetterBurnTime - adds a nice pack of additional functions such as: time to closest approach of the targeted ship, maneuver burn time (especially useful for low TWR stages and which have some fuel leftover), time until you hit the atmosphere of a planet, rough estimate until impact for vacuum bodies, the difference between Geostationary orbit and yours and some other.
-* Werner Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you remember to add certain parts to your vessel such as solar panels, RCS, parachutes, and other parts before you launch and having to revert or scrub a launch. The RP1 config can check for example, if you have enough payload on your spacecraft for the contract you're aiming to do. The RP1 config is configured to work with RA,RT, and ROKerbalism. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config). 
 * Precise Node - Adds a UI when you place a maneuver node allowing for a more precise node settings up to 1 hundredth. KSP has it's own similar thing, but you may like this one more.
+* Project Manager - Automatically numbers your missions and renames vessels to match. (Note: this breaks MechJeb's per-Vessel settings)
+* Semi-Saturable Reaction Wheels - Makes reaction wheels behave slightly more realistically by allowing them to become saturated if they are used too much in one axis.
+* Texture Replacer - Allows kerbal skin and suit textures to be changed
+* WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
+* Waypoint Manager - Display waypoints in flight and create custom waypoints.
+* Werner Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you remember to add certain parts to your vessel such as solar panels, RCS, parachutes, and other parts before you launch and having to revert or scrub a launch. The RP1 config can check for example, if you have enough payload on your spacecraft for the contract you're aiming to do. The RP1 config is configured to work with RA,RT, and ROKerbalism. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config). 
   
    *Note: Don't install Precise Node and Principia together. Principia completely replaces the function of this mod.*
 
 ## §6: The Blacklist: Mods to Avoid
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
 
-* RaiderNick's Mods (US/Soviet Solar Panels, Soviet Probes, US Probes, etc.) - RN has a LOT of mods that are faithful replicas of real world parts. Please consider using them if you are playing with RO only (no RP-1). However, RaiderNick has stated that he does not offer support when his parts are used in career mode. Install with caution alongside RP-1. Note that installing RN SovietSpacecraft mod is currently the only way to obtain Soyuz/Zond/LOK/LK.
 * RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
 * SCANsat - The SCANsat "visual mapping" feature added in v20.x consumes an extreme amount of memory when used with RSS (Often in excess of 32 GB). If you are using SCANsat, you should disable visual maps by going to the Gamedata/SCANsat/PluginData/Settings.cfg and setting `VisibleMapsActive` to `false`.
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
 * Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
 * KRASH - simulations are now handled by RP-1
+* Kerbal Engineer Redux - Some bugs with the RCS calculations in KER cause it to occasionally trigger crashes. It also slightly misreports delta-V, due to not properly accounting for some RealFuels features.
