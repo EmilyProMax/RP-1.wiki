@@ -2,6 +2,8 @@
 
 _Note: This tutorial is for RP-1 v1.11. As RP-1 is updated, certain parts of this tutorial may become out of date. The intended audience is anyone who is new to RP-1, or simply wants to speed up their early game and beat some historical dates._
 
+_Note 2: This tutorial is under construction._
+
 This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type.  It will also look in detail at the first few missions from the VAB (and the SPH), including which ones are critical and which ones are optional.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and set forth a reasonable path to get there. 
 
 ### Table of Contents
@@ -13,13 +15,12 @@ This document will contain some design ideas for your first few rockets, includi
 **2. [Overview of Early Rocket Archetypes](#overview-of-early-rocket-archetypes)**
 
 **3. Designing Your First Sounding Rocket**
-* [Probe Core and Tanks](#probe-core-and-tanks)
-* [Engines and Burn Times](#engines-and-burn-times)
-* [Fins and Drag](#fins-and-drag)
-* [A Word on Ullage](#a-word-on-ullage)
-* [Decoupler, Booster, and Clamps](#decoupler-booster-and-clamps)
-* [Scientific Experiments](#scientific-experiments)
-* [Flight Profile and Testing](#flight-profile-and-testing)
+* [Basic Design](#basic-design)
+* [Fuel Tank](#fuel-tank)
+* [Avionics](#avionics)
+* [Designing Fins](#designing-fins)
+* [Adding A Solid Motor](#adding-a-solid-motor)
+* [Running A Sim](#running-a-sim)
 
 **4. Building a Rocket**
 * [Tooling and Building a Copy](#tooling-and-building-a-copy)
@@ -105,65 +106,128 @@ There are generally four early rocket types that a new career needs.  Please not
   * Essentially a combination of a Type 3 with a Type 1 or 2 as an upper stage, this two-stage rocket is the most capable of the early sounding rockets.  With just a few early upgrades to engines, tanks, and possibly avionics, it should be possible to easily complete the 3000 km Downrange Contract.  Experienced RP-1 cavemen may also achieve success with a three-stage RD-100 / WAC / WAC design without the upgrades, but it's not recommended.  A stretched and upgraded version of a Type 4 rocket, with better engines, lighter tanks, some RCS, and a third stage added on top, may be good enough to put your first satellite into orbit.  
 
 ## §3: Designing Your First Sounding Rocket
+
 _Note: Before we get started building and launching these rockets to complete various contracts, please understand that this walkthrough is offered merely as one way of progressing at a healthy pace when starting a new RP-1 career.  Many will have different ideas, and that's great!  There are many roads to success!_
 
-We're going to start with a Type 1 sounding rocket, based loosely on the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal).  Note that this and the other example rockets all use the legacy Redstone texture, as the dark horizontal band near the top of each tank makes it easier to see how the tanks are configured and assembled. 
+### Basic Design
 
-### Avionics and Tanks
-Enter the VAB, then unlock and select the 0.30 m WAC-Corporal sounding rocket core (or "WAC-Corporal Sounding Rocket Telemetry Unit"). You can also use a procedural core if desired, but procedural cores offer no mass advantage at this point in the game, and cost much more due to the need to tool them.  We'll cover procedural probe cores in more detail when we get to the Type 4 rocket.
+We're going to start with a Type 1 sounding rocket, based loosely on the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal). I'll color each tank a simple solid color to help you see the divisions between the different rocket components. For your rocket, feel free to style it however you want.
 
-Next, select a procedural "conventional" tank and attach it beneath the science core.  Right click the tank to bring up the Part Action Window (“PAW”), then select the high pressure variant (“Tank-Sep Steel-HP”) and use the sliders to match the diameter of the 0.30 m science core.  
+When you're building something new and you're not sure where to start, consider looking at a real life rocket and mirror it's design. You'd be surprised how well this works in RP-1. Let's look at this aerobee, which is mechanically similar to the WAC Corporal:
 
-_Note: Procedural parts are a big thing in RP-1.  You'll spend a lot of time with the PAW open as you design your rockets._
+![](https://upload.wikimedia.org/wikipedia/commons/9/93/Aerobee_01.jpg)
 
-The tank must be the high pressure variant, or the Aerobee engine we're going to use won't work properly.  There are several locations in the game interface which indicate whether an engine is pressure-fed and therefore requires a high pressure tank, such as here:
-![](https://i.imgur.com/A6JbALe.png)  
+Starting with the nose, we will call this the "avionics." It will contain the flight electronics, batteries, experiments, and antenna. Below the avionics is the main fuel tank. Below that is the rocket motor. It is flanked by 3 fins. This is the first rocket assembly. Below this is a second rocket. It has a thrust structure (decoupler) on top, then the rocket motor flanked by another 3 fins. Now that we the general design of the rocket, let's go into the VAB and design it!
 
-Copy the tank and attach the copy on top of the probe core, then bring up the PAW and choose the “Smooth Cone” shape.  Cycle through the different cone shapes and pick one that looks nice and pointy.  “Peaked #1” is probably going to be the best cone shape from an aerodynamic perspective, so you may wish to choose that one.  _(Tip: You may want to get in the habit of specifying all tanks as smooth cones, even if the top and bottom are the same diameter, as it will make modifying existing designs easier in the future.)_
+Just about everything in RP-1 is either procedural, or allows you to change many aspects of any given part. Unless you know exactly what kind of rocket you are designing, it can be intimidating making these custom parts. For now, let's just place the parts in order and worry about the size second.
 
-### Engines and Burn Times
-Unlock the Aerobee engine and add that to the bottom of the sounding rocket.  Right click each tank and choose the fuel mixture for that engine (which should be Aniline22/IRFNA-III/Helium).  Right click on the engine to bring up the reliability data from TestLite (currently at 0 du), and note the rated burn time of 47 seconds for this engine.  You can always burn five seconds over the rated time without any concern, and can frequently burn a little longer than that with minimal risk.   
+All rockets need some form of avionics. There's different kinds of avionics, but we will worry about that later. Avionics usually go at or near the top of the rocket, so let's place that first. It will be a simple metal disk. This is fine for now.
 
-_Note: Engine burn times and reliability are key considerations in RP-1.  Engine choice and rocket design heavily influence each other, since many early engines have no throttling capability and short burn times.  Many designs, particularly early in career, involve firing the engine a little longer than the rated burn time._ 
+Next we need a fuel tank. You have several options. The procedural tanks (metal) are the simpler and easier tanks to use, so I recommend starting with those. When you have more experience, consider using the modular tanks which look nicer and are slightly more realistic. Besides appearance, there are four general styles of tanks.
 
-Now stretch the top and bottom tanks until you get a burn time in the MJ or KER window of around 54 or 55 seconds (reflecting an actual overburn of only 2 or 3 seconds, since TestLite gives each engine 5 seconds of extra burn time for free).  The important thing here is that both tanks on this rocket have the same maximum diameter (0.3 m) and length, so we only have to tool one part.  Before we leave the tanks, set their priority in the PAW so that they will drain bottom to top – this will help keep the CoM higher up in the rocket, making it more stable during launch.  If tank priority controls aren't visible, go into the game settings and enable Advanced Tweakables to display them.
+* **Conventional** are heavy, cheap fuel tanks.
+* **Isogrid** are significantly lighter than conventional tanks with a slight increase in cost.
+* **Balloon** tanks are very light and very expensive, and can't use High Pressure fuels.
+* **Service Module** is a heavy, special type of tank used to carry non-fuels, such as batteries, life support, and payloads.
 
-We'll cover the fins and Tiny Tim booster shortly, but the completed rocket should look something like this: 
+We only have access to conventional and service module tanks in the beginning, and of those, only conventional tanks should be used for fuel. Select one and put it under the avionics. Again we will worry about the shape later.
 
-![](https://i.imgur.com/9lloOey.png)
+Finally, we need an engine. Find the Aerobee and attach it under the fuel tank. As you unlock engines, this list can get very long. You may wish to use the search bar or the mod "Janitor's Closet" to clean this list up a bit. I have colored the avionics yellow, and the fuel tank red.
 
-Minimizing tooling costs is important, particularly in the early career.  However, it's still important to tool most of the procedural parts you're going to build, as it greatly reduces cost and speeds up construction time of your rockets.  (The cost savings will come on subsequent rockets and follow-on designs which reuse existing tooled tank sizes, particularly diameters.)  Also note that the diameter of a part for tooling purposes is the maximum diameter, so the smooth cone and the cylindrical tank are considered the same part as long as they're the same length.
+The engine we have chosen will impact many elements of our rocket design. The engine info is somewhat scattered about. You can right click the part and get some engine info. There's a lot of relevant information here.
 
-### Fins and Drag
-Now unlock and select the early fixed B9 procedural wing part.  Place four of them around the base of the tank just above the engine.  Press J while over the wing to access the B9 tweakables menu, and make them into small, thin, and very swept fins. It might be inconvenient because this rocket is too small for this editor.  The leading edge should be swept more than the trailing edge.  Make sure that no portion of your fins project further down than the bottom of the engine, or drag will increase considerably.  When you have the shape right, right click on the fins and reduce the strength down to 0.20 (or 0.15 if you're feeling brave) to save weight.  Here's a screenshot showing what these sort of low-drag fins look like, including the B9 procedural wing settings:
+* **Pressure-Fed** This engine needs high pressure (HP) tanks to function.
+* **Ullage** This engine is subject to the movement of fuel within the tank.
+* **Ignitions Remaining: 1** This engine only has one ignition.
+* **Min Throttle: 100 %** This engine can only operate at 100% throttle.
 
-![](https://i.imgur.com/Ixl2qSE.png)
+Click on the "engine" button. This gives us access to the different configs of this engine. If the "purchase" button is grayed out, it means we don't have access to that config yet. You can still select it for planning if you wish. However for now let's stick with the WAC-Corporal. This window has a lot of the same information as the PAW, but it does have something new.
 
-Minimizing drag, particularly transonic drag, is a key part of this (or any) rocket design, particularly if it will go supersonic deep in the atmosphere.  If the fins are too large, not swept enough, or project beyond the bell of the rocket engine, then the rocket won't go as high as it otherwise would.  For this early sounding rocket, it can mean the difference between reaching space or not. If you're looking for feedback on your fin design, open up the FAR window and select Transonic Design as shown above, then look at the "Mach 1 Wave Drag-Area" figure as you fine-tune things.  Here's the FAR drag data for this rocket:  
+* **Rated Burn Time: 47s** This engine is rated for 47 seconds of burn time. It can go longer, but with increasing risk of failure.
 
-![](https://i.imgur.com/cTZkoq9.png)
+Finally, you can access the "hidden" Test Flight window by middle clicking the engine. There is some more of the same information here, but it does also show us the rated burn time of 47s, and some other info about the reliability of the engine.
 
-### A Word on Ullage
-Another reason to properly streamline your rocket is ullage, which refers to the bubble of gas in a closed container of liquid, such as a fuel tank.  In order to keep the feedlines for your engine submerged in fuel and oxidizer, it's important that the ullage stay at the top of the tank.  Normally during a launch, a combination of gravity and acceleration from the rocket engine will ensure that this occurs.  However, staging events can create problems with ullage if not properly planned for.  There are three main ways of dealing with ullage, including hot staging (starting the upper stage while the lower is still burning, as in Soyuz), using ullage motors (small solid rocket motors used to settle propellants at the bottom of the tanks prior to ignition of the upper stage, as in Saturn), and using RCS (typically used only in vacuum or near vacuum conditions, as in Apollo).
+![](https://i.imgur.com/tZB4PeS.jpg)
 
-On this rocket, we're using hot staging, with both the Aerobee sustainer engine and the Tiny Tim booster igniting simultaneously on the pad.  However, poor aerodynamics can create problems when the Tiny Tim burns out.  A sounding rocket with suboptimal aerodynamics can decelerate so quickly due to drag that the rocket fuel sloshes to the top of the tank.  And if the fuel moves to the top, the bubble moves to the bottom... triggering the dreaded message that you have vapor in your feedlines, likely resulting in a failed mission.  Therefore, in addition to using hot staging, make sure that your early sounding rockets are streamlined with the lowest drag you can reasonably achieve to minimize ullage issues when you drop the Tiny Tim.
+### Fuel Tank
 
-_V1.7 Tip - Aerobee engines are slightly heavier now, and aerodynamic heating has increased somewhat compared to older versions of RP-1.  It may be necessary to keep the fin strength up at 0.20 or higher to avoid fins being burned off on ascent, and it will be very difficult for a Type 1 rocket with starting tech to break 150 km in altitude due to the increase in rocket engine mass.  If you're reusing a design from a previous career, you may need to tweak it a bit._ 
+Now that we know what our engine needs, let's configure the tank. First, we need to make it high pressure. Under Real Fuels, change the tank type to HP by clicking the right arrow. Note that sometimes the tank name can wrap around and be somewhat hidden. What we are selecting is the HP version of the Steel Conventional Structure. Near the bottom of the PAW, "Highly Pressurized?" should now be true. Below the tank type is the utilization slider. This selects how much of the internal volume we want to dedicate to the tank. Generally, you want to use the maximum. For this type of tank, it's 75%.
 
-### Decoupler, Booster, and Clamps
-Add a 0.30 m procedural decoupler below the engine (be sure to reduce the impulse and force to zero so staging doesn't knock your rocket off course), then add a Tiny Tim booster beneath that.  Copy and paste another set of your fins to the bottom of the solid booster, possibly making the fins a bit larger or putting them in 6x symmetry if more stability is needed on launch.  Add a launch clamp, and use the offset tool to position the clamp so that it doesn't interfere with the fins.  Then adjust the staging so that both engines ignite at the same time the launch clamp is released, with the procedural decoupler in the next stage above.  (It's important to light both engines in the first stage to help avoid the ullage problems noted above.)  Note that the Tiny Tim only burns for around a second, so you'll need to stage almost immediately after launching.  The Tiny Tim also has a thrust curve and two variants with different thrust levels, so try both out and see what works better for you.
+Now we need to put the fuel in. There should be a button under the "tank UI" button to easily fill the tank with the proper mixture of fuel(s). Note that there is a bug where it sometimes does not have the fuel button. To fix this, pull the engine off then re-attach it. The button should not appear to fill the tank with Aniline22, IRFNA-III, and Nitrogen.
 
-### Scientific Experiments
-Lastly, let's put on some science gear.  To keep the cost down on this first rocket and get it built and launched sooner, we're only going to add the thermometer and barometer, which each weigh less than a kilo and cost only 1 fund.  Since they have the same weight, place them on either side of the probe core.  (On future rockets with procedural cores, it will be possible to configure the core to include certain experiments, resulting in fewer parts and a cleaner design; we'll cover that in a later part of the tutorial.)  Be careful with offsetting experiment parts, they may become occluded and unable to function.
+We need to make this tank rocket-shaped. To do this you can change various aspects of its shape in the Procedural Tanks section of the PAW. A cylinder is a good shape, but this tank is too wide. Let's reduce its diameter to 0.3m. That fits the engine nicely! Use mechjeb's delta-v stats window to see what the burn time of our rocket is.
 
-![](https://i.imgur.com/voAXZRy.png)
+The rated burn time for this engine is 47 seconds, so we should run it for at least that long. Note that you get 5 "free" seconds before the engine will start to deteriorate. Adding that on gives us 52 seconds. In addition we are going to have a solid engine beneath this one, so a little bit more than 52 seconds will work well. Extending the length of the tank to 3.1m gives us 54.6s of burn time, and that should work great!
 
-_Tip: With Kerbalism it's a good idea to turn on all science experiments, including those on the probe core, while in the VAB._
+If you want to make your rocket look pretty, you can select a pattern for the "sides" and "ends," then press the "open recoloring GUI" button to change the colors. You should have something shaped like this:
 
-### Flight Profile and Testing
-We're going to try to reach space on the initial launch.  In contrast to previous versions of RP-1, launch the sounding rocket straight up at first.  Subsequent launches with more powerful engines can be angled a few degrees to the east or west to hit nearby biomes, but this first launch needs every advantage it can get.  Note that precise flight paths aren't as critical with the Kerbalism Science system, since it's no longer possible to gain an experiment's entire value by dipping into a particular biome for a few seconds.  
+![](https://i.imgur.com/LRzzXN7.jpg)
 
-Now it's time to test your creation.  Save the design, then click the "simulate" button in the KCT window to enter a simulation.  If everything works well, your rocket should barely leave the atmosphere.  
+### Avionics
+
+Now we need to configure the avionics and give our rocket a smooth aerodynamic nose. Use the procedural parts section of the PAW to select "smooth cone." Make the top of the cone 0m, and the bottom 0.3m. The longer the nose, the more aerodynamic it generally is. I recommend making noses 5 times longer than they are wide as a good compromise. This means making the nose 1.5m long.
+
+Let's configure the avionics type next. If the window did not auto open or you closed it, select configure in the avionics section. At the top we can select what type of avionics it is. There are several types, and as you research better ones, they start to have increased capabilities. However in general:
+
+* **Near-Earth** is for rockets you fully control, can gimbal, use rcs, ect. Known as "guided" rockets.
+* **Science-Core** is for rockets with minimal control. They cannot gimbal, use rcs, ect. Known as "unguided" rockets. Very light and small.
+* **Deep-Space** is for fully controlled rockets on the way to the moon and beyond. They can hibernate which shuts down most of the electronics and saves a lot of electricity.
+
+Our WAC-Corporal engine can't gimbal, so we don't need near-earth avionics. Select "science core." A good way to improve your rocket designs is to use a science core if you can make it work with the mission you are trying to accomplish. Set the tech level to "start." The tech levels here work the same as with engines. If the price is grayed out, you can't use it yet. If you hover over any tech level, you can get some info about it. On the bottom we can configure how much EC (batteries) to bring along, and also any extra volume we might want. The volume doesn't matter here since we already have the nose shape we want, but we do want some EC. It takes experience to know how much EC to bring without simming, but a healthy amount for this style of rocket is 100. The big thing to remember is not to fill the empty volume up to the max with EC, that is far too much! Click "apply, preserve dimensions." This will keep our nosecone shape while adding the EC. The rest of the nose cone volume can stay empty, for now.
+
+You can look at the avionics section of the PAW for some info about our configured avionics. Avionics utilization says how much of the internal volume is being used by the avionics. Any empty space is available for EC, payloads, ect. It must be below 100%. If you're having trouble, make sure the avionics are big enough and this is below 100%.
+
+Go to the communication section of the PAW to configure the antenna. Avionics can have an internal antenna, if you wish to use it. To gather science, we need to transmit the data back to KSC, so having working connection is important! Covering all of this part of RP-1 is beyond the scope of this tutorial, but for know, know that we don't need a 30 dBm antenna. We can save mass and EC by making it smaller. 20 dBm will work well for your early sounding rockets. If you want to use an external antenna, you can disable the internal one to save some mass.
+
+Speaking of science, we should add some experiments to this rocket. You can attach them to the sides of the rocket, but it is cleaner to put them inside the avionics. To do so, go to configuration near the bottom of the PAW. You can put up to 4 experiments inside the avionics. Use the window that popped up to put a thermometer and barometer inside. Whenever considering experiments, carefully read the info about them to make sure they actually apply to the mission you want to use them on! Luckily, these two experiments are cheap and can be used anywhere. However, keep in mind that they only start gathering science at flying high (40km) and above. Below that it will list the science as 0, and this is intended. Go above 40km and you will start seeing the science!
+
+Go to the science part of the PAW. This will show you all the installed experiments. The two we added should be there, along with Telemetry Analysis which is an experiment that avionics come with. They default to off, so let's turn them on now so we don't have to remember later. It will say "waiting" when they are turned on. What this means is the experiments are waiting for new science to appear, and then they will start gathering it automatically. 
+
+![](https://i.imgur.com/VcsEn7v.jpg)
+
+### Designing Fins
+
+It's starting to look like a rocket now! But it's missing something very important, fins. To make it aerodynamically stable, we need to move the Center of Lift (CoL) behind the Center of Mass (CoM.) Use the buttons on the bottom left to turn these indicators on. As you can see, the CoL is very high on the rocket, and that's bad! Find the procedural wing (early) and add 3 in symmetry to the rocket. Don't worry about their position for now. As you can see, they are huge! To configure a procedural wing, hover over the middle of the wing (not the leading or trailing edges) and press "J." All of this may seem intimidating, but don't worry, once you get the hang of how procedural wings work, you can make anything your rocket (or plane) needs!
+
+You can use the colored indicators to change the shape of the wing, or the main window. On the main window, you can use a left click on the boxes at the sides, or along the slider, to make large changes. If you right click, you will make small changes. Note that FAR gets angry if you try to set any values besides "offset" to 0, so avoid doing that at all costs. To start, let's make these wings much shorter. Set the length to 0.500, set the thickness at root and top to 0.025, and the width at root and tip to 0.050. It's a lot more fin shaped now! You may find it a lot harder to click on, but remember, you need to select the main body, not the leading or trailing edges, and the main body is a lot narrower now.
+
+The fins are still too big. To make them smaller, we need to make the leading and trailing edges smaller. Click on the titles near the bottom of the window to open up new options. I set the leading edge to 0.200/0.050, and the trailing edge to 0.300/0.100. These numbers aren't that important, just worry about making it fin-shaped. Finally, I changed the offset to 0.200 which caused the bottom of the fins to be flat. They should look very close to the above Aerobee reference. Once you're happy with the shape, move the fins to be flat with the bottom of the tank. I color coded the fin's body to be white and the leading and trailing edges to be black to make them easier to see. You should have something like this:
+
+![](https://i.imgur.com/eVUt46T.jpg)
+
+Now we all we need to do to adjust the CoL is to change the length of the fins. The CoL marker should be a "healthy" amount below the CoM to be stable. It takes experience (and sims!) to get an idea for what works. As it is, 0.5 fins seem a little too large, so I'll lower them to 0.4. Next let's open the fin's PAW. There's a lot of data here, but all we need to worry about is mass-strength multiplier. This allows you to set the strength of the fin at the cost of mass. It takes lots of simming to see how low you can get this. We want to avoid the fins breaking off/overheating due to aerodynamic forces. 0.35 is too high. Let's try 0.20 for now.
+
+![](https://i.imgur.com/V2cIXel.jpg)
+
+### Adding A Solid Motor
+
+The top half of the rocket is done! Now we need to make the solid booster that goes underneath. Select the "hollow interstage" decoupler and place it under the engine. Set the core to "aerobee interstage" and then change the diameter to 0.3m. Set the force percent to 0. We don't want the decoupler bumping the rocket off course. I recommend only using decoupler force in situations where you actually need it, otherwise set it to 0.
+
+Find the Tiny Tim solid rocket motor and add it under the decoupler. It is an engine so you can use the same windows as you did the WAC-Corporal to look at the different stats. You have the option between the 30Klbf and the 50Klbf versions. Their efficiency and delta v is the same. I recommend the 50, but either is fine. You can also recolor the Tiny Tim to match the rest of your rocket if you wish.
+
+Adding the Tiny Tim changed the CoM/CoL relationship, so we need to fix that. Hold Alt to make a copy of the fin you made and put 3 in symmetry at the bottom of the Tiny Tim. Then go to structural and add a small launch clamp to the bottom of the Tiny Tim. It should look very close to example images at this point.
+
+We need to set the staging. Let's talk about ullage for a moment. We need to keep fuel near the bottom of the tank where the engine is. If it sloshes upwards towards the top of the tank, the engine will flame out and we will get a "vapor in feed lines" warning. If we light the Tiny Tim first, then the WAC-Corporal next, the aerodynamic forces will push against the rocket, slowing it down, and causing the fuel to slosh upwards. To avoid this, we need to light both engines at the same time. Because we have an open interstage decoupler, we can do this... for a time. Note that any thrust provided by the WAC-Corporal is blocked by the Tiny Tim, so that is why I recommended adding a little bit beyond "rated burn time plus 5."
+
+The staging should be, stage 1 is both engines and the launch clamp, and stage 0 is the decoupler. With that, the rocket is complete! It should look something like this:
+
+![](https://i.imgur.com/zjYoy0S.jpg)
+
+### Running A Sim
+
+Let's save it and then sim it using the KCT window. Because things are going to happen very quickly during launch, and the fact that this isn't "Kerbal Spacebar Program," we should configure mechjeb to handle this launch. Open up mechjeb's ascent guidance and then set it to "classic ascent." For orbit altitude, set it to a high number... how about 500km. This is so it won't shut the engines off, since this rocket will never get that high. Enable "autostage" and set the pre and post delays to 0. This will cause the stages to happen exactly on time. Make sure "stop at stage" is set to 0 to ensure mechjeb uses all of the stages we have set up. Hit "engage autopilot." Mechjeb should set the throttle to 100% if it wasn't already there. When you're ready, press spacebar and see how your rocket performs.
+
+The Tiny Tim should burn strong and fast, and when it's done mechjeb will decouple it. Then the rocket should stay pointed (mostly) upwards. If the fins break off or overheat, make them stronger. If the rocket tips over (but the fins are intact) then make them bigger. If all goes well, the rocket should stay pointed (mostly) upwards through the upper atmosphere. Note that once you get to 100km and above, tipping over won't cause any significant aerodynamic drag, so it's nothing to worry about.
+
+Follow the rocket through it's flight path. Make sure it's transmitting science. Opening the avionics PAW is an easy way to check on this.
+
+I'd like to mention residuals and variance. With residuals, you won't be able to use every last drop of fuel. It's normal for some to remain after the engine shuts off. With variance, there is some randomness to how the engine burns fuel. It won't burn the perfect ratio, so you may have more residuals of one resource than another. Pump fed engines are pretty consistent, but pressure fed engines like the Aerobee are considerably less so. What this means is some sounding rockets will go higher than others. Knowing that, don't accept a contract right on the limit of what your rocket can do, because it might have some bad residuals and you won't get the performance you expected.
+
+The goal of this rocket is making it above 100km, so if you did that, you can call this a success!
+
+![](https://i.imgur.com/sPTd7B2.jpg)
+
+Once you have a working rocket, you need to build it. We can dramatically reduce the time and cost of building the rocket if we pay a one time upfront tooling cost. To do this, open up the RP1 window from its toolbar icon. Tool the parts and then press the launch button. A window will pop up asking you to unlock any parts you haven't yet that this rocket is using, so accept these costs. This will put the rocket in the KCT queue.
 
 ## §4: Building a Rocket
 
