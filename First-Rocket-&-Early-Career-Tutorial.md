@@ -1,16 +1,8 @@
 ![](https://imgur.com/IhXTk7s.png)
 
-_Note: This tutorial is based on the one originally written for RP-1 v1.4, but is now updated for RP-1 v1.7.  Key mods include Kerbalism, RealAntennas, TestLite, and all the RO part mods.  The intended audience for this tutorial is anyone who is new to RP-1, or simply wants to speed up their early game and beat some historical dates._
+_Note: This tutorial is for RP-1 v1.11. As RP-1 is updated, certain parts of this tutorial may become out of date. The intended audience is anyone who is new to RP-1, or simply wants to speed up their early game and beat some historical dates._
 
-RP-1 continues to grow and evolve.  With all the changes between v1.4 and v1.7 of RP-1, it's time for an updated tutorial.  This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type.  It will also look in detail at the first few missions from the VAB (and the SPH), including which ones are critical and which ones are optional.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and set forth a reasonable path to get there. 
-
-This guide was updated by norcalplanner in November of 2020. Welcome to the newest version of the career tutorial!
-
-_**Note #2: While many portions of this tutorial are still relevant, some portions are out of date.  For example, there are now pressurants (typically helium, required for high pressure tanks); there are many changes to the appearance of various interfaces and dialog boxes; TestFlight is now the preferred reliability/failure mod; and there has been much rebalancing of the tech tree, including a HOI-style research mechanic to make it more difficult to unlock techs depending on how much earlier you're researching the tech than its historical basis.**_
-
-_**One of the largest changes for a new career is the removal of all subsonic "flying low" science, which means that there is now little point in building and flying a Cessna analog.  If you're going to start with a plane, try to make an area-rule-optimized jet that can barely break the sound barrier.  And if you'd rather not fly planes at all, there's now a toggle you can set at the beginning of a career in the RP-1 settings to omit plane contracts.  If you choose this option, rewards for other early contracts will be increased in value to compensate.**_
-
-_**I hope to have the time and energy to rewrite significant portions of this tutorial soon.  In the meantime, please ask any questions in the rp-1-career-help channel in discord.  - Norcalplanner, February 2022**_
+This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type.  It will also look in detail at the first few missions from the VAB (and the SPH), including which ones are critical and which ones are optional.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and set forth a reasonable path to get there. 
 
 ### Table of Contents
 **1. New RP-1 Career Settings**
@@ -49,24 +41,41 @@ _Note: This section may need to be merged with the [existing article](new-rp-1-c
 ### Selecting a Difficulty Setting
 So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, interesting, and satisfying gameplay ahead of you.  Full instructions and recommended settings for a new career can be found [HERE](https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings) but we're going to review a few key items in this tutorial as well.  Start a new career and select your desired difficulty: 
 
-* **Moderate** for experienced players
-* **Normal** for those new to this version of RP-1
-* **Easy** for those who are completely new to RP-1/RSS/RO and still learning the mechanics
-* **Hard** for masochists who have played many careers on moderate and want more challenge
+* **Easy** is for those who are completely new to RP-1/RO/RSS
+* **Normal** is for those new to this version of RP-1
+* **Moderate** is for experienced players
+* **Hard** is for experienced players who want a challenge
 
-Note that the primary things affected by the difficulty setting are funds and contract completion deadlines, so you'll earn more funds and have more time to complete contracts on easier settings.  This tutorial is written based on moderate difficulty, but will point out where things will be different for those on easier settings.  Also make sure to disable all contracts in the Contract Configurator screen other than the official RP-0/1 contracts.  This includes disabling Scansat contracts, as RP-1 has its own Scansat contracts built in.  Many players also disable pad ignition failures.
+Note that the primary things affected by the difficulty setting are funds and contract completion deadlines, so you'll earn more funds and have more time to complete contracts on easier settings.  This tutorial is written based on moderate difficulty, but the gameplay will be similar regardless of what difficulty you choose. You may wish to review and customize the individual difficulty settings. Don't change anything unless you know what you're doing, however. There's a few settings I'd like to bring to your attention:
+
+* **Contract Configurator** Disable all contracts other than the official RP-0/1 contracts.  This includes disabling Scansat contracts, as RP-1 has its own Scansat contracts built in.
+* **Kerbalism (1)** Set storm probability to 0 and shielding efficiency to 93%. This will provide a more balanced radiation system.
+* **RealismOverhaul** This setting determines how many engines are available. Consider setting it lower than "speculative" to limit the amount of engine choices to make it easier for you as you're learning. I recommend "operational" or "prototype."
+* **RP-1** Disable X-Plane contracts if you'd rather not build planes. They're harder than rockets, so you may wish to postpone planes until you are comfortable with rockets. If you don't like how the procedural avionics window auto options, you can disable that here.
+* **TestFlight** Consider enabling these options for a more realistic (and difficult) experience. Launch pad failures punish particularly unreliable rockets with several engines on the first stage. High dynamic pressure (Q) penalty makes lighting an engine under high Q very difficult, punishes rockets with aggressive launch profiles.
 
 ### Choosing a Launch Site and Investing Your KCT Point
-After choosing your new career settings and entering the KSC scene, select the RP-1 preset in KCT. If you've installed KSCSwitcher, __DO NOT__ spend your initial KCT upgrade point _unless_ you want to base your career out of Cape Canaveral, Florida. You still have to press the second button on that initial KCT window to proceed, but then simply close the window. If you don't have KSCSwitcher installed or simply prefer to stick with the Cape, skip the next step and invest your upgrade point in the VAB build rate.
 
-![](https://i.imgur.com/hjASROQ.png)
+After choosing your new career settings you will entering the KSC scene. It's dark because it's night. You can use the warp to sunrise button on the upper left of the screen if you want to be able to see the KSC buildings. The first time you load in you will see a bit of window spam. Carefully close all the windows for now. __DO NOT__ spend your initial KCT upgrade point _unless_ you want to base your career out of Cape Canaveral, Florida. If you prefer to stick with the Cape, skip the next step.
 
-Go into the Tracking Station and select the launch site you wish to use (Brownsville is good for beginners), exit, then pull up the main KCT window and spend your single upgrade point on upgrading the VAB speed to 0.1.  Your first rocket will take years to build if you omit this step.  
+Go into the Tracking Station and select the launch site you want to use. If you click the button in the upper right you can get a list of the launch sites. The button below it will hide them from view if you wish. Your currently selected launch site has a green circle. You'll notice there's still a lot of stations across the Earth. You can disable these from view with the "toggle sites" button along the top of the screen. If you're not sure where to start your career, here are some recommendations based on how difficult the orbital dynamics are:
 
-![](https://i.imgur.com/hEagLug.png)
+* **Kourou** is an easy launch site that is particularly relevant if you are playing with Principia for the first time.
+* **Cape Canaveral** is a very common launch site of moderate difficulty.
+* **Baikonur** is a more difficult launch site for those looking for a challenge 
+
+![](https://i.imgur.com/jLnQyo6.jpg)
+
+Once you have selected your launch site, exit then pull up the main KCT window. It has a button on the toolbar that looks like a gear clock. Everything in RP-1 takes time, which includes building rockets, researching new technology, and of course, traveling through space. You can speed up the rate you build and research things by investing "KCT points." Each one costs 20k funds. You also earn one for every 20 science you acquire. When you first start, you don't have any points invested.
+
+Notice how "Upgrades" is green? This lets you know you have unspent KCT point(s). Right now our VAB build rate is basically 0 BP/s. Invest your KCT point in the VAB which will increase the build rate to 0.1 BP/s. Future VAB upgrades will be much less effective than this first one.
+
+![](https://i.imgur.com/3rA6x5M.jpg)
 
 ### Accept Your First Contract
-Go into Mission Control and accept the “First Launch” contract.  Total payout is a meager 6,000 funds, but we're going to earn a lot more.  _(Note: Players on normal or easy will have larger advances and contract completion payouts.)_  Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
+Go into Mission Control and accept the “First Launch” contract. Always carefully read each contract before accepting it. It may not complete in the way you initially think. Luckily, the First Launch is pretty simple. We need to reach a climb rate greater than 50 m/s, and reach an altitude of 1km. Completing this requires understanding the basic elements of rocket design, so despite the small numbers, it is an important first step.
+
+Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
 
 ## §2: Overview of Early Rocket Archetypes
 There are generally four early rocket types that a new career needs.  Please note that the identifiers are arbitrary and have no connection to any formal rocket naming scheme. Click the links for further information.
