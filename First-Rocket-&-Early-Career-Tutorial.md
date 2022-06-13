@@ -22,12 +22,20 @@ This document will contain some design ideas for your first few rockets, includi
 * [Adding A Solid Motor](#adding-a-solid-motor)
 * [Running A Sim](#running-a-sim)
 
-**4. Building a Rocket**
-* [Tooling and Building a Copy](#tooling-and-building-a-copy)
-* [What about the SPH?](#what-about-the-sph)
-* [Speeding Up the VAB (Optional)](#speeding-up-the-vab-optional)
+**4. First Launch and Karman Line**
+* [KCT Rocket Construction and Launch](#kct-rocket-construction-and-launch)
+* [First Launch](#first-launch)
+* [Initial Research](#initial-research)
+* [Karman Line](#karman-line)
 
-**5. [Go For Launch](#5-go-for-launch)**
+**5. Building a V-2**
+* [Basic Design](#basic-design)
+* [Engine and Fairing](#engine-and-fairing)
+* [Near Earth Avionics](#near-earth-avionics)
+* [Fins with an Engine Fairing](#fins-with-an-engine-fairing)
+* [Dry Center of Mass and RCS Build Aid](#dry-center-of-mass-and-rcs-build-aid)
+* [Flying a Downrange Rocket With Mechjeb](#flying-a-downrange-rocket-with-mechjeb)
+* [Diagnosing the Flight](#diagnosing-the-flight)
 
 **6. Next Steps**
 * [First Launch After Action Review](#first-launch-after-action-review)
@@ -74,6 +82,7 @@ Notice how "Upgrades" is green? This lets you know you have unspent KCT point(s)
 ![](https://i.imgur.com/3rA6x5M.jpg)
 
 ### Accept Your First Contract
+
 Go into Mission Control and accept the “First Launch” contract. Always carefully read each contract before accepting it. It may not complete in the way you initially think. Luckily, the First Launch is pretty simple. We need to reach a climb rate greater than 50 m/s, and reach an altitude of 1km. Completing this requires understanding the basic elements of rocket design, so despite the small numbers, it is an important first step.
 
 Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
@@ -215,7 +224,9 @@ The staging should be, stage 1 is both engines and the launch clamp, and stage 0
 
 ### Running A Sim
 
-Let's save it and then sim it using the KCT window. Because things are going to happen very quickly during launch, and the fact that this isn't "Kerbal Spacebar Program," we should configure mechjeb to handle this launch. Open up mechjeb's ascent guidance and then set it to "classic ascent." For orbit altitude, set it to a high number... how about 500km. This is so it won't shut the engines off, since this rocket will never get that high. Enable "autostage" and set the pre and post delays to 0. This will cause the stages to happen exactly on time. Make sure "stop at stage" is set to 0 to ensure mechjeb uses all of the stages we have set up. Hit "engage autopilot." Mechjeb should set the throttle to 100% if it wasn't already there. When you're ready, press spacebar and see how your rocket performs.
+Let's save it and then sim it using the KCT window. Because things are going to happen very quickly during launch, and the fact that this isn't "Kerbal Spacebar Program," we should configure mechjeb to handle this launch. If you haven't yet, there's a few initial settings we need to look at. In the mechjeb settings menu, select "Disabling doesn't kill throttle." In the mechjeb utilities menu, select "RCS for ullage" and _deselect_ "prevent unstable ignitions."
+
+Now open up mechjeb's ascent guidance and then set it to "classic ascent." (The selector is at the bottom of the window.) For orbit altitude, set it to a high number... how about 500km. This is so it won't shut the engines off, since this rocket will never get that high. Enable "autostage" and set the pre and post delays to 0. This will cause the stages to happen exactly on time. Make sure "stop at stage" is set to 0 to ensure mechjeb uses all of the stages we have set up. Hit "engage autopilot." Mechjeb should set the throttle to 100% if it wasn't already there. When you're ready, press spacebar and see how your rocket performs.
 
 The Tiny Tim should burn strong and fast, and when it's done mechjeb will decouple it. Then the rocket should stay pointed (mostly) upwards. If the fins break off or overheat, make them stronger. If the rocket tips over (but the fins are intact) then make them bigger. It's okay for the fins to get hot so long as they don't break off. If all goes well, the rocket should stay pointed (mostly) upwards through the upper atmosphere. Note that once you get to 100km and above, tipping over won't cause any significant aerodynamic drag, so it's nothing to worry about.
 
@@ -227,52 +238,281 @@ The goal of this rocket is making it above 100km in order to complete the Karman
 
 ![](https://i.imgur.com/sPTd7B2.jpg)
 
-Once you have a working rocket, you need to build it. We can dramatically reduce the time and cost of building the rocket if we pay a one time upfront tooling cost. To do this, open up the RP1 window from its toolbar icon. Tool the parts and then press the launch button. A window will pop up asking you to unlock any parts you haven't yet that this rocket is using, so accept these costs. This will put the rocket in the KCT queue.
+Once you have a working rocket, you need to build it. We can dramatically reduce the time and cost of building the rocket if we pay a one time upfront tooling cost. To do this, open up the RP1 window from its toolbar icon. Tool the parts and then press the launch button. A window will pop up asking you to unlock any parts you haven't yet that this rocket is using, so accept these costs. This will put the rocket in the KCT queue. We're done with the VAB for now, so exit out.
 
-## §4: Building a Rocket
+## §4: First Launch and Karman Line
 
-### Tooling and Building a Copy
-Once you're satisfied, enter the RP-1 window and go to Tooling.  Choose “Tool all” and watch how the cost and build time of the rocket both plummet. 
-Thanks to tooling, our example rocket drops from 323 funds to 82 funds, and the time to construct it improves from 94 days to 66 days.  Hit the launch button to start construction on the rocket.  You may want to construct a second one to use as a backup in case there are problems with the first launch.  
+### KCT Rocket Construction and Launch
 
-_Note: Building multiple copies of a rocket is common in RP-1, especially with new designs when engine reliability may not be the best, or when you're trying to launch during a certain transfer window.  It's also important to keep the VAB busy all the time if you wish to maximize your career's progress.  In this case, we want the VAB to start building the second rocket while the first one is being rolled out to the launch pad._  
+You can see the progress the rocket's construction in the KCT window's "vessels" tab. If you press the * near a vessel, you can access some advanced functions. If you press the "warp to complete" button, you can speed up time and have it slow down to real time just as your rocket completes, or whatever the next KCT item is. As your space program gets more complex, you will have many things happening at the same time. But for now, all we have going on is this rocket construction.
 
-### What about the SPH?
-While this tutorial focuses more on rockets and the VAB, recent changes to RP-1 do still encourage using the SPH to build planes in addition to your rockets.  However, it's not as easy of a choice as it used to be, due to the new single build queue.  Back in RP-1 v1.4 - v1.6, building a plane was essentially a "free extra" due to the SPH's separate (albeit slow) production line.  Now, building a plane will delay rocket production due to the single build queue in the customized version of KCT used by RP-1.  There are different schools of thought whether your first plane should a barely-supersonic jet with early parts, or a rocket-powered X-plane.  If you do choose to build a plane, make sure that you include the same science instruments on the plane that you placed on the sounding rocket.  
+My rocket will take about 70 days, and yours should be similar. If it's longer, make sure spent your initial KCT point in the VAB, and double check that the rocket is tooled. If you forgot to tool it, scrap the current rocket and start construction after tooling. Let's warp forward to when it's complete.
 
-With the new single build queue, constructing an aircraft can still make sense as your first build - just design it in the SPH, then slip it ahead of your sounding rocket in the build queue.  (You may want to cancel your backup sounding rocket if you decide to build a plane first.)  If the plane exceeds 1,000 meters in altitude and makes a steep climb at some point greater than 50 m/s vertical velocity, that plane flight will complete the First Launch contract.  And as long as you're flying around, you may want to break the 5 km manned altitude record.  There is no longer earth flying-low science in RP-1, so the only science you can collect in flight is the supersonic flight experiment (which requires an aircraft capable of sustained supersonic flight).  You'll also receive 5 additional science points after landing for recovering a craft from an atmospheric flight.  Here's a picture of an ugly Cessna analog which costs only 35 funds to construct:
+Once a rocket (or plane) is complete, it will be put into storage. Planes can fly from the runway immediately, but rockets need to be rolled onto the pad first. This takes more time and a token amount of funds. Once you start the roll out process, you can warp forward again to when the rocket is ready. If you change(d) your mind about the launch, you can click the countdown where the roll out button used to be, and this will start rolling the rocket back to storage, and you can modify the rocket in the VAB if you wish. When the rocket is ready you will see a green launch button. You can access the rollback button by holding ALT. If your roll out finished at night, feel free to warp to sunrise so you can see what's going on. (I generally warp to sunrise unless I specifically need to do a night launch.) When you're ready, press launch to transition to the flight scene.
 
-![](https://i.imgur.com/QdPzFXG.png)
+![](https://i.imgur.com/Dl6a0UJ.png)
 
-Other types of plane may also be an option for your first launch.  An early supersonic jet in particular will allow you to complete some significant contracts early (such as breaking the sound barrier) unlocking many of the lucrative X-plane contracts.  Building such a plane is challenging and will require a lot of testing if you haven't designed one before (or you can pull one off of the craft files channel in discord).  Regardless, some sort of plane should probably be built and flown relatively early in your career.  It may also make sense to wait a bit, then build and launch a plane as your third or fourth launch while you're waiting for the next Tech node to unlock, such as the Post-War Rocketry Testing node with the RD-101 and XASR.  You can still make good progress without flying planes early, but you may lag a little behind others in a race-to-space competition.
+### First Launch
 
-Flying planes is much easier with the Atmospheric Autopilot and NavHUD mods installed.  Add them if you plan to fly planes to any significant degree.  Here's NavHUD in action helping line up our Cessna analog on final approach.
+Hopefully you carefully simmed this launch, as you will for all launches! If so, it's as simple as doing things exactly the same way you did in the sim. Open up mechjeb and make sure it's set up correctly. It has a habit of forgetting/changing settings, so don't assume it will stay the same.
 
-![](https://i.imgur.com/2aj2LU0.png) 
+One thing I like to do is open up the PAWs for various rocket parts (avionics, fuel, engine, ect) and then press the pin button which will keep the windows open, so I can keep track of what's going on. Another window you may wish to open is the TestFlight window, it has a toolbar button that looks like a rocket. It gives you an overview of the reliability of the various engines on your rocket, and it's also a convenient place to read about any ongoing engine failures.
 
-### Speeding Up the Single Build Queue (Optional)
-If you've followed these instructions, you should have between 20,300 and 20,500 funds in your account.  If you're feeling brave and don't plan on rushing your first rocket or plane, bring up the Upgrades tab in KCT, and [gulp] spend 20,000 funds on an upgrade point, leaving you almost broke.  Use the upgrade point to increase the build rate of the VAB.  Your sounding rocket should now take less than 60 days to build.  _(Those playing on normal or easy can purchase another upgrade point or two and increase the speed further, if desired.)_ 
+![](https://i.imgur.com/7CgOGH4.png)
 
-Routinely rushing rocket builds, which was a valid tactic in older versions of RP-1, is now much more expensive and therefore no longer as appealing of an option.  While there may still be a limited role for rushing in a competitive race into space, its use in a typical career should generally be reserved for those rare occasions when you're in danger of missing a contract deadline. 
+When you're ready, launch the rocket. Ideally it will pass the Karman Line (100km,) but it doesn't need to. If you get an engine failure, don't worry so long as it completes the First Launch contract. It looks like mine is going a little above 120km. Like in the sim, follow the rocket through it's full flight. So long as it's collecting science, don't abandon it.
 
-That said, if you **do** choose to rush your builds to speed up your launches, now is the time to do it.  Rushing will never be cheaper than it is at the beginning of a career due to the low cost of your earliest rockets and planes. And if you're playing on Normal or Easy difficulty, your funds situation should allow you to do both - speed up the VAB build queue first, then rush the first launch with your remaining funds.
+While the rocket is coasting, open up the contracts window. Not only have we completed the first launch, but we have completed a bunch of uncrewed speed and altitude milestones as well! Individually their payouts are small, but they add up quickly. When considering contracts, also consider any milestones you may break with it. It might make a contract more appealing!
 
-## §5: Go For Launch!
-Press “Warp to Complete” to fast forward to when your rocket is done, then press the green “Rollout” button next to your completed rocket.  Warp to Complete again to fast forward to the rocket being on the pad.  If it's night time, warp to morning so you can enjoy the visuals of your first RP-1 rocket launch.  Press the green “Launch” button to get this party started!  Here's what the demonstration rocket looks like on the pad, with info windows showing:
+![](https://i.imgur.com/ZCiXhym.png)
 
-![](https://i.imgur.com/g48Pwz7.png)
+### Initial Research
 
-Check your staging, throttle up, take a screenshot or two for posterity, and check the Kerbalism window (in the upper right) to make sure that all the science experiments are on.   Press the space bar to launch, then press it again about a second later to stage either a moment before the SRB burns out, or just before the decoupler overheats.  If everything is going well you'll now be heading up at breakneck speed, passing Mach 1 approximately 10 seconds after launch.  Here's an image further along in the launch, as the fins are starting to heat up:
+Back at the KSC, open up the messages window. You can click through all the milestones you broke, and see how much they paid out. You should have a lot more funds than you started with now! Also, you should have a few points of science. It may not seem like much, but it doesn't take much to get started! Let's go into R&D.
 
-![](https://i.imgur.com/9ZRfmoP.png)
+![](https://i.imgur.com/92bNWzy.png)
 
-Kerbalism will automatically collect and transmit science so you don't have to worry about setting action groups or clicking science instruments like a madman.  You'll see a number of notifications blinking in the corner; most of these are the auto-accepted contracts and milestones we mentioned earlier.  You'll be blowing through these, collecting lots of funds and setting many new records for height and speed during this launch.  If things go well, your rocket should barely escape the atmosphere, reaching an apoapsis of around 145 km.
+That's quite the tree, isn't it! Feel free to click around and look at all of the things you can (eventually) research. I'd like to talk about a few common misconceptions about the tree before we move on.
 
-Your nosecone and fins will likely burn off and explode as your rocket falls back to Earth and reenters the lower atmosphere, but stay with the rocket all the way to the ground - Kerbalism is still collecting and transmitting science right up to the point where it either loses signal, or is destroyed due to lithobaking. 
+First, you've probably noticed a few empty nodes in random places. This is by design. They are called "blue sky" nodes. They represent research that furthers your space program, but didn't produce a new part, engine, etc. A common place to find these is in the electrical nodes. (Looks like a lightning bolt.)
 
-![](https://i.imgur.com/1ori3Ma.png)
+Second, a lot of the nodes at the end of the tree are empty. This is again, by design. These parts haven't been invented IRL, so these nodes are empty. Very few people make it to this part of the tree, so don't let it bother you that there's some empty nodes at the end.
 
-Congratulations!  Your first flight is complete!
+In summary, your install is probably fine and you aren't missing any "mod packs." There are mods that are configured for RP-1 that add more to the tree, but it won't fill in these empty nodes, but rather add to existing ones.
+
+Now that's out of the way, let's talk about the 5 nodes initially available to you. When considering research, carefully review each node so you know what you're researching. It's easy to get lost with constant research, so be deliberate with your choices, both when choosing what to research, and when reviewing something you have just completed. Don't feel tempted to spend every last science point you have. So long as you've got a few things in the research queue, you're doing fine.
+
+In order of highest priority to lowest:
+
+* **Post-War Rocketry Testing** A **critical** upgrade for your fledgling space program. This upgrades your Aerobee and V-2-style rockets, as well as unlocking the XLR11, a rocket plane engine.
+* **Post-War Materials Science** Unlocks aluminum fuel tanks, which are **significantly** better than the heavy steel tanks we're using now.
+* **Early Tracking Systems** Upgrades the science core to be lighter, which is a great help to Aerobee rockets.
+* **Supersonic Plane Development** Optional, useful if you're building planes. Gives you everything you need for supersonic jet and rocket planes. 
+* **Early Solid Rocket Engines** Optional, unlocks a few useful solid engines, especially so for Aerobees.
+
+What do we research? Well, it takes experience to know what you need for what contracts. The first major milestone of our space program is the 3000km Downrange Milestone. This contract requires the first three technologies, so let's research those. Add the optional ones if you think you'll use them. You can change your mind at any time and cancel to get your science back. Let's exit out of R&D.
+
+Click on the "tech" tab of KCT. This will show the current research, and what you have queued up. You can change the order or cancel research with the buttons on the left of the window. If you change the order mid-research, the progress you have will be saved. This applies to rocket construction as well.
+
+![](https://i.imgur.com/yIpjREl.png)
+
+### Karman Line
+
+Let's go into mission control. A lot of new contracts have unlocked! I'll do a quick overview of what each contract means and generally requires:
+
+* **Downrange Milestone (3000km)** A major milestone of your space program. Requires a rocket with 6000m/s of ΔV. Fast players get this done as quickly as possible.
+* **Karman Line** Our next contract. Requires passing 100km.
+* **Altitude Sounding Rockets** An easy, repeatable contract ideally completed by Aerobees. They come in 2 difficulties. Has a 90 day cool down between completions.
+* **Downrange Distance LV Development** A repeatable contract typically completed by V-2's or similar. Also has 2 difficulties and a 90 day cool down.
+* **X-Planes (Low)** An easy, repeatable contract that a simple plane can complete.
+* **Break the Sound Barrier (Crewed)** A major milestone towards getting an astronaut into space. Typically completed with a simple rocket plane or a well-designed jet.
+
+![](https://i.imgur.com/kWOE55n.png)
+
+We can only accept 2 contracts in the beginning. In addition, accepting some contracts locks out others until you complete it, so be cautious about accepting them.
+
+Compared to V-2's and other large rockets, Aerobees are cheap and fast to build. Generally speaking, it is good practice to never build a V-2 when an Aerobee can do the job. We already know our Aerobee can go above 100km, so lets accept that contract and build another Aerobee. If you have any changes you need to make, feel free to make them now. Make sure you sim any changes!
+
+Warp through time as required and launch the rocket again. It only needs to pass 100km, so if it has an engine failure, that's okay. Build another rocket if you need to. Engine failures add DU which makes the engines more reliable. In addition, every launch is gathering science (until you have it all of course,) so not all is lost when a failure occurs. We didn't complete a bunch of new milestones this time, but the contract pays a lot more than the first launch.
+
+My second rocket did a little better than the first. This one got above 130km, and earned more science. Because of variance and residuals, these early Aerobees will vary quite a lot in their performance.
+
+![](https://i.imgur.com/EQIX7BD.png)
+
+As this tutorial continues, you may find yourself increasingly out of sync with where I am, but follow along with the concepts as best you can. Every play through is different! Let's go to mission control and see what we should do next.
+
+Most of the same contracts are there, but a new one has appeared, Suborbital Trajectory & Return. This can easily be done with an Aerobee, but requires getting above 140km first. This is just barely out of the reach of our current rocket. This means we have no more Aerobee contracts until we unlock the new engines. So let's build a V-2 instead!
+
+Of the available contracts, the Downrange Distance LV are the only V-2-style contracts, so they make a good choice for the next contract. However, before you accept it, I recommend backing out and saving your game. Perhaps call the save something like "before accepting contract." This is in case you can't build a rocket that can complete a contract you just accepted.
+
+Many of these contracts have somewhat randomized parameters, so what you see won't exactly match mine. They update over time, but you can spend some reputation to cause a contract to reset immediately and maybe get some better parameters. Luckily reputation doesn't do anything in RP-1, so how you handle this is up to you.
+
+![](https://i.imgur.com/yDCBJw0.png)
+
+My contract, Downrange Distance LV Development (Intermediate,) requires a rocket that can carry 315 units of SoundingPayload 170km downrange. Additionally, the contract requires the rocket be fully controlled (guided) for the first 50s, and we must reach 140km of altitude. Now that we know what we need, let's build a V-2!
+
+## §5: Building a V-2
+
+This rocket is much larger, but we can use the same design process as the Aerobee which will get us most of the way there. First, let's review the construction of a V-2:
+
+![](https://upload.wikimedia.org/wikipedia/commons/7/79/Esquema_de_la_V-2.jpg)
+
+The tip of the rocket will again be the "avionics," which is similar in many ways to the Aerobee, just larger. It will contain the the flight electronics, batteries, experiments, and antenna. Note that the V-2 has something _special_ that the Aerobee doesn't: a **warhead.** RP-1 is peaceful so we have no use for explosives, but it's important to remember that a 1000kg warhead _was there._
+
+Below the avionics is the fuel tank(s), and below that is the engine. The V-2 has 4 fins in addition to a boat-tail fairing. The fairing is optional, but it looks nice, and it might have some aerodynamic benefits. Notice how the fins are mounted near the engine? A fairing will allow us to cleanly do this. If we mount the fins near the bottom of the tank, they will be too high up on the rocket, and it will be unstable.
+
+V-2's were known for their instability, so this is probably the biggest problem you need to solve with this rocket. Now that the warhead has been removed, it's only going to be worse. More on that later, let's go to the VAB!
+
+### Basic Design
+
+We're going to put this together in a similar way to the Aerobee, but let's start a new rocket. Like before start with avionics, but don't worry about configuring it for now. Put a fuel tank underneath. In the payload tab, find the boat-tail adapter, press S twice to flip it upside down, then attach it to the fuel tank.
+
+You have a choice between the A-4 and the RD-100 engines. They're similar, so choose what you like. If you're doing an American play through, pick the A-4. If you're doing Soviet or otherwise don't care, the RD-100 is probably the better choice. Attach your choice on the node directly next to the fairing base (not the floating node.)
+
+You should have something like this:
+
+![](https://i.imgur.com/tFI1ac1.png)
+
+### Engine and Fairing
+
+Now that we have the basic components, let's build upwards. Click through the engine's windows to figure out what it needs to operate:
+
+* **Ullage** This engine is subject to the movement of fuel within the tank.
+* **Ignitions Remaining: Ground Support Clamps** This engine only has one ignition, and it must be lit on the ground, attached to a launch clamp.
+* **Min Throttle: 100** % This engine can only operate at 100% throttle.
+* **Rated Burn Time: 70s** This engine is rated for 70 seconds of burn time. It can go longer, but with increasing risk of failure.
+
+The big differences compared to the Aerobee is that it **does not** require HP tanks, and that it **MUST** ignite from a launch clamp.
+
+Now that we know that, let's cover the engine in a fairing. Set the fairing nodes to 2, set symmetry count to 1, pick a procedural fairing, flip it upside down (remember we flipped the boat-tail base,) then attach it. This should put a fairing only on one side, allowing us to more easily see what we are doing.
+
+![](https://i.imgur.com/Q0JP95Z.png)
+
+While still in the boat-tail base PAW, adjust the length to get near the bottom of the engine. I used 2.9m. Then adjust "top" to narrow the bottom of the fairing (it's upside down remember.) I set it to 0.9m. Adjust the size of the base for a snug fit with the engine. I went with 1.5m. You should have 1/2 of a nice, smooth fairing now!
+
+Make sure "disable crossfeed" is **NOT** clicked. Fuel needs to flow through this part to make it to the engine.
+
+![](https://i.imgur.com/iOnsioI.png)
+
+When you're happy, take the fairing off the base plate, set symmetry to 2, then put it back on. It should smoothly cover the engine. Now open the PAW for the fairing. Disable "Fairing Decoupler." It's cheaper and lighter when it doesn't decouple, and after all, this doesn't need to decouple, so why make it that way?
+
+At the bottom you can select the different styles, and if using the recolorable fairings, you can open the recolor GUI and style them as you like. I made mine orange for visibility and to separate it from the fuel tank, but color yours as you like. You can select "toggle open/closed" to open the fairings to see the engine underneath if you need to. It will be closed during flight.
+
+![](https://i.imgur.com/DflVUHG.png)
+
+Now that we know the width of the fairing, we know how big to make the fuel tank. Match it in size (mine is 1.5m.) Make sure you're not using HP tanks. Highly Pressurized should say "false." Make sure utilization is maxed. For this style of tank it is 83%. Now add the fuel. If the button isn't there, open the fairings with the "toggle open/closed" button, unhook and reattach the engine, and the fuel button should reappear. Now we need to lengthen the tank to get the full burn time of the engine. This engine has a burn time of 70s, plus the 5 free seconds, so we need at least 75 seconds. There's no solid underneath, so we don't need to add any extra time for that, but a little extra won't hurt! I set my tank to a length of 6.4m, which gets 76.2s of burn time.
+
+![](https://i.imgur.com/OMpzl4Z.png)
+
+### Near Earth Avionics
+
+Time for the avionics. Like the Aerobee, this will function as our nose cone, so let's make it nose cone-shaped. Select "smooth cone," set the top to 0 and the bottom to 1.5m. How long to make it is up to you. The V-2 is a much more powerful rocket, and isn't as sensitive to optimization like the Aerobee is, so we don't need a nose that is 5 times longer than it is wide. How about 3 times? That means a nose that is 4.5m long.
+
+Open up the avionics config window if it's not already open. Set the avionics to "near earth." Near earth avionics differ in that you need to select a controllable mass. Controlling more mass requires heavier avionics, but the heavier it gets, the more efficiently it controls compared to it's own mass. I say this because deciding how much to control is an important decision.
+
+You might think the best thing to do is set the controllable mass to the mass of the rocket... and that is certainly ideal... for this rocket. But what about other rockets? Avionics (especially near earth/deep space) are very expensive. You don't want to tool this any more than you have to. If we set controllable mass to the maximum of the launch pad (20t,) then we know that no matter what rockets we design in the future, the avionics we tool here will work there as well.
+
+There is a mass penalty, but not as much as you might expect. 15t avionics are 392kg, and the rocket's ΔV is 3379 m/s. With 20t avionics it's 435kg and the ΔV is 3352 m/s. A small price to pay if it means we only have to tool these avionics once! So I recommend setting the controllable mass to 20t.
+
+As far as EC goes, near earth uses a lot more EC than a science core, so 400 is a healthy amount. Additional tank volume doesn't matter since we already have a nose cone shape, so select apply (preserve dimensions.)
+
+If you look in the PAW you can see some info on our avionics, such as the utilization of 19%, meaning we have the rest of the space for payload. My contract requires 315 units (liters,) and although yours might be different, the process is the same.
+
+Under "real fuels" click the Tank UI button. This opens up the window to manually add any resources you like. At the top it will say info about how much volume is left for resources. My tank has 536l available. Scroll down to the bottom and find "SoundingPayload." Click add. It will default to the maximum available space. Manually type in what your contract requires and click update. The payload should now appear as a resource in the avionics. You can click the Tank UI button again to make the window close.
+
+If the avionics doesn't have enough space, you can add a thin **HP** tank between the avionics and fuel tank to get the rest of the payload in the rocket. Alternatively you can lengthen the avionics, which will increase the internal volume available. 
+
+Go into communication and downgrade the antenna to 20 dBm for the same reasons as we did so on the Aerobee, the rocket just won't get that far away, so it doesn't need the gain.
+
+Like you did with the Aerobee, open up the experiments configuration window and add a barometer and thermometer. Make sure to enable them so they will transmit science automatically.
+
+We should have a pretty nice rocket shape now:
+
+![](https://i.imgur.com/L04GMIJ.png)
+
+### Fins with an Engine Fairing
+
+Now it's time for the fins. Select "Procedural Wing Early" and put 4 in symmetry somewhere near the bottom of the tank. Note that you cannot attach fins directly to a fairing, but don't worry we will fix that in a bit. Hover over the wing's main body and press J to modify them. Let's make a rough shape first, position them, and then fine tune. Set the length to 1.25m, width (root) to 1.5m, width (tip) to 0.05m, and thickness at root and tip to 0.100.  (Remember that FAR doesn't like 0's.)
+
+You should have something roughly fin-shaped now. I colored mine to make their components easier to see:
+
+![](https://i.imgur.com/tZ7CpFD.png)
+
+Turn off angle snap, and using KSP's move tool, click on the fin. Now you can offset it over the fairing. Put it roughly in the middle. Then use the rotate tool to make the base of the fin match up to the fairing. Then offset it again to be flush with the fairing. (Switching from absolute to local helps here) It'll clip into the fairing a little but that's okay.
+
+![](https://i.imgur.com/4QSuX0x.png)
+
+Now that it's positioned, let's make it the final shape. Extend the width (root) to take up most of the fairing's length. (2.150m) Then change the offset so the fins are flush with the bottom of the fairing. (0.925) You might need to use the move tool again for the final fit. When it's all done, all we need to do to adjust the CoL is change the length of the fins. Feel free to reduce the mass strength ratio of the fins to save a little mass if you wish, but it's less critical here compared to an Aerobee. Just make sure they don't break off during the launch!
+
+![](https://i.imgur.com/jYbOhkK.png)
+
+### Dry Center of Mass and RCS Build Aid
+
+Enable the CoM and CoL indicators. There's an additional indicator that can help us, the Dry Center of Mass (DCoM.) This is not a stock KSP feature, but we can use RCS Build Aid for this. Click it's icon on the toolbar. It looks like a circle arrow.
+
+Under "resources," make sure nothing is selected. When you select something, you **exclude** it from the dry mass calculation. In other words, you're telling RCS Build Aid it's something that **WILL NOT** be consumed.
+
+Under "markers," click DCoM. Consider clicking ACoM (Average Center of Mass) if you wish. You need to keep the RCS Build Aid window open to keep these markers up. The red marker is the DCoM.
+
+![](https://i.imgur.com/jyDa7qw.png)
+
+Notice how far down the CoM moves as the rocket burns fuel? This is because early engines like the A-4 are very heavy. This makes the rocket unstable, especially high in the atmosphere after the engines turn off. These rockets were known to tumble. Remember how the V-2 came with a 1000kg warhead? Now that it's not there, we have an unstable rocket.
+
+To fix this, we need to add some of that mass back. It may seem to go against everything you know about rocket design to add extra mass that "does nothing," but keep in mind the V-2 was designed assuming that 1000kg mass would be there. We don't need to add all of that back to regain stability, so how about we add 500kg?
+
+To do this we add a resource called "leadballast." Open up the avionics since it's functioning as our nose (and that's where the warhead was,) open up the Tank UI again and scroll down to leadballast. It will default to use the rest of the internal space, but thats **FAR** too much lead. We only need 43 liters to get our 500kg. (Note that lead ballast **DOES NOT** appear as a resource like EC and Sounding Payload. If you pay careful attention to the wet mass of the avionics, you can see that the mass is there.)
+
+![](https://i.imgur.com/SZKW4CR.png)
+
+Look at what happened to the DCoM. It moved much higher, and closer to the CoM! This is much healthier for the rocket. Looking at the CoL as it relates to the CoM and DCoM, it seems to be in a good place. We don't need to adjust the fins, for now. We will find out in the sim!
+
+Finally, we need a launch clamp. Grab the medium launch clap and attach it to the engine, or alternately use Modular Launch Pads if you want to make it look prettier. Set the staging so the engine fires **first,** then the launch clamp. The engine will need time to spool up to full thrust before we release it, so don't stage both at the same time.
+
+With that, the V-2 is complete! Let's save and sim it!
+
+![](https://i.imgur.com/cQYJtqj.png)
+
+### Flying a Downrange Rocket With Mechjeb
+
+_Note: There are many ways to fly suborbital rockets. This is simply the way I do it. Some use Smart A.S.S. while others fly by hand. Experiment and find what works best for you._
+
+This is a fully-guided rocket, so there's more settings in mechjeb we need to set to automate it. Mechjeb isn't that great with suborbital rockets like this, so we will have to play with it a bit to get a nice, consistent launch profile.
+
+Set orbit altitude to 1000km, or some other high number. This is just so mechjeb won't shut the engine off. Set the orbit inclination to "current." Set limit AoA to 5. What this does is limit how aggressively the rocket can steer. Enable autostage, with the delays and "stop at stage" at 0. This is so it stages on time and doesn't stop until it's used all stages. This rocket is pretty simple, but still, it's last stage is 0 so we need to make sure that's set.
+
+At the bottom, select "edit ascent path." This opens up the ascent path editor. We can fine tune the suborbital trajectory with this tool. Make sure "automatic altitude turn" is enabled. Use the velocity slider to select 27 m/s (or something close.) This sets the minimum speed before the rocket will start the gravity turn. Since early rockets like this have a very high TWR (2.15 at launch in this case,) which is far too high to be useful, we need to mitigate that the best we can by tipping over **immediately.** Rockets with a more modest TWR would quickly hit the ground with this kind of number, but here it works!
+
+Leave "flight path angle" at 0 for now. This can be useful in adjusting the final trajectory upwards for orbital rockets that use classic ascent guidance. You won't use it much/at all, but it's there if you need it.
+
+"Turn shape" adjusts how aggressively the rocket will perform the gravity turn. For an orbital rocket you generally you want this as low (hot) as possible while not overheating, losing too much to drag, etc. It means something different for a suborbital rocket: it decides the ballistic trajectory. By setting the number higher, you trade downrange performance for altitude, and by setting the number lower, you trade altitude for downrange performance.
+
+Let's set it to 30% for now. We will have to sim it to see how it works.
+
+With that, mechjeb is configured. There's a couple of things to look out for, as they might require changing the ascent path numbers. The best thing you can do is look at the nav ball. The prograde marker's circle is roughly 10 degrees wide, which is a useful number. Since we have limited AoA to 5, it means if we're maxed out on that, the rocket will be pointed near the edge of the prograde marker. This can be a hint of a problem.
+
+This launch won't be entirely automated. We will need to help mechjeb a little. If we let the launch take it's course uninterrupted, it will not have an ideal flight path for our contract. We can modify that by, at some point in the flight, setting the "limit AoA" number to 0. What this will do is prevent the rocket from doing any more steering, other than to stay on the prograde marker. This won't end the gravity turn, but it will give us some control on the final flight pitch at engine burnout. This pitch is an important thing we can do to control the downrange performance of our rocket.
+
+The most efficient pitch to send something on a ballistic trajectory to maximize downrange distance is 45 degrees, so we want the pitch at burnout to be close to 45 degrees. We can do this by setting the AoA limit to 0 at a certain point in the flight. What I like to do is pay attention to the rocket's current pitch, either through the mechjeb window or the nav ball itself. For this rocket, when it gets to 55 degrees, change the AoA limit in mechjeb to 0. The text should be green, showing the limit is in effect. This has an additional effect beyond downrange distance. By lining up the nose of the rocket with prograde, it will be stable when the engine shuts off
+
+In review, to launch the rocket, we enable mechjeb and press spacebar. Mechjeb will handle flying the rocket. When the pitch gets to 55 degrees, change the AoA limit to 0. That's it!
+
+Let's launch the rocket and see what happens, paying close attention to the nav ball and prograde markers. You might have to launch several times to figure out how this works, and to get the numbers dialed in. Every time you launch, make sure the AoA limit is set to 5. It's easy to forget you set it to 0 on a previous launch!
+
+### Diagnosing the Flight
+
+![](https://i.imgur.com/jN3Yk23.png)
+
+Looking stable! Ideally after the engine shuts off, it should stay stable and not flip, which causes drag and reduces the downrange performance. It's okay to tip in the upper atmosphere (100km) where there isn't much drag. There's a couple of different ways to see how far downrange your rocket is. You can create a custom mechjeb window (or add it to an existing one,) look at the contract window if you have a downrange contract, or look at the flight recorder. Looking at the contract window is a pretty good idea here because we are testing to see if this rocket can complete the contract. Follow it through it's flight path and make note of how high and how far downrange it got.
+
+My rocket got to 113km altitude and 421km downrange. This **did not** complete the contract, so this needs to be fixed. The contract requires 140km altitude and 170km downrange.
+
+Here's a couple of situations you might have noticed during launch and what they mean:
+
+![](https://i.imgur.com/seCKpHU.png)
+
+The turn speed is far too high (107 m/s.) The rocket is pegged in yaw, and it can't turn as fast as it wants. I would show you what having this number too low looks like, but even at 1 m/s this rocket is functional! Basically the nav ball would be reversed. The rocket would be trying desperately to slow the gravity turn. If set correctly, the rocket should be pointed close to the center of prograde for all of the launch.
+
+If the turn shape is wrong, the performance will be poor. It will either go too high and be short on downrange if the turn shape is too mellow...
+
+Or go too low and be short on altitude (and maybe burn up) if the turn shape is too aggressive.
+
+If everything seems good, but the flight profile isn't quite right, you can adjust it in a more subtle way by changing when you set the AoA limit to 0. You can trade altitude for downrange by limiting the AoA later in flight, or trade downrange for altitude by doing the opposite.
+
+Since this rocket flew well, but had *far* more downrange than it needed, we can trade some of that for altitude so we complete the contract. This is a fairly large change, so let's adjust the turn shape to 40%.
+
+After the change, the rocket topped out at 146km altitude with 400km of downrange. This completed the contract! The turn shape could probably be a little higher than 40%, but this is good enough!
+
+![](https://i.imgur.com/JuPjW1T.png)
+
+When you've figured out the right flight profile, it's important to write these numbers down somewhere. Mechjeb has a habit of changing settings between launches, not to mention that different launches might require different settings! For this rocket (and contract,) I'm going to write down:
+
+* **Turn start is 27 m/s**
+* **Turn shape is 40%**
+* **AoA limit when at 55 degrees pitch**
+
+Since the downrange performance significantly exceeded the contract, it could probably do a more difficult contract in the future, but that's for a different sim! When you've got the rocket how you want, it's time to tool it. For me, it was about 24k funds. That's quite the sticker shock compared to the Aerobee! The majority of this cost (15.4k) is for the avionics alone, so you can see why I stressed only tooling it once. After tooling, click the launch button to put it in the KCT queue. Unlock any parts it asks for.
+
+---
 
 ## §6: Next Steps
 ### First Launch After Action Review
