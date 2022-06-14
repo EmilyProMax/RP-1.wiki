@@ -20,6 +20,7 @@ This document will contain some design ideas for your first few rockets, includi
 * [Avionics](#avionics)
 * [Designing Fins](#designing-fins)
 * [Adding A Solid Motor](#adding-a-solid-motor)
+* [A Word on Ullage](#a-word-on-ullage)
 * [Running A Sim](#running-a-sim)
 
 **4. First Launch and Karman Line**
@@ -214,9 +215,13 @@ The top half of the rocket is done! Now we need to make the solid booster that g
 
 Find the Tiny Tim solid rocket motor and add it under the decoupler. It is an engine so you can use the same windows as you did the WAC-Corporal to look at the different stats. You have the option between the 30Klbf and the 50Klbf versions. Their efficiency and delta v is the same. I recommend the 50, but either is fine. You can also recolor the Tiny Tim to match the rest of your rocket if you wish.
 
-Adding the Tiny Tim changed the CoM/CoL relationship, so we need to fix that. Hold Alt to make a copy of the fin you made and put 3 in symmetry at the bottom of the Tiny Tim. Then go to structural tab and add a small launch clamp to the bottom of the Tiny Tim. It should look very close to example images at this point. You can use Modular Launch Pads to add additional parts to make your launch complex look prettier, but for now, these clamps work fine.
+Adding the Tiny Tim changed the CoM/CoL relationship, so we need to fix that. Hold Alt to make a copy of the fin you made and put 3 in symmetry at the bottom of the Tiny Tim. Then go to structural tab and add a small launch clamp to the bottom of the Tiny Tim. It should look very close to example images at this point. You can use Modular Launch Pads to add additional parts to make your launch complex look prettier, but for now, these clamps work fine. The last step is figuring out the staging. Let's talk about ullage for a moment.
 
-The last step is figuring out the staging. Let's talk about ullage for a moment. Ullage refers to the unused space in a container and the physics forces that relate to it and rocketry. There's several reasons that a fuel tank will not be perfectly full, so there will be cloud of vapor floating above the fuel. We need to keep fuel near the bottom of the tank where the engine is. If it sloshes upwards towards the top of the tank, then the vapor will move downwards, and the engine will flame out and we will get a "vapor in feed lines" warning. If we light the Tiny Tim first, let it burn out, then the WAC-Corporal next, the aerodynamic forces will push against the rocket, slowing it down, and causing the fuel to slosh upwards. To avoid this, we need to light both engines at the same time. Because we have an open interstage decoupler, we can do this... for a time. Note that any thrust provided by the WAC-Corporal is blocked by the Tiny Tim, so that is why I recommended adding a little bit beyond "rated burn time plus 5."
+### A Word on Ullage
+
+Ullage refers to the bubble of gas in a closed container of liquid, such as a fuel tank. In order to keep the feedlines for your engine submerged in fuel and oxidizer, it's important that the ullage stay at the top of the tank. There's several reasons that a fuel tank will not be perfectly full, so there will be cloud of vapor floating above the fuel. Normally during a launch, a combination of gravity and acceleration from the rocket engine will ensure that this occurs. However, staging events can create problems with ullage if not properly planned for. There are three main ways of dealing with ullage, including hot staging (starting the upper stage while the lower is still burning, as in Soyuz), using ullage motors (small solid rocket motors used to settle propellants at the bottom of the tanks prior to ignition of the upper stage, as in Saturn), and using RCS (typically used only in vacuum or near vacuum conditions, as in Apollo).
+
+On this rocket, if we light the Tiny Tim first, let it burn out, then the WAC-Corporal next, the aerodynamic forces will push against the rocket, slowing it down, and the rocket fuel will slosh to the top of the tank. And if the fuel moves to the top, the bubble moves to the bottom... triggering the dreaded message that you have vapor in your feedlines, likely resulting in a failed mission. To avoid this, we need to light both engines at the same time. Because we have an open interstage decoupler, we can do this for a time, before it overheats. Note that any thrust provided by the WAC-Corporal is blocked by the Tiny Tim, so that is why I recommended adding a little bit beyond "rated burn time plus 5."
 
 The staging should be, stage 1 is both engines and the launch clamp, and stage 0 is the decoupler. With that, the rocket is complete! It should look something like this:
 
