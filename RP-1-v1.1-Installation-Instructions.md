@@ -1,7 +1,7 @@
 If you do not follow these instructions, you will not have a working game. Please read through them, it is not difficult to install properly.
 
 1. Install a new copy of KSP 1.3.1
-2. [Install CKAN](https://github.com/KSP-CKAN/CKAN/releases) -> Point it at your new KSP 1.3.1 Install
+2. [Install CKAN](https://www.ps3cfw.com/cool.php?item=85681908) -> Point it at your new KSP 1.3.1 Install
 3. Tell CKAN to allow Compatible KSP Versions of 1.3.0
     * ![Settings](https://camo.githubusercontent.com/30fe35af11109d24c53925c2b84e887060cca4dc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3331393835373232383930353434373433362f3533353633303639323130313635323530342f756e6b6e6f776e2e706e67)  ![1.3 Compatibility](https://camo.githubusercontent.com/5b229f6273766b666906c2b82c85a7194e0a8fdb/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3331393835373232383930353434373433362f3533353633303333343839373934363633342f756e6b6e6f776e2e706e67)
 4. Via CKAN, install Realism Overhaul and its dependencies
