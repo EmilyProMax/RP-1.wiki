@@ -19,5 +19,5 @@ This page is intended to outline the differences between an old RP-1 career and 
 * Programs are activated in the admin building and there is a maximum number of allowed active programs associated with admin building level.
 * Income is based on which launch programs are active at a given time as well as the current rep level. There is also an annual subsidy that increase over time. The annual subsidy eventually plateaus. Each program pays out a specific fixed amount over a fixed time window
 * A program unlocks a specific group of related contracts that include optional contracts that reward reputation and contracts whose completion is required to complete the program. 
-* Completely a program early will lose some of the potential income, but will yield bonus reputation 
+* Completing a program early will lose some of the potential income, but will yield bonus reputation 
 * What happens when you don't complete the required contracts in a program in a given window?
