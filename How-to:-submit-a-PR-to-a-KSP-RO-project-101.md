@@ -6,7 +6,7 @@ First off; if you have not already, you need to [create a GitHub account](https:
 
 To be able to submit changes to a project, you need to go to the github page of the project and click "fork" in the top right corner. This creates a ***Separate copy of the project*** that you can change without it affecting anything in the original project.
 
-![image](https://user-images.githubusercontent.com/62522391/175007026-ad08a411-ca03-4148-9098-a3b4eec51c2a.png)
+<img src="https://user-images.githubusercontent.com/62522391/175009508-5d83993f-1fb1-48bf-b678-886061720b5f.png" width=800/>
 
 
 ## Add your change
