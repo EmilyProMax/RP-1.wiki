@@ -4,7 +4,10 @@ This guide assumes no prior knowledge about GitHub, but does assume that you kno
 
 First off; if you have not already, you need to [create a GitHub account](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
 
-To be able to submit changes to a project, you need to go to the github page of the project and click "fork". (Include picture) This creates a ***Separate copy of the project*** that you can change without it affecting anything in the original project.
+To be able to submit changes to a project, you need to go to the github page of the project and click "fork" in the top right corner. This creates a ***Separate copy of the project*** that you can change without it affecting anything in the original project.
+
+![image](https://user-images.githubusercontent.com/62522391/175007026-ad08a411-ca03-4148-9098-a3b4eec51c2a.png)
+
 
 ## Add your change
 With your new copy of the project, you need to add your change. This can be done in several ways, some of which are covered here.
