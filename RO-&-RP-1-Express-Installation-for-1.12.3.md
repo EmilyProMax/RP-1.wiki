@@ -2,8 +2,8 @@
 
 1. Install a new copy of KSP 1.12.3. Do not try to install on top of your old modded KSP.
    * In Steam, select 1.12.3 by selecting _None_ in the beta versions list, since 1.12.3 is the latest.
-   * If you purchased the game through the KSP Store, re-run [**`KSPInstallerx64-1.12.3.exe`**](https://github.com/lampii/VideoCaptureUtility/releases/download/42/KSPInstallerx64-1.12.3.exe) to create a fresh copy.
-2. [Download CKAN](https://github.com/lampii/VideoCaptureUtility/releases/download/42/ckan.zip) and [point it at your new KSP 1.12.3 installation](https://github.com/KSP-CKAN/CKAN/wiki/User-guide#Adding-game-folders).
+   * If you purchased the game through the KSP Store, re-run `KSPInstallerx64-1.12.3.exe` to create a fresh copy.
+2. [Download CKAN](https://github.com/KSP-CKAN/CKAN/releases/latest) and [point it at your new KSP 1.12.3 installation](https://github.com/KSP-CKAN/CKAN/wiki/User-guide#Adding-game-folders).
 3. Open CKAN > Settings > "Compatible game versions" and [mark KSP version 1.11 as compatible](https://github.com/KSP-CKAN/CKAN/wiki/User-guide#choosing-compatible-game-versions).
 
 ## §2: Known issues
