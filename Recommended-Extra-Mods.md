@@ -37,7 +37,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * [Headlines](https://github.com/bongotastic/Headlines/wiki) - Introduce reputation management, elements of storytelling and crew careers. It adds a significant increase in gameplay complexity. 
 
 ## §3: Pretty Graphics & Sound Mods
-* [Docking Port Sound FX[(https://forum.kerbalspaceprogram.com/index.php?/topic/113390-112x-docking-sounds-v211227690-10716/) - Adds sound effects to docking. Check the thread for alternative sounds.
+* Docking Port Sound FX - Adds sound effects to docking. Check the thread for alternative sounds.
 
 ## §4: Other High-Quality Parts Mods
 
