@@ -9,8 +9,8 @@ This page is intended to outline the differences between an old RP-1 career and 
 * The upgrade point system is gone. Build rates and research times are now tied to staffing individual LC and the R&D center with engineers and researchers. There is a significant salary cost associated with staffing (1k funds/worker year) in addition to an upfront hiring cost.
 * You can fire engineers and researchers to reduce your upkeep
 * Each LC has a maximum build rate defined by its staffing limit which scales with the tonnage limit. At a fixed BP cost per LV mass and maximum staffing a LC with a higher mass limit will build slower than a LC with a  smaller limit.
-* Each staffed LC (including the Hangar) can build craft simultaneously, allowing earlier access to multiple build queues.
-* There is no longer a maximum science limit associated with the R&D upgrade level. Instead upgrading R&D increases the maximum staffing level.
+* Each staffed LC (including the Hangar) can build craft simultaneously, allowing earlier access to multiple build queues. However, it is important to note that each LC will only be able to build 1 craft at a time.
+* There is no longer a maximum science limit associated with the R&D upgrade level. Instead upgrading R&D increases the maximum staffing level. Upgrading R&D no longer increases your rate of research.
 * LCs and the R&D center have individual efficiencies that naturally increase over time. Changing the staffing of a LC or the R&D center will reduce the efficiency. Additionally there is a global efficiency modifier which applies to all LCs and the R&D center.
 
 
