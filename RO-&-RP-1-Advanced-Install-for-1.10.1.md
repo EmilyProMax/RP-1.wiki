@@ -1,3 +1,5 @@
+## YOU SHOULD REALLY BE PLAYING ON 1.12.3!! [1.12.3 Install Guide](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.3)
+
 Welcome to the Advanced Installation instructions for RSS, RO, and RP-1 on KSP 1.10.1. 
 
 RSS/RO/RP-1 is complex and fragile. __Please carefully read and follow every word of this detailed guide.__ If you want an express guide, go [here](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.10.1).
