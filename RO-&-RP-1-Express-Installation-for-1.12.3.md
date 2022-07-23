@@ -16,6 +16,7 @@
 * If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues)
 * The Persistent Thrust mod can cause some engines to not produce any thrust. Avoid it.
 * KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam.
+* Parallax will indicate it is not compatible with the current version of KSP.  This is fine, and it will work as expected.
 
 ## §3: Main Installation
 
