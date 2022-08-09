@@ -7,7 +7,7 @@ After you've completed the 3000 km downrange contract, the next big step is to l
 ![](https://i.imgur.com/3IAM1CU.png)
 _Figure 1 - The Completed Thor-Able Analog_
 
-This will be a two-stage rocket, using an AJ10 (Early) upper stage and an LR79 lower stage.  Both of these engines are unlocked in the 1956-57 Orbital Rocketry tech node.  The rocket will also use **integral fuel tanks**, which are lighter and more capacious compared to earlier conventional (separate structure) fuel tanks.  Continuing the visual theme established in the [Early Career Tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial), the example rocket will use the legacy Redstone texture for fuel tanks, and shiny metal avionics to make it easier to understand how the pieces fit together.  Because the finished rocket will mass around 45 tons, make sure to order a 60-ton launch pad early enough that it will be ready in time for your first orbital launch attempts.  
+This will be a two-stage rocket, using an AJ10 (Early) upper stage and an LR79 lower stage.  Both of these engines are unlocked in the 1956-57 Orbital Rocketry tech node.  The rocket will also use **isogrid fuel tanks**, which are lighter and more capacious compared to earlier conventional (separate structure) fuel tanks.  Continuing the visual theme established in the [Early Career Tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial), the example rocket will use the legacy Redstone texture for fuel tanks, and shiny metal avionics to make it easier to understand how the pieces fit together.  Because the finished rocket will mass around 45 tons, make sure to order a 60-ton launch pad early enough that it will be ready in time for your first orbital launch attempts.  
 
 ## Payload
 
@@ -31,7 +31,7 @@ Once you've placed the fairing base and fairing halves, it's time for avionics w
 ![](https://i.imgur.com/fwORsq7.png)
 _Figure 4 - Upper Stage Tank, RCS Thrusters, Engine, and Fairing Base_
 
-Next, select a procedural integral fuel tank, and place it beneath the avionics.  Increase the diameter to 1.25m and the length to around 1m, and select the HP (high pressure) variant in the tank's PAW (aka the right-click window).  Be sure to increase utilization to the maximum of 95 percent to take full advantage of the tank's capacity.  
+Next, select a procedural isogrid fuel tank, and place it beneath the avionics.  Increase the diameter to 1.25m and the length to around 1m, and select the HP (high pressure) variant in the tank's PAW (aka the right-click window).  Be sure to increase utilization to the maximum of 95 percent to take full advantage of the tank's capacity.  
 
 We'll need a way to provide ullage and attitude control, so select the smallest RCS thruster part (the 28/45N one) and place four of them near the bottom of the fuel tank.  Configure the RCS thrusters to use HTP, which is a nice compromise between cost, power, efficiency, and fuel volume for early rockets.  Click on the "Show Tank UI" button, then add just 2 or 3 units of HTP to the tank.
 
@@ -49,7 +49,7 @@ Start the lower (Thor) stage with a second procedural avionics unit, also using 
 ![](https://i.imgur.com/YVsKsJH.png)
 _Figure 6 - Lower Stage Tanks and Engine_
 
-Place two more integral fuel tanks beneath the avionics, both with 95 percent utilization in standard (not high pressure) configuration.  Make them 2.4m in diameter, with the top tank being a cone which tapers down to the 1.25m diameter of the upper stage.  Increase the length of each tank to approximately 5.8m.
+Place two more isogrid fuel tanks beneath the avionics, both with 95 percent utilization in standard (not high pressure) configuration.  Make them 2.4m in diameter, with the top tank being a cone which tapers down to the 1.25m diameter of the upper stage.  Increase the length of each tank to approximately 5.8m.
 
 Select an LR79 engine and place it on the bottom of the rocket stack.  Use the PAW of each tank to fill them with the correct mix of kerosene and liquid oxygen.  Note that this engine will have the starting S-3 configuration, which is less powerful and less reliable than subsequent configurations.  Make sure that the total burn time is less than three minutes, and that the initial TWR is somewhere in the range of 1.2 to 1.35 or so.  As with the AJ10-37, upgrade the LR79 as soon as you unlock the 1958 Orbital Rocketry node.  The second configuration ("S-3D") is more reliable and can be used for a year or two before upgrading again.
 
