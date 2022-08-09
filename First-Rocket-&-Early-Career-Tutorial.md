@@ -4,7 +4,7 @@ _Note: This tutorial is for RP-1 v1.11. As RP-1 is updated, certain parts of thi
 
 _Note 2: This tutorial is under construction._
 
-This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type.  It will also look in detail at the first few missions from the VAB (and the SPH), including which ones are critical and which ones are optional.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and set forth a reasonable path to get there. 
+This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type. It will also look in detail at the first few missions from the VAB (and the SPH), including which ones are critical and which ones are optional.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and set forth a reasonable path to get there. 
 
 ### Table of Contents
 **1. New RP-1 Career Settings**
@@ -49,16 +49,15 @@ This document will contain some design ideas for your first few rockets, includi
 _Note: This section may need to be merged with the [existing article](new-rp-1-career-setup)._
 
 ### Selecting a Difficulty Setting
-So you're starting a new RP-1 career.  Congratulations!  You have a lot of fun, interesting, and satisfying gameplay ahead of you.  Full instructions and recommended settings for a new career can be found [HERE](https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings) but we're going to review a few key items in this tutorial as well.  Start a new career and select your desired difficulty: 
+So you're starting a new RP-1 career.  ongratulations! You have a lot of fun, interesting, and satisfying gameplay ahead of you. Full instructions and recommended settings for a new career can be found [HERE](https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings) but we're going to review a few key items in this tutorial as well. Start a new career and select your desired difficulty: 
 
 * **Easy** is for those who are completely new to RP-1/RO/RSS
 * **Normal** is for those new to this version of RP-1
 * **Moderate** is for experienced players
 * **Hard** is for experienced players who want a challenge
 
-Note that the primary things affected by the difficulty setting are funds and contract completion deadlines, so you'll earn more funds and have more time to complete contracts on easier settings.  This tutorial is written based on moderate difficulty, but the gameplay will be similar regardless of what difficulty you choose. You may wish to review and customize the individual difficulty settings. Don't change anything unless you know what you're doing, however. There's a few settings I'd like to bring to your attention:
+Note that the primary things affected by the difficulty setting are funds and contract completion deadlines, so you'll earn more funds and have more time to complete contracts on easier settings. Normal and above will add crew retirement and training to manage. This tutorial is written based on moderate difficulty, but the gameplay will be similar regardless of what difficulty you choose. You may wish to review and customize the individual difficulty settings. Don't change anything unless you know what you're doing, however. There's a few settings I'd like to bring to your attention:
 
-* **Contract Configurator** Disable all contracts other than the official RP-0/1 contracts.  This includes disabling Scansat contracts, as RP-1 has its own Scansat contracts built in.
 * **Kerbalism (1)** Set storm probability to 0 and shielding efficiency to 93%. This will provide a more balanced radiation system.
 * **RealismOverhaul** This setting determines how many engines are available. Consider setting it lower than "speculative" to limit the amount of engine choices to make it easier for you as you're learning. I recommend "operational" or "prototype."
 * **RP-1** Disable X-Plane contracts if you'd rather not build planes. They're harder than rockets, so you may wish to postpone planes until you are comfortable with rockets. If you don't like how the procedural avionics window auto options, you can disable that here.
@@ -76,7 +75,7 @@ Go into the Tracking Station and select the launch site you want to use. If you 
 
 ![](https://i.imgur.com/jLnQyo6.jpg)
 
-Once you have selected your launch site, exit the tracking station then pull up the main KCT window. It has a button on the toolbar that looks like a gear clock. Everything in RP-1 takes time, which includes building and launching rockets, researching new technology, gathering science, training astronauts, and of course, traveling through space. You can speed up the rate you build and research things by investing "KCT points." Each one costs 20k funds. You also earn one for every 20 science you acquire. When you first start, you don't have any points invested.
+Once you have selected your launch site, exit the tracking station then pull up the main KCT window. The KCT toolbar button looks like a gear clock. Everything in RP-1 takes time, which includes building and launching rockets, researching new technology, gathering science, training astronauts, upgrading buildings, and of course, traveling through space. You can speed up the rate you build and research things by investing "KCT points." Each point costs 20k funds. You also earn one for every 20 science you acquire. When you first start, you don't have any points invested.
 
 Notice how "Upgrades" is green? This lets you know you have unspent KCT point(s). Right now our VAB build rate is basically 0 BP/s. Invest your KCT point in the VAB which will increase the build rate to 0.1 BP/s. Future VAB upgrades will be much less effective than this first one.
 
@@ -123,11 +122,11 @@ _Note: Before we get started building and launching these rockets to complete va
 
 We're going to start with a Type 1 sounding rocket, based loosely on the [WAC Corporal](https://en.wikipedia.org/wiki/WAC_Corporal). I'll color each tank a simple solid color to help you see the divisions between the different rocket components. For your rocket, feel free to style it however you want.
 
-When you're building something new and you're not sure where to start, consider looking at a real life rocket and mirror it's design. You'd be surprised how well this works in RP-1. Let's look at this aerobee, which is mechanically similar to the WAC Corporal:
+When you're building something new and you're not sure where to start, consider looking at a real life rocket and mirror its design. You'd be surprised how well this works in RP-1. Let's look at this aerobee, which is mechanically similar to the WAC Corporal:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/9/93/Aerobee_01.jpg)
 
-Starting with the nose, we will call this the "avionics." It will contain the flight electronics, batteries, experiments, and antenna. Below the avionics is the main fuel tank. Below that is the rocket motor. It is flanked by 3 fins. This is the first rocket assembly. Below this is a second rocket. It has a thrust structure (decoupler) on top, then the rocket motor flanked by another 3 fins. Now that we the general design of the rocket, let's go into the VAB and design it!
+Starting with the nose, we will call this the "avionics." It will contain the flight electronics, batteries, experiments, and antenna. Below the avionics is the main fuel tank. Below that is the rocket motor. It is flanked by 3 fins. This is the first rocket assembly. Below this is a second rocket. It has a thrust structure (decoupler) on top, then the rocket motor flanked by another 3 fins. Now that we have the general design of the rocket, let's go into the VAB and design it!
 
 Just about everything in RP-1 is either procedural, or allows you to change many aspects of any given part. Unless you know exactly what kind of rocket you are designing, it can be intimidating making these custom parts. For now, let's just place the parts in order and worry about the size second.
 
@@ -179,13 +178,13 @@ Now we need to configure the avionics and give our rocket a smooth aerodynamic n
 
 Let's configure the avionics type next. If the window did not auto open or you closed it, select configure in the avionics section. At the top we can select what type of avionics it is. There are several types, and as you research better ones, they start to have increased capabilities. However in general:
 
-* **Near-Earth** is for rockets you fully control, can gimbal, use rcs, ect. Known as "guided" rockets.
-* **Science-Core** is for rockets with minimal control. They cannot gimbal, use rcs, ect. Known as "unguided" rockets. Very light and small.
+* **Near-Earth** is for rockets you fully control, can gimbal, use RCS, etc. Known as "guided" rockets.
+* **Science-Core** is for rockets with minimal control. They cannot gimbal, use RCS, etc. Known as "unguided" rockets. Very light and small.
 * **Deep-Space** is for fully controlled rockets on the way to the moon and beyond. They can hibernate which shuts down most of the electronics and saves a lot of electricity.
 
 Our WAC-Corporal engine can't gimbal, so we don't need near-earth avionics. Select "science core." A good way to improve your rocket designs is to use a science core if you can make it work with the mission you are trying to accomplish. Set the tech level to "start." The tech levels here work the same as with engines. If the price is grayed out, you can't use it yet. If you hover over any tech level, you can get some info about it. On the bottom we can configure how much EC (batteries) to bring along, and also any extra volume we might want. The volume doesn't matter here since we already have the nose shape we want, but we do want some EC. It takes experience to know how much EC to bring without simming, but a healthy amount for this style of rocket is 100. The big thing to remember is not to fill the empty volume up to the max with EC, that is far too much! Click "apply, preserve dimensions." This will keep our nosecone shape while adding the EC. The rest of the nose cone volume can stay empty, for now.
 
-You can look at the avionics section of the PAW for some info about our configured avionics. Avionics utilization says how much of the internal volume is being used by the avionics. Any empty space is available for EC, payloads, ect. It must be below 100%. If you're having trouble, make sure the avionics are big enough and this is below 100%.
+You can look at the avionics section of the PAW for some info about our configured avionics. Avionics utilization says how much of the internal volume is being used by the avionics. Any empty space is available for EC, payloads, etc. It must be below 100%. If you're having trouble, make sure the avionics are big enough and this is below 100%.
 
 Go to the communication section of the PAW to configure the antenna. Avionics can have an internal antenna, if you wish to use it. To gather science, we need to transmit the data back to KSC, so having working connection is important! Covering RealAntennas is beyond the scope of this tutorial, but the short of it is, to transmit far away we need a powerful antenna, but when transmitting short distances, we can get away with less. Sounding rockets don't go that far, so we don't need a 30 dBm antenna. We can save mass and EC by making it smaller. 20 dBm will work well for this era of rocketry. If you want to use an external antenna, you can disable the internal one to save some mass.
 
@@ -235,7 +234,7 @@ Now open up mechjeb's ascent guidance and then set it to "classic ascent." (The 
 
 The Tiny Tim should burn strong and fast, and when it's done mechjeb will decouple it. Then the rocket should stay pointed (mostly) upwards. If the fins break off or overheat, make them stronger. If the rocket tips over (but the fins are intact) then make them bigger. It's okay for the fins to get hot so long as they don't break off. If all goes well, the rocket should stay pointed (mostly) upwards through the upper atmosphere. Note that once you get to 100km and above, tipping over won't cause any significant aerodynamic drag, so it's nothing to worry about.
 
-Follow the rocket through it's flight path, all the way back towards to the ground and under 40km of altitude. Make sure it's transmitting science. Opening the avionics PAW is an easy way to check on this. The experiments should say "running," and you should not be accumulating any data because it's being transmitted back. You can also look through the Kerbalism windows using their toolbar buttons. Don't conclude a simulation or mission until the rocket no longer has any science it can gather or transmit. If it breaks up on the way down, that's okay. When you're done with a rocket, you can press the "Range Safety" button in the avionics PAW which will destroy the rocket and prevent it from impacting the ground.
+Follow the rocket through its flight path, all the way back towards to the ground and under 40km of altitude. Make sure it's transmitting science. Opening the avionics PAW is an easy way to check on this. The experiments should say "running," and you should not be accumulating any data because it's being transmitted back. You can also look through the Kerbalism windows using their toolbar buttons. Don't conclude a simulation or mission until the rocket no longer has any science it can gather or transmit. If it breaks up on the way down, that's okay. When you're done with a rocket, you can press the "Range Safety" button in the avionics PAW which will destroy the rocket and prevent it from impacting the ground.
 
 I'd like to mention residuals and variance. With residuals, you won't be able to use every last drop of fuel. It's normal for some to remain after the engine shuts off. With variance, there is some randomness to how the engine burns fuel. It won't burn the perfect ratio, so you may have more residuals of one resource than another. Pump fed engines are pretty consistent, but pressure fed engines like the Aerobee are considerably less so. What this means is some sounding rockets will go higher than others. Knowing that, don't accept a contract right on the limit of what your rocket can do, because it might have some bad residuals and you won't get the performance you expected.
 
@@ -261,11 +260,11 @@ Once a rocket (or plane) is complete, it will be put into storage. Planes can fl
 
 Hopefully you carefully simmed this launch, as you will for all launches! If so, it's as simple as doing things exactly the same way you did in the sim. Open up mechjeb and make sure it's set up correctly. It has a habit of forgetting/changing settings, so don't assume it will stay the same.
 
-One thing I like to do is open up the PAWs for various rocket parts (avionics, fuel, engine, ect) and then press the pin button which will keep the windows open, so I can keep track of what's going on. Another window you may wish to open is the TestFlight window, it has a toolbar button that looks like a rocket. It gives you an overview of the reliability of the various engines on your rocket, and it's also a convenient place to read about any ongoing engine failures.
+One thing I like to do is open up the PAWs for various rocket parts (avionics, fuel, engine, etc.) and then press the pin button which will keep the windows open, so I can keep track of what's going on. Another window you may wish to open is the TestFlight window, it has a toolbar button that looks like a rocket. It gives you an overview of the reliability of the various engines on your rocket, and it's also a convenient place to read about any ongoing engine failures.
 
 ![](https://i.imgur.com/7CgOGH4.png)
 
-When you're ready, launch the rocket. Ideally it will pass the Karman Line (100km,) but it doesn't need to. If you get an engine failure, don't worry so long as it completes the First Launch contract. It looks like mine is going a little above 120km. Like in the sim, follow the rocket through it's full flight. So long as it's collecting science, don't abandon it.
+When you're ready, launch the rocket. Ideally it will pass the Karman Line (100km), but it doesn't need to. If you get an engine failure, don't worry, so long as it completes the First Launch contract. It looks like mine is going a little above 120km. Like in the sim, follow the rocket through its full flight. So long as it's collecting science, don't abandon it.
 
 While the rocket is coasting, open up the contracts window. Not only have we completed the first launch, but we have completed a bunch of uncrewed speed and altitude milestones as well! Individually their payouts are small, but they add up quickly. When considering contracts, also consider any milestones you may break with it. It might make a contract more appealing!
 
@@ -273,7 +272,7 @@ While the rocket is coasting, open up the contracts window. Not only have we com
 
 ### Initial Research
 
-Back at the KSC, open up the messages window. You can click through all the milestones you broke, and see how much they paid out. You should have a lot more funds than you started with now! Also, you should have a few points of science. It may not seem like much, but it doesn't take much to get started! Let's go into R&D.
+Back at the KSC, open up the messages window. You can click through all the milestones you completed, and see how much they paid out. You should have a lot more funds than you started with now! Also, you should have a few points of science. It may not seem like much, but it doesn't take much to get started! Let's go into R&D.
 
 ![](https://i.imgur.com/92bNWzy.png)
 
@@ -433,7 +432,7 @@ Now that it's positioned, let's make it the final shape. Extend the width (root)
 
 ### Dry Center of Mass and RCS Build Aid
 
-Enable the CoM and CoL indicators. There's an additional indicator that can help us, the Dry Center of Mass (DCoM.) This is not a stock KSP feature, but we can use RCS Build Aid for this. Click it's icon on the toolbar. It looks like a circle arrow.
+Enable the CoM and CoL indicators. There's an additional indicator that can help us, the Dry Center of Mass (DCoM.) This is not a stock KSP feature, but we can use RCS Build Aid for this. Click its icon on the toolbar. It looks like a circle arrow.
 
 Under "resources," make sure nothing is selected. When you select something, you **exclude** it from the dry mass calculation. In other words, you're telling RCS Build Aid it's something that **WILL NOT** be consumed.
 
