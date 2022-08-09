@@ -120,14 +120,14 @@ If you are using TUFX, in Map View the Ambient Occlusion feature makes the land 
 Because it's night. You can warp a few hours ahead to the next morning.
 
 ### Wait, where are my parts?
-They are unlocked in a separate node from the Starting Node. When you enter Mission Control (Contracts) building for the first time and exit, a contract will auto complete and it will unlock the node for you. You can then decide which parts you want to unlock. This helps to keep your parts list more uncluttered than it might normally be.
+They are unlocked in a separate node from the Starting Node. If you're using an older version of RP-1, enter the Mission Control building for the first time and exit, a contract will auto complete and it will unlock the node for you. You can then decide which parts you want to unlock. This helps to keep your parts list less cluttered.
 
 If you've entered Mission Control and you still don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions, it adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
 
 Conversely, if you're wondering where your favorite engines went, ROEngines might have cleaned them up for you. [Here's](https://github.com/KSP-RO/ROEngines#where-are-my-parts) how you can get them back.
 
 ### How do I hide all non-RO/RP0 parts?
-Many parts are included by mods (or stock) that are not configured for RO, meaning their mass/power/etc. is unrealistic and potientally cheaty, or not configured for RP-1, meaning that they are not priced accurately or placed properly in the tech tree. To hide these parts that you're not intended to use, create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
+Many parts are included by mods (or stock) that are not configured for RO, meaning their mass/power/etc. is unrealistic and potentially cheaty, or not configured for RP-1, meaning that they are not priced accurately or placed properly in the tech tree. To hide these parts that you're not intended to use, create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
 
 If you wish to add back certain parts, add this to a .cfg file somewhere. If you add configs like this, good practice is to create a folder in GameData and put your personal configs there, instead of attempting to write over other mods' configs directly.
 
@@ -188,10 +188,10 @@ If you need to ignite an engine after a coast and you can't hotstage, you can us
 Go to the action groups screen, select the parachute, and choose "next/prev size" from that big menu.
 
 ### Why are RealChutes so damn expensive?
-Go to the action groups screen, select the parachute, configure it _for the payload you want to recover_ and Apply the changes. Don't configure it while your entire rocket is attached
+Go to the action groups screen, select the parachute, configure it _for the payload you want to recover_ and Apply the changes. Don't configure it while your entire rocket is attached. By default, RealChute parachutes will have 5 spare chutes, but you likely won't need any spares, so this can be set to 0 in most circumstances.
 
 ### How can I get more dV out of my rocket?
-"Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. Many times it's much more efficient to minimize payload mass and mass fraction, or advance in the tech tree, than making a bigger rocket. The tanks that you will be able to build will improve with your research of Materials Science, and your avionics will improve with the Avionics technologies. The earliest tanks have a very poor mass ratio. Mass Ratio is the dry mass compared to the wet mass. Similarly for Avionics, you will be able to use much lighter avionics as you advance. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks and avionics as soon as you can to get more Delta-v from each stage. The first of these upgrades will massively improve your rocket's performance. However, as you go for more ambitious milestones, you will definitely need bigger rockets. These are usually better done with more advanced engines, with bigger thrust and better Isp, than trying to create monstruous designs with early engines.
+"Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. Many times it's much more efficient to minimize payload mass and mass fraction, or advance in the tech tree, than making a bigger rocket. The tanks that you will be able to build will improve with your research of Materials Science, and your avionics will improve with the Avionics technologies. The earliest tanks have a very poor mass ratio. Mass Ratio is the dry mass compared to the wet mass. Similarly for Avionics, you will be able to use much lighter avionics as you advance. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks and avionics as soon as you can to get more Delta-v from each stage. The first of these upgrades will massively improve your rocket's performance. However, as you go for more ambitious milestones, you will definitely need bigger rockets. The best way to do this is usually by using more advanced engines, with greater thrust and better Isp, instead of trying to create monstrous designs with early engines.
 
 ## §4: Completing Contracts
 ### How do I add the payload I need for a contract?
@@ -208,7 +208,7 @@ Open the Mechjeb menu in flight and turn on the Flight Recorder window - it'll s
 ### Why is it so hard to get into orbit?
 ![: I'd generalize this to "If you want to do something your rocket currently can't quite do, just decide which upper stage you can remove guidance from." ](https://media.discordapp.net/attachments/320197886614700033/697879194335707146/unknown.png)
 
-Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account for drag and gravity losses during ascent. One thing that can help a lot is better and lighter tanks. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (conventional ) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. Upgrading your tank materials from `sep-steel` to `sep-al` and beyone will massively improve your dV. By the time you get to orbital rockets, you will probably want to move into integral tanks for even better performance. Take a look at the [tank types wiki page](https://github.com/KSP-RO/RP-0/wiki/Tank-Types) for more information.
+Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account for drag and gravity losses during ascent. One thing that can help a lot is better and lighter tanks. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (conventional ) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. Upgrading your tank materials from `sep-steel` to `sep-al` and beyond will massively improve your dV. By the time you get to orbital rockets, you will probably want to move into integral tanks for even better performance. Take a look at the [tank types wiki page](https://github.com/KSP-RO/RP-0/wiki/Tank-Types) for more information.
 
 Other things that can help is not having to always push heavy avionics around. Using an unguided kick stage (a kick stage is a high-thrust, quick burning stage, such as an Aerobee or vacuum-optimized solid motor) can help you get a lot more dV out of your top stage of your rocket. After your last guided stage burns out, you will coast to a few seconds (~20/30) before apogee. Then, you will point your rocket at the horizon using RCS. To keep the kick stage pointing in the right direction, you will need to spin it up, just like space organizations did historically. Use RCS or small solid motors to spin your whole rocket before igniting your kick stage and releasing it. Hopefully, that will be enough to put your payload into orbit! [This graphic](https://i.redd.it/o1w2wdrde3e31.png) might also help you.
 
@@ -224,7 +224,7 @@ Are you sure you had EC at impact? Otherwise, because of how ContractConfigurato
 ### What's the most efficient way to get into a Molniya or Tundra orbit?
 Molniya and Tundra orbits are very similar. Both are designed to linger over the northern latitudes. In real life (and in Principia), an orbit with 63.4° of inclination will be more stable, and satellites in these orbits will play roles similar to the ones GEO satellites do at lower latitudes. 
 
-Launch into a low circular orbit (150 km) with the right inclination. Your [argument of periapsis](https://en.wikipedia.org/wiki/Argument_of_periapsis) means you'll want an apogee high above the north pole and a perigee near the south pole. Thus, when you're at the maximum sourthern latitude you will reach (that would be 63.4° S), burn to raise your apogee to either just above GTO height (37-38Mm) for Molniya (approximately 2,400m/sec) and slightly less than double of that for Tundra (67Mm, approximately 2,770m/sec). You're unlikely to have connection during this burn, so create the maneuver node in advance and ask MJ to execute it.
+Launch into a low circular orbit (150 km) with the right inclination. Your [argument of periapsis](https://en.wikipedia.org/wiki/Argument_of_periapsis) means you'll want an apogee high above the north pole and a perigee near the south pole. Thus, when you're at the maximum southern latitude you will reach (that would be 63.4° S), burn to raise your apogee to either just above GTO height (37-38Mm) for Molniya (approximately 2,400m/sec) and slightly less than double of that for Tundra (67Mm, approximately 2,770m/sec). You're unlikely to have connection during this burn, so create the maneuver node in advance and ask MJ to execute it.
 
 After that burn, you'll want to raise your perigee until your orbital period is half a sidereal day (or a whole for Tundra). This should requires less than 200m/sec. A low-thrust motor/RCS makes this burn more accurate.  Congrats, you've got a Molniya (Tundra) orbit.
 
@@ -302,13 +302,13 @@ Make sure you've trained them first. You'll need to do proficiency training firs
 That's Waypoint Manager. It's useless with Principia and not super useful anyways. Removing it will get rid of the spam and likely bump up your FPS a good deal too.
 
 ### How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.
-This used to be an issue when KRASH was used for simulations.  With simulations being reincorporated into KCT, this is no longer an issue.  You can simulate a rocket of any size, but won't be able to launch it for real until you have a pad that's large enough.
+This used to be an issue when KRASH was used for simulations. With simulations being reincorporated into KCT, this is no longer an issue. You can simulate a rocket of any size, but won't be able to launch it for real until you have a pad that's large enough.
 
 ### Why does KSP freeze and/or crash when I try to reroot parts in the VAB?
 Never reroot radially attached procedural parts!
 
 ### Is the admin building good for anything in RP-1?
-Nope.
+Nope. But maybe it will be soon, when programs and launch complexes reach stable.
 
 ## §7: Using Other Mods
 ### Kerbalism: Why can't I transfer samples in uncrewed vehicles?
