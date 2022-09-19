@@ -23,20 +23,21 @@
 * __[The How-To Guide](https://github.com/KSP-RO/RP-0/wiki/How-To-Guides#how-to)__
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
 * [New Player Advice](new-player-advice)
-* [Tech Research Advice](Researching-Technologies)
-* [Procedural Avionics Basics](Procedural-Avionics-Basics)
-* [Tank Types](Tank-Types)
-* [Upgrading the VAB and R&D Complex](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
-* [What is Tooling?](What-is-tooling%3F)
 * [Youtube Career Tutorials](Youtube-Series)
 
-
-### Additional Articles
+### Learning More
 * __[RSS ∆v Maps](RSS-∆v-Maps)__
 * __[The MechJeb PVG Bible](TroubleshootingMechJebPVG)__
+* [Tech Research Advice](Researching-Technologies)
+* [Basics of Avionics](Procedural-Avionics-Basics)
+* [Tank Types](Tank-Types)
+* [Upgrading the VAB and R&D Complex](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
+* [Launch Complex and Programs](Launch-Complexes-and-Programs-Conversion-Guide)
+* [What is Tooling?](What-is-tooling%3F)
+
+### Additional Articles & Links
 * ↱ __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__
 * ↱ [1.7.3 RSSVE Installation Guide](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide)
-* [TestFlight vs. TestLite](TestLiteVsTestFlight)
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
 * [Principia Videos](https://github.com/KSP-RO/RP-0/wiki/Principia-Video-Guides)
@@ -52,7 +53,6 @@
 * [Which Mods Have RP0 Configurations?](Which-mods-have-RP0-Configurations%3F)
 * [Entry Cost Modifiers](Entry-Cost-Modifiers)
 * [Procedural Avionics](Procedural-Avionics)
-* [Launch Complex and Programs](Launch-Complexes-and-Programs-Conversion-Guide)
 * ↱ [Spacecraft/Rocket Reference Material](https://drive.google.com/open?id=1GZCJ14twrbjZol7agr3COdfIqzM_4Q1D)
 * ↱ [How to Configure Real Plume](https://www.youtube.com/watch?v=sNJubaaMTTE&list=PLwyb5lABjgUOk8srj5kA5FrWU7Fpa72vC&index=2)
 * ↱ [KCT Wiki](https://github.com/magico13/KCT/wiki)
