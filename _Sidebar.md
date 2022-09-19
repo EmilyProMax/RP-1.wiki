@@ -37,7 +37,6 @@
 * ↱ __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__
 * ↱ [1.7.3 RSSVE Installation Guide](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide)
 * [TestFlight vs. TestLite](TestLiteVsTestFlight)
-* Using SCANsat
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
 * [Principia Videos](https://github.com/KSP-RO/RP-0/wiki/Principia-Video-Guides)
