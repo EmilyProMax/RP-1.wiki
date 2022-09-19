@@ -42,6 +42,8 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [How do I see how far downrange I am without accepting the contract?](#how-do-i-see-how-far-downrange-i-am-without-accepting-the-contract)
    1. [Why is it so hard to get into orbit?](#why-is-it-so-hard-to-get-into-orbit)
    1. [How on earth do I afford everything I need to build an orbital rocket?](#how-on-earth-do-i-afford-everything-i-need-to-build-an-orbital-rocket)
+   1. [How do I stop my first orbit attempts from running into so many engine failures?](#how-do-i-stop-my-first-orbit-attempts-from-running-into-so-many-engine-failures)
+   1. [Why is MechJeb PVG freaking out?](#why-is-mechjeb-pvg-freaking-out)
    1. [Can I complete lunar flyby and impactor contracts with the same probe?](#can-i-complete-lunar-flyby-and-impactor-contracts-with-the-same-probe)
    1. [I hit the moon with 40 kg of probe and the contract didn't complete. Why?](#i-hit-the-moon-with-40-kg-of-probe-and-the-contract-didnt-complete-why)
    1. [What's the most efficient way to get into a Molniya or Tundra orbit?](
@@ -188,7 +190,7 @@ If you need to ignite an engine after a coast and you can't hotstage, you can us
 Go to the action groups screen, select the parachute, and choose "next/prev size" from that big menu.
 
 ### Why are RealChutes so damn expensive?
-Go to the action groups screen, select the parachute, configure it _for the payload you want to recover_ and Apply the changes. Don't configure it while your entire rocket is attached. By default, RealChute parachutes will have 5 spare chutes, but you likely won't need any spares, so this can be set to 0 in most circumstances.
+Go to the action groups screen, select the parachute, configure it _for the payload you want to recover_ and Apply the changes. Don't configure it while your entire rocket is attached. 
 
 ### How can I get more dV out of my rocket?
 "Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. Many times it's much more efficient to minimize payload mass and mass fraction, or advance in the tech tree, than making a bigger rocket. The tanks that you will be able to build will improve with your research of Materials Science, and your avionics will improve with the Avionics technologies. The earliest tanks have a very poor mass ratio. Mass Ratio is the dry mass compared to the wet mass. Similarly for Avionics, you will be able to use much lighter avionics as you advance. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks and avionics as soon as you can to get more Delta-v from each stage. The first of these upgrades will massively improve your rocket's performance. However, as you go for more ambitious milestones, you will definitely need bigger rockets. The best way to do this is usually by using more advanced engines, with greater thrust and better Isp, instead of trying to create monstrous designs with early engines.
@@ -214,6 +216,12 @@ Other things that can help is not having to always push heavy avionics around. U
 
 ### How on earth do I afford everything I need to build an orbital rocket?
 After you _accept_ the first orbit milestone, several orbital milestones become available that can be completed at the same time. One of these, the First Scientific Satellite milestone, has a very large advance. You should accept this contract (be aware of the deadline!) and use the advance money to fund your orbital attempts. With a more capable rocket, you can even complete first orbit (FO) and first scientific orbit (FSO) at the same time! Note that while a lot of this advance is intended to be invested in KCT upgrade points, make sure that you save enough funds to unlock, tool, and build your orbital rocket. If you are using new engines and tanks, this could be as high as 200,000 funds or so.
+
+### How do I stop my first orbit attempts from running into so many engine failures?
+First, check and see if you're significantly overburning any of your engines, but the most likely issue is that early engines just aren't all that reliable and early real-life rockets failed a lot too. A success chance in the neighborhood of 50% for your first orbital launch is entirely reasonable, and, while launches and launch failures will give more du for your engines, it's not unheard of to only get to orbit on your fourth attempt. When you unlock 1958 Orbital Rocketry you will have some more reliable engines and some more reliable configs for your existing engines.
+
+### Why is MechJeb PVG freaking out?
+See [The MechJeb PVG Bible](https://github.com/KSP-RO/RP-0/wiki/TroubleshootingMechJebPVG) for a full guide, but there are a few likely issues. MechJeb can have issues figuring out how to launch into a perfectly circular orbit, so try changing from targeting 180 km x 180 km to 175 km x 185 km, for example. It also will struggle to go directly from the pad into a very high orbit, so it's often best to go into a parking orbit with PVG and then maneuver your way to your final orbit with other tools. The final common issue is forgetting to turn off coasts by setting a fixed coast length of 0 seconds. For later rockets, a short coast phase may be acceptable, but you still need to make sure PVG doesn't try to coast for too long.
 
 ### Can I complete lunar flyby and impactor contracts with the same probe?
 Yes, this is intended. If you miss the moon (like many historical impactors did), you'll get the consolation prize of a flyby.
