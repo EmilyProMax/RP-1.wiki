@@ -16,6 +16,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [Where are procedural solids?](#where-are-procedural-solids)
    1. [I can't switch the KSC!](#i-cant-switch-the-ksc)
    1. [I can't see any continents in Map View or the continents are really hard to see.](#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
+   1. [Why can't I adjust my symmetry and angle snap with a hotkey?](why-can't-i-adjust-my-symmetry-and-angle-snap-with-a-hotkey)
 
 **2. First Questions**
    1. [Why is it so dark?](#why-is-it-so-dark)
@@ -64,6 +65,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?](#what-is-all-this-couldnt-find-celestial-body-with-name-kerbin-logconsole-spam)
    1. [How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.](#how-do-i-simulate-a-rocket-bigger-than-my-largest-pad-i-will-have-the-pad-ready-by-the-time-its-going-to-finish-building)
    1. [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
+   1. [How do I see biomes?](how-do-i-see-biomes)
    1. [Is the admin building good for anything in RP-1?](#is-the-admin-building-good-for-anything-in-rp-1)
 
 **7. Using Other Mods**
@@ -116,6 +118,9 @@ Install KSC Switcher. If you already have, clear your input locks using F7.
 
 ### I can't see any continents in Map View or the continents are really hard to see.
 If you are using TUFX, in Map View the Ambient Occlusion feature makes the land really hard to see.  You can fix this by using a profile that doesn't have Ambient Occlusion enabled when in the Map View; the built-in Default-Tracking profile is a good choice. This setting is stored in persistent.sfs, so will have to be changed for every new career.
+
+### Why can't I adjust my symmetry and angle snap with a hotkey?
+This is due a bug with Editor Extensions (EEX) that probably won't be fixed anytime soon. Luckily, a button has been added to EEX called "reset mode and snap keys" which you can press to fix this issue.
 
 ## §2: First Questions
 ### Why is it so dark?
@@ -314,6 +319,9 @@ This used to be an issue when KRASH was used for simulations. With simulations b
 
 ### Why does KSP freeze and/or crash when I try to reroot parts in the VAB?
 Never reroot radially attached procedural parts!
+
+### How do I see biomes?
+In the Alt+F12 cheat menu, there's a checkbox you can select to show biomes.
 
 ### Is the admin building good for anything in RP-1?
 Nope. But maybe it will be soon, when programs and launch complexes reach stable.
