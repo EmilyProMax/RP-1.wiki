@@ -2,12 +2,12 @@
 TBD
 
 ## Communications
-See {RA wiki page link}
+See the __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__ for help with planning. Make sure to use the highest communications tech level available and upgrade your tracking station if you can.
 
 ## Using Transfer Window Planner
 TBD
 
-## Making the Transfer with Principia
+## Making the Transfer With Principia
 TBD
 
 ## Making the Transfer Without Principia
