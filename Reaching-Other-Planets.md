@@ -1,5 +1,5 @@
 ## Necessary Tech
-Interplanetary comms and deep space avionics. For a flyby of Venus or Mars you'll also need an LV with a capacity of around TBD tonnes to orbit, though this will depend a lot on your tech level, how many experiments you want to carry, and how well you've optimized your probe.
+Interplanetary comms and deep space avionics. For a flyby of Venus or Mars you'll need an LV with a capacity of around TBD tonnes to orbit, though this will depend a lot on the tech you've unlocked, how many experiments you want to carry, and how well you've optimized your probe.
 
 ## Communications
 See the __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__ for help with planning. Make sure to use the highest communications tech level available and upgrade your tracking station if you can.
