@@ -11,7 +11,7 @@ See the __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__ for
 
 ![obraz](https://user-images.githubusercontent.com/38114978/192980896-b9e3afa8-42fe-4926-8ee8-6322aa268b4b.png)
 
-Open communications menu on your antenna. You can adjust your tech level and transmit power here.(avionics have built in antenna but they are really bad though so it is better to disable them if not used). Clicking on Antenna planning will show interface that shows how particular setup will behave in selected scenario.
+Open communications menu on your antenna. You can adjust your tech level and transmit power here. Clicking on Antenna planning will show interface that shows how particular setup will behave in selected scenario.
 
 ![obraz](https://user-images.githubusercontent.com/38114978/192982069-bfdbeef1-0806-46e3-9c4b-492d161f6056.png)
 
@@ -30,6 +30,7 @@ Your probes need to have some source of power to function. Mercury, Venus and Ea
 
 Highlighted menu shows kerbalism window. Top bar has three settings on top - left is body- in this example Earth, you can select your target body, middle icon resembles solar exposure, and right option allows you to check on target states (different orbits or landed) Mouse over on particular figures will give you short report what consumes / produces particular resource.
 **Make sure you detach your payload from a rocket when you check power usage requirement, otherwise it will be calculated for whole vehicle!**
+Pro tip: Avionics have built in antenna but they are really bad (low gain) so depending on your scenario it is better to use them as main antenna in LEO, or disable them if not used to limit power draw. If you need unidirectional antenna while in LEO to keep control of the vehicle during boost phase you might put one onto your ejection stage so you have communication working while your dish antenna has too narrow beam to connect to your ground stations. Once you are done with ejection burn you'll be far enough (or soon be) for your directional antenna to become useful so you can separate ejection stage when it is no longer needed.
 
 ## Using Transfer Window Planner
 Transfer window planner helps with selecting proper time and launch from your home body so that final orbit trajectory is going to intersect target body at some point. This is the rainbow colored option in menu (bottom in VAB and right during flight).
