@@ -38,11 +38,20 @@ Transfer window planner helps with selecting proper time and launch from your ho
 
 Though you can transfer technically at any time it requires a LOT more energy than doing so in proper orbit alignment. It is like taking over another vehicle (for those who drive) it is way easier when other vehicle is breaking and driving slow, than when you drive uphill and other vehicle is accelerating. With rocket big enough you can do anything, but in reality you don't want to :)
 
+You need to:
+* Select target body you want to reach
+* Put your launch site inclination next to parking orbit height (I use 200km)
+* Select orbit height around your target or leave that with whatever value when selecting flyby. (Note that selected orbit is circular orbit at that height, which is usually way more expensive than elliptical orbit. Having this much dV will enable you to do a lot of maneuvers when you arrive so it might come handy if you plan to get low or land on a planet without atmosphere.)
+
 This window shows you multitude of important information. Not only it shows best timing for departure (not Launch!) but also places it so that when you are in orbit that has proper inclination and LAN (I'll show you later how to get there) then you can burn prograde only (most efficient) on selected time to get really good initial trajectory.
-It also shows you required DV for ejection and insertion burn if selected. If you select "No Insertion Burn" checkbox below Final Orbit field, then you'll get bes window for flyby only. It will be probably cheaper (in dV) than for capture , but Insertion burn will be very expensive and impractical.
+It also shows you required DV for ejection and insertion burn if selected. If you select "No Insertion Burn" checkbox below Final Orbit field, then you'll get best window for flyby only. It will be probably cheaper (in dV) than for capture , but Insertion burn will be very expensive and impractical.
 
 It is good to create KAC alarm tor your transfer window so you won't miss it and it will contain all necessary information to make that burn.
 
+![obraz](https://user-images.githubusercontent.com/38114978/192989349-c1a9181a-0d59-45e6-af15-fc6449b501ea.png)
+
+When launching your craft to Parking orbit, select your required orbit inclination from alarm menu, and fill Launch to LAN on the bottom of ascend guidance menu, so you end in proper orbit. I usually launch an 30min before departure to have some time to plan manevuer and get to parking orbit.
+When ready engage autopilot which will put you in pretty good spot for ejection burn. 
 
 ## Making the Transfer With Principia
 TBD
