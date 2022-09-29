@@ -50,7 +50,7 @@ It is good to create KAC alarm tor your transfer window so you won't miss it and
 
 ![obraz](https://user-images.githubusercontent.com/38114978/192989349-c1a9181a-0d59-45e6-af15-fc6449b501ea.png)
 
-When launching your craft to Parking orbit, select your required orbit inclination from alarm menu, and fill Launch to LAN on the bottom of ascend guidance menu, so you end in proper orbit. I usually launch an 30min before departure to have some time to plan manevuer and get to parking orbit.
+When launching your craft to Parking orbit, select your required orbit inclination from alarm menu, and fill Launch to LAN on the bottom of ascend guidance menu, so you end in proper orbit. I usually launch an 30min before departure to have some time to plan maneuver and get to parking orbit.
 When ready engage autopilot which will put you in pretty good spot for ejection burn. 
 
 ## Making the Transfer With Principia
