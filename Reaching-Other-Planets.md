@@ -15,6 +15,9 @@ Your probes need to have some source of power to function. Mercury, Venus and Ea
 * use kerbalism window (bottom right in VAB when you have statistics for your probe - look at energy consumption and select target body if using solar)
 * adjust for transit times (might be long time) so your power source works effectively when you reach the target.
  
+![obraz](https://user-images.githubusercontent.com/38114978/192979480-b39ff754-6d9a-4a1a-b495-d189dc01f524.png)
+highlighted menu shows kerbalism window. Top bar has three settings on top - left is body- in this example Earth, you can select your target body, middle icon resembles solar exposure, and right option allows you to check on target states (different orbits or landed)
+
 ## Using Transfer Window Planner
 TBD
 
