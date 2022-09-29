@@ -8,11 +8,17 @@ It is important to make your payload (probe) as light as possible and to use as 
 
 ## Communications
 See the __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__ for help with planning. Make sure to use the highest communications tech level available and upgrade your tracking station if you can. It is not only enough to have a connection though, 1bit/s connection is rather incapable of relaying substantial experiment data. Make sure to have proper bandwidth and power generation capacity to actually transfer experiments data back to Earth.
+
 ![obraz](https://user-images.githubusercontent.com/38114978/192980896-b9e3afa8-42fe-4926-8ee8-6322aa268b4b.png)
 
 Open communications menu on your antenna. You can adjust your tech level and transmit power here.(avionics have built in antenna but they are really bad though so it is better to disable them if not used). Clicking on Antenna planning will show interface that shows how particular setup will behave in selected scenario.
 
- 
+![obraz](https://user-images.githubusercontent.com/38114978/192982069-bfdbeef1-0806-46e3-9c4b-492d161f6056.png)
+
+You need to select your vessel antenna that you plan to use, then on the "Peer" list select either ground station (different ground stations have different capabilities) or by clicking on "GroundStation" button you'll have options to choose another vehicle antenna (for relay checking purposes).
+Then you should specify the distance between antennas. There is preset of prepared distances listed ans bodies in middle section. Selecting one of them will give you min and max distance values on the bottom part. It is important to select proper distance to evaluate ow your comms will work when you arrive.
+On the bottom you have summary window. You see parameters of selected antennas, then distances you selected (you can alter them if you wish), and finally summary of antenna connectivity and bandwidth available at specified distance. 
+Click "Plan!" button to see results. If there is "(No Connection)" in orange font then you don;t have connection at specified distance. You might notice that no connection also appears when you have one sided communications (craft is capable of receiving data but not able to send anything back for example) in that case you'll not be able to control your craft or send data back. Increasing power of transmitter or using antenna with bigger gain might help in that case.
 
 ## Power generation
 Your probes need to have some source of power to function. Mercury, Venus and Earth are relatively short from the Sun and solar power is somewhat cheap (in weight) for what you get. Mars starts to show decreased power production, and vetting to dwarf planets and Jupiter builds challenge for solar powered crafts, though it is not impossible to do so. Most deep spade probes use RTG to power the craft. 
