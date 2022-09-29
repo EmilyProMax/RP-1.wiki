@@ -8,6 +8,11 @@ It is important to make your payload (probe) as light as possible and to use as 
 
 ## Communications
 See the __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__ for help with planning. Make sure to use the highest communications tech level available and upgrade your tracking station if you can. It is not only enough to have a connection though, 1bit/s connection is rather incapable of relaying substantial experiment data. Make sure to have proper bandwidth and power generation capacity to actually transfer experiments data back to Earth.
+![obraz](https://user-images.githubusercontent.com/38114978/192980896-b9e3afa8-42fe-4926-8ee8-6322aa268b4b.png)
+
+Open communications menu on your antenna. You can adjust your tech level and transmit power here.(avionics have built in antenna but they are really bad though so it is better to disable them if not used). Clicking on Antenna planning will show interface that shows how particular setup will behave in selected scenario.
+
+ 
 
 ## Power generation
 Your probes need to have some source of power to function. Mercury, Venus and Earth are relatively short from the Sun and solar power is somewhat cheap (in weight) for what you get. Mars starts to show decreased power production, and vetting to dwarf planets and Jupiter builds challenge for solar powered crafts, though it is not impossible to do so. Most deep spade probes use RTG to power the craft. 
