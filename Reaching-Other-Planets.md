@@ -18,7 +18,7 @@ Open communications menu on your antenna. You can adjust your tech level and tra
 You need to select your vessel antenna that you plan to use, then on the "Peer" list select either ground station (different ground stations have different capabilities) or by clicking on "GroundStation" button you'll have options to choose another vehicle antenna (for relay checking purposes).
 Then you should specify the distance between antennas. There is preset of prepared distances listed ans bodies in middle section. Selecting one of them will give you min and max distance values on the bottom part. It is important to select proper distance to evaluate ow your comms will work when you arrive.
 On the bottom you have summary window. You see parameters of selected antennas, then distances you selected (you can alter them if you wish), and finally summary of antenna connectivity and bandwidth available at specified distance. 
-Click "Plan!" button to see results. If there is "(No Connection)" in orange font then you don;t have connection at specified distance. You might notice that no connection also appears when you have one sided communications (craft is capable of receiving data but not able to send anything back for example) in that case you'll not be able to control your craft or send data back. Increasing power of transmitter or using antenna with bigger gain might help in that case.
+Click "Plan!" button to see results. If there is "(No Connection)" in orange font then you don;t have connection at specified distance. You might notice that no connection also appears when you have one sided communications (craft is capable of receiving data but not able to send anything back for example) in that case you'll not be able to control your craft or send data back. Increasing power of transmitter or using antenna with bigger gain might help in that case. 
 
 ## Power generation
 Your probes need to have some source of power to function. Mercury, Venus and Earth are relatively short from the Sun and solar power is somewhat cheap (in weight) for what you get. Mars starts to show decreased power production, and vetting to dwarf planets and Jupiter builds challenge for solar powered crafts, though it is not impossible to do so. Most deep spade probes use RTG to power the craft. 
@@ -29,9 +29,13 @@ Your probes need to have some source of power to function. Mercury, Venus and Ea
 ![obraz](https://user-images.githubusercontent.com/38114978/192979480-b39ff754-6d9a-4a1a-b495-d189dc01f524.png)
 
 Highlighted menu shows kerbalism window. Top bar has three settings on top - left is body- in this example Earth, you can select your target body, middle icon resembles solar exposure, and right option allows you to check on target states (different orbits or landed) Mouse over on particular figures will give you short report what consumes / produces particular resource.
+**Make sure you detach your payload from a rocket when you check power usage requirement, otherwise it will be calculated for whole vehicle!**
 
 ## Using Transfer Window Planner
-TBD
+Transfer window planner helps with selecting proper time and launch from your home body so that final orbit trajectory is going to intersect target body at some point. 
+
+![obraz](https://user-images.githubusercontent.com/38114978/192984950-ad4989b6-d471-4a45-82a3-f6e8ff6495aa.png)
+
 
 ## Making the Transfer With Principia
 TBD
