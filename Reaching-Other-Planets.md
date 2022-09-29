@@ -32,9 +32,16 @@ Highlighted menu shows kerbalism window. Top bar has three settings on top - lef
 **Make sure you detach your payload from a rocket when you check power usage requirement, otherwise it will be calculated for whole vehicle!**
 
 ## Using Transfer Window Planner
-Transfer window planner helps with selecting proper time and launch from your home body so that final orbit trajectory is going to intersect target body at some point. 
+Transfer window planner helps with selecting proper time and launch from your home body so that final orbit trajectory is going to intersect target body at some point. This is the rainbow colored option in menu (bottom in VAB and right during flight).
 
 ![obraz](https://user-images.githubusercontent.com/38114978/192984950-ad4989b6-d471-4a45-82a3-f6e8ff6495aa.png)
+
+Though you can transfer technically at any time it requires a LOT more energy than doing so in proper orbit alignment. It is like taking over another vehicle (for those who drive) it is way easier when other vehicle is breaking and driving slow, than when you drive uphill and other vehicle is accelerating. With rocket big enough you can do anything, but in reality you don't want to :)
+
+This window shows you multitude of important information. Not only it shows best timing for departure (not Launch!) but also places it so that when you are in orbit that has proper inclination and LAN (I'll show you later how to get there) then you can burn prograde only (most efficient) on selected time to get really good initial trajectory.
+It also shows you required DV for ejection and insertion burn if selected. If you select "No Insertion Burn" checkbox below Final Orbit field, then you'll get bes window for flyby only. It will be probably cheaper (in dV) than for capture , but Insertion burn will be very expensive and impractical.
+
+It is good to create KAC alarm tor your transfer window so you won't miss it and it will contain all necessary information to make that burn.
 
 
 ## Making the Transfer With Principia
