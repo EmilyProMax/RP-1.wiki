@@ -30,6 +30,7 @@ Your probes need to have some source of power to function. Mercury, Venus and Ea
 
 Highlighted menu shows kerbalism window. Top bar has three settings on top - left is body- in this example Earth, you can select your target body, middle icon resembles solar exposure, and right option allows you to check on target states (different orbits or landed) Mouse over on particular figures will give you short report what consumes / produces particular resource.
 **Make sure you detach your payload from a rocket when you check power usage requirement, otherwise it will be calculated for whole vehicle!**
+
 Pro tip: Avionics have built in antenna but they are really bad (low gain) so depending on your scenario it is better to use them as main antenna in LEO, or disable them if not used to limit power draw. If you need unidirectional antenna while in LEO to keep control of the vehicle during boost phase you might put one onto your ejection stage so you have communication working while your dish antenna has too narrow beam to connect to your ground stations. Once you are done with ejection burn you'll be far enough (or soon be) for your directional antenna to become useful so you can separate ejection stage when it is no longer needed.
 
 ## Using Transfer Window Planner
