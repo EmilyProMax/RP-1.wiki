@@ -10,7 +10,6 @@
 **This list contains bugs and issues reported by you, the community. Feel free to edit this section if you find bugs/issues.**
 
 * SXT parts are [missing textures](https://media.discordapp.net/attachments/620690446540341261/908675790252699698/unknown.png), which can be fixed by running the Windows_CopyTextures.bat in the SXT folder
-* Leave the version of Scatterer installed as part of the RP-1 Express install (0.0772) alone. A recent build of scatterer broke something that RSSVE leverages, so the Express Install installs the last compatible version.
 * EVE doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
 * If your game freezes right before loading the main menu, give it time. If it persists more than a few minutes just close it and launch again.
 * If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues)
