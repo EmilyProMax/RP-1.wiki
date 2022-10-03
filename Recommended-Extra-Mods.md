@@ -41,15 +41,22 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 
 ## §4: Other High-Quality Parts Mods
 
+### Rocket Parts
+Although ROEngines will provide most of the engines you could ever want for your RP-1 career, here are a few mods that offer new options.
+* [Cryo Engines](https://forum.kerbalspaceprogram.com/index.php?/topic/106089-112x-cryogenic-engines-liquid-hydrogen-and-methane-rockets-jan-22-2022/) - This mod pack includes many current and near future methalox and hydrolox engines, such as the Vulcan 2 and Avio M10.
+* [Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Although not fully configured, this mod pack provides many modern booster engines, such as the RD-701/704, AR-1, and STBE.
+
 ### Misc Parts
+Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Hullcam](https://forum.kerbalspaceprogram.com/index.php?/topic/145633-1111-hullcam-vds-continued/) - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
 * [InternalRCS](https://forum.kerbalspaceprogram.com/index.php?/topic/172990-13x-14x-internal-rcs/) - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
 * [Near Future Construction](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds various constellation-inspired large structural parts for large ships or space stations.
 * [Near Future Electrical](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds nuclear reactors.
 * [Near Future Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds antennas and other probe parts, including some extremely large folding antennas.
 * [Near Future Solar](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds large solar panels, although it is largely made redundant by ROSolar.
-* [Shuttle Orbiter Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-111-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v116/) *Requires Manual Install* - A high quality (but stockalike) Space Shuttle mod from benjee10
+* [Shuttle Orbiter Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-111-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v116/) - A high quality (but stockalike) Space Shuttle mod from benjee10
 * [Space Shuttle System](https://forum.kerbalspaceprogram.com/index.php?/topic/132975-122-space-shuttle-system-new-release-26012017/) *Requires Manual Install* - A high quality, photorealistic Space Shuttle Mod from DECQ. Outdated, but still works fine on KSP 1.12.3
+* [Buran Energia Mod](https://forum.kerbalspaceprogram.com/index.php?/topic/199703-18-112x-buran-energia-fully-usable-21-rssro-compatible/) - A high quality, photorealistic Buran and Energia mod from DECQ and Alcentar.
 
 ## §5: Quality-of-Life Mods
 * Editor Extensions Redux - Gives more symmetry options, finer part angle control, and other VAB/SPH quality of life features.
