@@ -34,7 +34,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 
 ## §2: Major Gameplay Additions
 * kOS - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
-* [Headlines](https://github.com/bongotastic/Headlines/wiki) - Introduce reputation management, elements of storytelling and crew careers. It adds a significant increase in gameplay complexity. 
+* ~[Headlines](https://github.com/bongotastic/Headlines/wiki) - Introduce reputation management, elements of storytelling and crew careers. It adds a significant increase in gameplay complexity.~ Currently, Headlines is not supported due to an ongoing overhaul to RP-1.
 
 ## §3: Pretty Graphics & Sound Mods
 * Docking Port Sound FX - Adds sound effects to docking. Check the thread for alternative sounds.
