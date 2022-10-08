@@ -28,6 +28,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [Why am I still in the VAB when I try to launch a rocket?](#why-am-i-still-in-the-vab-when-i-try-to-launch-a-rocket)
    1. [I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?](#im-on-the-launchpad-but-my-electric-chargeliquid-oxygen-goes-down-how-do-i-fix-this)
    1. [Where do I get batteries from?](#where-do-i-get-batteries-from)
+   1. [Why can I select every tank type?](#why-can-i-select-every-tank-type)
 
 **3. Building Sounding Rockets**
    1. [Why is my tiny rocket so expensive and takes so long to build?](#why-is-my-tiny-rocket-so-expensive-and-takes-so-long-to-build)
@@ -164,6 +165,9 @@ Use a launch clamp that has a generator and fuel pump. It'll keep your charge fr
 
 ### Where do I get batteries from?
 Electric Charge (EC), can be added to Service Module (SM) tanks.  Procedural Avionics cores have SM tanks built into them as long as your Avionics Utilization (AKA the amount of the part taken up by avionics) is below 100%. The avionics configuration menu will let you add EC to a procedural avionics part.
+
+### Why can I select every tank type?
+To help you plan ahead, you can now select tank types you haven't unlocked. You cannot build with them though. If you open the tank selection UI, it'll only show you the ones you have unlocked. The KCT window in the VAB will also tell you if your design has a locked part 
 
 ## §3: Building Sounding Rockets
 ### Why is my tiny rocket so expensive and takes so long to build?
