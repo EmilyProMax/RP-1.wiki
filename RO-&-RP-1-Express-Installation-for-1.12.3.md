@@ -17,7 +17,11 @@
 * KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam.
 * Parallax will indicate it is not compatible with the current version of KSP.  This is fine, and it will work as expected.
 
-## §3: Main Installation
+## §3: CKAN Popups
+* "Mods have had their metadata changed. Reinstall to preserve consistency...": Just click "Yes", it will complete very quickly and have little effect.
+* "Ferram Aerospace Redux wants to overwrite files in..." Just click "Yes". It should be fine.
+
+## §4: Main Installation
 
 1. Via CKAN, select search for and select **Realistic Progression One (RP-1) Express Install**.
 2. Press green "Apply changes" button to switch to the Changeset tab.
@@ -26,13 +30,13 @@
 5. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 8GB of memory. If you have 16GB of memory or more and a reasonably fast CPU and GPU, select High. 
 6. Click Continue again and all your mods will download and install. **NOTE** this will take some time, especially for the High-Res choice which involves multiple GB of downloads.
 
-## §4: First Launch of KSP
+## §5: First Launch of KSP
 
 1. When CKAN is done installing, launch KSP.
 2. Your first launch of KSP will take a very long time, and will appear to hang a few times, especially when the progress bar says Loading Expansions. This is normal; a first launch involves creating cached versions of the new planets and various other first time tasks, along with ModuleManager creating a cached copy of all config changes.
 3. Once you make it to the main menu, go ahead and set up your settings the way you like. Lastly, create a test sandbox save and poke around to make sure that everything is working.
 
-## §5: Next Steps
+## §6: Next Steps
 
 Congrats, you're done. Here's what you should do next: 
 
