@@ -34,7 +34,6 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 
 ## §2: Major Gameplay Additions
 * kOS - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
-* ~[Headlines](https://github.com/bongotastic/Headlines/wiki) - Introduce reputation management, elements of storytelling and crew careers. It adds a significant increase in gameplay complexity.~ Currently, Headlines is not supported due to an ongoing overhaul to RP-1.
 
 ## §3: Pretty Graphics & Sound Mods
 * Docking Port Sound FX - Adds sound effects to docking. Check the thread for alternative sounds.
@@ -65,13 +64,9 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * Kerbal Alarm Clock - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
 * Kronal Vessel Viewer - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right.
 * NavHud - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing and also has alignment indicator for docking.
-* Precise Node - Adds a UI when you place a maneuver node allowing for a more precise node settings up to 1 hundredth. KSP has it's own similar thing, but you may like this one more.
-* Texture Replacer - Allows kerbal skin and suit textures to be changed, and is also required for the custom skybox textures listed above.
 * WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
 * Waypoint Manager - Display waypoints in flight and create custom waypoints.
 * Werner Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you remember to add certain parts to your vessel such as solar panels, RCS, parachutes, and other parts before you launch and having to revert or scrub a launch. The RP1 config can check for example, if you have enough payload on your spacecraft for the contract you're aiming to do. The RP1 config is configured to work with RA,RT, and ROKerbalism. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config). 
-  
-   *Note: Don't install Precise Node and Principia together. Principia completely replaces the function of this mod.*
 
 ## §6: The Blacklist: Mods to Avoid
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
@@ -82,4 +77,4 @@ The following is a list of mods, which, despite being commonly recommended for u
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
 * Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
 * KRASH - simulations are now handled by RP-1
-* Kerbal Engineer Redux - Some bugs with the RCS calculations in KER cause it to occasionally trigger crashes. It also slightly misreports delta-V, due to not properly accounting for some RealFuels features.
+* Kerbal Engineer Redux - Some bugs with the RCS calculations in KER cause it to occasionally trigger crashes. It also slightly misreports delta-V, due to not properly accounting for some RealFuels features. There is a fixed version on Discord which you can track down if you really need it.
