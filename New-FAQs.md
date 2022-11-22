@@ -23,7 +23,6 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [Wait, where are my parts?](#wait-where-are-my-parts)
    1. [How do I hide all non-RO/RP0 parts?](#how-do-i-hide-all-non-rorp0-parts)
    1. [Why are there deprecated tank parts?](#why-are-there-deprecated-tank-parts)
-   1. [There's a ton of duplicate engines. How can I clean this up?](#theres-a-ton-of-duplicate-engines-how-can-i-clean-this-up)
    1. [Why is the tech tree full of empty nodes?](#why-is-the-tech-tree-full-of-empty-nodes)
    1. [Why am I still in the VAB when I try to launch a rocket?](#why-am-i-still-in-the-vab-when-i-try-to-launch-a-rocket)
    1. [I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?](#im-on-the-launchpad-but-my-electric-chargeliquid-oxygen-goes-down-how-do-i-fix-this)
@@ -64,7 +63,6 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [Why are my rollout costs so high and/or taking so long?](#why-are-my-rollout-costs-so-high-andor-taking-so-long)
    1. [Why can't I put any astronauts in a capsule?](#why-cant-i-put-any-astronauts-in-a-capsule)
    1. [What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?](#what-is-all-this-couldnt-find-celestial-body-with-name-kerbin-logconsole-spam)
-   1. [How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.](#how-do-i-simulate-a-rocket-bigger-than-my-largest-pad-i-will-have-the-pad-ready-by-the-time-its-going-to-finish-building)
    1. [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
    1. [How do I see biomes?](#how-do-i-see-biomes)
    1. [Is the admin building good for anything in RP-1?](#is-the-admin-building-good-for-anything-in-rp-1)
@@ -128,9 +126,7 @@ This is due a bug with Editor Extensions (EEX) that probably won't be fixed anyt
 Because it's night. You can warp a few hours ahead to the next morning.
 
 ### Wait, where are my parts?
-They are unlocked in a separate node from the Starting Node. If you're using an older version of RP-1, enter the Mission Control building for the first time and exit, a contract will auto complete and it will unlock the node for you. You can then decide which parts you want to unlock. This helps to keep your parts list less cluttered.
-
-If you've entered Mission Control and you still don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions, it adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
+If you don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions, it adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
 
 Conversely, if you're wondering where your favorite engines went, ROEngines might have cleaned them up for you. [Here's](https://github.com/KSP-RO/ROEngines#where-are-my-parts) how you can get them back.
 
@@ -148,9 +144,6 @@ If you wish to add back certain parts, add this to a .cfg file somewhere. If you
 RP-0 is a work in progress and probably always will be.  An old save can still be used through the changes if some part we intend to no longer use are left in place and marked ([Deprecated](https://en.wikipedia.org/wiki/Deprecation)).
 
 We used to have a bunch of different parts that were Tank-I, Tank-II, Tank-III, etc. and also Service Module-I, Service Module-II, etc. Now, we have a single Tank part which can be configured to change tankage level and a single Service Module which can also be configured. However, rather than delete the old parts, they were marked as "Deprecated" and left in the game. This way, old rocket designs aren't broken. However, they're marked as deprecated to let you know they're not worth using any more. Use alt+click on the part if you have Janitors Closet installed to hide them.
-
-### There's a ton of duplicate engines. How can I clean this up?
-Install [ROEngines](https://github.com/KSP-RO/ROEngines). It's in the mod list.
 
 ### Why is the tech tree full of empty nodes?
 The big blank ones are "[blue sky](https://en.wikipedia.org/wiki/Blue_skies_research)" nodes, representing "pure research". Or, in game terms, shared prerequisites for  multiple downstream branches, with no parts of their own. Those are intended to be blank. Most of the late-tree blank ones are just 'nothing there yet'; chances you'll never get that far.
@@ -317,9 +310,6 @@ Make sure you've trained them first. You'll need to do proficiency training firs
 
 ### What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?
 That's Waypoint Manager. It's useless with Principia and not super useful anyways. Removing it will get rid of the spam and likely bump up your FPS a good deal too.
-
-### How do I simulate a rocket bigger than my largest pad? I will have the pad ready by the time it's going to finish building.
-This used to be an issue when KRASH was used for simulations. With simulations being reincorporated into KCT, this is no longer an issue. You can simulate a rocket of any size, but won't be able to launch it for real until you have a pad that's large enough.
 
 ### Why does KSP freeze and/or crash when I try to reroot parts in the VAB?
 Never reroot radially attached procedural parts!
