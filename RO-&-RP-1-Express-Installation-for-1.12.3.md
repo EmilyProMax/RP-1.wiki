@@ -18,8 +18,8 @@
 * Parallax will indicate it is not compatible with the current version of KSP.  This is fine, and it will work as expected.
 
 ## §3: CKAN Popups
-* "Mods have had their metadata changed. Reinstall to preserve consistency...": Just click "Yes", it will complete very quickly and have little effect.
-* "Ferram Aerospace Redux wants to overwrite files in..." Just click "Yes". It should be fine.
+* "The following mods have had their metadata changed since last update": Just click "Yes", it will complete very quickly and have little effect.
+* "Module Ferram Aerospace Research Continued wants to overwrite the following..." Just click "Yes". It should be fine.
 
 ## §4: Main Installation
 
