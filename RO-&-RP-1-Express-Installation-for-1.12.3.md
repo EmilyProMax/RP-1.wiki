@@ -41,6 +41,5 @@
 Congrats, you're done. Here's what you should do next: 
 
 1. Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
-2. Consider some [thoughtful musings](Proper-Care-and-Feeding-of-Your-Install) about your new installation.
-3. Finally, scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. 
-4. If it's your first time playing RP-1, read the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial) and the [FAQ](https://github.com/KSP-RO/RP-0/wiki/New-FAQs).
+2. Scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. 
+3. If it's your first time playing RP-1, read the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial) and the [FAQ](https://github.com/KSP-RO/RP-0/wiki/New-FAQs).
