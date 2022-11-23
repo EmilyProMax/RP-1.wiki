@@ -249,7 +249,7 @@ Sometimes this happens when using parachutes. Use the edit function of KCT (in t
 You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SPH to check what they are. Tooling all parts will make sure that a 0% edited vehicle is considered 0% edited. This is not intended behavior, and fixing this is on the to-do list.
 
 ### I've heard about airlaunching my planes. How does that work?
-It used to be you had to build a whole airplane to airlaunch your X-Plane, but those times are no more! KCT has a built-in airlaunch capability for vehicles built or recovered via the SPH. To simulate an aircraft, launch a regular simulation, and then click on the KCT button to bring up the airlaunch menu.
+It used to be you had to build a whole airplane to airlaunch your X-Plane, but those times are no more! KCT has a built-in airlaunch capability for vehicles built or recovered via the SPH. To simulate an airlaunch, launch a regular simulation, and then click on the KCT button to bring up the airlaunch menu.
 
 Step 1: Research some plane nodes to unlock airlaunch tech. Note: despite there being an error in earlier versions that makes it look (falsely) like there is a ~32-35k buy-in cost, airlaunch tech is free and always has been. 
 
