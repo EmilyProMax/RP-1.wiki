@@ -27,7 +27,7 @@ Roscosmos: Russian space agency
 ## Mods:
 AA: Atmosphere Autopilot  
 Agathorn: Creator of the mod Test Flight.  
-AJE: Advanced Jet Engine 
+AJE: Advanced Jet Engine  
 DU: Data Units. Part of Test Flight, these symbolize how the knowledge you gain from using engines increases reliability of that engine.  
 EEX: Editor Extensions reduX  
 EVE: Environmental Visual Enhancements  
@@ -52,6 +52,6 @@ TU: Textures Unlimited
 TUFX: A visual mod  
 
 ## Contracts:
-FO: First Orbit
+FO: First Orbit   
 FSO/FSS: First Scientific Orbit/First Scientific Satellite, or sometimes Solar instead of Scientific.
 
