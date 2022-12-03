@@ -1,3 +1,4 @@
+THIS GUIDE IS DEPRECIATED! See the [1.12 express install guide](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.3) for installing on a modern KSP version.     
 If you do not follow these instructions, you will not have a working game. Please read through them, it is not difficult to install properly.
 
 1. Install a new copy of KSP 1.3.1
