@@ -13,7 +13,7 @@
   * [CKAN 101](ckan-101)
 * __[Recommended Extra Mods](Recommended-Extra-Mods)__
 * [New RP-1 Career Setup](New-Career-Settings)
-* [Proper Care and Feeding of Your Install](Proper-Care-and-Feeding-of-Your-Install)
+<!--* [Proper Care and Feeding of Your Install](Proper-Care-and-Feeding-of-Your-Install) -- Line commented out until people decide on what they what to do with this page.-->
 
 ### Getting Started
 * __[FAQs](New-FAQs)__
