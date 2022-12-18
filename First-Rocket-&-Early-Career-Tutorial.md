@@ -49,7 +49,7 @@ This document will contain some design ideas for your first few rockets, includi
 _Note: This section may need to be merged with the [existing article](new-rp-1-career-setup)._
 
 ### Selecting a Difficulty Setting
-So you're starting a new RP-1 career.  ongratulations! You have a lot of fun, interesting, and satisfying gameplay ahead of you. Full instructions and recommended settings for a new career can be found [HERE](https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings) but we're going to review a few key items in this tutorial as well. Start a new career and select your desired difficulty: 
+So you're starting a new RP-1 career. Congratulations! You have a lot of fun, interesting, and satisfying gameplay ahead of you. Full instructions and recommended settings for a new career can be found [HERE](https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings) but we're going to review a few key items in this tutorial as well. Start a new career and select your desired difficulty: 
 
 * **Easy** is for those who are completely new to RP-1/RO/RSS
 * **Normal** is for those new to this version of RP-1
