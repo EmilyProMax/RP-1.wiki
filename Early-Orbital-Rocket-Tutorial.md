@@ -1,4 +1,4 @@
-_Note: This tutorial was largely written by Norcalplanner in March 2021 based on RP-1 and RO masters from mid-February, 2021 running on KSP 1.8.1._
+_Note: This tutorial was largely written by Norcalplanner in March 2021 based on RP-1 and RO masters from mid-February, 2021 running on KSP 1.8.1. and is somewhat outdated, you may encounter issues._
 
 ## Introduction
 
