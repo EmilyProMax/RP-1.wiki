@@ -5,7 +5,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 ### Table of Contents
 **1. Installation & Troubleshooting**
    1. [What versions of KSP are supported by RP-1?](#what-versions-of-ksp-are-supported-by-rp-1)
-   1. [How do I properly install a mod from Github?](#how-do-i-properly-install-a-mod-from-github)
+   1. [How do I properly install a mod from GitHub?](#how-do-i-properly-install-a-mod-from-github)
    1. [My reflective parts seem dark and glitched. Is TexturesUnlimited broken?](#my-reflective-parts-seem-dark-and-glitched-is-texturesunlimited-broken)
    1. [Why are there shrouds hiding all my ROEngines parts models?](#why-are-there-shrouds-hiding-all-my-roengines-parts-models)
    1. [Why is my Aerobee telemetry core so massive?](#why-is-my-aerobee-telemetry-core-so-huge)
@@ -21,7 +21,6 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 **2. First Questions**
    1. [Why is it so dark?](#why-is-it-so-dark)
    1. [Wait, where are my parts?](#wait-where-are-my-parts)
-   1. [How do I hide all non-RO/RP0 parts?](#how-do-i-hide-all-non-rorp0-parts)
    1. [Why are there deprecated tank parts?](#why-are-there-deprecated-tank-parts)
    1. [Why is the tech tree full of empty nodes?](#why-is-the-tech-tree-full-of-empty-nodes)
    1. [Why am I still in the VAB when I try to launch a rocket?](#why-am-i-still-in-the-vab-when-i-try-to-launch-a-rocket)
@@ -74,21 +73,21 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 
 ## §1: Installation & Troubleshooting
 
-First: make sure you've read the installation guide _CAREFULLY_ and followed it exactly. Also make sure that none of the non-CKAN mods on the mod list were installed via CKAN or you're likely to have the wrong and outdated version of things. 
+First: make sure you've read the installation guide _CAREFULLY_ and followed it exactly. The express install is always the best way to install. Also make sure that none of the non-CKAN mods on the mod list were installed via CKAN or you're likely to have the wrong and outdated version of things. 
 
 Also, don't assume that everything got installed right--sometimes CKAN rolls installation back without the user noticing. Most of the time, if you can't find a mod in your toolbar, it's because it's simply not installed. Check your GameData folder first.
 
 ### What versions of KSP are supported by RP-1? 
 RP-1 v1.11.10 supports KSP 1.12.3, and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.10.1 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
 
-### How do I properly install a mod from Github? 
-Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link in case you can't find it.
+### How do I properly install a mod from GitHub? 
+Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link.
 
 ### My reflective parts seem dark and glitched. Is TexturesUnlimited broken?
 If your TU/ROTanks parts look like [this](https://cdn.discordapp.com/attachments/331813459417235457/630909455327821834/unknown.png), then you'll need to go to the graphics options from the main menu and raise your render quality. Also make sure "reflection refresh mode" isn't set to "Off".
 
 ### Why are there shrouds hiding all my ROEngines parts models?
-To clarify, this doesn't affect all ROE engines, just the Aerobee and the A-4/RD100 series. Either TexturesUnlimited or B9SwitchParts wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from Github ([how?](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)). Don't use CKAN, it probably did this to you in the first place.
+To clarify, this doesn't affect all ROE engines, just the Aerobee and the A-4/RD100 series. Either TexturesUnlimited or B9PartSwitch wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from GitHub ([how?](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)). 
 
 ### Why is my Aerobee telemetry core so huge? 
 Your install is a little bit borked. Replace your SXT with [version 0.3.28.2](https://github.com/linuxgurugamer/SXTContinued/releases/tag/0.3.28.2). If this doesn't fix it, try reinstalling [Restock & Vens](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#6-other-high-quality-parts-mods), and if that still doesn't fix it, reinstall B9PartSwitch. As above, don't use CKAN.
@@ -105,9 +104,9 @@ Make sure you have the latest version of Procedural Parts installed from CKAN, o
 
 ### My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?
 
-This is a really really rare problem that very occasionally comes up again when somebody tries to set up a new install. Typically, the advice has been to start over and reinstall everything, but this author thinks it has something to do with an outdated version of FAR (make sure you've installed FAR Continued!)
+This is a really really rare problem that very occasionally comes up again when somebody tries to set up a new install. Typically, the advice has been to start over and reinstall everything, but it might be caused by an outdated version of FAR (make sure you've installed FAR Continued!)
 
-Try reinstalling FAR from the latest Github release and see if that fixes it: https://github.com/dkavolis/Ferram-Aerospace-Research/releases
+Try reinstalling FAR from the latest GitHub release and see if that fixes it: https://github.com/dkavolis/Ferram-Aerospace-Research/releases
 
 ### Where are procedural solids?
 Gone. We don't use them any more.
@@ -116,7 +115,7 @@ Gone. We don't use them any more.
 Install KSC Switcher. If you already have, clear your input locks using F7.
 
 ### I can't see any continents in Map View or the continents are really hard to see.
-If you are using TUFX, in Map View the Ambient Occlusion feature makes the land really hard to see.  You can fix this by using a profile that doesn't have Ambient Occlusion enabled when in the Map View; the built-in Default-Tracking profile is a good choice. This setting is stored in persistent.sfs, so will have to be changed for every new career.
+If you are using TUFX, in Map View the Ambient Occlusion feature makes the land really hard to see. You can fix this by using a profile that doesn't have Ambient Occlusion enabled when in the Map View; the built-in Default-Tracking profile is a good choice. This setting is stored in persistent.sfs, so will have to be changed for every new career.
 
 ### Why can't I adjust my symmetry and angle snap with a hotkey?
 This is due a bug with Editor Extensions (EEX) that probably won't be fixed anytime soon. Luckily, a button has been added to EEX called "reset mode and snap keys" which you can press to fix this issue.
@@ -126,47 +125,35 @@ This is due a bug with Editor Extensions (EEX) that probably won't be fixed anyt
 Because it's night. You can warp a few hours ahead to the next morning.
 
 ### Wait, where are my parts?
-If you don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions, it adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
+If you don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions. It adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
 
 Conversely, if you're wondering where your favorite engines went, ROEngines might have cleaned them up for you. [Here's](https://github.com/KSP-RO/ROEngines#where-are-my-parts) how you can get them back.
 
-### How do I hide all non-RO/RP0 parts?
-Many parts are included by mods (or stock) that are not configured for RO, meaning their mass/power/etc. is unrealistic and potentially cheaty, or not configured for RP-1, meaning that they are not priced accurately or placed properly in the tech tree. To hide these parts that you're not intended to use, create a pair of folders in /GameData called NoNonRP0 and NoNonRO and then restart KSP. There are hooks in the RP0 ModuleManager config that will see that directory and hide those parts in career mode.
-
-If you wish to add back certain parts, add this to a .cfg file somewhere. If you add configs like this, good practice is to create a folder in GameData and put your personal configs there, instead of attempting to write over other mods' configs directly.
-
-`@PART[yourPart]:BEFORE[zzzRP-0] {`
-    `%RSSROConfig = true`
-    `%RP0conf = true`
-`}`
-
 ### Why are there deprecated tank parts?
-RP-0 is a work in progress and probably always will be.  An old save can still be used through the changes if some part we intend to no longer use are left in place and marked ([Deprecated](https://en.wikipedia.org/wiki/Deprecation)).
-
-We used to have a bunch of different parts that were Tank-I, Tank-II, Tank-III, etc. and also Service Module-I, Service Module-II, etc. Now, we have a single Tank part which can be configured to change tankage level and a single Service Module which can also be configured. However, rather than delete the old parts, they were marked as "Deprecated" and left in the game. This way, old rocket designs aren't broken. However, they're marked as deprecated to let you know they're not worth using any more. Use alt+click on the part if you have Janitors Closet installed to hide them.
+RP-0 is a work in progress and probably always will be.  An old save can still be used through the changes if some part we intend to no longer use are left in place and marked ([Deprecated](https://en.wikipedia.org/wiki/Deprecation)). Use alt+click on the part if you have Janitors Closet installed to hide them.   
 
 ### Why is the tech tree full of empty nodes?
-The big blank ones are "[blue sky](https://en.wikipedia.org/wiki/Blue_skies_research)" nodes, representing "pure research". Or, in game terms, shared prerequisites for  multiple downstream branches, with no parts of their own. Those are intended to be blank. Most of the late-tree blank ones are just 'nothing there yet'; chances you'll never get that far.
+The big blank ones are "[blue sky](https://en.wikipedia.org/wiki/Blue_skies_research)" nodes, representing "pure research". Or, in game terms, shared prerequisites for multiple downstream branches, with no parts of their own. Those are intended to be blank. Most of the late-tree blank ones are just 'nothing there yet'; chances you'll never get that far.
 
 A few mid-tree nodes are blank by default but get some parts from optional mods; unless you feel like hunting some down, they can be treated like unofficial blue-sky nodes.
 
 ### Why am I still in the VAB when I try to launch a rocket?
-Your rocket was put into the KCT build queue, which you can see by clicking on the KCT button on the toolbar in the space center or by clicking on the launchpad. It will take some time to build--you can warp ahead to when it is finished. After build is complete, you'll need to roll your rocket out to the pad and then you can launch it.
+Your rocket was put into the KCT build queue, which you can see by clicking on the KCT button on the toolbar in the space center or by clicking on the launchpad. It will take some time to build--you can warp ahead to when it is finished. After it's been built, you'll need to roll your rocket out to the pad and then you can launch it.
 
 ### I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?
-Use a launch clamp that has a generator and fuel pump. It'll keep your charge fresh until launch, and it'll keep your [cryogenics](https://en.wikipedia.org/wiki/Cryogenic_fuel) topped off from boiloff on the pad.
+Use a launch clamp. It'll keep your charge fresh until launch, and it'll keep your [cryogenics](https://en.wikipedia.org/wiki/Cryogenic_fuel) topped off from boiloff on the pad.
 
 ### Where do I get batteries from?
-Electric Charge (EC), can be added to Service Module (SM) tanks.  Procedural Avionics cores have SM tanks built into them as long as your Avionics Utilization (AKA the amount of the part taken up by avionics) is below 100%. The avionics configuration menu will let you add EC to a procedural avionics part.
+Electric Charge (EC), can be added to Service Module (SM) tanks.  Procedural Avionics cores have SM tanks built into them as long as your Avionics Utilization (the amount of the part taken up by avionics) is below 100%. The avionics configuration menu will let you add EC to a procedural avionics part.
 
 ### Why can I select every tank type?
-To help you plan ahead, you can now select tank types you haven't unlocked. You cannot build with them though. If you open the tank selection UI, it'll only show you the ones you have unlocked. The KCT window in the VAB will also tell you if your design has a locked part 
+To help you plan ahead, you can now select tank types you haven't unlocked. You cannot build with them though. If you open the tank selection UI, it'll only show you the ones you have unlocked. The KCT window in the VAB will also tell you if your design has a locked part.
 
 ## §3: Building Sounding Rockets
 ### Why is my tiny rocket so expensive and takes so long to build?
 You probably didn't [tool your parts](What-is-tooling%3F). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points). When starting a new game, you want to make sure that you put your starting KCT upgrade point into the VAB so that you can build rockets in months instead of decades.
 
-If you've tooled all your parts and you have a few points in the KCT and your rockets still seem like they're taking forever (more than 6 months is way too long), then either you're using horribly inefficient designs or you're trying to do contracts that you don't have the tech for level. Check out some real-life rocket designs & take note of which engines they used ([this Wikipedia page is a good start](https://en.wikipedia.org/wiki/List_of_United_States_rockets)) or attempt easier contracts while you await better tech.
+If you've tooled all your parts and you have a few points in the KCT and your rockets still seem like they're taking forever (more than 6 months is way too long), then either you're using horribly inefficient designs or you're trying to do contracts that you don't have the tech for. Check out some real-life rocket designs & take note of which engines they used ([this Wikipedia page is a good start](https://en.wikipedia.org/wiki/List_of_United_States_rockets)) or attempt easier contracts while you await better tech.
 
 ### Why are these parts so costly to unlock?
 Entry costs are paid to unlock items for use in the VAB. Entry costs are modified by other items, for example, if you unlock a procedural Avionics Science Core Tech Level, Near Earth of the same level will be cheaper. This is true for many parts, especially for engines that were historically used together. Unlocking the RD108 will make the RD107 far far cheaper (180,000 funds down to 10,000), and vice-versa. Unlocking the LR-89 will make the LR-105 free. Sometimes, there is shared technology between multiple parts. The Nike, GCRC, and Castor solid rocket boosters all share an entry cost modifier for being hollow solid motors. Unlocking any one of those reduces the cost of the others.
@@ -182,9 +169,9 @@ Other reasons your rocket might not be working:
 * You removed the EC of your procedural avionics accidentally.
 * You have no launch clamps (some engines require launch clamps to start. Wait until the engine has reached full power before releasing the clamps)
 
-If you've done those but get vapor-in-the-fuel-line issues, you're suffering from ullage problems. Ullage is the bubble of vapor in the top of a tank of fluid. If you start accelerating backwards (as can happen from drag), your fuel will slosh to the top of your tank and the ullage will move backwards. If that ullage gets fed into your fuel lines, your engine will no longer be lit and you will have a problem. In RO, this is represented as engines not igniting unless the fuel is settled. You can right click on an engine to see the fuel status (eg. unstable, risky, stable), or look at the engine icons in the staging display. Red and orange engines will not ignite as their fuel is not settled.
+If you've done those but get vapor-in-the-fuel-line issues, you're suffering from ullage problems. Ullage is the bubble of vapor in the top of a tank of fluid. If you start accelerating backwards (as can happen from drag), your fuel will slosh to the top of your tank and the ullage will move backwards. If that vapor gets into your fuel lines, your engine will no longer be lit and you will have a problem. In RO, this is represented as engines not igniting unless the fuel is settled. You can right click on an engine to see the fuel status (eg. unstable, risky, stable), or look at the engine icons in the staging display. Red and orange engines will not ignite as their fuel is not settled.
 
-There are a few methods you can use to stop ullage problems. The first, and perhaps the simplest, is to light the engine while the previous stage is firing, known as hotstaging. This is generally simpler and was used on rockets such as the R7. If you're building an Aerobee-esque rocket with a solid kick stage underneath it, as recommended in the [first launch guide](first-launch-tutorial), you should fire it still in the ground, along with the Tiny Tim. Then, once the Tiny Tim burns out, you can decouple it and continue on your way. For liquid fuelled engines with longer burn times, you will want to stage 1-2 seconds before burnout. The timing can take a little trial and error; mods like Better Time Warp which slow down time can also help you be more precise.
+There are a few methods you can use to stop ullage problems. The first, and perhaps the simplest, is to light the engine while the previous stage is firing, known as hotstaging. This is generally simpler and was used on rockets such as the R7. If you're building an Aerobee-esque rocket with a solid kick stage underneath it, as recommended in the [first launch guide](first-launch-tutorial), you should fire it still in the ground, along with the Tiny Tim. Then, once the Tiny Tim burns out, you can decouple it and continue on your way. For liquid fueled engines with longer burn times, you will want to stage 1-2 seconds before burnout. The timing can take a little trial and error; mods like Better Time Warp which slow down time can also help you be more precise.
 
 If you need to ignite an engine after a coast and you can't hotstage, you can use either small solid separation motors or RCS. Be careful though - if you're low in the atmosphere, early RCS configs may not be powerful enough to overcome aerodynamic drag and maintain a positive acceleration. For this reason, hotstaging is recommended for early sounding rockets.
 
@@ -195,11 +182,11 @@ Go to the action groups screen, select the parachute, and choose "next/prev size
 Go to the action groups screen, select the parachute, configure it _for the payload you want to recover_ and Apply the changes. Don't configure it while your entire rocket is attached. 
 
 ### How can I get more dV out of my rocket?
-"Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. Many times it's much more efficient to minimize payload mass and mass fraction, or advance in the tech tree, than making a bigger rocket. The tanks that you will be able to build will improve with your research of Materials Science, and your avionics will improve with the Avionics technologies. The earliest tanks have a very poor mass ratio. Mass Ratio is the dry mass compared to the wet mass. Similarly for Avionics, you will be able to use much lighter avionics as you advance. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks and avionics as soon as you can to get more Delta-v from each stage. The first of these upgrades will massively improve your rocket's performance. However, as you go for more ambitious milestones, you will definitely need bigger rockets. The best way to do this is usually by using more advanced engines, with greater thrust and better Isp, instead of trying to create monstrous designs with early engines.
+"Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. Many times it's much more efficient to minimize payload mass and mass fraction or advance in the tech tree, than making a bigger rocket. The tanks that you will be able to build will improve with your research of Materials Science and your avionics will improve with the Avionics technologies. The earliest tanks have a very poor mass ratio. Mass Ratio is the dry mass compared to the wet mass. Similarly for Avionics, you will be able to use much lighter avionics as you advance. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks and avionics as soon as you can to get more Delta-v from each stage. The first of these upgrades will massively improve your rocket's performance. However, as you go for more ambitious milestones, you will definitely need bigger rockets. The best way to do this is usually by using more advanced engines, with greater thrust and better Isp, instead of trying to create monstrous designs with early engines.
 
 ## §4: Completing Contracts
 ### How do I add the payload I need for a contract?
-Some Contracts require payloads. Sounding Rockets, Weather, Communications and Navigation Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure tank, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
+Some Contracts require payloads. Sounding Rockets, Weather, Communications, and Navigation Satellites all have unique "payloads". Sounding rocket payload can be loaded into a high-pressure tank, but the rest require a Service Module tank. Sounding rocket payload is used to simulate the experiments and ballast that were historically loaded onto sounding rockets. Satellite payload abstracts the requirements of a specific satellite into a single resource. For example, a communications satellite requires solar panels, batteries, antennas, data storage, etc., but RP-1 models this as just some mass of CommSatPayload. You can add the payload using the Tanks GUI from the tank part's PAW in the VAB.
 
 While you _can_ put sounding payload in service modules, if you're putting sounding payload in anything more fancy than Conventional Tanks-HP, I'd say you've probably gone the wrong way. Service modules are very expensive, especially for the contracts that require sounding payload. 
 
@@ -207,20 +194,20 @@ While you _can_ put sounding payload in service modules, if you're putting sound
 You need about 6000 m/s dV to complete this one. If you need help designing this rocket, follow the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial#fourth-milestone-contract--3000-km-downrange).
 
 ### How do I see how far downrange I am without accepting the contract?
-Open the Mechjeb menu in flight and turn on the Flight Recorder window - it'll say in there.
+Open the MechJeb menu in flight and turn on the Flight Recorder window - it'll say in there.
 
 ### Why is it so hard to get into orbit?
 ![: I'd generalize this to "If you want to do something your rocket currently can't quite do, just decide which upper stage you can remove guidance from." ](https://media.discordapp.net/attachments/320197886614700033/697879194335707146/unknown.png)
 
 Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account for drag and gravity losses during ascent. One thing that can help a lot is better and lighter tanks. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (conventional ) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. Upgrading your tank materials from `sep-steel` to `sep-al` and beyond will massively improve your dV. By the time you get to orbital rockets, you will probably want to move into integral tanks for even better performance. Take a look at the [tank types wiki page](https://github.com/KSP-RO/RP-0/wiki/Tank-Types) for more information.
 
-Other things that can help is not having to always push heavy avionics around. Using an unguided kick stage (a kick stage is a high-thrust, quick burning stage, such as an Aerobee or vacuum-optimized solid motor) can help you get a lot more dV out of your top stage of your rocket. After your last guided stage burns out, you will coast to a few seconds (~20/30) before apogee. Then, you will point your rocket at the horizon using RCS. To keep the kick stage pointing in the right direction, you will need to spin it up, just like space organizations did historically. Use RCS or small solid motors to spin your whole rocket before igniting your kick stage and releasing it. Hopefully, that will be enough to put your payload into orbit! [This graphic](https://i.redd.it/o1w2wdrde3e31.png) might also help you.
+Other things that can help is not having to always push heavy avionics around. Using an unguided kick stage (a high-thrust, quick burning stage, such as an Aerobee or vacuum-optimized solid motor) can help you get a lot more dV out of your top stage of your rocket. After your last guided stage burns out, you will coast to a few seconds (~20/30) before apogee. Then, you will point your rocket at the horizon using RCS. To keep the kick stage pointing in the right direction, you will need to spin it up, just like space organizations did historically. Use RCS to spin your whole rocket before igniting your kick stage and releasing it. Hopefully, that will be enough to put your payload into orbit! [This graphic](https://i.redd.it/o1w2wdrde3e31.png) might also help you.
 
 ### How on earth do I afford everything I need to build an orbital rocket?
 After you _accept_ the first orbit milestone, several orbital milestones become available that can be completed at the same time. One of these, the First Scientific Satellite milestone, has a very large advance. You should accept this contract (be aware of the deadline!) and use the advance money to fund your orbital attempts. With a more capable rocket, you can even complete first orbit (FO) and first scientific orbit (FSO) at the same time! Note that while a lot of this advance is intended to be invested in KCT upgrade points, make sure that you save enough funds to unlock, tool, and build your orbital rocket. If you are using new engines and tanks, this could be as high as 200,000 funds or so.
 
 ### How do I stop my first orbit attempts from running into so many engine failures?
-First, check and see if you're significantly overburning any of your engines, but the most likely issue is that early engines just aren't all that reliable and early real-life rockets failed a lot too. A success chance in the neighborhood of 50% for your first orbital launch is entirely reasonable, and, while launches and launch failures will give more du for your engines, it's not unheard of to only get to orbit on your fourth attempt. When you unlock 1958 Orbital Rocketry you will have some more reliable engines and some more reliable configs for your existing engines.
+First, check and see if you're significantly overburning any of your engines, but the most likely issue is that early engines just aren't all that reliable and early real-life rockets failed a lot too. A success chance in the neighborhood of 50% for your first orbital launch is entirely reasonable, and, while launches and launch failures will give more DU for your engines, it's not unheard of to only get to orbit on your fourth attempt. When you unlock 1958 Orbital Rocketry you will have some more reliable engines and some more reliable configs for your existing engines.
 
 ### Why is MechJeb PVG freaking out?
 See [The MechJeb PVG Bible](https://github.com/KSP-RO/RP-0/wiki/TroubleshootingMechJebPVG) for a full guide, but there are a few likely issues. MechJeb can have issues figuring out how to launch into a perfectly circular orbit, so try changing from targeting 180 km x 180 km to 175 km x 185 km, for example. It also will struggle to go directly from the pad into a very high orbit, so it's often best to go into a parking orbit with PVG and then maneuver your way to your final orbit with other tools. The final common issue is forgetting to turn off coasts by setting a fixed coast length of 0 seconds. For later rockets, a short coast phase may be acceptable, but you still need to make sure PVG doesn't try to coast for too long.
@@ -251,7 +238,7 @@ You have untooled parts on your vehicle; you can use the RP-1 menu in the VAB/SP
 ### I've heard about airlaunching my planes. How does that work?
 It used to be you had to build a whole airplane to airlaunch your X-Plane, but those times are no more! KCT has a built-in airlaunch capability for vehicles built or recovered via the SPH. To simulate an airlaunch, launch a regular simulation, and then click on the KCT button to bring up the airlaunch menu.
 
-Step 1: Research some plane nodes to unlock airlaunch tech. Note: despite there being an error in earlier versions that makes it look (falsely) like there is a ~32-35k buy-in cost, airlaunch tech is free and always has been. 
+Step 1: Research some plane nodes to unlock airlaunch tech. It's always free to unlock them.
 
 Step 2: Once you have airlaunch tech unlocked, you will have the option (in the KCT window) to `Airlaunch` a newly built or recovered plane rather than fly it off the runway.
 
@@ -309,7 +296,7 @@ Bigger pads have bigger overhead for setup and cleanup after a launch, and thus 
 Make sure you've trained them first. You'll need to do proficiency training first (can take a **very** long time, but never expires) and then mission training before each flight. Some very early parts like the first plane cockpits do not require training.
 
 ### What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?
-That's Waypoint Manager. It's useless with Principia and not super useful anyways. Removing it will get rid of the spam and likely bump up your FPS a good deal too.
+That's Waypoint Manager. It's not compatible with Principia. Removing it will get rid of the spam and likely bump up your FPS a good deal too.
 
 ### Why does KSP freeze and/or crash when I try to reroot parts in the VAB?
 Never reroot radially attached procedural parts!
