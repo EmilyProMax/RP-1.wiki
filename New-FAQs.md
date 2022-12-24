@@ -242,36 +242,7 @@ Step 1: Research some plane nodes to unlock airlaunch tech. It's always free to 
 
 Step 2: Once you have airlaunch tech unlocked, you will have the option (in the KCT window) to `Airlaunch` a newly built or recovered plane rather than fly it off the runway.
 
-Step 3: There are 4 airlaunch levels, which correspond to the real capabilities of historical planes used for airlaunching X-planes. As a result, there are dimension and mass limitations for airlaunching, and different range, altitude, and velocity capabilities for each level. You can tweak these before you are airlaunched.
-
-* Airlaunch Level 1 (Tech Node: Supersonic Plane Development)
-  * Resembles a history of X-1 rocket plane launched on B-29A
-  * 12x6x13 m
-  * 7.5 tons
-  * 1000 km range
-  * 7600 m ceiling
-  * 150 m/s max velocity
-* Airlaunch Level 2 (Tech Node: Supersonic Flight)
-  * Resembles a history of X-2 rocket plane launched on B-50
-  * 13x7x17 m
-  * 11.3 tons
-  * 1000 km range
-  * 9100 m ceiling
-  * 175 m/s max velocity
-* Airlaunch Level 3 (Tech Node: Mature Supersonic Flight)
-  * Resembles a history of X-15A rocket plane launched on B-52
-  * 15x8x21 m
-  * 15 tons
-  * 1000 km range
-  * 13750 m ceiling
-  * 272 m/s max velocity
-* Airlaunch Level 4 (Tech Node: Hypersonic Flight)
-  * Resembles a history of X-15A-2 rocket plane launched on B-52
-  * 15x8x21 m
-  * 25 tons
-  * 1000 km range
-  * 13750 m ceiling
-  * 272 m/s max velocity
+Step 3: There are 4 airlaunch levels, which correspond to the real capabilities of historical planes used for airlaunching X-planes. As a result, there are dimension and mass limitations for airlaunching, and different range, altitude, and velocity capabilities for each level. You can tweak these before you are airlaunched. You can look in R&D to see what the capabilities of each airlaunch tech level are.
 
 The result: you will sit on the runway for ten seconds (there's a countdown). Make sure your gear is retracted, your flaps are up, and your airbrakes are down. Throttle will be reset after the countdown, so once you're in the air, you'll need to throttle up and ignite your engines. The extra starting speed & altitude of airlaunching vs. taking off from the runway will aid you in your X-plane exploits. 
 
