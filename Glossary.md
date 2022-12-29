@@ -3,7 +3,7 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 
 ## Spaceflight:
 Apogee: The apoapsis of an orbit around the Earth. Perigee is the opposite.  
-Aposelene: The apoapsis of an orbit around the Moon. Periselene is the opposite.
+Aposelene: The apoapsis of an orbit around the Moon. Periselene is the opposite.  
 LES: Launch Escape System  
 SM: Service Module  
 Kerolox: Using kerosene and liquid oxygen as propellants.  
