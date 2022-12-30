@@ -16,6 +16,7 @@
 * The Persistent Thrust mod can cause some engines to not produce any thrust. Avoid it.
 * KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam.
 * Parallax will indicate it is not compatible with the current version of KSP.  This is fine, and it will work as expected.
+* Right-clicking the Hollow Interstage Decoupler can bring up a small PAW with no info in it([Issue with image](https://github.com/KSP-RO/RP-0/issues/1856)), and results in not being able to open the PAW for ANY part until you leave and reenter the VAB. Fixed by restarting the game.
 
 ## §3: CKAN Popups
 * "The following mods have had their metadata changed since last update": Just click "Yes", it will complete very quickly and have little effect.
