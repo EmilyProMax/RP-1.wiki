@@ -51,6 +51,7 @@
 
 ### Contribution and Development Notes
 * [Part Browser](./Parts-Browser:-How-to-edit-part-configurations-for-RP1)
+* [Submitting PRs 101](./How-to:-submit-a-PR-to-a-KSP-RO-project-101)
 * [Which Mods Have RP0 Configurations?](Which-mods-have-RP0-Configurations%3F)
 * [Entry Cost Modifiers](Entry-Cost-Modifiers)
 * [Procedural Avionics](Procedural-Avionics)
