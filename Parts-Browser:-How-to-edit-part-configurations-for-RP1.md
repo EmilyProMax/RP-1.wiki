@@ -59,5 +59,17 @@ Once you've made your changes, you will see a list appear at the bottom of the p
 To make the changes "permanent", you'll need to click "Commit Changes to JSON Files". This will edit the JSON files in `RP-0/Source/Tech Tree/Parts Browser/data` so that when you load the data from the JSON files next time, the changes will persist. Finally, you need to click "Generate Configs" in the top left. This edits four .cfg files in `RP-0/GameData/Tree` (`TREE-Parts.cfg`, `TREE-Engines.cfg`, `ECM-Parts.cfg`, and `ECM-Engines.cfg`) that will actually apply the changes in game. Once you've tested everything and are ready to submit your changes for review, make a fork of the RP-1 repository and then create a pull request.
 
 
-# Alternative setup
+# 4. Alternative setup
 If the executable doesn't work, you can try running the part browser by installing Python 3, which you can install from [here](https://www.python.org/downloads/). Make sure that you select "Add Python 3.* to PATH" when running the installer, otherwise you will have to manually add it to PATH in the environment variables. You will then need to install pip by running `Python/Python3*-32/Tools/get-pip.py`. From there, you will also need Flask and slugify, so run `pip install flask` and `pip install slugify`. After that you need to download RP-0 master branch, unzip the whole archive in a separate folder, copy the **full path** to the file called `app.py`, which is located in `RP-0-master/Source/Tech Tree/Parts Browser`. The example of such adress can look like this `C:\Users\username\Desktop\my folder\RP-0-master\Source\Tech Tree\Parts Browser` (where `username` is your windows profile's username, `my folder` is the folder you've created). Next you type in the console `cd <path>` (where `<path>` is the path to the app.py file explained earlier **without brackets**), press enter, then type `app.py` in the console and press enter again, wait for the thing to finish the process. Congrats! Now go to [http://localhost:5000/dashboard](http://localhost:5000/dashboard).
+
+
+# 5. Packaging with `PyInstaller`
+
+For ease of use, the Parts Browser can be packaged with [PyInstaller](https://pyinstaller.org/en/stable/) into a single executable that does not require a local Python installer.
+
+This procedure assumes a functional install of a recent version of [Python 3](https://python.org). From a terminal, execute the following:
+
+1. Create a new [virtual environment](https://docs.python.org/3/tutorial/venv.html) in the directory `<RP-0 repo>/Source/Tech Tree/Parts Browser`. On Windows, run the following commands: `python -m venv ./` and `./Scripts/activate`. You may need to [allow PowerShell script execution](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies).
+2. Install the necessary dependencies: `python -m pip install flask slugify pyinstaller`.
+3. Create the packed executable: `python -m PyInstaller --onefile --add-data "templates;templates" ./app.py`. Note the capitalization of `PyInstaller`. (On Unix systems, the semicolon `;` should be changed to a colon `:`.)
+4. The executable will be found in the `dist` subdirectory of the parts browser. It can be manually moved out of that directory.
