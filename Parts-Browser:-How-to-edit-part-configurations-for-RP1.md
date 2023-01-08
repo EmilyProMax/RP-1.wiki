@@ -65,7 +65,7 @@ If the executable doesn't work, you can try running the part browser by installi
 
 # 5. Packaging with `PyInstaller`
 
-For ease of use, the Parts Browser can be packaged with [PyInstaller](https://pyinstaller.org/en/stable/) into a single executable that does not require a local Python installer.
+For ease of use, the Parts Browser can be packaged with [PyInstaller](https://pyinstaller.org/en/stable/) into a single executable that does not require a local Python installation.
 
 This procedure assumes a functional install of a recent version of [Python 3](https://python.org). From a terminal, execute the following:
 
