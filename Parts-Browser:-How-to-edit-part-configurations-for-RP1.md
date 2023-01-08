@@ -69,7 +69,7 @@ For ease of use, the Parts Browser can be packaged with [PyInstaller](https://py
 
 This procedure assumes a functional install of a recent version of [Python 3](https://python.org). From a terminal, execute the following:
 
-1. Create a new [virtual environment](https://docs.python.org/3/tutorial/venv.html) in the directory `<RP-0 repo>/Source/Tech Tree/Parts Browser`. On Windows, run the following commands: `python -m venv ./` and `./Scripts/activate`. You may need to [allow PowerShell script execution](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies).
+1. Create and activate a new [virtual environment](https://docs.python.org/3/tutorial/venv.html) in the directory `<RP-0 repo>/Source/Tech Tree/Parts Browser`. On Windows, run the following commands: `python -m venv ./` and `./Scripts/activate`. You may need to [allow PowerShell script execution](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies).
 2. Install the necessary dependencies: `python -m pip install flask slugify pyinstaller`.
 3. Create the packed executable: `python -m PyInstaller --onefile --add-data "templates;templates" ./app.py`. Note the capitalization of `PyInstaller`. (On Unix systems, the semicolon `;` should be changed to a colon `:`.) You may need the additional arguments `--paths=. --paths=./.venv/Lib/site-packages`.
 4. The executable will be found in the `dist` subdirectory of the parts browser. It can be manually moved out of that directory.
