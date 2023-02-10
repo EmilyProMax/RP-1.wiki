@@ -56,6 +56,8 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Shuttle Orbiter Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-111-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v116/) - A high quality (but stockalike) Space Shuttle mod from benjee10
 * [Space Shuttle System](https://forum.kerbalspaceprogram.com/index.php?/topic/132975-122-space-shuttle-system-new-release-26012017/) *Requires Manual Install* - A high quality, photorealistic Space Shuttle Mod from DECQ. Outdated, but still works fine on KSP 1.12.3
 * [Buran Energia Mod](https://forum.kerbalspaceprogram.com/index.php?/topic/199703-18-112x-buran-energia-fully-usable-21-rssro-compatible/) - A high quality, photorealistic Buran and Energia mod from DECQ and Alcentar.
+* [Soviet Spacecraft](https://forum.kerbalspaceprogram.com/index.php?/topic/133579-18x-112x-soviet-spacecraft-soyuzvostokvoskhodloklkparom-8-26-21/) - Contains most Soviet spacecraft, including Vostok, Voskhod, Soyuz 7k-OK, LOK, and T, and TKS/VA.
+* [Salyut Stations](https://forum.kerbalspaceprogram.com/index.php?/topic/79732-18x-112x-salyut-stations-salyutalmaz-8-26-21/) - Contains parts for Soviet Salyut/Almaz stations.
 
 ## §5: Quality-of-Life Mods
 * Editor Extensions Redux - Gives more symmetry options, finer part angle control, and other VAB/SPH quality of life features.
