@@ -46,7 +46,7 @@
 * [Glossary](https://github.com/KSP-RO/RP-0/wiki/Glossary)
 
 ### RP-1 v1.1 (KSP v1.3.1)
-* [Installation](RP-1-v1.1-Installation-Instructions)
+* [Installation](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Installation-Instructions)
 * [Old FAQs](FAQ)
 
 ### Contribution and Development Notes
