@@ -1,5 +1,9 @@
 The purpose of this document is, mostly, to define the stuff that you can't super easily get off Wikipedia. There's still a decent bit of that, but this is designed to be relatively specific to RO. Stock KSP terms are also not included.
 
+## Rocket Design:  
+SLT: Sea-level TWR  
+TWR: Thrust-to-weight ratio  
+
 
 ## Spaceflight:
 Apogee: The apoapsis of an orbit around the Earth. Perigee is the opposite.  
