@@ -11,7 +11,7 @@
 * __[Installation Guides](Installation)__
   * __[v1.12.3 Express](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.3)__
   * [CKAN 101](ckan-101)
-* __[Recommended Extra Mods](Recommended-Extra-Mods)__
+* __[Recommended Extra Mods](Extra-Mods-to-Consider)__
 * [New RP-1 Career Setup](New-Career-Settings)
 <!--* [Proper Care and Feeding of Your Install](Proper-Care-and-Feeding-of-Your-Install) -- Line commented out until people decide on what they what to do with this page.-->
 
