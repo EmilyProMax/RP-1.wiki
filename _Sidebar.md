@@ -18,6 +18,8 @@
 ### Getting Started
 * __[FAQs](New-FAQs)__
 * __[First Rocket & Early Career Tutorial](First-Rocket-&-Early-Career-Tutorial)__
+  * __[Building a Downrange Rocket](Building-a-Downrange-Rocket)__
+
 * __[Early Orbital Rocket Tutorial](Early-Orbital-Rocket-Tutorial)__
 * __[A Primer on Ascent](https://github.com/KSP-RO/RP-0/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You)__
 * __[The How-To Guide](https://github.com/KSP-RO/RP-0/wiki/How-To-Guides#how-to)__
