@@ -113,11 +113,11 @@ Under "markers," click DCoM. Consider clicking ACoM (Average Center of Mass) if 
 
 ![](https://i.imgur.com/jyDa7qw.png)
 
-Notice how far down the CoM moves as the rocket burns fuel? This is because early engines like the A-4 are very heavy. This makes the rocket unstable, especially high in the atmosphere after the engines turn off. Remember how the V-2 came with a 1000kg warhead? Now that it's not there, we have an unstable rocket. The real life V-2's used post war had stability issues as well.
+* **Dry Center of Mass:** Early engines like the A-4 are very heavy. Notice how far down the CoM moves as the rocket burns fuel? This makes the rocket unstable, especially high in the atmosphere after the engines turn off. Remember how the V-2 came with a 1000kg warhead? Now that it's not there, we have an unstable rocket. The real life V-2's used post war had stability issues as well.
 
 To fix this, we need to add some of that mass back. It may seem to go against everything you know about rocket design to add extra mass that "does nothing," but keep in mind the V-2 was designed assuming a 1000kg mass would be there. We don't need to add all of that back to regain stability, so how about we add 500kg?
 
-To do this we add a resource called "leadballast." Open up the avionics since it's functioning as our nose (and that's where the warhead was,) open up the Tank UI again and scroll down to leadballast. It will default to use the rest of the internal space, but that's **FAR** too much lead. We only need 43 liters to get our 500kg. Note that lead ballast **DOES NOT** appear as a resource like EC and Sounding Payload. If you pay careful attention to the wet mass of the avionics, you can see that the mass is there.
+* **Lead Ballast:** Open up the avionics since it's functioning as our nose (and that's where the warhead was,) open up the Tank UI and scroll down to leadballast and add it. It will default to use the rest of the internal space, but that's **FAR** too much lead. We only need 43 liters to get our 500kg. Note that lead ballast **DOES NOT** appear as a resource like EC and Sounding Payload. If you pay careful attention to the wet mass of the avionics, you can see that the mass is there.
 
 Adding ballast is undesirable in rocket design, but it is what it is. Sometimes sacrifices are made for balance. Since it's not a resource with a "fuel bar" like everything else in KSP, make sure you remember you put it there when modifying this design for future contracts. You can confirm it's status of existence by opening up the Tank UI in the avionics and scrolling to the bottom and seeing if any is installed.
 
