@@ -1,6 +1,20 @@
-## §5: Building a V-2
+# Introduction
 
-This rocket is much larger, but we can use the same design process as the Aerobee which will get us most of the way there. First, let's review the construction of a V-2:
+A downrange rocket is a sub-orbital rocket that can complete Downrange Distance LV Development, Low Space Film Return, and Advanced Biological Suborbital Experiment contracts. It is much larger and more expensive than a sounding rocket, but the concepts to building it are similar.
+
+## Contents
+
+* 1: [Basic Design](#1-basic-design)
+* 2: [Engine and Fairing](#2-engine-and-fairing)
+* 3: [Near Earth Avionics](#3-near-earth-avionics)
+* 4: [Fins with an Engine Fairing](#4-fins-with-an-engine-fairing)
+* 5: [Dry Center of Mass and RCS Build Aid](#5-dry-center-of-mass-and-rcs-build-aid)
+* 6: [Flying a Downrange Rocket With Mechjeb](#6-flying-a-downrange-rocket-with-mechjeb)
+* 7: [Diagnosing the Flight](#7-diagnosing-the-flight)
+
+## 1: Basic Design
+
+Like we did with the sounding rocket, lets look for a real life example to inspire our downrange rocket. Testing was done on captured V-2 rockets, so that makes an excellent example.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/7/79/Esquema_de_la_V-2.jpg)
 
@@ -10,8 +24,6 @@ Below the avionics is the fuel tank(s), and below that is the engine. The V-2 ha
 
 V-2's were known for their instability, so this is probably the biggest problem you need to solve with this rocket. Now that the warhead has been removed, it's only going to be worse. More on that later, let's go to the VAB!
 
-### Basic Design
-
 We're going to put this together in a similar way to the Aerobee, but let's start a new rocket. Like before start with avionics, but don't worry about configuring it for now. Put a fuel tank underneath. In the payload tab, find the boat-tail adapter, press S twice to flip it upside down, then attach it to the fuel tank.
 
 You have a choice between the A-4 and the RD-100 engines. They're similar, so choose what you like. If you're doing an American play through, pick the A-4. If you're doing Soviet or otherwise don't care, the RD-100 is probably the better choice. Attach your choice on the node directly next to the fairing base (not the floating node.)
@@ -20,7 +32,7 @@ You should have something like this:
 
 ![](https://i.imgur.com/tFI1ac1.png)
 
-### Engine and Fairing
+## 2: Engine and Fairing
 
 Now that we have the basic components, let's build upwards. Click through the engine's windows to figure out what it needs to operate:
 
@@ -51,7 +63,7 @@ Now that we know the width of the fairing, we know how big to make the fuel tank
 
 ![](https://i.imgur.com/OMpzl4Z.png)
 
-### Near Earth Avionics
+## 3: Near Earth Avionics
 
 Time for the avionics. Like the Aerobee, this will function as our nose cone, so let's make it nose cone-shaped. Select "smooth cone," set the top to 0 and the bottom to 1.5m. How long to make it is up to you. The V-2 is a much more powerful rocket, and isn't as sensitive to optimization like the Aerobee is, so we don't need a nose that is 5 times longer than it is wide. How about 3 times? That means a nose that is 4.5m long.
 
@@ -77,7 +89,7 @@ We should have a pretty nice rocket shape now:
 
 ![](https://i.imgur.com/L04GMIJ.png)
 
-### Fins with an Engine Fairing
+## 4: Fins with an Engine Fairing
 
 Now it's time for the fins. Select "Procedural Wing Early" and put 4 in symmetry somewhere near the bottom of the tank. Note that you cannot attach fins directly to a fairing, but don't worry we will fix that in a bit. Hover over the wing's main body and press J to modify them. Let's make a rough shape first, position them, and then fine tune. Set the length to 1.25m, width (root) to 1.5m, width (tip) to 0.05m, and thickness at root and tip to 0.100.  (Remember that FAR doesn't like 0's.)
 
@@ -93,7 +105,7 @@ Now that it's positioned, let's make it the final shape. Extend the width (root)
 
 ![](https://i.imgur.com/jYbOhkK.png)
 
-### Dry Center of Mass and RCS Build Aid
+## 5: Dry Center of Mass and RCS Build Aid
 
 Enable the CoM and CoL indicators. There's an additional indicator that can help us, the Dry Center of Mass (DCoM.) This is not a stock KSP feature, but we can use RCS Build Aid for this. Click its icon on the toolbar. It looks like a circle arrow.
 
@@ -119,7 +131,7 @@ With that, the V-2 is complete! Let's save and sim it!
 
 ![](https://i.imgur.com/cQYJtqj.png)
 
-### Flying a Downrange Rocket With Mechjeb
+## 6: Flying a Downrange Rocket With Mechjeb
 
 _Note: There are many ways to fly suborbital rockets. This is simply the way I do it. Some use Smart A.S.S. while others fly by hand. Experiment and find what works best for you._
 
@@ -145,7 +157,7 @@ In review, to launch the rocket, we enable mechjeb and press spacebar. Mechjeb w
 
 Let's launch the rocket and see what happens, paying close attention to the nav ball and prograde markers. You might have to launch several times to figure out how this works, and to get the numbers dialed in. Every time you launch, make sure the AoA limit is set to 5. It's easy to forget you set it to 0 on a previous launch!
 
-### Diagnosing the Flight
+## 7: Diagnosing the Flight
 
 ![](https://i.imgur.com/jN3Yk23.png)
 
