@@ -11,6 +11,8 @@ A downrange rocket is a sub-orbital rocket that can potentially complete either 
 * 5: [Dry Center of Mass and RCS Build Aid](#5-dry-center-of-mass-and-rcs-build-aid)
 * 6: [Flying a Downrange Rocket With Mechjeb](#6-flying-a-downrange-rocket-with-mechjeb)
 * 7: [Diagnosing the Flight](#7-diagnosing-the-flight)
+* 8: [Buying KCT Points](#8-buying-kct-points)
+* 9: [What Comes Next](#9-what-comes-next)
 
 ## 1: Basic Design
 
@@ -180,3 +182,47 @@ When you've figured out the right flight profile, it's important to write these 
 * **AoA limit when at 55 degrees pitch**
 
 Since the downrange performance significantly exceeded the contract, it could probably do a more difficult contract in the future, but that's for a different sim! When you've got the rocket how you want, it's time to tool it. For me, it was about 24k funds. That's quite the sticker shock compared to the Aerobee! The majority of this cost (15.4k) is for the avionics alone, so you can see why I stressed only tooling it once. After tooling, click the launch button to put it in the KCT queue. Unlock any parts it asks for.
+
+## 8: Buying KCT Points
+
+This V-2 is going to take about 245 days to build. That's a lot longer than the Aerobee's 70! Your numbers and dates might a little different than the tutorial's, but don't worry about matching it exactly. As long as it's close-ish, it's fine.
+
+![](https://i.imgur.com/Av82VpW.png)
+
+We have about 71k funds sitting in the bank from the contracts completed by the Aerobees we launched earlier. We can use that money to buy KCT points and invest in our space program to speed up the pace! In the KCT window, click the "upgrades" tab. Here we can buy more points at the cost of 20k each. How many points should we buy?
+
+In RP-1, money that's sitting in the bank is doing nothing to help your space program. Thus, it's best to make use of anything you have, to a point. Obviously we don't want to go bankrupt. It takes experience to learn how much you need to keep in reserve. As a new player, if you mess up and are about to go bankrupt, there is no dishonor in opening the cheat menu with alt-f12 and giving yourself some funds to keep the career going. Just remember your error for the next career!
+
+* **Expensive Investments:** This can include new part unlocks, tooling a new rocket, and KSC facility upgrades. When considering how low of a funds reserve to have, we need to think of any big ticket items we might need to pay for in the near future.
+
+In the very beginning of the game you don't have very many expensive things to pay for, and luckily, we already paid for tooling our new downrange rocket. Building more of them will be much cheaper than the tooling. It should be safe to buy as many KCT points as we can (3) for the cost of 60k funds, leaving us 11k in reserve. We can build many V-2s for 11k, so if the next rocket fails we can build more. If we still need some money, we can accept a second contract for some advance funds.
+
+You have the option to put your points in either the VAB (to make rockets build faster) or in R&D (to make tech research faster.) What you choose is up to you, there is no wrong answer. Put the points in what you think is going too slow. If both are equally "too slow," split the points between them.
+
+* **VAB to R&D Ratio:** This is the investment balance between the two that a player uses at any given time in a career. 1:2 seems most common. What this means is if you have 20 points in the VAB, you have 40 in R&D. This ratio will move a space program forwards at a fast pace. However, as a new player you might think it *too fast.* If so, consider a 1:1 or 1:1.5 ratio. This tutorial will go with a 1:1 ratio.
+
+The VAB to R&D ratio isn't everything. Currently the tutorial career has about 70 days remaining before Post-War Rocketry Testing is complete, which isn't too bad.
+
+![](https://i.imgur.com/1fOa8Y7.png)
+
+It's probably better to put all the points into the VAB for now, to get that 245 day build time down on our V-2. A lot of players like to jump start their space program with some VAB points before putting any into R&D. 10-20 points is a good range. So the points plan is, put 10-20 points into the VAB only, and when rockets seem like they're building nice and fast, put points into R&D only to get the ratio up to 1:1, then go from there.
+
+![](https://i.imgur.com/g7m88Fq.png)
+
+After putting the 3 points into the VAB (for a total of 4) the build time of the V-2 has been reduced to 168 days! That's **much** more tolerable.
+
+![](https://i.imgur.com/67JXMa8.png)
+
+Warp time as required to build the rocket. While building the V-2, research on those new engines finished. It's a good idea to always review what you unlocked as it happens, so you don't forget the new parts you now have. Here we have engine upgrades for both our Aerobee and V-2 rockets! It won't do anything to help the rocket currently under construction, but the next rocket we build can be upgraded!
+
+## 9: What Comes Next
+
+When the rocket is complete, roll it on to the pad. Consider warping to the morning if it's night time so you can see what is going on, which was the case for the tutorial. Carefully review the rocket and its mechjeb settings, then launch! I like to keep some windows open to monitor things. For example, keeping the avionics PAW open allows you to see the status of the experiments and the remaining EC.
+
+![](https://i.imgur.com/Y4JLbMR.png)
+
+The launch went perfectly, except that it was uncomfortably close to the 140km minimum altitude, but it completed the contract. The launch profile should be adjusted for the next launch so there's more margin! If your launch failed, such as having an in-flight engine failure, just put another rocket on the assembly line. You may want to use this opportunity to apply an engine upgrade, if you can afford it!
+
+Before we upgrade our Aerobee and V-2, lets go to Mission Control and pick our next contract, so that we have a mission goal to work towards. To find out what you can and cannot do with your current tech, you'll need to sim some rockets. If you accept a contract you find you cannot do, no harm in declining it so you can pick something else. (Be warned that some contracts cannot be declined once accepted.) Our new engine upgrades open up some contracts, so lets accept "Reach A Suborbital Trajectory and Return." This requires we reach 140km and *return safely.* This is a perfect contract to upgrade our Aerobee for! 
+
+From here on the tutorial will no longer guide you on exactly what contract to pick, as our paths will likely diverge. Part of the experience of RP-1 (and KSP) is making your own decisions, and learning from your mistakes. There is no "perfect path" through RP-1. At the start you can have up to 2 contracts open at once, so feel free to accept a second contract if you'd like to multi task and earn some extra money from the advance. The next section of the tutorial will discuss how to modify our Aerobee for the contract we just accepted, as well as the others you might find yourself building.
