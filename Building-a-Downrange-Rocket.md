@@ -177,14 +177,14 @@ This rocket got to 145km altitude and 425km downrange. The contract the tutorial
 
 * **Adjusting The Ascent:** If you need to make a big change to the flight profile, you can change the turn shape. If you didn't reach 140km of altitude, make the turn shape higher. If you didn't reach your downrange target, make it lower. If you are unable to hit both targets, your rocket's performance is insufficient. You can also adjust it in a more subtle way by changing the flight path angle. Experiment with the settings to find out how they work. You'll find **many** combination of settings that work, so find what works best for you.
 
-When you've figured out the right flight profile, it's important to write these numbers down somewhere. Mechjeb has a habit of changing settings between launches, not to mention that different launches might require different settings! For this rocket (and contract,) I'm going to write down:
+When you've figured out the right flight profile, it's important to write these numbers down somewhere. Mechjeb has a habit of changing settings between launches, not to mention that different launches might require different settings! For this rocket (and contract,) the relevant info is:
 
 * **Turn start is 0 m/s**
 * **Flight path angle is 20**
 * **Turn shape is 35%**
 * **Took 315 sounding payload 425km downrange**
 
-Since the downrange performance significantly exceeded the contract, it could probably do a more difficult contract in the future. It can be useful to write down the performance of any rocket so at a glance you'll know what it's capabilities are, rather than having to sim it first to find out.
+Since the downrange performance significantly exceeded the contract, it could probably do a more difficult contract in the future. It can be useful to write down the performance of any rocket so at a glance you'll know what its capabilities are, rather than having to sim it first to find out.
 
 When you've got the rocket how you want, it's time to tool it. For me, it was about 24k funds. That's quite the sticker shock compared to the Aerobee! The majority of this cost (15.4k) is for the avionics alone, so you can see why I stressed only tooling it once. After tooling, click the launch button to put it in the KCT queue. Unlock any parts it asks for.
 
