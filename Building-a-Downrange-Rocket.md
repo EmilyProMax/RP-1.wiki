@@ -175,9 +175,7 @@ After the engine shuts off, we need to make sure it's still stable. It should be
 
 This rocket got to 145km altitude and 425km downrange. The contract the tutorial accepted requires 140km altitude and 170km downrange. This completed it! Note that many of these early contracts have an element of randomness to it, so make sure your rocket can complete the contract you accepted.
 
-* **Adjusting The Ascent:** If you need to make a big change to the flight profile, you can change the turn shape. If you didn't reach 140km of altitude, make the turn shape higher. If you didn't reach your downrange target, make it lower. If your rocket is insufficient, it will be unable to hit both targets. You can also adjust it in a more subtle way by changing the flight path angle. Experiment with the settings to find out how they work. You'll find **many** combination of settings that work, so find what works best for you.
-
-![](https://i.imgur.com/JuPjW1T.png)
+* **Adjusting The Ascent:** If you need to make a big change to the flight profile, you can change the turn shape. If you didn't reach 140km of altitude, make the turn shape higher. If you didn't reach your downrange target, make it lower. If you are unable to hit both targets, your rocket's performance is insufficient. You can also adjust it in a more subtle way by changing the flight path angle. Experiment with the settings to find out how they work. You'll find **many** combination of settings that work, so find what works best for you.
 
 When you've figured out the right flight profile, it's important to write these numbers down somewhere. Mechjeb has a habit of changing settings between launches, not to mention that different launches might require different settings! For this rocket (and contract,) I'm going to write down:
 
