@@ -139,49 +139,56 @@ _Note: There are many ways to fly suborbital rockets. This is simply one way to 
 
 This is a fully-guided rocket, so there's more settings in mechjeb we need to set to automate it. Mechjeb isn't that great with suborbital rockets like this, so we will have to play with it a bit to get a nice, consistent launch profile.
 
-* **Basic Settings:** Make sure the mode is set to "Classic Ascent." Set orbit altitude to 1000km, or some other high number the rocket has no hope of reaching. This is just so mechjeb won't shut the engine off. Since we only have one ignition, this shutdown is permanent. Set the orbit inclination to "current." Set limit AoA to 5. What this does is limit how aggressively the rocket can steer. Enable autostage, with the delays and "stop at stage" at 0. This is so it stages on time and doesn't stop until it's used all stages.
+* **Basic Settings:** Make sure the mode is set to "Classic Ascent." Set orbit altitude to 1000km, or some other high number the rocket has no hope of reaching. Mechjeb will shut off the engine too early if the AP reaches this. Set the orbit inclination to "current." Enable autostage, with the delays and "stop at stage" at 0. This is so it automatically spools up the engine and releases the launch clamp.
 
-* **Ascent Path:** At the bottom, select "edit ascent path." This opens up the ascent path editor. We can fine tune the suborbital trajectory with this tool. Make sure "automatic altitude turn" is enabled. Use the velocity slider to select 27 m/s (or something close.) This sets the minimum speed before the rocket will start the gravity turn. Early rockets like this have a very high TWR (2.15 at launch in this case,) which is much higher than we would prefer. We need to mitigate that the best we can by tipping over **immediately.** Rockets with a more modest TWR would turn much more gradually.
+* **Ascent Path:** At the bottom, select "edit ascent path." This opens up the ascent path editor. We can fine tune the suborbital trajectory with this tool. Make sure "automatic altitude turn" is enabled. Drag the altitude and velocity sliders to the left. This sets the minimum speed before the rocket will start the gravity turn. Early rockets like this have a very high SLT (1.87 at launch in this case,) and can start their gravity turn immediately. Rockets with a lower SLT should have a higher start velocity.
 
-Leave "flight path angle" at 0 for now. This can be useful in adjusting the final trajectory upwards for orbital rockets that use classic ascent guidance. You won't use it much/at all, but it's there if you need it.
+If one of your control axis is pegged like this, then your start velocity is probably too high or too low.
 
-* **Turn Shape:** How aggressively the rocket will perform the gravity turn. For an orbital rocket you generally you want this as low as possible while not overheating or losing too much to drag. It means something different for a suborbital rocket; it decides the ballistic trajectory. By setting the number higher, you trade downrange distance for altitude, and vice versa by setting the number lower.
+![](https://i.imgur.com/VYurRXa.png)
 
-Let's set it to 30% for now. We will have to sim it to see how it works.
+* **Flight Path:** This can be useful in adjusting the final trajectory higher or lower, in a small way. Set to 20 for now. It's more relevant with orbital class rockets.
 
-* **Limit AoA:** This launch won't be entirely automated. We will need to help mechjeb a little. If we let the launch take it's course uninterrupted, it will not have an ideal flight path for our contract. We can modify that by, at some point in the flight, setting the "limit AoA" number to 0. This will prevent the rocket from doing any more steering, other than to stay on the prograde marker. It won't end the gravity turn, but it will give us some control on the final flight pitch at engine burnout. This pitch is an important thing we can do to control the downrange performance of our rocket. Additionally it helps stabilize the rocket for when the engine shuts off.
+* **Turn Shape:** How aggressively the rocket will perform the gravity turn. This is the main setting which will control what kind of flight path you get. For an orbital rocket you generally you want this as low as possible while not overheating or losing too much to drag. It means something different for a suborbital rocket; it decides the ballistic trajectory. By setting the number higher, it will turn slower, you will have a higher AP but lower downrange distance, and vice versa by setting the number lower.
 
-The most efficient pitch that maximizes the downrange distance of something on a ballistic trajectory is 45 degrees. On plantary scales, the ideal number is actually lower than 45 due to the curvature of the Earth. In general 35-45 degrees will produce similar results, so that's what we want the pitch at burnout to be. We can do this by setting the AoA limit to 0 at a certain point in the flight. What I like to do is pay attention to the rocket's current pitch, either through the mechjeb window or the nav ball itself. For this rocket, when it gets to 55 degrees, change the AoA limit in mechjeb to 0. The text should be green, showing the limit is in effect.
-
-* **Review of the Flight Plan:** To launch the rocket, we enable mechjeb and press spacebar. Mechjeb will handle flying the rocket. When the pitch gets to 55 degrees, change the AoA limit to 0. That's it! We can spend most of our time monitoring how the rocket is flying and taking notes for any changes to the next sim.
-
-Let's launch the rocket and see what happens, paying close attention to the nav ball and prograde markers. You might have to launch several times to figure out how this works, and to get the numbers dialed in. Every time you launch, make sure the AoA limit is set to 5. It's easy to forget you set it to 0 on a previous launch!
+Let's set it to 35% for now. We can sim a launch and see what happens, paying close attention to the nav ball and prograde markers. You might have to launch several times to figure out how this works, and to get the numbers dialed in.
 
 ## 7: Diagnosing the Flight
 
-![](https://i.imgur.com/jN3Yk23.png)
+![](https://i.imgur.com/7rCMVCh.png)
 
-Looking stable! Ideally after the engine shuts off, it should stay stable and not flip, which causes drag and reduces the downrange performance. It's okay to tip in the upper atmosphere (100km) where there isn't much drag.
+* **Take Notes:** It can be hard to remember the results of a flight, or changes a rocket might need, so take notes. For example, if one of the fins broke off, write this down to remind yourself to fix it back in the VAB.
 
-* **Monitoring Downrange Distance:** You can create a custom mechjeb window (or add it to an existing one,) look at the contract window if you have a downrange contract, or look at the flight recorder. Looking at the contract window is a pretty good idea here because we are testing to see if this rocket can complete the contract. Follow it through it's flight path and make note of how high and how far downrange it got.
+It can be useful to have any relevant windows open to monitor the rocket. To make sure it is gathering science and sending it back to KSC, you can pin open the avionics PAW. The EC needs to last until the end of the mission, which in this case is whenever it drops below 40km on the way down (thus no longer gathering science) or it is destroyed by aerodynamic forces. Also it can be useful to have the contracts list open, and watch to make sure you actually complete the contract. **NEVER** assume it will complete the contract, always make sure KSP checks it off. It's easy to miss something, and sometimes the contracts are a little obscure and don't complete the way you expect them too. When you have everything set, press space bar and let mechjeb do the rest of the work.
 
-My rocket got to 113km altitude and 421km downrange. This **did not** complete the contract, so this needs to be fixed. The contract requires 140km altitude and 170km downrange.
+![](https://i.imgur.com/tPsy4PU.png)
 
-* **Take Notes:** It can be hard to remember the results of a flight, or changes a rocket might need, so take notes. For example, if one of the fins broke off, write this down to remind yourself to fix it back in the VAB. Make sure it is gathering science and sending it back to KSC, and that the EC lasts until the end of the mission. In this case, it's when the rocket is destroyed, either from impact with terrain or from aerodynamic forces. You can use the "range safety" button in the avionics PAW to end the mission on demand with an explosion.
+Looking good so far. It's centered on the prograde marker, and none of the gimbal axis' are working very hard to keep the rocket stable.
 
-* **Adjusting The Ascent:** Since this rocket flew well, but had *far* more downrange than it needed, we can trade some of that for altitude to complete the contract. This is a fairly large change, so let's adjust the turn shape to 40%. You can also adjust it in a more subtle way by changing when you set the AoA limit to 0. If you wait longer to set the AoA to 0, it will pitch down more, and vice versa.
+![](https://i.imgur.com/eL32Uig.png)
 
-After the change, the rocket topped out at 146km altitude with 400km of downrange. This completed the contract! The turn shape could probably be a little higher than 40%, but this is good enough!
+After the engine shuts off, we need to make sure it's still stable. It should be flying *mostly* on the prograde, which it is. If it flips it will cause drag and reduce the downrange distance. It's okay to tip in the upper atmosphere (100km) where there isn't much drag.
+
+* **Monitoring Downrange Distance:** Looking at the contract window is a pretty good idea here because we are testing to see if this rocket can complete the contract. Alternatively you can create a custom mechjeb window, add downrange distance to an existing one, or look at the flight recorder.  Follow it through it's flight path and make note of how high and how far downrange it got.
+
+![](https://i.imgur.com/PcYNtpn.png)
+
+My rocket got to 145km altitude and 425km downrange. The contract the tutorial accepted requires 140km altitude and 170km downrange. This completed it! Note that many of these early contracts have an element of randomness to it, so make sure your rocket can complete the contract you accepted.
+
+* **Adjusting The Ascent:** If you need to make a big change to the flight profile, you can change the turn shape. If you didn't reach 140km of altitude, make the turn shape higher. If you didn't reach your downrange target, make it lower. If your rocket is insufficient, it will be unable to hit both targets. You can also adjust it in a more subtle way by changing the flight path angle. Experiment with the settings to find out how they work. You'll find **many** combination of settings that work, so find what works best for you.
 
 ![](https://i.imgur.com/JuPjW1T.png)
 
 When you've figured out the right flight profile, it's important to write these numbers down somewhere. Mechjeb has a habit of changing settings between launches, not to mention that different launches might require different settings! For this rocket (and contract,) I'm going to write down:
 
-* **Turn start is 27 m/s**
-* **Turn shape is 40%**
-* **AoA limit when at 55 degrees pitch**
+* **Turn start is 0 m/s**
+* **Flight path angle is 20**
+* **Turn shape is 35%**
+* **Took 315 sounding payload 425km downrange**
 
-Since the downrange performance significantly exceeded the contract, it could probably do a more difficult contract in the future, but that's for a different sim! When you've got the rocket how you want, it's time to tool it. For me, it was about 24k funds. That's quite the sticker shock compared to the Aerobee! The majority of this cost (15.4k) is for the avionics alone, so you can see why I stressed only tooling it once. After tooling, click the launch button to put it in the KCT queue. Unlock any parts it asks for.
+Since the downrange performance significantly exceeded the contract, it could probably do a more difficult contract in the future. It can be useful to write down the performance of any rocket so at a glance you'll know what it's capabilities are, rather than having to sim it first to find out.
+
+When you've got the rocket how you want, it's time to tool it. For me, it was about 24k funds. That's quite the sticker shock compared to the Aerobee! The majority of this cost (15.4k) is for the avionics alone, so you can see why I stressed only tooling it once. After tooling, click the launch button to put it in the KCT queue. Unlock any parts it asks for.
 
 ## 8: Buying KCT Points
 
@@ -217,12 +224,14 @@ Warp time as required to build the rocket. While building the V-2, research on t
 
 ## 9: What Comes Next
 
-When the rocket is complete, roll it on to the pad. Consider warping to the morning if it's night time so you can see what is going on, which was the case for the tutorial. Carefully review the rocket and its mechjeb settings, then launch! I like to keep some windows open to monitor things. For example, keeping the avionics PAW open allows you to see the status of the experiments and the remaining EC.
+When the rocket is complete, roll it on to the pad. Consider warping to the morning if it's night time so you can see what is going on, which was the case for the tutorial. Carefully review the rocket and its mechjeb settings, then launch! If you simmed it well, then there should be no surprises here. Just use the numbers you wrote down.
 
-![](https://i.imgur.com/Y4JLbMR.png)
+(The tutorial's launch went perfectly. It mirrored the above sim.)
 
-The launch went perfectly, except that it was uncomfortably close to the 140km minimum altitude, but it completed the contract. The launch profile should be adjusted for the next launch so there's more margin! If your launch failed, such as having an in-flight engine failure, just put another rocket on the assembly line. You may want to use this opportunity to apply an engine upgrade, if you can afford it!
+If your launch failed, such as having an in-flight engine failure, just put another rocket on the assembly line. You may want to use this opportunity to apply an engine upgrade, if you can afford it!
 
 Before we upgrade our Aerobee and V-2, lets go to Mission Control and pick our next contract, so that we have a mission goal to work towards. To find out what you can and cannot do with your current tech, you'll need to sim some rockets. If you accept a contract you find you cannot do, no harm in declining it so you can pick something else. (Be warned that some contracts cannot be declined once accepted.) Our new engine upgrades open up some contracts, so lets accept "Reach A Suborbital Trajectory and Return." This requires we reach 140km and *return safely.* This is a perfect contract to upgrade our Aerobee for! 
+
+![](https://i.imgur.com/stQB1p7.png)
 
 From here on the tutorial will no longer guide you on exactly what contract to pick, as our paths will likely diverge. Part of the experience of RP-1 (and KSP) is making your own decisions, and learning from your mistakes. There is no "perfect path" through RP-1. At the start you can have up to 2 contracts open at once, so feel free to accept a second contract if you'd like to multi task and earn some extra money from the advance. The next section of the tutorial will discuss how to modify our Aerobee for the contract we just accepted, as well as the others you might find yourself building.
