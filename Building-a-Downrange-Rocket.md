@@ -149,9 +149,9 @@ If one of your control axis is pegged like this, then your start velocity is pro
 
 * **Flight Path:** This can be useful in adjusting the final trajectory higher or lower, in a small way. Set to 20 for now. It's more relevant with orbital class rockets.
 
-* **Turn Shape:** How aggressively the rocket will perform the gravity turn. This is the main setting which will control what kind of flight path you get. For an orbital rocket you generally you want this as low as possible while not overheating or losing too much to drag. It means something different for a suborbital rocket; it decides the ballistic trajectory. By setting the number higher, it will turn slower, you will have a higher AP but lower downrange distance, and vice versa by setting the number lower.
+* **Turn Shape:** How aggressively the rocket will perform the gravity turn. This is the main setting which will control what kind of flight path you get. For an orbital rocket you generally you want this as low as possible while not overheating or losing too much to drag. It means something different for a suborbital rocket; it decides the ballistic trajectory. Let's set it to 35% for now.
 
-Let's set it to 35% for now. We can sim a launch and see what happens, paying close attention to the nav ball and prograde markers. You might have to launch several times to figure out how this works, and to get the numbers dialed in.
+The most efficient pitch that maximizes the downrange distance of something on a ballistic trajectory is 45 degrees. On planetary scales, the ideal number is actually lower than 45 due to the curvature of the Earth. In general 35-45 degrees will produce similar results. That said, we have a minimum altitude of 140km to reach in order to complete the contract, which may require sacrificing some downrange distance. You might have to launch several times to get the numbers dialed in.
 
 ## 7: Diagnosing the Flight
 
@@ -163,7 +163,7 @@ It can be useful to have any relevant windows open to monitor the rocket. To mak
 
 ![](https://i.imgur.com/tPsy4PU.png)
 
-Looking good so far. It's centered on the prograde marker, and none of the gimbal axis' are working very hard to keep the rocket stable.
+Looking good so far. The best thing to monitor is the nav ball. It's centered on the prograde marker, and none of the gimbal axis' are working very hard to keep the rocket stable.
 
 ![](https://i.imgur.com/eL32Uig.png)
 
