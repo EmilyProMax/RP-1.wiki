@@ -1,6 +1,6 @@
 # Introduction
 
-A sounding rocket is a sub-orbital rocket that can potentially complete the Altitude Sounding Rocket, Reach a Suborbital Trajectory & Return, or Low Space Biological Experimentation contracts. It's small and cheap, making it a great rocket to complete contracts with.
+A sounding rocket is a sub-orbital rocket that can potentially complete the First Launch, Karman Line, Altitude Sounding Rocket, Reach a Suborbital Trajectory & Return, or Low Space Biological Experimentation contracts. It's small and cheap, making it a great rocket to complete contracts with.
 
 ## Contents
 
