@@ -55,7 +55,7 @@ Prior to going up in a craft, each crew member must complete a one-time proficie
 
 ### KSC Facility Upgrades
 
-KSC upgrades are more extensive in RP-1.  There are seven levels of the R&D Complex, and upgrades get expensive quickly.  There are five levels of Tracking Station, and the first upgrade only lets you see orbit lines; it takes two upgrades to access maneuver nodes.  There are also seven levels of launch pads, and it's possible – and a good idea – to build a number of launch pads in different sizes.  (Launch pads are taken out of service for refurbishment after each launch, and are not available for use while they're being upgraded to a larger size.)  Upgrades to the VAB or SPH will not only increase the speed at which craft are built, but will open up additional production lines so you can build multiple craft simultaneously.  Lastly the strategic nature of the administration building is disabled.
+KSC upgrades are more extensive in RP-1.  There are seven levels of the R&D Complex, and upgrades get expensive quickly.  There are five levels of Tracking Station, and the first upgrade only lets you see orbit lines; it takes two upgrades to access maneuver nodes.  There are also seven levels of launch pads, and it's possible – and a good idea – to build a number of launch pads in different sizes.  (Launch pads are taken out of service for refurbishment after each launch and smaller launch pads cannot handle larger rockets)  Upgrades to the VAB or SPH will not only increase the speed at which craft are built, but will open up additional production lines so you can build multiple craft simultaneously.  Lastly the strategic nature of the administration building is disabled.
 
 ### Tooling    
 
