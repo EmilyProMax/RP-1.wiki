@@ -70,6 +70,7 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * WASD Editor Camera - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
 * Waypoint Manager - Display waypoints in flight and create custom waypoints.
 * Wernher Checklist Continued - adds a checklist to the VAB that detects if certain parts are on your vessel and also adds a pre-flight checklist that you can access while on the pad and in flight. It helps you remember to add certain parts to your vessel such as solar panels, RCS, parachutes, and other parts before you launch and having to revert or scrub a launch. The RP1 config can check for example, if you have enough payload on your spacecraft for the contract you're aiming to do. The RP1 config is configured to work with RA,RT, and ROKerbalism. Download the mod through CKAN or from the forum page and install the RP1 config from the release or master branch from [here](https://github.com/RurouniDonut/KSP-RP1-Werner-Checklist-Config). 
+* BetterTimeWarp - Adds the ability to reconfigure normal and physical time warp rates, allowing it to be adapted to RSS scale.
 
 ## §6: The Blacklist: Mods to Avoid
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
