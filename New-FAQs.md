@@ -266,9 +266,6 @@ Bigger pads have bigger overhead for setup and cleanup after a launch, and thus 
 ### Why can't I put any astronauts in a capsule?
 Make sure you've trained them first. You'll need to do proficiency training first (can take a **very** long time, but never expires) and then mission training before each flight. Some very early parts like the first plane cockpits do not require training.
 
-### What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?
-That's Waypoint Manager. It's not compatible with Principia. Removing it will get rid of the spam and likely bump up your FPS a good deal too.
-
 ### Why does KSP freeze and/or crash when I try to reroot parts in the VAB?
 Never reroot radially attached procedural parts!
 
@@ -287,7 +284,10 @@ After a script ends, it resets the throttle to whatever it was originally. If yo
 
 This is described in the comment at the bottom of [this example script](https://ksp-kos.github.io/KOS_DOC/tutorials/quickstart.html#step-3-make-the-script-actually-do-something) from the kOS wiki (which is also linked in our sidebar).
 
-### RealAntennas: Why does my electric charge goes down so fast?
-If you came from RemoteTech, you probably have CommNet still off. You must enable CommNet in the game settings, then save and load the save you've just created. Don't forget to read the RA wiki--it's linked on the sidebar.  
+### Real Antennas: Why does my electric charge goes down so fast?
+If you came from RemoteTech, you probably have CommNet still off. You must enable CommNet in the game settings, then save and load the save you've just created. Don't forget to read the RA wiki--it's linked on the sidebar.
+
+### Waypoint Manager: Why do I have so many waypoints on the sun?
+This is a strange bug that is consistently present with waypoint manager and RSS. Luckily, it's pretty harmless, so you just need to close the "Sun" tab and you won't be bombarded by the waypoints. You won't need to put any waypoints on the sun anyway.
 
 _Got more questions? Head over the [RP-1 discord server](https://discord.gg/F9xNZFY) and ask them there._
