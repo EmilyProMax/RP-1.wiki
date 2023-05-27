@@ -56,7 +56,7 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Near Future Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds antennas and other probe parts, including some extremely large folding antennas.
 * [Near Future Solar](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds large solar panels, and ROSolar will use its models if it is present.
 * [Shuttle Orbiter Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-111-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v116/) - A high quality (but stockalike) Space Shuttle mod from benjee10
-* [Space Shuttle System](https://forum.kerbalspaceprogram.com/index.php?/topic/132975-122-space-shuttle-system-new-release-26012017/) *Requires Manual Install* - A high quality, photorealistic Space Shuttle Mod from DECQ. Outdated, but still works fine on KSP 1.12.3
+* [Space Shuttle System](https://forum.kerbalspaceprogram.com/index.php?/topic/132975-122-space-shuttle-system-new-release-26012017/), *Requires Manual Install* - A high quality, photorealistic Space Shuttle Mod from DECQ. Outdated, but still works fine on KSP 1.12.3
 * [Buran Energia Mod](https://forum.kerbalspaceprogram.com/index.php?/topic/199703-18-112x-buran-energia-fully-usable-21-rssro-compatible/) - A high quality, photorealistic Buran and Energia mod from DECQ and Alcentar.
 * [Soviet Spacecraft](https://forum.kerbalspaceprogram.com/index.php?/topic/133579-18x-112x-soviet-spacecraft-soyuzvostokvoskhodloklkparom-8-26-21/) - Contains most Soviet spacecraft, including Vostok, Voskhod, Soyuz 7k-OK, LOK, and T, and TKS/VA.
 * [Salyut Stations](https://forum.kerbalspaceprogram.com/index.php?/topic/79732-18x-112x-salyut-stations-salyutalmaz-8-26-21/) - Contains parts for Soviet Salyut/Almaz stations.
@@ -78,7 +78,7 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
 
 * RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
-* SCANsat - The SCANsat v20.x consumes an extreme amount of memory when used with RSS (Often in excess of 32 GB). If you are using SCANsat, you should disable visual maps by going to the Gamedata/SCANsat/PluginData/Settings.cfg and setting `VisibleMapsActive` to `false`, which will help reduce memory usage.
+* SCANsat - SCANsat v20.x consumes an extreme amount of memory when used with RSS (Often in excess of 32 GB). If you are using SCANsat, you should disable visual maps by going to the Gamedata/SCANsat/PluginData/Settings.cfg and setting `VisibleMapsActive` to `false`, which will help reduce memory usage.
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
 * Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
