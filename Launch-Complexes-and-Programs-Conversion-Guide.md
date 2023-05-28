@@ -5,8 +5,9 @@
 This page is intended to outline the differences between an old RP-1 career and the developmental programs and launch complexes (P&LC/PLC) career. Launch complexes replace the old pad system to tie together vehicle construction and integration with pads. Programs replaces the old contract system with a pseudo-budget system.
 
 # Launch Complexes
-* Instead of having a single monolithic VAB capable of building any rocket you like, you must build a LC to build, integrate, and launch a specific launch vehicle (LV). You can build additional pads for an LC, but those pads cannot be used by another LC.
+* Instead of having a single monolithic VAB capable of building any rocket you like, you must create an LC to build, integrate, and launch a specific launch vehicle (LV). You can build additional pads for an LC, but those pads cannot be used by another LC.
 * Currently mass is used as a proxy for LV detection. A LC allows for a range of variation to accommodate modest changes in LV configuration.
+* Each LC will also have limited dimensions and will only have the ground support equipment for certain propellants. These will be auto-selected based on the rocket you design the LC around, and can also be expanded later without too much cost.
 * A LC can be modified from its original design to accommodate larger or smaller LVs, but only by so much. You should not expect to convert a 20t LC into a 500t complex. Instead, you will have to build a new complex.
 * The upgrade point system is gone. Build rates and research times are now tied to staffing individual LCs and the R&D center with engineers and researchers. There is a significant salary cost associated with staffing (400 funds/worker year) in addition to an upfront hiring cost. When an LC is idle, however, its engineers cost only 100/yr each.
 * You can fire engineers and researchers to reduce your upkeep
@@ -25,4 +26,11 @@ This page is intended to outline the differences between an old RP-1 career and 
 * A program unlocks a specific group of related contracts that include optional contracts that reward reputation and confidence, and contracts whose completion is required to complete the program and reward only reputation.
 * Completing a program early will lose some of the potential income, but will yield bonus reputation and let you take a new program.
 * Programs can be accepted at three speeds: Slow, Normal, or Fast. Normal and Fast cost confidence to unlock, but offer faster access to funds (at the cost of shorter deadlines).
-* Confidence is gained 5:1 from reputation gained from optional contracts, and 2:1 from science gained.
+* Confidence is gained 5:1 from reputation gained from early optional contracts, and 2:1 from science gained. Later-game contracts will have lower reputation-to-confidence ratios.
+
+# Leaders
+* You can also appoint various leaders to run parts of your space program. New categories of leaders will unlock as you progress. 
+* Leaders will offer various bonuses and costs. Try and pick them around what you have planned for your space program.
+* Leaders can be removed at the cost of reputation, but this cost will go down over time.
+* After 10 years, leaders will retire.
+* Sometimes it's okay to not have a leader selected for some departments if none have benefits that seem useful to you/
