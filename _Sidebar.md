@@ -16,6 +16,7 @@
 <!--* [Proper Care and Feeding of Your Install](Proper-Care-and-Feeding-of-Your-Install) -- Line commented out until people decide on what they what to do with this page.-->
 
 ### Getting Started
+* __[Conversion Guide for Programs and Launch Complexes](https://github.com/KSP-RO/RP-0/wiki/Launch-Complexes-and-Programs-Conversion-Guide)__
 * __[FAQs](New-FAQs)__
 * __[First Rocket & Early Career Tutorial](First-Rocket-&-Early-Career-Tutorial)__
   * __[Building a Sounding Rocket](Building-a-Sounding-Rocket)__
