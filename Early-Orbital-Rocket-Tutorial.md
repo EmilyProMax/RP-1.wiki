@@ -2,7 +2,7 @@ _Note: This tutorial was largely written by Norcalplanner in March 2021 based on
 
 ## Introduction
 
-After you've completed the 3000 km downrange contract, the next big step is to launch a satellite into orbit.  To demonstrate one way of accomplishing this important milestone, this tutorial will show you how to build an analog of a early American rocket, the Thor-Able.  Please note that this is simply one way of progressing in an RP-1 career.  There are many paths to success!
+After you've completed your sounding rocket development, the next big step is to launch a satellite into orbit.  To demonstrate one way of accomplishing this important milestone, this tutorial will show you how to build an analog of a early American rocket, the Thor-Able.  Please note that this is simply one way of progressing in an RP-1 career.  There are many paths to success!
 
 ![](https://i.imgur.com/3IAM1CU.png)
 _Figure 1 - The Completed Thor-Able Analog_
