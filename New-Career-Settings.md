@@ -13,13 +13,10 @@ _Note: If you're a veteran of RP-0 or older versions of RP-1, this new version w
 
 ## Start The Career
 
-Accept the settings, select an appropriate flag and career name, and then start. Once you're in the space center scene, there will be a number of popup windows.  Choose the RP-1 preset in Kerbal Construction Time, then close that window.  Read and then dismiss the note about the retirement dates of your starting astronauts.  
+Accept the settings, select an appropriate flag and career name, and then start. Once you're in the space center scene, there will be a big popup window to guide you through your space center setup
 
-## Choose and Setup your Desired Space Center ##
-**Important.  If you skip this step you will be unable to build vehicles properly, and may have no choice but to start a new game.**
-When you first start RP-1 you have essentially zero infrastructure for constructing rockets.  Even the simplest sounding rocket will take you something like 100 years to complete.  So before you do anything else, you need to pick your starting space center.  By default, this is Kennedy Space Center in Florida.  If you would like to start somewhere else, open the tracking center and select the correct location.
-
-Next, open the KCT window, go to Upgrades, then VAB, and **put at least one upgrade point** into the VAB.
+## Select the location of your Space Center ##
+By default, this is Kennedy Space Center in Florida.  If you would like to start somewhere else, open the tracking center and select your preferred location. Kourou and the Satish Dhawan Space Center are the two easiest options, as they have the lowest inclination. Higher inclinations will make the Moon and geostationary orbit harder to reach, especially with Principia, but with some extra delta-v and by using the Lunar Transfer Planner mod you can make it work from any launch site.
 
 ## Parting Notes
 Familiarize yourself briefly with the various App icons, particularly the ones for KCT and for RP-1.  Much of the management of your space program will be through the windows accessed by these two icons.
