@@ -33,4 +33,14 @@ This page is intended to outline the differences between an old RP-1 career and 
 * Leaders will offer various bonuses and costs. Try and pick them around what you have planned for your space program.
 * Leaders can be removed at the cost of reputation, but this cost will go down over time.
 * After 10 years, leaders will retire.
-* Sometimes it's okay to not have a leader selected for some departments if none have benefits that seem useful to you/
+* Sometimes it's okay to not have a leader selected for some departments if none have benefits that seem useful to you.
+
+# Misc
+* Minimum fairing density is now tied to your materials science research.
+* After 3000 km downrange, there's a new contract for 4500 km downrange that also requires you carry some sounding payload.
+* You can no longer double-dip with sounding contracts, except for the first launch and Karman line contracts, which can be completed simultaneously.
+* There are some newspapers that will pop up after completing certain milestones, though the late-game ones have not yet been written.
+* There are new contracts to prove to the public that your rockets are reliable enough to carry crew. Look for them in the crewed orbit program.
+* The crewed supersonic science requires a speed of at least 450 m/s
+* You start with two science points
+* The very first nodes in the tree are slightly more expensive, while the early crewed era stuff is slightly cheaper.
