@@ -30,4 +30,4 @@ Many significant technological advances are either contained within or gated beh
 
 ### Upper middle nodes contain some gems
 
-The nodes in between the capsules and the orbital rocketry lines contain some critical technologies, including heat shields, docking ports, landing legs, and various upgrades to RCS and thruster technology.  Your space program will shift into a higher gear once hypergolic bi-propellants (e.g., Aerozine-50 and NTO) become available.  And you won't be offered a manned orbital contract until you unlock heat shields in the first EDL (Entry, Descent and Landing) node.
+The nodes in between the capsules and the orbital rocketry lines contain some critical technologies, including heat shields, docking ports, landing legs, and various upgrades to RCS and thruster technology.  Your space program will shift into a higher gear once hypergolic bi-propellants (e.g., Aerozine-50 and NTO) become available.  And crewed orbit contracts won't be available until you unlock heat shields in the first EDL (Entry, Descent and Landing) node.
