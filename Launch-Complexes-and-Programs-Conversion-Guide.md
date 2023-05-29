@@ -41,6 +41,7 @@ This page is intended to outline the differences between an old RP-1 career and 
 * You can no longer double-dip with sounding contracts, except for the first launch and Karman line contracts, which can be completed simultaneously.
 * There are some newspapers that will pop up after completing certain milestones, though the late-game ones have not yet been written.
 * There are new contracts to prove to the public that your rockets are reliable enough to carry crew. Look for them in the crewed orbit program.
-* The crewed supersonic science requires a speed of at least 450 m/s
-* You start with two science points
+* The crewed supersonic science requires a speed of at least 450 m/s.
+* You start with two science points.
 * The very first nodes in the tree are slightly more expensive, while the early crewed era stuff is slightly cheaper.
+* You will get a subsidy for buying part unlocks based on the amount you've spent paying your scientific team to do the research. This is per-node. It will inherit from parent nodes, and you can see how much is available in the R&D building.
