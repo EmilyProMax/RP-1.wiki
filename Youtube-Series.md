@@ -1,3 +1,7 @@
+# This page is still yet to be updated for [Programs and Launch Complexes](https://github.com/KSP-RO/RP-0/wiki/Launch-Complexes-and-Programs-Conversion-Guide). 
+Go there to figure out the differences and learn to play. Rockets from pre-PLC guides will probably work, while advice on the financial side of your space program will probably be wrong.
+
+
 The following page compiles useful Youtube resources for learning RP-1. As the links are to locations external of this wiki, they may break and become outdated. Without further ado:
 
 ### ↱ [Justin Bright's RP-1 Career](https://www.youtube.com/playlist?list=PLNDuU-8x2SmxAsmDO44ex66Av58qiuZZB)
