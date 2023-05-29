@@ -4,9 +4,9 @@ Once you've invested some KCT upgrade points in your R&D rate, and you've earned
 
 ![](https://imgur.com/kVmgRbX.png) 
 
-### Supersonic Plane Development and Post-War Rocketry Testing should probably come first
+### It's hard to go wrong when selecting the first few nodes to research. 
 
-While the order is up to you, these two nodes should be some of the first ones you unlock.  Supersonic Plane Development is mainly about one part – the X-1 cockpit.  This is the first crewed part which will let your astronauts survive above 16 km altitude, ~~and can even be used (some might say abused) for brief suborbital hops~~.  The contracts and milestone rewards for these types of flights pay well, and it will take time to unlock the part and train your astronauts.  Note that proficiency training can begin the moment you start researching a node with the desired cockpit or capsule, so make sure your pilots begin training sooner rather than later.  Post-War Rocketry Testing will unlock the RD-101 upgrade of the RD-100 and the XASR version of the Aerobee engine.  Both of these engines are significant improvements over the base versions you start with, and will be useful for both manned and unmanned rockets.
+Each starting node has the potential to improve your rockets or let you complete new contracts. Check and see which ones will interest you and don't discount the value of lighter tanks or avionics.
 
 ### Orbital Rocketry nodes are your bread and butter, for a while at least
 
