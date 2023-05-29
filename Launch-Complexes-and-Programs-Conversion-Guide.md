@@ -47,3 +47,6 @@ This page is intended to outline the differences between an old RP-1 career and 
 * You start with two science points.
 * The very first nodes in the tree are slightly more expensive, while the early crewed era stuff is slightly cheaper.
 * You will get a subsidy for buying part unlocks based on the amount you've spent paying your scientific team to do the research. This is per-node. It will inherit from parent nodes, and you can see how much is available in the R&D building.
+
+# Get started
+See https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings for new career setup. Tutorials are gradually being adapted for PLC
