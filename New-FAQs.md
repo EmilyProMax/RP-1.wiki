@@ -1,3 +1,7 @@
+# This page is still yet to be updated for [Programs and Launch Complexes](https://github.com/KSP-RO/RP-0/wiki/Launch-Complexes-and-Programs-Conversion-Guide). 
+Go there to figure out the differences and learn to play. Rockets from pre-PLC guides will probably work, while advice on the financial side of your space program will probably be wrong.
+
+
 _Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](Introduction-and-Overview) first._
 
 ![](https://i.imgur.com/EYXgG6v.png)
@@ -161,7 +165,7 @@ Entry costs are paid to unlock items for use in the VAB. Entry costs are modifie
 Entry Cost Modifiers (ECMs) are shown in the part description in the R&D/VAB (even though it's a bit complicated to understand).
 
 ### Why won't my sounding rocket engine light?
-If you're not using full avionics (you shouldn't be, they're incredibly heavy and unneeded if you're just trying to go straight up), then you cannot alter your throttle once in flight (besides turning it on/off with "X" and "Z"). Make sure you turn your throttle to max while you're still on the ground and have control.
+If you're not using full avionics (you shouldn't be if you're just trying to go straight up), then you cannot alter your throttle once in flight (besides turning it on/off with "X" and "Z"). Make sure you turn your throttle to max while you're still on the ground and have control.
 
 Other reasons your rocket might not be working:
 * You're not using a high-pressure tank but you are using a pressure-fed engine (of which the Aerobee is one). 
