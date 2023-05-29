@@ -1,3 +1,6 @@
+# This page is still yet to be updated for [Programs and Launch Complexes](https://github.com/KSP-RO/RP-0/wiki/Launch-Complexes-and-Programs-Conversion-Guide). 
+Go there to figure out the differences and learn to play. Rockets from pre-PLC guides will probably work, while advice on the financial side of your space program will probably be wrong.
+
 ![](https://imgur.com/IhXTk7s.png)
 
 _Note: This tutorial is for RP-1 v1.11. As RP-1 is updated, certain parts of this tutorial may become out of date. The intended audience is anyone who is new to RP-1, or simply wants to speed up their early game and beat some historical dates._
