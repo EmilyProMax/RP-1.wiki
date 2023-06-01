@@ -17,7 +17,7 @@ This page is intended to outline the differences between an old RP-1 career and 
 * Each staffed LC (including the Hangar) can build craft simultaneously, allowing earlier access to multiple build queues. However, it is important to note that each LC will only be able to build 1 craft at a time.
 * There is no longer a maximum science limit associated with the R&D upgrade level. Instead, upgrading R&D increases the maximum staffing level. Upgrading R&D no longer increases your rate of research.
 * LCs have individual efficiencies that naturally increase over time as the engineers there work (it doesn't increase when the LC is idle). Adding new staff to a LC will reduce the efficiency. Additionally, there is a global efficiency modifier which applies to all LCs; it increases over time as long as at least one LC is not idle, but adding new engineers through hiring will decrease it slightly.
-
+* Rushing is no longer an instantaneous price. Instead, you can set an LC to rush in the management window. Rushing will increase build rate by 50%, double LC costs, and the LC will not gain efficiency while being rushed.
 
 # Programs
 * Programs adds a pseudo-budget system where income and most costs are distributed over time. While part/upgrade unlock costs must be paid at once, a portion of researcher salary spent researching the node that part or upgrade is in (and all parent nodes) is used to subsidize this cost. Only tooling costs have no over-time mechanic.
@@ -46,7 +46,7 @@ This page is intended to outline the differences between an old RP-1 career and 
 * The crewed supersonic science requires a speed of at least 450 m/s.
 * You start with two science points.
 * The very first nodes in the tree are slightly more expensive, while the early crewed era stuff is slightly cheaper.
-* You will get a subsidy for buying part unlocks based on the amount you've spent paying your scientific team to do the research. This is per-node. It will inherit from parent nodes, and you can see how much is available in the R&D building.
+* You will get a subsidy for buying part unlocks based on the amount you've spent paying your scientific team to do the research. This is per-node. It will inherit from parent nodes, but nodes that aren't part of the same chain won't share subsidy. This is to simulate that many part unlock costs are based on the R&D costs to develop them, but you're already paying for R&D. You can see how much subsidy is available in the R&D building. 
 
 # Get started
 See https://github.com/KSP-RO/RP-0/wiki/New-Career-Settings for new career setup. Tutorials are gradually being adapted for PLC
