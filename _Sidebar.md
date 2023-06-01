@@ -48,10 +48,6 @@
 * [Space High/Low Science Body Information](https://github.com/KSP-RO/RP-0/wiki/Science-Body-Information)
 * [Glossary](https://github.com/KSP-RO/RP-0/wiki/Glossary)
 
-### RP-1 v1.1 (KSP v1.3.1)
-* [Installation](https://github.com/KSP-RO/RP-0/wiki/RP-1-v1.1-Installation-Instructions)
-* [Old FAQs](FAQ)
-
 ### Contribution and Development Notes
 * [Part Browser](./Parts-Browser:-How-to-edit-part-configurations-for-RP1)
 * [Submitting PRs 101](./How-to:-submit-a-PR-to-a-KSP-RO-project-101)
