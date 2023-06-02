@@ -1,9 +1,12 @@
 The purpose of this document is, mostly, to define the stuff that you can't super easily get off Wikipedia. There's still a decent bit of that, but this is designed to be relatively specific to RO. Stock KSP terms are also not included.
 
 ## Rocket Design:  
+**COM**: Center of mass (Can be displayed in the VAB)
+**COL**: Center of lift (Can be displayed in the VAB)
+**MLI**: Multi-layer insulation  
 **SLT**: Sea-level TWR  
 **TWR**: Thrust-to-weight ratio    
-**MLI**: Multi-layer insulation  
+
 
 ## Spaceflight:
 **Apogee**: The apoapsis of an orbit around the Earth. Perigee is the opposite.  
