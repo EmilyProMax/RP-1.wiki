@@ -29,7 +29,7 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 
 
 ## Mods:
-**AA**: Atmosphere Autopilot  
+**AA**: Atmosphere Autopilot, the best way to fly planes in RO.  
 **Agathorn**: Creator of the mod Test Flight.  
 **AJE**: Advanced Jet Engine  
 **DU**: Data Units. Part of Test Flight, these symbolize how the knowledge you gain from using engines increases reliability of that engine.  
