@@ -2,8 +2,8 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 
 ## Rocket Design:  
 **SLT**: Sea-level TWR  
-**TWR**: Thrust-to-weight ratio  
-
+**TWR**: Thrust-to-weight ratio    
+**MLI**: Multi-layer insulation  
 
 ## Spaceflight:
 **Apogee**: The apoapsis of an orbit around the Earth. Perigee is the opposite.  
