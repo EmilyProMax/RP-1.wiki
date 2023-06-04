@@ -1,9 +1,10 @@
 ## §1: Preparing for Installation
 
-1. Install a new copy of KSP 1.12.3. Do not try to install on top of your old modded KSP.
+1. Install a new copy of KSP 1.12.3 (if available), or 1.12.5 (if that is the only choice). Do not try to install on top of your old modded KSP.
    * In Steam, select 1.12.3 by selecting _1.12.3_ in the beta versions list.
    * If you purchased the game through the KSP Store, re-run `KSPInstallerx64-1.12.3.exe` to create a fresh copy.
-2. Copy everything in your Steam install directory to a new directory that you'll use for RO. You may want to remove stock saves from the **new** directory that you've copied things into.
+   * If you only have access to KSP 1.12.5, that's ok, but still create a fresh install.
+2. If installed via Steam, copy everything in your Steam install directory to a new directory that you'll use for RO. You may want to remove stock saves from the **new** directory that you've copied things into.
 2. [Download CKAN](https://github.com/KSP-CKAN/CKAN/releases/latest) and [point it at your new KSP 1.12.3 installation](https://github.com/KSP-CKAN/CKAN/wiki/User-guide#Adding-game-folders).
 
 ## §2: Known issues
@@ -16,7 +17,6 @@
 * The Persistent Thrust mod can cause some engines to not produce any thrust. Avoid it.
 * KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam.
 * Parallax will indicate it is not compatible with the current version of KSP.  This is fine, and it will work as expected.
-* Right-clicking the Hollow Interstage Decoupler can bring up a small PAW with no info in it([Issue with image](https://github.com/KSP-RO/RP-0/issues/1856)), and results in not being able to open the PAW for ANY part until you leave and reenter the VAB. Fixed by restarting the game.
 
 ## §3: CKAN Popups
 * "The following mods have had their metadata changed since last update": Just click "Yes", it will complete very quickly and have little effect.
@@ -25,13 +25,14 @@
 ## §4: Main Installation
 
 1. Press the "Refresh" button in CKAN.
-2. Via CKAN, select search for and select **Realistic Progression One (RP-1) Express Install**.
-3. Press green "Apply changes" button to switch to the Changeset tab.
-4. Click Apply again to confirm.
-5. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Continue.
-6. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 8GB of memory. If you have 16GB of memory or more and a reasonably fast CPU and GPU, select High. 
-7. You will be presented with a choice between current RP-1 or RP-1 Legacy. Choose the regular RP-1 unless you are specifically installing to continue an old savegame; support and updated for Legacy RP-1 has ended.
-8. Click Continue again and all your mods will download and install. **NOTE** this will take some time, especially for the High-Res choice which involves multiple GB of downloads.
+2. In CKAN, go to Settings->Compatible Game Versions and check _only_ 1.12.
+3. Via CKAN, select search for and select **Realistic Progression One (RP-1) Express Install**.
+4. Press green "Apply changes" button to switch to the Changeset tab.
+5. Click Apply again to confirm.
+6. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Continue.
+7. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 8GB of memory. If you have 16GB of memory or more and a reasonably fast CPU and GPU, select High. 
+8. You will be presented with a choice between current RP-1 or RP-1 Legacy. Choose the regular RP-1 unless you are specifically installing to continue an old savegame; support and updated for Legacy RP-1 has ended.
+9. Click Continue again and all your mods will download and install. **NOTE** this will take some time, especially for the High-Res choice which involves multiple GB of downloads.
 
 ## §5: First Launch of KSP
 
