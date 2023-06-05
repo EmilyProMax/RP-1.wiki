@@ -1,5 +1,3 @@
-# This update is not fully released yet, but it will be coming very soon.
-
 ![image](https://user-images.githubusercontent.com/4913409/190945053-12101ddb-8cab-4d03-90b1-0aa812dfe72a.png)
 
 *Note: this page may replace [an older guide](https://github.com/KSP-RO/RP-0/wiki/Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).*
