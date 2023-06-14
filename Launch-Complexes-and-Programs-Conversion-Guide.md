@@ -14,7 +14,7 @@ This page is intended to outline the differences between an old RP-1 career and 
 * Each LC has a maximum build rate defined by its staffing limit which scales with the tonnage limit. At a fixed BP cost per LV mass and maximum staffing a LC with a higher mass limit will build slower than a LC with a smaller limit.
 * Each staffed LC (including the Hangar) can build craft simultaneously, allowing earlier access to multiple build queues. However, it is important to note that each LC will only be able to build 1 craft at a time.
 * There is no longer a maximum science limit associated with the R&D upgrade level. Instead, upgrading R&D increases the maximum staffing level. Upgrading R&D no longer increases your rate of research.
-* LCs have individual efficiencies that naturally increase over time as the engineers there work (it doesn't increase when the LC is idle). Adding new staff to a LC will reduce the efficiency. Additionally, there is a global efficiency modifier which applies to all LCs; it increases over time as long as at least one LC is not idle, but adding new engineers through hiring will decrease it slightly.
+* LCs have individual efficiencies that naturally increase over time as the engineers there work (it doesn't increase when the LC is idle). Additionally, there is a global efficiency modifier which applies to all LCs; it increases over time as long as at least one LC is not idle, but adding new engineers through hiring will decrease it slightly.
 * Rushing is no longer an instantaneous price. Instead, you can set an LC to rush in the management window. Rushing will increase build rate by 50%, double LC costs, and the LC will not gain efficiency while being rushed.
 
 # Programs
