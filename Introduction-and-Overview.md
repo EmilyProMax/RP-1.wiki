@@ -1,6 +1,8 @@
 # Welcome!
 
-Welcome to Realistic Progression One (RP-1), one of the most challenging and rewarding experiences available in KSP.  RP-1 provides a well-developed and carefully balanced career mode for use in conjunction with Real Solar System (RSS) and Realism Overhaul (RO), and comes closer to running a real space program than just about anything else available for KSP.
+CURRENTLY WIP
+
+Welcome to Realistic Progression One (RP-1), one of the most challenging and rewarding experiences available in KSP.  RP-1 provides a well-developed and carefully balanced career mode for use in conjunction with Real Solar System (RSS) and Realism Overhaul (RO), and comes closer to running a real space program than just about anything else available for KSP.  The current version of RP-1 is 2.2.0.0, and was released June 17, 2023. 
 
 ![](https://imgur.com/OF5Q29Y.png)
 
@@ -37,17 +39,17 @@ RP-1 adds a historically grounded tech tree, contract progression, and time/proj
 
 ### Is RP-1 Right For Me?
 
-Do you enjoy learning about real spaceflight history and hardware?  Do you enjoy sifting through a lot of data to select the best parts for a particular design?  Do you find stock career mode lacking because you can launch a capsule multiple times on day one of a new career?  Do you wish for greater realism with things like challenging objectives, tight budgets, engine failures, and astronauts who retire earlier if you never launch them into space?  If these sorts of questions have you nodding your head, then RP-1 is probably right up your alley.
+Do you enjoy learning about real spaceflight history and hardware?  Do you enjoy sifting through a lot of data to select the best parts for a particular design?  Do you find stock career mode lacking because you can launch a capsule multiple times on day one of a new career, or launch a Saturn V and an Aerobee from the same launch complex?  Do you wish for greater realism with things like challenging objectives, variable program budgets, engine failures, and astronauts who retire earlier if you never launch them into space?  If these sorts of questions have you nodding your head, then RP-1 is probably right up your alley.
 
-### Returning RP-0 Players
+### Returning Players
 
-The first thing to understand is that RP-1 is a very different experience from RP-0. This is the reason we decided on the name change, it is basically the equivalent of a sequel. There are new game mechanics that you will have to learn all over again, so please read and learn what is new. This is a very simple overview, look at the detailed sections on each new mechanic.
+RP-1 v. 2.0 and later is a very different experience from previous versions of RP-1. Rather than individual contracts that can be accepted at will, contracts are grouped into Programs, with each Program having a different funding level, funding curve, and deadline.  A new currency, Confidence, is used to activate Programs at faster speeds, resulting in a shorter deadline to complete the program, but with higher funding per year.  KCT points are gone, replaced by employing Engineers and Researchers instead.  VAB upgrades are a thing of the past, and launch pads no longer have just a maximum launch mass.  The new mechanic involves the construction of different Launch Complexes ("LCs"), each designed to support a particular family of rockets, with specific fuels available at each LC and limitations on rocket dimensions and mass (including a minimum mass).  Lastly, there are now Leaders that can be unlocked in the Admin building, each of which has a different type of effect on your program.
 
 ## §2: Major Features of RP-1
 
 ### Time
 
-Time is one of the key considerations in RP-1.  To paraphrase the movie Interstellar, you have to think about time as a resource, just like funds or science.  Rockets take time to build, and more time to integrate and roll out to the pad.  Pads must be refurbished after each launch.  New technology takes time to research.  Astronauts take time to train, and will eventually retire. Launch windows and transfer windows come and go.  Most contracts have deadlines, and some have severe financial penalties for not completing them in time.  Balancing the relationship between funds, science, and time is key to progressing well in an RP-1 career.  
+Time is one of the key considerations in RP-1.  To paraphrase the movie Interstellar, you have to think about time as a resource, just like funds or science.  Rockets take time to build, and more time to integrate and roll out to the pad.  Pads must be refurbished after each launch.  New technology takes time to research.  Astronauts take time to train, and will eventually retire. Launch windows and transfer windows come and go.  Programs have deadlines, and your reputation will suffer if you don't complete them in time.  Balancing the relationship between funds, science, reputation, confidence, and time is key to progressing well in an RP-1 career.  
 
 ### Crew Management
 
@@ -55,37 +57,43 @@ Prior to going up in a craft, each crew member must complete a one-time proficie
 
 ### KSC Facility Upgrades
 
-KSC upgrades are more extensive in RP-1.  There are seven levels of the R&D Complex, and upgrades get expensive quickly.  There are five levels of Tracking Station, and the first upgrade only lets you see orbit lines; it takes two upgrades to access maneuver nodes.  There are also seven levels of launch pads, and it's possible – and a good idea – to build a number of launch pads in different sizes.  (Launch pads are taken out of service for refurbishment after each launch and smaller launch pads cannot handle larger rockets)  Upgrades to the VAB or SPH will not only increase the speed at which craft are built, but will open up additional production lines so you can build multiple craft simultaneously.  Lastly the strategic nature of the administration building is disabled.
+KSC upgrades are even more extensive in RP-1 v. 2.0 than they were previously.  Upgrading the R&D Complex allows you to hire more researchers, and upgrades get expensive quickly.  There are 10 levels of Tracking Station, and you have to build the first upgrade (along with the first Mission Control upgrade) to access maneuver nodes.  Upgrading the Admin building will allow additional Programs to be accepted beyond the initial two.  Players can expect to build a number of Launch Complexes, each supporting a different rocket family, and each with their own Engineering staff. 
 
 ### Tooling    
 
-Tooling is available for most procedural parts, and represents setting up a factory production line to churn out a particular size of part.  While setting up tooling can be a steep up front expense, the parts built using that tooling are produced far more quickly and cheaply.  There are also efficiencies gained when tooling a new upgraded part in a similar size, or changing only the length of a fuel tank.  For example, tooling a 1 m x 2 m Tank II fuel tank will be cheaper if you previously tooled Tank I in that same size.  And stretching that Tank II and retooling it in a 1 m x 3 m size won't cost much at all.  Adapting and reusing existing tooled tank sizes in new designs, and planning ahead for what future sizes you may need, are both valuable techniques which mirror real life.  As another example, a newly-unlocked tank type which is tooled in a 2.4 m diameter might be used as the first stage in an early Thor-alike launcher, then reused later in your career as an upper stage tank on a larger rocket.  Looking at the diameters of engines and capsules you'll be unlocking soon will help you decide what sizes you should be tooling now.  
+Tooling is available for most procedural parts, and represents setting up a factory production line to churn out a particular size of part.  While setting up tooling can be a steep up front expense, the parts built using that tooling are produced far more quickly and cheaply.  There are also efficiencies gained when tooling a new upgraded part in a similar size, or changing only the length of a fuel tank.  For example, tooling a 1 m x 2 m Tank II fuel tank will be cheaper if you previously tooled Tank I in that same size.  And stretching that Tank II and retooling it in a 1 m x 3 m size won't cost much at all.  Adapting and reusing existing tooled tank sizes in new designs, and planning ahead for what future sizes you may need, are both valuable techniques which mirror real life.  As another example, a newly-unlocked tank type which is tooled in a 2.4 m diameter might be used as the first stage in an early Thor-alike launcher, then reused later in your career as an upper stage tank on a larger rocket.  Looking at the diameters of engines and capsules you'll be unlocking soon will help you decide what sizes you should be tooling now.
+
+RP-1 v. 2.0 expands the concept of reusing existing tooling to entire rocket stages, reflecting how some rocket designs (such as Delta) were reused and upgraded long beyond their original design life.  Learning to build rockets that are more flexible to complete different missions, within certain parameters, is a new skill that players will develop.
 
 ### Customized Tech Tree
 
-RP-1 uses a highly customized tech tree which which is far more complex than stock, and contains none of the stock tech tree nodes.  Parts are placed in the tech tree via whitelist only – that is, all parts are excluded unless someone has specifically configured it to work with RP-1.  The tech tree also contains “Blue Sky” nodes which represent significant advances in materials science and electronics.  Many desirable and advanced technologies are gated behind these Blue Sky nodes, which frequently require that the R&D Complex be upgraded in order to unlock them.  And some parts (such as the Apollo capsule) are incredibly expensive to unlock.  An "Orphaned" part node is provided to locate missing parts that may be in works and thus unplaced in a correct node. These
+RP-1 uses a highly customized tech tree which which is far more complex than stock, and contains none of the stock tech tree nodes.  Parts are placed in the tech tree via whitelist only – that is, all parts are excluded unless someone has specifically configured it to work with RP-1.  The tech tree also contains “Blue Sky” nodes which represent significant advances in materials science and electronics.  Many desirable and advanced technologies are gated behind these Blue Sky nodes, which frequently require that the R&D Complex be upgraded in order to unlock them.  And some parts (such as the Apollo capsule) are incredibly expensive to unlock.  
+
+To offset the cost of part unlocks, RP-1 v. 2.0 now includes a credit system, whereby a portion of the Researcher salaries used to research a particular node is available as a credit to reduce the cost of parts in that node.  Unspent credits from earlier nodes in that branch of the tech tree also carry forward, so it's more important than ever to be selective when choosing which parts to unlock.
 
 _Side discussion: Earlier tech tree nodes have generally received more more attention than nodes at the end of the tree.  Populating the latter half of the tech tree with balanced implementations of interesting and useful parts from compatible mods with RO/RP-1 configs is an ongoing effort._  
 
 ### Maintenance
 
-Each KSC facility costs funds each year to maintain, and each astronaut draws a salary.  There's a small maintenance subsidy to cover basic facilities so your fledgling program won't go broke too quickly, but high level facilities come with high maintenance costs.  You'll need to keep completing more lucrative contracts as your career advances to keep your upgraded KSC running smoothly.   
+Each KSC facility (including each LC) costs funds each year to maintain, and each Astronaut, Engineer, and Researcher draws a salary.  There's a small starting financial subsidy to help cover the cost of your space program, and that subsidy increases based on the calendar date and the amount of reputation you've acquired. 
+ 
+### Customized Programs and Contracts
 
-### Customized Contracts
-
-The contracts in RP-1 are all customized, and progress in a carefully thought out manner.  More advanced contracts are frequently gated behind prerequisite contracts.  For example, you'll need to complete the contract to send a rocket 3000 km downrange before the first orbital contract becomes available.  And a contract for a probe flyby to Jupiter won't be offered until you've already completed a contract for a Mars flyby.  If you enjoy realistic satellite profiles, there are a number of contract options available (including sun-synchronous, Molniya, Tundra, and geostationary) with precise orbital parameters drawn from real world applications.   
+The contracts in RP-1 v. 2.0 are all customized, and grouped into Programs representing particular goals or themes.  More advanced Programs and contracts  are frequently gated behind prerequisite Programs and contracts.  For example, you'll need to complete one of the two early orbital programs before the Crewed Orbital Program becomes available.  And within the Crewed Orbital Program, the player must successfully recover an uncrewed capsule from orbit before the contract to send up a crewed one becomes available.   
 
 ### Science
 
 The science system has been completely redone, with lower tier instruments frequently gathering only a small portion of the total science available for a particular experiment in that situation.  There's motivation to revisit locations after unlocking new, more advanced science instruments.  And some science experiments (such as early film cameras) can't be transmitted at all, and must be recovered intact on Earth to have any value.
 
+Please note that there is no more "Flying Low" science on Earth; all of those experiments are considered to have been completed before starting your Space Program.
+
 ### Engine Variants
 
-Many engine variants are available and purchased via the **Engine** GUI, accessible from the PAW of each engine part in the VAB. These variants represent the evolution of a family of engines over time, and each variant has its own reliability, thrust, and specific impulse ratings. These variant upgrades will be unlocked through the tech tree.
+Many engine variants are available and purchased via the **Engine** GUI, accessible from the PAW of each engine part in the VAB. These variants represent the evolution of a family of engines over time, and each variant has its own reliability, thrust, and specific impulse ratings. These variant upgrades will become available as various nodes are unlocked in the tech tree.
 
 ### Part Tags
 
-Rollout and launch costs are significantly affected by the types of systems on the craft. For instance, toxic hypergolic fuels require special handling and disposal. So while a solid rocket motor driven craft may at first glance seem more expensive, it may indeed be less costly due to reduced launch costs. These part tags that modify launch costs are indicated in the parts menu in the VAB.
+Rollout and launch costs are significantly affected by the types of systems on the craft. For instance, toxic hypergolic fuels require special handling and disposal. So while a solid rocket motor driven craft may at first glance seem more expensive, it may indeed be less costly due to reduced launch costs. These part tags that modify launch costs are indicated in the parts menu in the VAB.  RP-1 v. 2.0 also expands this idea to entire LCs, with those that are crew-rated taking longer to construct, with higher maintenance costs. 
 
 ## §3: How Do I Get Started?
 You read your way down the sidebar. The bold links are very important, but all the resources available on the wiki have been compiled to improve the lives of players and enrich their RO/RP-1 experience. It is worth reading everything you can.
