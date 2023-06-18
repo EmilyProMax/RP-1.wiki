@@ -1,10 +1,10 @@
-If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
+Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
 
 This guide skips all mods that are installed by default when you [install RO/RP-1](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.3). If you have not installed RO/RP-1 using that guide, please do so first before returning here.
 
 **NOTE**: Unless otherwise mentioned, ***install all mods through CKAN***. This will ensure you have the most up-to-date version possible, and that all dependencies are correctly installed.
 
-**NOTE**: If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
+**NOTE**: Some of these mods cannot be installed by CKAN. If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
 
 ### Table of Contents
 
