@@ -69,7 +69,7 @@ After starting your career you will enter the KSC scene. It's dark because it's 
 
 ![screenshot24](https://github.com/KSP-RO/RP-1/assets/34424484/0ea5c487-520a-4006-8799-8dda29e4d571)
 
-Go into the Tracking Station and select the launch site you want to use. If you click the button in the upper right you can get a list of the launch sites. The button below it will hide them from view if you wish. Your currently selected launch site has a green circle. You'll notice there's still a lot of stations across the Earth. You can disable these from view with the "toggle sites" button along the top of the screen. If you're not sure where to start your career, here are some recommendations based on how difficult the orbital dynamics are:
+Go into the Tracking Station by clicking the first button on the window and select the launch site you want to use. If you click the button in the upper right you can get a list of the launch sites. The button below it will hide them from view if you wish. Your currently selected launch site has a green circle. You'll notice there's still a lot of stations across the Earth. You can disable these from view with the "toggle sites" button along the top of the screen. If you're not sure where to start your career, here are some recommendations based on how difficult the orbital dynamics are:
 
 * **Kourou** is an easy launch site that is particularly relevant if you are playing with Principia for the first time.
 * **Cape Canaveral** is a very common launch site of moderate difficulty, and has highly detailed terrain and improvements.
@@ -77,15 +77,43 @@ Go into the Tracking Station and select the launch site you want to use. If you 
 
 ![screenshot1](https://github.com/KSP-RO/RP-1/assets/34424484/d9b3d67e-4daa-454b-aa50-984f9adc7fd7)
 
-This tutorial will use the default location of Cape Canaveral, but feel free to choose a different site if you wish.  
+This tutorial will use the default location of Cape Canaveral, but feel free to choose a different site if you wish. 
 
-![](https://i.imgur.com/3rA6x5M.jpg)
+### Choose Your Starting Programs
+
+Exit the Tracking Station, and return to the KSC scene and the large window.  Select "Go To Administration" to select the starting Programs you wish your space agency to work towards completing.
+
+![screenshot26](https://github.com/KSP-RO/RP-1/assets/34424484/b406dbeb-efc1-4c74-8fbb-571f0bf95639)
+
+There are three starting Programs available: X-Plane Research, Early Rocket Development, and Suborbital Research.  Note also that there are three different speeds at which you can accept each program: Normal, Fast, and Breakneck.  Observe how the different speeds give you different amounts of time to complete each Program, but the total funding remains the same. Selecting any Program at a speed faster than Normal requires expenditure of Confidence, a new currency shown in pink along the top of the screen. Each Program also lists a number of primary contracts which must be completed in order to finish the Program.  The Program will have other contracts, both required and optional, but the listed ones are the most important and represent what the Program is about.
+
+![screenshot28](https://github.com/KSP-RO/RP-1/assets/34424484/ae52d16f-18ab-4fb7-a79c-29110cf668e3)
+
+This tutorial career will choose the Early Rocket Development and Suborbital Research, both on Fast speed.  Total confidence will be reduced by 300 (150 per program), but each Program will add 42K funds to our space program each year.  
+
+One final thing - in previous versions of RP-1, flying X-Planes was almost required in order to progress quickly.  With RP-1 2.0, rewards are more balanced.  Because planes are trickier to design and fly, we'll forgo the X-Plane Research program, and not fly any planes in this tutorial.  
 
 ### Accept Your First Contract
 
-Go into Mission Control and accept the “First Launch” contract. Always carefully read each contract before accepting it. It may not complete in the way you initially think. Luckily, the First Launch is pretty simple. We need to reach a climb rate greater than 50 m/s, and reach an altitude of 1km. Completing this requires understanding the basic elements of rocket design, so despite the small numbers, it is an important first step.
+Exit the Admin building. You're now back at the big window again in the KSC scene, but it's slowly getting smaller as you complete tasks.
 
-Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.
+![screenshot30](https://github.com/KSP-RO/RP-1/assets/34424484/4a885080-270f-40b2-bada-ee9b5ff3f36e)
+
+Go into Mission Control by selecting the appropriate button.  You should have two Contracts available: First Launch, and Karman Line.
+
+![screenshot32](https://github.com/KSP-RO/RP-1/assets/34424484/a411e3d8-9f72-4ad4-95ea-535284c9f047)
+
+Read the requirements of each contract, then accept both contracts.  Hopefully our first launch will complete both at the same time.  Note that the idea of completing two or more contracts at the same time with a single launch is much rarer in RP-1 2.0.  This will be the last one for awhile.
+
+Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.  You can also look behind the "All" tab and see every single Program, with ones which are active or able to be selected with green text.  If you click on a Program, the entry will expand to show all the contracts that are part of that particular Program.
+
+### Build a Starting Launch Complex
+
+Exit Mission Control, and notice how the window continues to shrink.  Select "Go to VAB" to design our first rocket, and the Launch Complex ("LC") to build and launch it.
+ 
+![screenshot34](https://github.com/KSP-RO/RP-1/assets/34424484/bf55a4cb-b583-44f8-a14b-7c6729126c46)
+
+DONE TO HERE
 
 ## §2: Overview of Early Rocket Archetypes
 There are generally four early rocket types that a new career needs.  Please note that the identifiers are arbitrary and have no connection to any formal rocket naming scheme. Click the links for further information.
