@@ -1,9 +1,10 @@
 The purpose of this document is, mostly, to define the stuff that you can't super easily get off Wikipedia. There's still a decent bit of that, but this is designed to be relatively specific to RO. Stock KSP terms are also not included.
 
-## Rocket Design:  
+## Rocket Design/VAB:  
 **COL**: Center of lift (Can be displayed in the VAB)   
 **COM**: Center of mass (Can be displayed in the VAB)   
 **MLI**: Multi-layer insulation  
+**PAW**: Part action window. It's the menu that pops up when you right-click a part.
 **SLT**: Sea-level TWR  
 **TWR**: Thrust-to-weight ratio    
 
