@@ -25,8 +25,8 @@
 ## §4: Main Installation
 
 1. Press the "Refresh" button in CKAN.
-2. In CKAN, go to Settings->Compatible Game Versions and check _only_ 1.12.
-3. Via CKAN, select search for and select **Realistic Progression One (RP-1) Express Install**.
+2. **In CKAN, go to Settings->Compatible Game Versions and check _only_ 1.12.**
+3. Via CKAN, select search for and select **Realistic Progression One (RP-1) Express Install**. (make sure it says express, if you cannot click express then you have done something wrong and need to reread these instructions)
 4. Press green "Apply changes" button to switch to the Changeset tab.
 5. Click Apply again to confirm.
 6. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Continue.
