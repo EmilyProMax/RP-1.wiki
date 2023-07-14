@@ -26,7 +26,7 @@ This page is intended to outline the differences between an old RP-1 career and 
 * A program unlocks a specific group of related contracts that include optional contracts that reward reputation and confidence, and contracts whose completion is required to complete the program and reward only reputation.
 * Completing a program early will lose some of the potential income, but will yield bonus reputation and let you take a new program.
 * Programs can be accepted at three speeds: Slow, Normal, or Fast. Normal and Fast cost confidence to unlock, but offer faster access to funds (at the cost of shorter deadlines).
-* Confidence is gained 5:1 from reputation gained from early optional contracts, and 2:1 from science gained. Later-game contracts will have lower reputation-to-confidence ratios.
+* At first, confidence is gained 5:1 from reputation gained from optional contracts, and 4:1 from science gained in general. Later-game contracts will have lower reputation-to-confidence ratios, and more science will lower your science-to-confidence ratios. (for science, >150-600 = 3:1, >600-3100 = 2:1, >3100 = 1:1)
 
 # Leaders
 * You can also appoint various leaders to run parts of your space program. New categories of leaders will unlock as you progress. 
