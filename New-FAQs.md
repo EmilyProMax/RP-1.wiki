@@ -1,7 +1,3 @@
-# This page is still yet to be updated for [Programs and Launch Complexes](https://github.com/KSP-RO/RP-0/wiki/Launch-Complexes-and-Programs-Conversion-Guide). 
-Go there to figure out the differences and learn to play. Rockets from pre-PLC guides will probably work, while advice on the financial side of your space program will probably be wrong.
-
-
 _Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](Introduction-and-Overview) first._
 
 ![](https://i.imgur.com/EYXgG6v.png)
@@ -62,13 +58,11 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 
 **6. Advanced Questions**
    1. [Why did I lose all avionics control on my lunar probe?](#why-did-i-lose-all-my-avionics-control-on-my-lunar-probe)
-   1. [How do I build another pad at the same VAB?](#how-do-i-build-another-pad-at-the-same-vab)
-   1. [Why are my rollout costs so high and/or taking so long?](#why-are-my-rollout-costs-so-high-andor-taking-so-long)
+   1. [How do I build another pad at the same LC?](#how-do-i-build-another-pad-at-the-same-lc)
    1. [Why can't I put any astronauts in a capsule?](#why-cant-i-put-any-astronauts-in-a-capsule)
    1. [What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?](#what-is-all-this-couldnt-find-celestial-body-with-name-kerbin-logconsole-spam)
    1. [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
    1. [How do I see biomes?](#how-do-i-see-biomes)
-   1. [Is the admin building good for anything in RP-1?](#is-the-admin-building-good-for-anything-in-rp-1)
 
 **7. Using Other Mods**
    1. Kerbalism: [Why can't I transfer samples in uncrewed vehicles?](#kerbalism-why-cant-i-transfer-samples-in-uncrewed-vehicles)
@@ -82,7 +76,7 @@ First: make sure you've read the installation guide _CAREFULLY_ and followed it 
 Also, don't assume that everything got installed right--sometimes CKAN rolls installation back without the user noticing. Most of the time, if you can't find a mod in your toolbar, it's because it's simply not installed. Check your GameData folder first.
 
 ### What versions of KSP are supported by RP-1? 
-RP-1 v1.11.10 supports KSP 1.12.3, and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.10.1 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
+RP-1 supports KSP 1.12.3/1.12.5 (if you can't downgrade to 1.12.3), and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.10.1 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
 
 ### How do I properly install a mod from GitHub? 
 Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link.
@@ -122,7 +116,7 @@ Install KSC Switcher. If you already have, clear your input locks using F7.
 If you are using TUFX, in Map View the Ambient Occlusion feature makes the land really hard to see. You can fix this by using a profile that doesn't have Ambient Occlusion enabled when in the Map View; the built-in Default-Tracking profile is a good choice. This setting is stored in persistent.sfs, so will have to be changed for every new career.
 
 ### Why can't I adjust my symmetry and angle snap with a hotkey?
-This is due a bug with Editor Extensions (EEX) that probably won't be fixed anytime soon. Luckily, a button has been added to EEX called "reset mode and snap keys" which you can press to fix this issue.
+This is due a bug with Editor Extensions (EEX) that has finally been fixed. There's a button called "reset mode and snap keys" which you can press to fix this issue, and after doing so, you should upgrade to the latest version so it won't happen again.
 
 ## §2: First Questions
 ### Why is it so dark?
@@ -155,12 +149,12 @@ To help you plan ahead, you can now select tank types you haven't unlocked. You 
 
 ## §3: Building Sounding Rockets
 ### Why is my tiny rocket so expensive and takes so long to build?
-You probably didn't [tool your parts](What-is-tooling%3F). Also, your VAB starts off with a low build rate, but luckily [you can upgrade it](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points). When starting a new game, you want to make sure that you put your starting KCT upgrade point into the VAB so that you can build rockets in months instead of decades.
+You probably didn't [tool your parts](What-is-tooling%3F). Also, you need to assign engineers to your launch complexes in order for anything to build. At the start, each LC will have a very low efficiency, but this will improve with time and with materials science tech.
 
-If you've tooled all your parts and you have a few points in the KCT and your rockets still seem like they're taking forever (more than 6 months is way too long), then either you're using horribly inefficient designs or you're trying to do contracts that you don't have the tech for. Check out some real-life rocket designs & take note of which engines they used ([this Wikipedia page is a good start](https://en.wikipedia.org/wiki/List_of_United_States_rockets)) or attempt easier contracts while you await better tech.
+If you've tooled all your parts, you're getting close to maxing out engineers, and the efficiency has reached at least 30% and your rockets still seem like they're taking forever (more than a year is too long), then either you're using horribly inefficient designs or you're trying to do contracts that you don't have the tech for. Check out some real-life rocket designs & take note of which engines they used ([this Wikipedia page is a good start](https://en.wikipedia.org/wiki/List_of_United_States_rockets)) or attempt easier contracts while you await better tech.
 
 ### Why are these parts so costly to unlock?
-Entry costs are paid to unlock items for use in the VAB. Entry costs are modified by other items, for example, if you unlock a procedural Avionics Science Core Tech Level, Near Earth of the same level will be cheaper. This is true for many parts, especially for engines that were historically used together. Unlocking the RD108 will make the RD107 far far cheaper (180,000 funds down to 10,000), and vice-versa. Unlocking the LR-89 will make the LR-105 free. Sometimes, there is shared technology between multiple parts. The Nike, GCRC, and Castor solid rocket boosters all share an entry cost modifier for being hollow solid motors. Unlocking any one of those reduces the cost of the others.
+Entry costs are paid to unlock items for use in the VAB. As you do research, 50% of the base salary of your researchers will go into unlock credit, which can be spent on entry costs and tooling. If you run out, you'll have to use your regular funds. Entry costs are modified by other items, for example, if you unlock a procedural Avionics Science Core Tech Level, Near Earth of the same level will be cheaper. This is true for many parts, especially for engines that were historically used together. Unlocking the RD108 will make the RD107 far far cheaper (180,000 funds down to 10,000), and vice-versa. Unlocking the LR-89 will make the LR-105 free. Sometimes, there is shared technology between multiple parts. The Nike, GCRC, and Castor solid rocket boosters all share an entry cost modifier for being hollow solid motors. Unlocking any one of those reduces the cost of the others.
 
 Entry Cost Modifiers (ECMs) are shown in the part description in the R&D/VAB (even though it's a bit complicated to understand).
 
@@ -208,7 +202,7 @@ Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account f
 Other things that can help is not having to always push heavy avionics around. Using an unguided kick stage (a high-thrust, quick burning stage, such as an Aerobee or vacuum-optimized solid motor) can help you get a lot more dV out of your top stage of your rocket. After your last guided stage burns out, you will coast to a few seconds (~20/30) before apogee. Then, you will point your rocket at the horizon using RCS. To keep the kick stage pointing in the right direction, you will need to spin it up, just like space organizations did historically. Use RCS to spin your whole rocket before igniting your kick stage and releasing it. Hopefully, that will be enough to put your payload into orbit! [This graphic](https://i.redd.it/o1w2wdrde3e31.png) might also help you.
 
 ### How on earth do I afford everything I need to build an orbital rocket?
-After you _accept_ the first orbit milestone, several orbital milestones become available that can be completed at the same time. One of these, the First Scientific Satellite milestone, has a very large advance. You should accept this contract (be aware of the deadline!) and use the advance money to fund your orbital attempts. With a more capable rocket, you can even complete first orbit (FO) and first scientific orbit (FSO) at the same time! Note that while a lot of this advance is intended to be invested in KCT upgrade points, make sure that you save enough funds to unlock, tool, and build your orbital rocket. If you are using new engines and tanks, this could be as high as 200,000 funds or so.
+Accepting either Early Satellites program will give you a lot more income. It's probably now also time to start saving up a little, as your unlock credit might not cover everything you need for an orbital rocket.
 
 ### How do I stop my first orbit attempts from running into so many engine failures?
 First, check and see if you're significantly overburning any of your engines, but the most likely issue is that early engines just aren't all that reliable and early real-life rockets failed a lot too. A success chance in the neighborhood of 50% for your first orbital launch is entirely reasonable, and, while launches and launch failures will give more DU for your engines, it's not unheard of to only get to orbit on your fourth attempt. When you unlock 1958 Orbital Rocketry you will have some more reliable engines and some more reliable configs for your existing engines.
@@ -261,11 +255,8 @@ You _can_ recover to the VAB... when you get 80s era Shuttle tech. That was the 
 ### Why did I lose all my avionics control on my lunar probe?
 Some types of avionics are more simple and only function near the earth, (up to 2x GEO altitude - 72Mm). Make sure you're using Deep Space avionics if you're going further than that and want to keep control. 
 
-### How do I build another pad at the same KSC?
-At the bottom of the KCT menu there's an indicator that tells you what launch pad you're on. Press the new button next to it to build another.
-
-### Why are my rollout costs so high and/or taking so long?
-Bigger pads have bigger overhead for setup and cleanup after a launch, and thus rollout costs more and takes longer on them. If you're launching 20 ton rockets from a 300 ton pad, you're wasting a lot of money. It's a good idea to keep a number of differently-sized pads around to run the most efficient launch program.
+### How do I build another pad at the same LC?
+At the bottom of the KCT menu there's an indicator that tells you what LC and what launch pad you're on. Press the "new" button to build another.
 
 ### Why can't I put any astronauts in a capsule?
 Make sure you've trained them first. You'll need to do proficiency training first (can take a **very** long time, but never expires) and then mission training before each flight. Some very early parts like the first plane cockpits do not require training.
@@ -275,9 +266,6 @@ Never reroot radially attached procedural parts!
 
 ### How do I see biomes?
 In the Alt+F12 cheat menu, there's a checkbox you can select to show biomes.
-
-### Is the admin building good for anything in RP-1?
-Nope. But maybe it will be soon, when programs and launch complexes reach stable.
 
 ## §7: Using Other Mods
 ### Kerbalism: Why can't I transfer samples in uncrewed vehicles?
