@@ -19,8 +19,8 @@
 * __[First Rocket & Early Career Tutorial](RP-1-v2.x-First-Rocket-and-Early-Career-Tutorial)__
 <!--  * __[Building a Sounding Rocket](Building-a-Sounding-Rocket)__
   * __[Building a Downrange Rocket](Building-a-Downrange-Rocket)__
-  * __[Early Orbital Rocket Tutorial](Early-Orbital-Rocket-Tutorial)__ -->
-* __[FAQs](New-FAQs)__
+  * __[Early Orbital Rocket Tutorial](Early-Orbital-Rocket-Tutorial)__
+-->* __[FAQs](New-FAQs)__
 * __[A Primer on Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You)__
 * __[The How-To Guide](https://github.com/KSP-RO/RP-1/wiki/How-To-Guides#how-to)__
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
