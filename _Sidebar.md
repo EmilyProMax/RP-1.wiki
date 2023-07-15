@@ -9,26 +9,26 @@
 
 ### RO/RP-1 Setup
 * __[Installation Guides](Installation)__
-  * __[v1.12.3 Express](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.3)__
+  * __[v1.12.x Express](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.3)__
   * [CKAN 101](ckan-101)
-* __[Extra Mods to Consider](Extra-Mods-to-Consider)__
+* __[Extra Mods to Consider for experienced players](Extra-Mods-to-Consider)
 * [New RP-1 Career Setup](New-Career-Settings)
-<!--* [Proper Care and Feeding of Your Install](Proper-Care-and-Feeding-of-Your-Install) -- Line commented out until people decide on what they what to do with this page.-->
 
 ### Getting Started
-* __[Conversion Guide for Programs and Launch Complexes](https://github.com/KSP-RO/RP-0/wiki/Launch-Complexes-and-Programs-Conversion-Guide)__
-* __[FAQs](New-FAQs)__
-* __[First Rocket & Early Career Tutorial](First-Rocket-&-Early-Career-Tutorial)__
-  * __[Building a Sounding Rocket](Building-a-Sounding-Rocket)__
+* __[New Career Settings](New-Career-Settings)__
+* __[First Rocket & Early Career Tutorial](RP-1-v2.x-First-Rocket-and-Early-Career-Tutorial)__
+<!--  * __[Building a Sounding Rocket](Building-a-Sounding-Rocket)__
   * __[Building a Downrange Rocket](Building-a-Downrange-Rocket)__
-* __[Early Orbital Rocket Tutorial](Early-Orbital-Rocket-Tutorial)__
-* __[A Primer on Ascent](https://github.com/KSP-RO/RP-0/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You)__
-* __[The How-To Guide](https://github.com/KSP-RO/RP-0/wiki/How-To-Guides#how-to)__
+  * __[Early Orbital Rocket Tutorial](Early-Orbital-Rocket-Tutorial)__ -->
+* __[FAQs](New-FAQs)__
+* __[A Primer on Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You)__
+* __[The How-To Guide](https://github.com/KSP-RO/RP-1/wiki/How-To-Guides#how-to)__
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
 * [New Player Advice](new-player-advice)
 * [Youtube Career Tutorials](Youtube-Series)
 
 ### Learning More
+* __[Conversion Guide for Programs and Launch Complexes](https://github.com/KSP-RO/RP-1/wiki/Launch-Complexes-and-Programs-Conversion-Guide)__
 * __[RSS ∆v Maps](RSS-∆v-Maps)__
 * __[The MechJeb PVG Bible](TroubleshootingMechJebPVG)__
 * [Tech Research Advice](Researching-Technologies)
@@ -40,13 +40,12 @@
 
 ### Additional Articles & Links
 * ↱ __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__
-* ↱ [1.7.3 RSSVE Installation Guide](https://github.com/KSP-RO/RSSVE/wiki/Installation-Guide)
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
-* [Principia Videos](https://github.com/KSP-RO/RP-0/wiki/Principia-Video-Guides)
+* [Principia Videos](https://github.com/KSP-RO/RP-1/wiki/Principia-Video-Guides)
 * ↱ [kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)
-* [Space High/Low Science Body Information](https://github.com/KSP-RO/RP-0/wiki/Science-Body-Information)
-* [Glossary](https://github.com/KSP-RO/RP-0/wiki/Glossary)
+* [Space High/Low Science Body Information](https://github.com/KSP-RO/RP-1/wiki/Science-Body-Information)
+* [Glossary](https://github.com/KSP-RO/RP-1/wiki/Glossary)
 
 ### Contribution and Development Notes
 * [Part Browser](./Parts-Browser:-How-to-edit-part-configurations-for-RP1)
