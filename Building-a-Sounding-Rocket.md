@@ -1,6 +1,6 @@
 # Introduction
 
-A sounding rocket is a sub-orbital rocket that can potentially complete the First Launch, Karman Line, Altitude Sounding Rocket, Reach a Suborbital Trajectory & Return, or Low Space Biological Experimentation contracts. It's small and cheap, making it a great rocket to complete contracts with.
+A sounding rocket is a suborbital rocket, and in this case it's going to be a small one that can potentially complete the First Launch, Karman Line, Reach a Suborbital Trajectory & Return, or Low Space Biological Experimentation contracts. It's small and cheap, making it a great rocket to complete contracts with.
 
 ## Contents
 
@@ -13,9 +13,8 @@ A sounding rocket is a sub-orbital rocket that can potentially complete the Firs
 * 7: [Running A Sim](#7-running-a-sim)
 * 8: [KCT Rocket Construction](#8-kct-rocket-construction)
 * 9: [First Launch](#9-first-launch)
-* 10: [Initial Research](#10-initial-research)
-* 11: [Karman Line](#11-karman-line)
-* 12: [What Comes Next](#12-what-comes-next)
+* 11: [Karman Line](#10-karman-line)
+* 12: [What Comes Next](#11-what-comes-next)
 
 ## 1: Basic Design
 
@@ -32,14 +31,14 @@ Now that we have the general design of the rocket, let's go into the VAB and des
 
 All rockets need some form of avionics. There's different kinds of avionics, but we will worry about that later. Avionics usually go at or near the top of the rocket, so let's place that first. It will be a simple metal disk. This is fine for now. (The tutorial will color each item a simple solid color to help you see the divisions between the different rocket components. For your rocket, feel free to style it however you want.)
 
-Next we need a fuel tank. You have several options. The procedural tanks (shiny metal cylinders) are the simpler and easier tanks to use, so I recommend starting with those. When you have more experience, consider using the modular tanks (also procedural) which look nicer and are slightly more realistic when it comes to their usable volume. Beyond appearance, tanks come in four mechanical types.
+Next we need a fuel tank. You have several options. The procedural tanks (shiny metal cylinders) are simpler and easier tanks to use, so I recommend starting with those. When you have more experience, consider using the modular tanks (also procedural) which look nicer and are slightly more realistic when it comes to their usable volume. Beyond appearance, tanks come in four mechanical types.
 
 * **Conventional** are heavy, cheap fuel tanks.
 * **Isogrid** are significantly lighter than conventional tanks with a slight increase in cost.
 * **Balloon** tanks are very light and very expensive, and can't use High Pressure fuels.
 * **Service Module** is a heavy, special type of tank used to carry non-fuels, such as batteries, life support, and payloads.
 
-We only have access to conventional and service module tanks in the beginning, and of those, only conventional tanks should be used for fuel. Select one and put it under the avionics. Again we will worry about the shape later.
+We only have access to conventional tanks in the beginning. Select one and put it under the avionics. Again,· we will worry about the shape later.
 
 Finally, we need an engine. Here you have the choice between the Aerobee (American) or the U-1250 (Soviet.) Either will work for this rocket. (The tutorial will use the Aerobee.) Find and attach it under the fuel tank. As you unlock engines, this list can get very long. You may wish to use the search bar or the mod "Janitor's Closet" to clean this list up a bit. I have colored the avionics yellow, and the fuel tank red.
 
@@ -148,13 +147,13 @@ Follow the rocket through its flight path, all the way back towards to the groun
 
 * **Variance and Residuals:** With variance, there is some randomness to how the engine burns fuel. It won't burn the perfect ratio, so you may have more of one resource than another left over. In addition, it's just not possible to burn every last drop of fuel, which is known as residuals. Pump fed engines are pretty consistent, but pressure fed engines like the Aerobee are considerably less so. Solids are the worst in this regard. It's normal for some fuel to remain after the engine shuts off. What this means is some sounding rockets will go higher than others. Knowing that, don't accept a contract right on the limit of what your rocket can do, because it might have some bad residuals and you won't get the performance you expected.
 
-The goal of this rocket is making it above 100km in order to complete the Karman Line contract (which comes after first launch.) It should easily complete the first launch requirements of 50 m/s and going above 1km. If you found some problems with the design, go back to the VAB and fix them, and then start a new sim. **ALWAYS** sim after any changes! Make sure the rocket completes the mission before you commit to it! Never assume "it will be fine" because that's how you fail contracts.
+The goal of this rocket is making it above 100km in order to complete the Karman Line contract. It should easily complete the first launch requirements of 50 m/s and going above 1km. If you found some problems with the design, go back to the VAB and fix them, and then start a new sim. **ALWAYS** sim after any changes! Make sure the rocket completes the mission before you commit to it! Never assume "it will be fine" because that's how you fail contracts.
 
 This rocket reached 138km, which should be plenty for the contract.
 
 ![](https://i.imgur.com/sPTd7B2.jpg)
 
-Once you have a working rocket, you need to build it. We can dramatically reduce the time and cost of building the rocket if we pay a one time upfront tooling cost. To do this, open up the RP1 window from its toolbar icon. Tool the parts and then press the launch button. A window will pop up asking you to unlock any parts you haven't yet that this rocket is using, so accept these costs. This will put the rocket in the KCT queue. We're done with the VAB for now, so exit out.
+Once you have a working rocket, you need to build it. We can dramatically reduce the time and cost of building the rocket if we pay a one time upfront tooling cost. To do this, open up the RP-1 window from its toolbar icon. Tool the parts and then press the launch button. A window will pop up asking you to unlock any parts you haven't yet that this rocket is using, so accept these costs. This will put the rocket in the KCT queue. We're done with the VAB for now, so exit out.
 
 ## 8: KCT Rocket Construction
 
@@ -170,7 +169,7 @@ When the rocket is ready you will see a green launch button. You can access the 
 
 ## 9: First Launch
 
-Hopefully you carefully simmed this launch, as you will for all launches! If so, it's as simple as doing things exactly the same way you did in the sim. Open up mechjeb and make sure it's set up correctly. It has a habit of forgetting/changing settings, so don't assume it will stay the same.
+Hopefully you carefully simmed this launch, as you will for all launches! If so, it's as simple as doing things exactly the same way you did in the sim. Open up MechJeb and make sure it's set up correctly. It has a habit of forgetting/changing settings, so don't assume it will stay the same.
 
 Another window you may wish to open is the TestFlight window, it has a toolbar button that looks like a rocket. It gives you an overview of the reliability of the various engines on your rocket, and it's also a convenient place to read about any ongoing engine failures.
 
@@ -182,37 +181,8 @@ While the rocket is coasting, open up the contracts window. Not only have we com
 
 ![](https://i.imgur.com/ZCiXhym.png)
 
-## 10: Initial Research
 
-Back at the KSC, open up the messages window. You can click through all the milestones you completed, and see how much they paid out. You should have a lot more funds than you started with now! Also, you should have a few points of science. It may not seem like much, but it doesn't take much to get started! Let's go into R&D.
-
-![](https://i.imgur.com/92bNWzy.png)
-
-That's quite the tree, isn't it! Feel free to click around and look at all of the things you can (eventually) research. I'd like to talk about a few common misconceptions about the tree before we move on.
-
-First, you've probably noticed a few empty nodes in random places. This is by design. They are called "blue sky" nodes. They represent research that furthers your space program, but didn't produce a new part, engine, etc. A common place to find these is in the electrical nodes. (Looks like a lightning bolt.)
-
-Second, a lot of the nodes at the end of the tree are empty. This is again, by design. These parts haven't been invented IRL, so these nodes are empty. Very few people make it to this part of the tree, so don't let it bother you that there's some empty nodes at the end.
-
-In summary, your install is probably fine and you aren't missing any "mod packs." There are mods that are configured for RP-1 that add more to the tree, but it won't fill in these empty nodes, but rather add to existing ones.
-
-Now that's out of the way, let's talk about the 5 nodes initially available to you. When considering research, carefully review each node so you know what you're researching. It's easy to get lost with constant research, so be deliberate with your choices, both when choosing what to research, and when reviewing something you have just completed. Don't feel tempted to spend every last science point you have. So long as you've got a few things in the research queue, you're doing fine.
-
-Recommended research priority from highest to lowest:
-
-* **Post-War Rocketry Testing** A **critical** upgrade for your fledgling space program. This upgrades all of your rockets, as well as unlocking the XLR11, a rocket plane engine.
-* **Post-War Materials Science** Unlocks aluminum fuel tanks, which are **significantly** better than the heavy steel tanks we're using now.
-* **Early Tracking Systems** Upgrades the science core to be lighter, which is a great help to sounding rockets.
-* **Supersonic Plane Development** Optional, useful if you're building planes. Gives you everything you need for supersonic jet and rocket planes. 
-* **Early Solid Rocket Engines** Optional, unlocks a few useful solid engines, especially so for sounding rockets.
-
-It takes experience to know what you need for what contracts. The first major milestone of our space program is the 3000km Downrange Milestone. This contract requires the first three technologies, so let's research those. Add the optional ones if you think you'll use them. You can change your mind at any time and cancel to get your science back. Let's exit out of R&D.
-
-Click on the "tech" tab of KCT. This will show the current research, and what you have queued up. You can change the order or cancel research with the buttons on the left of the window. If you change the order mid-research, the progress you have will be saved. This applies to rocket construction as well. If you cancel some research, you'll get the science back, but not any time you spent on it.
-
-![](https://i.imgur.com/yIpjREl.png)
-
-## 11: Karman Line
+## 10: Karman Line
 
 Let's go into mission control. A lot of new contracts have unlocked! I'll do a quick overview of what each contract means and generally requires:
 
