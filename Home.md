@@ -2,12 +2,12 @@ Welcome to the Realistic Progression One wiki! You can:
 
 * __Begin__ by [reading the __introduction to RP-1__](Introduction-and-Overview).
 * __Learn__ about some of the ↱ [__real-life challenges__](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons) Realism Overhaul adds to rocketry design.
-* __See__ [what __other mods__](Extra-Mods-to-Consider) you can add to RO/RP-1.
 * __Get started__ with the [__installation guides__](Installation).
 * __Join__ the [__RO/RP-1 Discord__](https://discord.gg/V73jjNd).
 * __Check out__ some of the [RP-0/1 playthrough __series on Youtube__](https://github.com/KSP-RO/RP-0/wiki/Youtube-Series).
 * __Read__ the comprehensive [early __career tutorial__](First-Rocket-&-Early-Career-Tutorial).
 * Or __browse__ our [big list of __frequently asked questions__](New-FAQs). 
+* For the experienced player, __see__ [what __other mods__](Extra-Mods-to-Consider) you can add to RO/RP-1.
 
 The sidebar is your launchpad to lots of helpful resources and thoughtful guides. If you're new to RP-1, reading the "__Getting Started__" section of the sidebar from top to bottom will prepare you well for your first career.
 
