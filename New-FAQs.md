@@ -5,16 +5,12 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [What versions of KSP are supported by RP-1?](#what-versions-of-ksp-are-supported-by-rp-1)
    1. [How do I properly install a mod from GitHub?](#how-do-i-properly-install-a-mod-from-github)
    1. [My reflective parts seem dark and glitched. Is TexturesUnlimited broken?](#my-reflective-parts-seem-dark-and-glitched-is-texturesunlimited-broken)
-   1. [Why are there shrouds hiding all my ROEngines parts models?](#why-are-there-shrouds-hiding-all-my-roengines-parts-models)
-   1. [Why is my Aerobee telemetry core so massive?](#why-is-my-aerobee-telemetry-core-so-huge)
    1. [I just launched the game and the KSC is all jittery and weird. How do I fix this?](#i-just-launched-the-game-and-the-ksc-is-all-jittery-and-weird-how-do-i-fix-this)
    1. [I can't enter any buildings, even with the sidebar buttons.](#i-cant-enter-any-buildings-even-with-the-sidebar-buttons)
-   1. [The attachment nodes on my procedural parts are offset. How do I fix them?](#the-attachment-nodes-on-my-procedural-parts-are-offset-how-do-i-fix-them)
    1. [My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?](#my-rocket-disappears-the-world-goes-dark-and-nans-are-everywhere-when-i-try-to-launch-a-rocket-what-mod-is-causing-this)
    1. [Where are procedural solids?](#where-are-procedural-solids)
    1. [I can't switch the KSC!](#i-cant-switch-the-ksc)
    1. [I can't see any continents in Map View or the continents are really hard to see.](#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
-   1. [Why can't I adjust my symmetry and angle snap with a hotkey?](#why-cant-i-adjust-my-symmetry-and-angle-snap-with-a-hotkey)
 
 **2. First Questions**
    1. [Why is it so dark?](#why-is-it-so-dark)
@@ -28,6 +24,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 
 **3. Building Sounding Rockets**
    1. [Why is my tiny rocket so expensive and takes so long to build?](#why-is-my-tiny-rocket-so-expensive-and-takes-so-long-to-build)
+   1. [Why is my guidance unit so heavy?](#why-is-my-guidance-unit-so-heavy)
    1. [Why are these parts so costly to unlock?](#why-are-these-parts-so-costly-to-unlock)
    1. [Why won't my sounding rocket engine light? (Vapor in feed line problems)](#why-wont-my-sounding-rocket-engine-light)
    1. [How do I rescale my parachutes?](#how-do-i-rescale-my-parachutes)
@@ -81,27 +78,14 @@ Good question. On the sidebar, there's a whole article that will teach you how. 
 ### My reflective parts seem dark and glitched. Is TexturesUnlimited broken?
 If your TU/ROTanks parts look like [this](https://cdn.discordapp.com/attachments/331813459417235457/630909455327821834/unknown.png), then you'll need to go to the graphics options from the main menu and raise your render quality. Also make sure "reflection refresh mode" isn't set to "Off".
 
-### Why are there shrouds hiding all my ROEngines parts models?
-To clarify, this doesn't affect all ROE engines, just the Aerobee and the A-4/RD100 series. Either TexturesUnlimited or B9PartSwitch wasn't installed right. Make sure those folders are in your GameData folder. You'll probably have to download one or both from GitHub ([how?](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)). 
-
-### Why is my Aerobee telemetry core so huge? 
-Your install is a little bit borked. Replace your SXT with [version 0.3.28.2](https://github.com/linuxgurugamer/SXTContinued/releases/tag/0.3.28.2). If this doesn't fix it, try reinstalling [Restock & Vens](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods/#6-other-high-quality-parts-mods), and if that still doesn't fix it, reinstall B9PartSwitch. As above, don't use CKAN.
-
 ### I just launched the game and the KSC is all [jittery and weird](https://media.discordapp.net/attachments/319857228905447436/648646186491838464/screenshot0.png). How do I fix this?
 It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two scene changes will fix it, so just pop into the tracking station twice (might need to use the sidebar on the bottom left because it's probably hard to click on the messed up buildings).
 
 ### I can't enter any buildings, even with the sidebar buttons.
-Remove SSTU, SSTU Tools, and any other SSTU related mods from your game.
-
-### The attachment nodes on my procedural parts are offset. How do I fix them?
-
-Make sure you have the latest version of Procedural Parts installed from CKAN, or [here](https://github.com/KSP-RO/ProceduralParts/releases).
+Follow the [install guide](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.3). Remove SSTU, SSTU Tools, and any other SSTU-related mods from your game.
 
 ### My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?
-
-This is a really really rare problem that very occasionally comes up again when somebody tries to set up a new install. Typically, the advice has been to start over and reinstall everything, but it might be caused by an outdated version of FAR (make sure you've installed FAR Continued!)
-
-Try reinstalling FAR from the latest GitHub release and see if that fixes it: https://github.com/dkavolis/Ferram-Aerospace-Research/releases
+Follow the [install guide](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.3) to the letter.
 
 ### Where are procedural solids?
 Gone. We don't use them any more.
@@ -111,9 +95,6 @@ Install KSC Switcher. If you already have, clear your input locks using F7.
 
 ### I can't see any continents in Map View or the continents are really hard to see.
 If you are using TUFX, in Map View the Ambient Occlusion feature makes the land really hard to see. You can fix this by using a profile that doesn't have Ambient Occlusion enabled when in the Map View; the built-in Default-Tracking profile is a good choice. This setting is stored in persistent.sfs, so will have to be changed for every new career.
-
-### Why can't I adjust my symmetry and angle snap with a hotkey?
-This is due a bug with Editor Extensions (EEX) that has finally been fixed. There's a button called "reset mode and snap keys" which you can press to fix this issue, and after doing so, you should upgrade to the latest version so it won't happen again.
 
 ## §2: First Questions
 ### Why is it so dark?
@@ -149,6 +130,9 @@ To help you plan ahead, you can now select tank types you haven't unlocked. You 
 You probably didn't [tool your parts](What-is-tooling%3F). Also, you need to assign engineers to your launch complexes in order for anything to build. At the start, each LC will have a very low efficiency, but this will improve with time and with materials science tech.
 
 If you've tooled all your parts, you're getting close to maxing out engineers, and the efficiency has reached at least 30% and your rockets still seem like they're taking forever (more than a year is too long), then either you're using horribly inefficient designs or you're trying to do contracts that you don't have the tech for. Check out some real-life rocket designs & take note of which engines they used ([this Wikipedia page is a good start](https://en.wikipedia.org/wiki/List_of_United_States_rockets)) or attempt easier contracts while you await better tech.
+
+### Why is my guidance unit so heavy? 
+There are two (main) types of avionics, science core and near-Earth. Near-Earth avionics includes all the heavy and power-hungry equipment needed to actively orient the spacecraft. Stuff like gimbles, advanced flight computers, and star trackers are why guided avionics tend to be so heavy and draw so much power. Larger rockets will also require more mass from their guidance units. For smaller and simpler rockets, there's another option, science core control. Consisting of simple time-delay circuitry and an antenna to send back data, these systems are much lighter, cheaper, and less power-hungry, but that comes at the cost of not being able to orient the rocket/spacecraft or throttle beyond on or off (using "X" and "Z"). Especially at the start, you should try to use science cores wherever you can get away with it (though some contracts will require guidance). As your tech improves, avionics will get lighter, less power hungry, and, eventually, cheaper. You will need deep-space avionics for control beyond 2x GEO distance, but you can learn about that when you get there by looking at the description in R&D.
 
 ### Why are these parts so costly to unlock?
 Entry costs are paid to unlock items for use in the VAB. As you do research, 50% of the base salary of your researchers will go into unlock credit, which can be spent on entry costs and tooling. If you run out, you'll have to use your regular funds. Entry costs are modified by other items, for example, if you unlock a procedural Avionics Science Core Tech Level, Near Earth of the same level will be cheaper. This is true for many parts, especially for engines that were historically used together. Unlocking the RD108 will make the RD107 far far cheaper (180,000 funds down to 10,000), and vice-versa. Unlocking the LR-89 will make the LR-105 free. Sometimes, there is shared technology between multiple parts. The Nike, GCRC, and Castor solid rocket boosters all share an entry cost modifier for being hollow solid motors. Unlocking any one of those reduces the cost of the others.
