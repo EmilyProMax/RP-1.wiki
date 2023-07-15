@@ -10,17 +10,16 @@
 ### RO/RP-1 Setup
 * __[Installation Guides](Installation)__
   * __[v1.12.x Express](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.3)__
-  * [CKAN 101](ckan-101)
-* __[Extra Mods to Consider for experienced players](Extra-Mods-to-Consider)
-* [New RP-1 Career Setup](New-Career-Settings)
+  * __[CKAN 101](ckan-101)__
+* __[Extra Mods to Consider for experienced players](Extra-Mods-to-Consider)__
+* __[New RP-1 Career Setup](New-Career-Settings)__
 
 ### Getting Started
 * __[New Career Settings](New-Career-Settings)__
-* __[First Rocket & Early Career Tutorial](RP-1-v2.x-First-Rocket-and-Early-Career-Tutorial)__
-<!--  * __[Building a Sounding Rocket](Building-a-Sounding-Rocket)__
+* __[First Rocket & Early Career Tutorial](RP-1-v2.x-First-Rocket-and-Early-Career-Tutorial)__ <!--  * __[Building a Sounding Rocket](Building-a-Sounding-Rocket)__
   * __[Building a Downrange Rocket](Building-a-Downrange-Rocket)__
-  * __[Early Orbital Rocket Tutorial](Early-Orbital-Rocket-Tutorial)__
--->* __[FAQs](New-FAQs)__
+  * __[Early Orbital Rocket Tutorial](Early-Orbital-Rocket-Tutorial)__-->
+* __[FAQs](New-FAQs)__
 * __[A Primer on Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You)__
 * __[The How-To Guide](https://github.com/KSP-RO/RP-1/wiki/How-To-Guides#how-to)__
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
