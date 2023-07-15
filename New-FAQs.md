@@ -58,7 +58,6 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [Why did I lose all avionics control on my lunar probe?](#why-did-i-lose-all-my-avionics-control-on-my-lunar-probe)
    1. [How do I build another pad at the same LC?](#how-do-i-build-another-pad-at-the-same-lc)
    1. [Why can't I put any astronauts in a capsule?](#why-cant-i-put-any-astronauts-in-a-capsule)
-   1. [What is all this "Couldn't find celestial body with name 'Kerbin'" log/console spam?](#what-is-all-this-couldnt-find-celestial-body-with-name-kerbin-logconsole-spam)
    1. [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
    1. [How do I see biomes?](#how-do-i-see-biomes)
 
