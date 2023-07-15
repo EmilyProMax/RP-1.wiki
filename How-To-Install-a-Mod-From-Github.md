@@ -30,7 +30,7 @@ _Note: this isn't always the case, occasionally mods will just need to update a 
 _Note: for future reference, to navigate to the releases page from the main github repository page, click [the releases button](https://i.imgur.com/yiMHDFp.png)._
 
 ![](https://i.imgur.com/vR3R0GN.png)
-
+KRASH is the example because I can't be bothered to replace the image, but there is no longer any reason to install KRASH. KCT simulations (built into RP-1) are less buggy and more convenient.
 ### 2. Extract it into GameData.
 
 The contents of the .zip will vary, but generally there will be a /GameData subfolder you will copy over into your KSP GameData like the normal method. 
