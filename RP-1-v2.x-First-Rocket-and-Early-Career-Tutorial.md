@@ -30,7 +30,7 @@ This document will contain some design ideas for your first few rockets, includi
 * [Assign Your Starting Staff](#assign-your-starting-staff)
 
 **5. First Launch and Karman Line**
-* [Hiring More Staff](#Hiring-More-Staff)
+* [Hiring More Staff](#hiring-more-staff)
 * [Integration and Launch](#integration-and-launch)
 * [First Launch](#first-launch)
 * [Next Contracts](#next-contracts)
