@@ -10,7 +10,7 @@ This document will contain some design ideas for your first few rockets, includi
 * [Choosing a Launch Site](#choosing-a-launch-site)
 * [Choose Your Starting Programs](#choose-your-starting-programs)
 * [Accept Your First Contract](#accept-your-first-contract)
-* [Build a Starting Rocket and Starting Launch Complex](#build-a-starting-rocket-and-starting-launch-complex]
+* [Rockets and Launch Complexes](#rockets-and-launch-complexes)
 
 **2. [Overview of Early Rocket Archetypes](#overview-of-early-rocket-archetypes)**
 
@@ -106,7 +106,7 @@ Read the requirements of each contract, then accept both contracts.  Hopefully o
 
 Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.  You can also look behind the "All" tab and see every single Program, with ones which are active or able to be selected with green text.  If you click on a Program, the entry will expand to show all the contracts that are part of that particular Program.
 
-### Build a Starting Rocket and Starting Launch Complex
+### Rockets and Launch Complexes
 
 Exit Mission Control, and notice how the window continues to shrink.  Select "Go to VAB" to design our first rocket, and the Launch Complex ("LC") to integrate and launch it. Launch complexes are tied to specific launch vehicles, so we'll need to design the rocket first. To do that, we need to talk about the various early rockets you'll need, remembering that each one will need its own launch complex (although often a launch complex can be upgraded to support a new version of a launch vehicle).
  
@@ -275,7 +275,7 @@ The goal of this rocket is making it above 100km in order to complete the Karman
 
 Your rocket is ready, now you just need a place to integrate it, prepare it for launch, and launch it. On the Integration Info window, click New LC. Give the Launch Complex a name, and note that all other settings have been preset to handle the rocket you've designed. Take note of how long it will take to build and the maximum number of engineers you can staff it with. Click "Build" and your new LC will begin construction. Now save and exit the VAB; we can't start this new rocket integrating yet because there's no operational LC for it yet.
 
-## §4: Space Program Operations**
+## §4: Space Program Operations
 Back in the Space Center view, there's only one item left on your starting todos list: assign staff. But before we do that, let's talk about construction, so click Understood for now. Next, make sure the Space Center Management window is showing (click the gear icon if it is not). Go to the Construction tab and note your new launch complex being constructed. You can vary the rate of construction, increasing or decreasing the amount paid per day and in exchange changing how long it takes to build. Rates above 100% are permitted, up to 150%, but at increased cost; at 150% the construction will cost twice as much per day.
 
 ### Select a Tech Node To Research
