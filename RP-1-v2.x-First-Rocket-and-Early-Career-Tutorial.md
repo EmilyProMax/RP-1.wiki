@@ -30,9 +30,10 @@ This document will contain some design ideas for your first few rockets, includi
 * [Assign Your Starting Staff](#assign-your-starting-staff)
 
 **5. First Launch and Karman Line**
-* [KCT Rocket Construction and Launch](#kct-rocket-construction-and-launch)
+* [Hiring More Staff](#Hiring-More-Staff)
+* [Integration and Launch](#integration-and-launch)
 * [First Launch](#first-launch)
-* [Karman Line](#karman-line)
+* [Next Contracts](#next-contracts)
 
 **6. Building a V-2**
 * [Basic Design](#basic-design)
@@ -315,6 +316,9 @@ Click on the VAB to go back there. Your rocket should still be shown. Note in th
 
 ## §5: First Launch and Karman Line
 
+### Hiring More Staff
+Now that your program is off to a good start, go ahead and let's hire some more researchers. Try to keep your budget slightly positive on the day view of budget, and your total funds above 40,000 to cover emergency expenses. 
+
 ### Integration and Launch
 
 You can see the progress the rocket's integration in the SSM window's Integration tab, or the progress of everything all together in the Combined tab. On the Integration tab, if you press the * near a vessel, you can access some advanced functions. If you press the "warp to complete" button, you can speed up time and have it slow down to real time just as your rocket completes, or whatever the next item is. As your space program gets more complex, you will have many things happening at the same time. But for now, all we have going on is this rocket integration and your research.
@@ -339,40 +343,26 @@ While the rocket is coasting, open up the contracts window. Not only have we com
 
 ![](https://i.imgur.com/ZCiXhym.png)
 
+Back at the KSC, open up the messages window. You can click through all the records and contracts you completed, and see how much they paid out. You should have a lot more reputation than you started with now! Also, you should have a few points of science. It may not seem like much, but it should get you a few more nodes! Let's go back to R&D and queue up some more nodes, starting with the other two of the first three critical starting nodes.
 
+### Next Contracts
 
-Back at the KSC, open up the messages window. You can click through all the milestones you completed, and see how much they paid out. You should have a lot more funds than you started with now! Also, you should have a few points of science. It may not seem like much, but it doesn't take much to get started! Let's go into R&D.
-
-### Karman Line
-
-Let's go into mission control. A lot of new contracts have unlocked! I'll do a quick overview of what each contract means and generally requires:
+If you didn't break the Karman line you should have come very close. Try launching your rocket again; you probably were just unlucky with residuals and variance. As this tutorial continues, you may find yourself increasingly out of sync with where I am, but follow along with the concepts as best you can. Every play through is different! Let's go to mission control and see what we should do next.
 
 * **Downrange Milestone (3000km)** A major milestone of your space program. Requires a rocket with 6000m/s of ΔV. Fast players get this done as quickly as possible.
-* **Karman Line** Our next contract. Requires passing 100km.
-* **Altitude Sounding Rockets** An easy, repeatable contract ideally completed by Aerobees. They come in 2 difficulties. Has a 90 day cool down between completions.
-* **Downrange Distance LV Development** A repeatable contract typically completed by V-2's or similar. Also has 2 difficulties and a 90 day cool down.
-* **X-Planes (Low)** An easy, repeatable contract that a simple plane can complete.
-* **Break the Sound Barrier (Crewed)** A major milestone towards getting an astronaut into space. Typically completed with a simple rocket plane or a well-designed jet.
+* **Altitude Sounding Rockets** An easy, repeatable contract ideally completed by Aerobees. They come in 2 difficulties. Has a 90 day cool down between completions. These contracts are optional, and while they do not get you closer to completing a program, they do grant confidence.
+* **Downrange Distance LV Development** A repeatable contract typically completed by V-2's or similar. Also has 2 difficulties and a 120 day cool down. These contracts are optional, and while they do not get you closer to completing a program, they do grant confidence.
+* **Suborbital Return** Can be completed by an Aerobee with tech upgrades, or a V-2. Add a parachute and safely recover to Earth. This will provide some early science as well. This contract is required.
+* **Low Space Biological Sample** Can be completed by an Aerobee with tech upgrades, or a V-2, but requires Early Tracking Systems to unlock the Bio Sample capsule. After the first mission. The first of these contracts is required, but there are some optional ones afterwards that grant confidence (with increasing requirements).
+* **Low Space Film Return** Requires a V-2-class rocket. The first of these contracts is required, but there are some optional ones afterwards that grant confidence (with increasing requirements).
 
-![](https://i.imgur.com/kWOE55n.png)
+Note that accepting one of these early contracts generally prevents accepting any others. X-Plane contracts (had the X-Planes program been taken instead of both rocketry programs) do not conflict. Once you accept a sounding rocket contract, the others disappear, but will reappear once the accept contract is completed or aborted.
 
-We can only accept 2 contracts in the beginning. In addition, accepting some contracts locks out others until you complete it, so be cautious about accepting them.
+Compared to V-2's and other large rockets, Aerobees are cheap and fast to build. Generally speaking, it is good practice to never build a V-2 when an Aerobee can do the job. This is especially true because they are built in different LCs, and therefore can be built in parallel.
 
-Compared to V-2's and other large rockets, Aerobees are cheap and fast to build. Generally speaking, it is good practice to never build a V-2 when an Aerobee can do the job. We already know our Aerobee can go above 100km, so lets accept that contract and build another Aerobee. If you have any changes you need to make, feel free to make them now. Make sure you sim any changes!
+Before accepting any new contract, I recommend backing out and saving your game. Perhaps call the save something like "before accepting contract." This is in case you can't build a rocket that can complete a contract you just accepted.
 
-Warp through time as required and launch the rocket again. It only needs to pass 100km, so if it has an engine failure, that's okay. Build another rocket if you need to. Engine failures add DU which makes the engines more reliable. In addition, every launch is gathering science (until you have it all of course,) so not all is lost when a failure occurs. We didn't complete a bunch of new milestones this time, but the contract pays a lot more than the first launch.
-
-My second rocket did a little better than the first. This one got above 130km, and earned more science. Because of variance and residuals, these early Aerobees will vary quite a lot in their performance.
-
-![](https://i.imgur.com/EQIX7BD.png)
-
-As this tutorial continues, you may find yourself increasingly out of sync with where I am, but follow along with the concepts as best you can. Every play through is different! Let's go to mission control and see what we should do next.
-
-Most of the same contracts are there, but a new one has appeared, Suborbital Trajectory & Return. This can easily be done with an Aerobee, but requires getting above 140km first. This is just barely out of the reach of our current rocket. This means we have no more Aerobee contracts until we unlock the new engines. So let's build a V-2 instead!
-
-Of the available contracts, the Downrange Distance LV are the only V-2-style contracts, so they make a good choice for the next contract. However, before you accept it, I recommend backing out and saving your game. Perhaps call the save something like "before accepting contract." This is in case you can't build a rocket that can complete a contract you just accepted.
-
-Many of these contracts have somewhat randomized parameters, so what you see won't exactly match mine. They update over time, but you can spend some reputation to cause a contract to reset immediately and maybe get some better parameters. Luckily reputation doesn't do anything in RP-1, so how you handle this is up to you.
+Many of these contracts have somewhat randomized parameters, so what you see won't exactly match mine. They update over time, but you can decline a contract to cause it reset immediately and maybe get some better parameters.
 
 ![](https://i.imgur.com/yDCBJw0.png)
 
