@@ -28,9 +28,10 @@ This document will contain some design ideas for your first few rockets, includi
 **4. Space Program Operations**
 * [Select a Tech Node To Research](#select-a-tech-node-to-research)
 * [Assign Your Starting Staff](#assign-your-starting-staff)
+* [Start Your Rocket Integrating](#start-your-rocket-integrating]
+* [Hiring More Staff](#hiring-more-staff)
 
 **5. First Launch and Karman Line**
-* [Hiring More Staff](#hiring-more-staff)
 * [Integration and Launch](#integration-and-launch)
 * [First Launch](#first-launch)
 * [Next Contracts](#next-contracts)
@@ -49,7 +50,6 @@ This document will contain some design ideas for your first few rockets, includi
 * [But What If Something Went Wrong?](#but-what-if-something-went-wrong)
 * [Buying Tech Nodes](#buying-tech-nodes)
 * [Accepting More Contracts](#accepting-more-contracts)
-* [Hiring More Staff](#hiring-more-staff)
 
 ## §1: New RP-1 Career Settings
 
@@ -312,12 +312,16 @@ Now try swapping between daily, monthly, and yearly view for Budget. Note that y
 
 Go ahead and hire another 10 researchers. You have the funding to make all 20 of your applicants researchers and hire 10 engineers when your LC completes. Close the staff window and click Warp To and the SSM window to warp until the LC completes. Now you can hire engineers and add them to your LC. Open the Staff window again, make sure Engineers is the active tab, and use the arrows to select your launch complex. Hire 10 engineers and then, once they're hired, add all 10 to that launch complex. Close the staff window. Now it's time to start your first rocket integrating!
 
+### Start Your Rocket Integrating
+
 Click on the VAB to go back there. Your rocket should still be shown. Note in the Integration Info window you now have details on its build time, rollout cost and time, net salary (how much extra you will pay in salary to integrate this rocket, above and beyond the idle salary you're paying your engineers). You will also have information on how much its parts and upgrades cost to unlock, its tooling cost, and any required tech nodes. Tooling is almost always a good idea, so let's tackle that first. We can dramatically reduce the time and cost of integrating the rocket if we pay a one time upfront tooling cost. To do this, open up the RP-1 window from its toolbar icon. Choose to tool all the parts. You'll get a popup describing the cost you will actually pay, including unlock credit (built up while you were researching your tech node). Choose to tool the parts and note how the times and costs in the Integration Info window change. With that done, you're ready to start integrating! Press the launch button. A window will pop up asking you to unlock any parts you haven't yet that this rocket is using, so accept these costs. This will put the rocket in the integration queue. We're done with the VAB for now, so exit out.
 
-## §5: First Launch and Karman Line
-
 ### Hiring More Staff
+
 Now that your program is off to a good start, go ahead and let's hire some more researchers. Try to keep your budget slightly positive on the day view of budget, and your total funds above 40,000 to cover emergency expenses. 
+
+
+## §5: First Launch and Karman Line
 
 ### Integration and Launch
 
