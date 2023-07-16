@@ -28,7 +28,7 @@ This document will contain some design ideas for your first few rockets, includi
 **4. Space Program Operations**
 * [Select a Tech Node To Research](#select-a-tech-node-to-research)
 * [Assign Your Starting Staff](#assign-your-starting-staff)
-* [Start Your Rocket Integrating](#start-your-rocket-integrating]
+* [Start Your Rocket Integrating](#start-your-rocket-integrating)
 * [Hiring More Staff](#hiring-more-staff)
 
 **5. First Launch and Karman Line**
