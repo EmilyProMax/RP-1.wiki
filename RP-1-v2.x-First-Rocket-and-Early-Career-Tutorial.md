@@ -5,7 +5,7 @@ _Note: This tutorial is for RP-1 v 2.4.0.0 and subsequent versions, hereinafter 
 This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type. It will also look in detail at the first few Programs, Contracts, and Launch Complexes that a new player will encounter.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and discuss the various strategies for getting there.
 
 ### Table of Contents
-**1. New RP-1 2.0 Career Settings**
+**1. Getting Started**
 * [Selecting a Difficulty Setting](#selecting-a-difficulty-setting)
 * [Choosing a Launch Site](#choosing-a-launch-site)
 * [Choose Your Starting Programs](#choose-your-starting-programs)
@@ -51,7 +51,7 @@ This document will contain some design ideas for your first few rockets, includi
 * [Buying Tech Nodes](#buying-tech-nodes)
 * [Accepting More Contracts](#accepting-more-contracts)
 
-## §1: New RP-1 Career Settings
+## §1: Getting Started
 
 ### Selecting a Difficulty Setting
 So you're starting a new RP-1 2.0 career. Congratulations! You have a lot of fun, interesting, challenging, and satisfying gameplay ahead of you. Start a new career and select your desired difficulty: 
