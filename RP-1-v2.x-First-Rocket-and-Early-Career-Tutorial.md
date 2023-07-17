@@ -1,6 +1,8 @@
+_This tutorial is a work in progress and has not yet been completely updated for RP-1 v2.x. Only sections 1-5 have been updated to RP-1 v2.x, and leaders are not yet covered in this tutorial. The rest of the information is dated and may or may not apply to RP-1 v2.x_
+
 ![](https://imgur.com/IhXTk7s.png)
 
-_Note: This tutorial is for RP-1 v 2.4.0.0 and subsequent versions, hereinafter referred to as "RP-1 2.0" for simplicity. As RP-1 2.0 continues to be updated, certain parts of this tutorial may become out of date. The intended audience is anyone who is new to RP-1 2.0, or simply wants to speed up their early game and beat some historical dates._
+_Note: This tutorial is for RP-1 v 2.4+, hereinafter referred to as "RP-1 v2.x" for simplicity. As RP-1 v2.x continues to be updated, certain parts of this tutorial may become out of date. The intended audience is anyone who is new to RP-1 v2.x, or simply wants to speed up their early game and beat some historical dates._
 
 This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type. It will also look in detail at the first few Programs, Contracts, and Launch Complexes that a new player will encounter.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and discuss the various strategies for getting there.
 
@@ -54,11 +56,11 @@ This document will contain some design ideas for your first few rockets, includi
 ## §1: Getting Started
 
 ### Selecting a Difficulty Setting
-So you're starting a new RP-1 2.0 career. Congratulations! You have a lot of fun, interesting, challenging, and satisfying gameplay ahead of you. Start a new career and select your desired difficulty: 
+So you're starting a new RP-1 v2.x career. Congratulations! You have a lot of fun, interesting, challenging, and satisfying gameplay ahead of you. Start a new career and select your desired difficulty: 
 
 * **Easy** is for those who are completely new to the world of RP-1/RO/RSS
-* **Normal** is for those new to RP-1 2.0 but who are experienced Legacy RP-1 players
-* **Moderate** is for experienced players of RP-1 2.0
+* **Normal** is for those new to RP-1 v2.x but who are experienced Legacy RP-1 players
+* **Moderate** is for experienced players of RP-1 v2.x
 * **Hard** is for experienced players who want a serious challenge
 
 Lower difficulty settings have more starting funds and program funding, and the player will earn greater rewards of reputation and confidence throughout their career (which both lead indirectly to greater funding).  This tutorial is written based on Normal difficulty, but the gameplay will be similar in character regardless of what difficulty you choose. Simply select Normal difficulty and start your career.  (There are a few fiddly custom settings you can tweak once you have more experience, but we're keeping it simple for now.)
@@ -91,7 +93,7 @@ There are three starting Programs available: X-Plane Research, Early Rocket Deve
 
 This tutorial career will choose the Early Rocket Development and Suborbital Research, both on Fast speed.  Total confidence will be reduced by 300 (150 per program), but each Program will add 42K funds to our space program each year.  
 
-One final thing - in previous versions of RP-1, flying X-Planes was almost required in order to progress quickly.  With RP-1 2.0, rewards are more balanced.  Because planes are trickier to design and fly, we'll forgo the X-Plane Research program, and not fly any planes in this tutorial.  
+One final thing - in previous versions of RP-1, flying X-Planes was almost required in order to progress quickly.  With RP-1 v2.x, rewards are more balanced.  Because planes are trickier to design and fly, we'll forgo the X-Plane Research program, and not fly any planes in this tutorial.  
 
 ### Accept Your First Contract
 
@@ -103,7 +105,7 @@ Go into Mission Control by selecting the appropriate button.  You should have tw
 
 ![screenshot32](https://github.com/KSP-RO/RP-1/assets/34424484/a411e3d8-9f72-4ad4-95ea-535284c9f047)
 
-Read the requirements of each contract, then accept both contracts.  Hopefully our first launch will complete both at the same time.  Note that the idea of completing two or more contracts at the same time with a single launch is much rarer in RP-1 2.0.  This will be the last one for a while.
+Read the requirements of each contract, then accept both contracts.  Hopefully our first launch will complete both at the same time.  Note that the idea of completing two or more contracts at the same time with a single launch is much rarer in RP-1 v2.x.  This will be the last one for a while.
 
 Before leaving Mission Control, look at the contracts and milestones which are already accepted by selecting the “Active” tab.  We'll talk about these more in a bit, but for now just be aware that there are lots of these sorts of contracts which will automatically be accepted, even during flight, and will serve to reward you for pushing your program farther and faster.  You can also look behind the "All" tab and see every single Program, with ones which are active or able to be selected with green text.  If you click on a Program, the entry will expand to show all the contracts that are part of that particular Program.
 
