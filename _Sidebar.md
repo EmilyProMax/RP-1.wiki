@@ -16,7 +16,7 @@
 
 ### Getting Started
 * __[New Career Settings](New-Career-Settings)__
-* __[First Rocket & Early Career Tutorial](RP-1-v2.x-First-Rocket-and-Early-Career-Tutorial)__
+* __[First Rocket & Early Career Tutorial](RP-1-v2.x-First-Rocket-and-Early-Career-Tutorial)__ (WIP)
 * __[FAQs](New-FAQs)__
 * __[A Primer on Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You)__
 * __[The How-To Guide](https://github.com/KSP-RO/RP-1/wiki/How-To-Guides#how-to)__
