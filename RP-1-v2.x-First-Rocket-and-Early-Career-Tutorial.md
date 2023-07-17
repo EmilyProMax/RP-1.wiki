@@ -2,7 +2,7 @@ _This tutorial is a work in progress and has not yet been completely updated for
 
 ![](https://imgur.com/IhXTk7s.png)
 
-_Note: This tutorial is for RP-1 v 2.4+, hereinafter referred to as "RP-1 v2.x" for simplicity. As RP-1 v2.x continues to be updated, certain parts of this tutorial may become out of date. The intended audience is anyone who is new to RP-1 v2.x, or simply wants to speed up their early game and beat some historical dates._
+_Note: This tutorial is for RP-1 v2.4+, hereinafter referred to as "RP-1 v2.x" for simplicity. As RP-1 v2.x continues to be updated, certain parts of this tutorial may become out of date. The intended audience is anyone who is new to RP-1 v2.x, or simply wants to speed up their early game and beat some historical dates._
 
 This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type. It will also look in detail at the first few Programs, Contracts, and Launch Complexes that a new player will encounter.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and discuss the various strategies for getting there.
 
