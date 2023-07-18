@@ -55,7 +55,7 @@ Your program will now start with no crew - you'll have to hire them when you sta
 
 ### KSC Facility Upgrades
 
-KSC upgrades are even more extensive in RP-1 v. 2.0 than they were previously.  Upgrading the R&D Complex allows you to hire more researchers, and upgrades get expensive quickly.  There are 10 levels of Tracking Station, and you have to build the first upgrade (along with the first Mission Control upgrade) to access maneuver nodes.  Upgrading the Admin building will allow you to have more than two Programs active at a time.  Players can expect to build a number of Launch Complexes, each supporting a different rocket family, and each with their own Engineering staff. 
+KSC upgrades are even more extensive in RP-1 v. 2.0 than they were previously.  Upgrading the R&D Complex allows you to hire more researchers, and upgrades get expensive quickly.  There are 10 levels of Tracking Station, and you have to build the first upgrade (along with the first Mission Control upgrade) to access maneuver nodes.  The Administration Building starts off with 5 slots to select programs (enough to select 2 beginning programs), but upgrading the Admin building will allow you to have more than 5 slots and accept more programs later on.  Players can expect to build a number of Launch Complexes, each supporting a different rocket family, and each with their own Engineering staff. 
 
 ### Customized Tech Tree
 
