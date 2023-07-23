@@ -37,7 +37,7 @@ Unsure about difficulty setting, launch site choice, or anything like that? Read
 * [Next Contracts](#next-contracts)
 
 **6. Building a V-2**
-* [Basic Design](#basic-design)
+* [V-2 Basic Design](#v-2-basic-design)
 * [Engine and Fairing](#engine-and-fairing)
 * [Near Earth Avionics](#near-earth-avionics)
 * [Fins with an Engine Fairing](#fins-with-an-engine-fairing)
@@ -344,7 +344,7 @@ Below the avionics is the fuel tank(s), and below that is the engine. The V-2 ha
 
 V-2's were known for their instability, so this is probably the biggest problem you need to solve with this rocket. Now that the warhead has been removed, it's only going to be worse. More on that later, let's go to the VAB!
 
-### Basic Design
+### V-2 Basic Design
 
 We're going to put this together in a similar way to the Aerobee, but let's start a new rocket. Like before start with avionics, but don't worry about configuring it for now. Put a fuel tank underneath. In the payload tab, find the boat-tail adapter, press S twice to flip it upside down, then attach it to the fuel tank.
 
