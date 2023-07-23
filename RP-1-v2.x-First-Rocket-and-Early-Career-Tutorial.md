@@ -6,11 +6,9 @@ _Note: This tutorial is for RP-1 v2.4+, hereinafter referred to as "RP-1 v2.x" f
 
 This document will contain some design ideas for your first few rockets, including discussion of key considerations for each type. It will also look in detail at the first few Programs, Contracts, and Launch Complexes that a new player will encounter.  Lastly, it will look at what technologies you should unlock first (including a discussion of why), examine what technologies are needed for first orbit and first science orbit, and discuss the various strategies for getting there.
 
+Unsure about difficulty setting, launch site choice, or anything like that? Read [New Career Settings](https://github.com/KSP-RO/RP-1/wiki/New-Career-Settings) first.
 ### Table of Contents
 **1. Getting Started**
-* [Selecting a Difficulty Setting](#selecting-a-difficulty-setting)
-* [Choosing a Launch Site](#choosing-a-launch-site)
-* [Choose Your Starting Programs](#choose-your-starting-programs)
 * [Accept Your First Contract](#accept-your-first-contract)
 * [Rockets and Launch Complexes](#rockets-and-launch-complexes)
 
@@ -54,46 +52,6 @@ This document will contain some design ideas for your first few rockets, includi
 * [Accepting More Contracts](#accepting-more-contracts)
 
 ## §1: Getting Started
-
-### Selecting a Difficulty Setting
-So you're starting a new RP-1 v2.x career. Congratulations! You have a lot of fun, interesting, challenging, and satisfying gameplay ahead of you. Start a new career and select your desired difficulty: 
-
-* **Easy** is for those who are completely new to the world of RP-1/RO/RSS
-* **Normal** is for those new to RP-1 v2.x but who are experienced Legacy RP-1 players
-* **Moderate** is for experienced players of RP-1 v2.x
-* **Hard** is for experienced players who want a serious challenge
-
-Lower difficulty settings have more starting funds and program funding, and the player will earn greater rewards of reputation and confidence throughout their career (which both lead indirectly to greater funding).  This tutorial is written based on Normal difficulty, but the gameplay will be similar in character regardless of what difficulty you choose. Simply select Normal difficulty and start your career.  (There are a few fiddly custom settings you can tweak once you have more experience, but we're keeping it simple for now.)
-
-### Choosing a Launch Site
-
-After starting your career you will enter the KSC scene. It's dark because it's night. You can use the warp to sunrise button on the upper left of the screen if you want to be able to see the KSC buildings. The first time you load in you will see a large window describing a number of tasks to complete at the start of a new career.
-
-![screenshot24](https://github.com/KSP-RO/RP-1/assets/34424484/0ea5c487-520a-4006-8799-8dda29e4d571)
-
-Go into the Tracking Station by clicking the first button on the window and select the launch site you want to use. If you click the button in the upper right you can get a list of the launch sites. The button below it will hide them from view if you wish. Your currently selected launch site has a green circle. You'll notice there's still a lot of stations across the Earth. You can disable these from view with the "toggle sites" button along the top of the screen. If you're not sure where to start your career, here are some recommendations based on how difficult the orbital dynamics are:
-
-* **Kourou** is an easy launch site that is particularly relevant if you are playing with Principia for the first time.
-* **Cape Canaveral** is a very common launch site of moderate difficulty, and has highly detailed terrain and improvements.
-* **Baikonur** is a more difficult launch site for those looking for a challenge.
-
-![screenshot1](https://github.com/KSP-RO/RP-1/assets/34424484/d9b3d67e-4daa-454b-aa50-984f9adc7fd7)
-
-This tutorial will use the default location of Cape Canaveral, but feel free to choose a different site if you wish. 
-
-### Choose Your Starting Programs
-
-Exit the Tracking Station, and return to the KSC scene and the large window.  Select "Go To Administration" to select the starting Programs you wish your space agency to work towards completing.
-
-![screenshot26](https://github.com/KSP-RO/RP-1/assets/34424484/b406dbeb-efc1-4c74-8fbb-571f0bf95639)
-
-There are three starting Programs available: X-Plane Research, Early Rocket Development, and Suborbital Research.  Note also that there are three different speeds at which you can accept each program: Normal, Fast, and Breakneck.  Observe how the different speeds give you different amounts of time to complete each Program, but the total funding remains the same. Selecting any Program at a speed faster than Normal requires expenditure of Confidence, a new currency shown in pink along the top of the screen. Each Program also lists a number of primary contracts which must be completed in order to finish the Program.  The Program will have other contracts, both required and optional, but the listed ones are the most important and represent what the Program is about.
-
-![screenshot28](https://github.com/KSP-RO/RP-1/assets/34424484/ae52d16f-18ab-4fb7-a79c-29110cf668e3)
-
-This tutorial career will choose the Early Rocket Development and Suborbital Research, both on Fast speed.  Total confidence will be reduced by 300 (150 per program), but each Program will add 42K funds to our space program each year.  
-
-One final thing - in previous versions of RP-1, flying X-Planes was almost required in order to progress quickly.  With RP-1 v2.x, rewards are more balanced.  Because planes are trickier to design and fly, we'll forgo the X-Plane Research program, and not fly any planes in this tutorial.  
 
 ### Accept Your First Contract
 
