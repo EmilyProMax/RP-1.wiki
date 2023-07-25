@@ -109,7 +109,7 @@ Now that we know what we want to pick, we need to decide if we want the program 
 
 ![](https://imgur.com/mXyrjoI.png)
 
-Now you can review your selected programs. Incomplete objectives are red. When you have completed them, you can complete the program to free its slot... or maybe hold on to it and keep getting some free funding! The choice is yours. But that's a decision for another day.
+Now you can review your selected programs. Incomplete objectives are red. When you have completed them, you can finish the program to free its slot... or maybe hold on to it and keep getting some free funding! The choice is yours. But that's a decision for another day.
 
 
 ## Accept Your First Contracts
