@@ -2,7 +2,7 @@
 
 This tutorial is for RP-1 v2.6.4, the "Programs And Launch Complexes" version of RP-1.  As the mods are updated, certain parts of this tutorial may become out of date. The intended audience is anyone who is new to RP-1, but if you're new to PLC, there's some new info in here.
 
-Before you go any further, make sure you've read and followed these [install instructions](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.3) **to the letter.** RP-1 is a very carefully crafted experience that is easilly broken if you don't follow instructions carefully.
+Before you go any further, make sure you've read and followed these [install instructions](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.3) **to the letter.** RP-1 is a very carefully crafted experience that is easily broken if you don't follow instructions carefully.
 
 This document will describe all of the new features of PLC. You'll learn how to hire and assign staff, build launch complexes, accept programs, and more. There will be some design ideas for your first few rockets, looking in detail at the first few missions you will embark on. Finally, a general strategy will be presented to inspire you on your path to your first orbital rocket.
 
