@@ -40,7 +40,7 @@ That's it. Don't go clicking on random settings! The defaults are default for a 
 
 ![](https://imgur.com/ibVZnPT.png)
 
-RP-1's first greeting to you is a bunch of window spam. Carefully reach each window and make selections. I'll walk you through it.
+RP-1's first greeting to you is a bunch of window spam. Carefully read each window and make selections. I'll walk you through it.
 
 * **Click Through Blocker:** Read and select your preference. Don't understand or want the tutorial to tell you what to pick? Pick "Focus-Follows-Mouse" and then click accept.
 * **Toolbar Controller:** Read the information, and then click "hide this window at startup" when you're done.
