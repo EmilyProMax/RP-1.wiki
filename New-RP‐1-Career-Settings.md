@@ -91,9 +91,9 @@ On the left you can select your programs. We have 3 to start with. Look through 
 
 It's a lot to take in, but here's an overview of how you progress in PLC:
 
-* Accept program to earn daily funding
-* Complete the program's contracts using that funding
-* Complete the program, opening up slots for a new program
+* Accept program to earn daily funding.
+* Complete the program's contracts using that funding.
+* Complete the program, opening up slots for a new program.
 * Accept a new program for more daily funding than what you were getting previously.
 * Repeat until you put humans on the moon, and beyond!
 
