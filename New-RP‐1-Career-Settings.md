@@ -48,7 +48,7 @@ RP-1's first greeting to you is a bunch of window spam. Carefully read each wind
 * **Lunar Transfer Planner:** We don't currently need this window open, you can close it by clicking on the toolbar icon that looks like a crescent moon.
 * **Principia:** If you're using this physics-changing mod, feel free to close it's window, we don't need it right now.
 
-You can't see anything because it's night time. Note that the displayed time in KSP is UTC, not local time. Press ESC and go into the KSP settings. A little ways down will be the "ambient light boost" setting. Set it a little higher than 0% to see a little better at night. Balance realism with your need to see what's going on. I recommend using around 10%.
+You can't see anything because it's night time. Note that the displayed time in RP-1 is UTC, not local time. Press ESC and go into the KSP settings. A little ways down will be the "ambient light boost" setting. Set it a little higher than 0% to see a little better at night. Balance realism with your need to see what's going on. I recommend using around 10%.
 
 ![](https://imgur.com/5ZM9lCj.png)
 
