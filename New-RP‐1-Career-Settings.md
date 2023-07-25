@@ -78,10 +78,10 @@ To start our space program, we need to pick a few starting programs. Before we b
 
 Much better! Look at the top of the screen for our available resources. You can hover over each for a description. From left to right:
 
-* **Funds** The currency for all aspects of the day to day operation of your space program. Earned through subsidy and funding from your selected programs.
-* **Reputation** Controls how much subsidy you receive. Earned through completing contracts and programs early.
-* **Science** Used to unlock better technology. You start with 2 science and can begin research immediately!
-* **Confidence** Spent on faster versions of programs, which pay better. Earned through optional contracts and science.
+* **Funds:** The currency for all aspects of the day to day operation of your space program. Earned through subsidy and funding from your selected programs.
+* **Reputation:** Controls how much subsidy you receive. Earned through completing contracts and programs early.
+* **Science:** Used to unlock better technology. You start with 2 science and can begin research immediately!
+* **Confidence:** Spent on faster versions of programs, which pay better. Earned through optional contracts and science.
 
 You can manage your programs from the admin building, so let's go there now. 
 
@@ -99,9 +99,9 @@ It's a lot to take in, but here's an overview of how you progress in PLC:
 
 We have a choice to make. Each of our starting programs takes up 2 slots, but we only have 5 to start with. You're going to need to choose just 2 of them. This is a long term commitment, so don't make it lightly. Here's what each program generally encompasses:
 
-* **X-Plane Research** Building both jets and rocket planes, that ends with putting a human above the Karman Line (100km.)
-* **Early Rocket Development** Building rockets focused on getting closer and closer to orbit.
-* **Suborbital Research** Building rockets focused on gathering science from suborbital flights.
+* **X-Plane Research:** Building both jets and rocket planes, that ends with putting a human above the Karman Line (100km.)
+* **Early Rocket Development:** Building rockets focused on getting closer and closer to orbit.
+* **Suborbital Research:** Building rockets focused on gathering science from suborbital flights.
 
 There's a lot of potential strategy here, but for the new player, the recommendation is easy: Pick the two rocket programs. Building planes in KSP, and especially RP-1, is quite difficult compared to rockets, and beyond the scope of this tutorial.
 
@@ -120,8 +120,8 @@ Go to mission control and click on the available contracts tab.
 
 We have 2 contracts to choose from, based on the programs we selected:
 
-* **First Launch** Go up faster than 50 m/s.
-* **Karman Line** Reach 100km.
+* **First Launch:** Go up faster than 50 m/s.
+* **Karman Line:** Reach 100km.
 
 These two contracts are kind of related, and can be done with one rocket. Note that "double dipping" several contracts with one rocket is rather rare in PLC, but this is one time it is available to us, so we should try to accomplish both of these with one rocket.
 
