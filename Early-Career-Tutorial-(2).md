@@ -9,6 +9,6 @@ This document will describe all of the new features of PLC. You'll learn how to 
 There's a lot of information here, so it has been split into chapters. Take your time and read carefully.
 
 ### Table of Contents
-**1. New RP-1 Career Settings**
+[**1. New RP-1 Career Settings**](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings)
 
 This chapter contains some preliminary setup for your new career, covering things such as the difficulty and launch site selection.
