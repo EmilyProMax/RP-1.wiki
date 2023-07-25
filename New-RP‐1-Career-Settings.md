@@ -59,7 +59,7 @@ If you plan on launching from Cape Canaveral, you can skip this step as the cape
 
 ![](https://imgur.com/XlfIMom.png)
 
-Close the body window and get a good view of Earth. We can make it easier to parse the data in front of us by removing the DSN antenna sites. Click the "toggle sites" button around the top middle of the screen to remove them. The eye button at the top left makes the launch sites appear and disappear. The site with the green highlight is your selected launch site. Click the button above the eye to get a list of each site and some info about them. You can click the magnifying glass to focus the Earth on that site. Click either the site on the Earth, or from the list, to make it your launch site.
+Close the body window and get a good view of Earth. We can make it easier to parse the data in front of us by removing the DSN antenna sites. Click the "toggle sites" button around the top middle of the screen to remove them. The eye button at the top right makes the launch sites appear and disappear. The site with the green highlight is your selected launch site. Click the button above the eye to get a list of each site and some info about them. You can click the magnifying glass to focus the Earth on that site. Click either the site on the Earth, or from the list, to make it your launch site.
 
 If you're not sure where to start your career, here are some recommendations based on how difficult the orbital dynamics are:
 
