@@ -76,7 +76,7 @@ To start our space program, we need to pick a few starting programs. Before we b
 
 ![](https://imgur.com/dEPMwHe.png)
 
-Much better! Look at the top of the screen for our available resources. You can hover over each for a description of each. From left to right:
+Much better! Look at the top of the screen for our available resources. You can hover over each for a description. From left to right:
 
 * **Funds** The currency for all aspects of the day to day operation of your space program. Earned through subsidy and funding from your selected programs.
 * **Reputation** Controls how much subsidy you receive. Earned through completing contracts and programs early.
