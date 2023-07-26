@@ -10,5 +10,7 @@ There's a lot of information here, so it has been split into chapters. Take your
 
 ### Table of Contents
 [**1. New RP-1 Career Settings**](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings)
-
 This chapter contains some preliminary setup for your new career, covering things such as the difficulty and launch site selection.
+
+[**2. Building A Sounding Rocket**](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
+This chapter covers how to design and sim your first rocket, a small and fairly simple sounding rocket.
