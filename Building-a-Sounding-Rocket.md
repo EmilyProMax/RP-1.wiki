@@ -235,7 +235,7 @@ Since dynamic pressure failures are disabled for this tutorial, I will sim with 
 
 Because things are going to happen very quickly during launch, and the fact that this isn't "Kerbal Spacebar Program," we should configure mechjeb to handle this launch. If you haven't yet, there's a few initial settings we need to look at.
 
-Click on the mechjeb drop down box. Now that we are in the flight scene, we have a lot more options available to us. Open the windows you see fit, or follow the tutorial. I like to open up the "orbit" and "surface" windows in addition to the "vessel info" window. Also, I like to switch the delta v stats to "short" to make it take up less space in the flight scene. (I accidentally selected the "custom" stats, but in this case, they are functionally identical to the "short" stats). Here is an example of how I orient my windows:
+Click on the mechjeb drop down box. Now that we are in the flight scene, we have a lot more options available to us. Open the windows you see fit, or follow the tutorial. I like to open up the "orbit info" and "surface info" windows in addition to the "vessel info" window. Also, I like to switch the delta v stats to "short" to make it take up less space in the flight scene. (I accidentally selected the "custom" stats, but in this case, they are functionally identical to the "short" stats). Here is an example of how I orient my windows:
 
 ![](https://imgur.com/tdplQ8L.png)
 
