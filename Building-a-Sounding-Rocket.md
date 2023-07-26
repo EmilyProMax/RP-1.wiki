@@ -249,7 +249,7 @@ Ascent guidance has 3 modes which you can select near the bottom of the window:
 * **Stock Style Gravity Turn:** Do not use under any circumstances
 * **Prime Vector Guidance:** (PVG) The premier way to put rockets into orbit, but is not appropriate for suborbital rockets.
 
-Classic Ascent suits our purposes, so select that. We aren't going to use much of it's capability with our Aerobee. The main reason I'm explaining it now is because our next rocket **will** use its capabilities much more fully, so I wanted to introduce you to ascent guidance ASAP.
+Classic Ascent suits our purposes, so select that. We aren't going to use much of its capability with our Aerobee. The main reason I'm explaining it now is because our next rocket **will** use its capabilities much more fully, so I wanted to introduce you to ascent guidance ASAP.
 
 * **Orbit altitude:** We're not going to orbit, but what this setting effectively does is shut the engine down once our AP reaches this number. We don't want the autopilot to ever shut our engine down, as it only has one ignition and can not be relit. Set it to a high number that the rocket has no hope of getting to... how about 500km. This way it will never shut the engines down.
 
