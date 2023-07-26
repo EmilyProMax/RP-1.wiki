@@ -1,13 +1,16 @@
-# Table of Contents
-1. [Difficulty Settings](#difficulty-settings)
-2. [Initial Career Setup](#initial-career-setup)
-3. [Choosing A Launch Site](#choosing-a-launch-site)
-4. [Choosing Your Starting Programs](#choosing-your-starting-programs)
-5. [Accept Your First Contracts](#accept-your-first-contracts)
+# Introduction
 
 In this chapter we will cover all of the initial settings of a new space program, hopefully helping you avoid common pitfalls. Then we will discuss programs and contracts, as we need to make some choices before we even know what kind of rocket to build first.
 
-## Difficulty Settings
+## Contents
+* 1: [Difficulty Settings](#1-difficulty-settings)
+* 2: [Initial Career Setup](#2-initial-career-setup)
+* 3: [Choosing A Launch Site](#3-choosing-a-launch-site)
+* 4: [Choosing Your Starting Programs](#4-choosing-your-starting-programs)
+* 5: [Accept Your First Contracts](#5-accept-your-first-contracts)
+
+
+## 1: Difficulty Settings
 
 ![](https://imgur.com/XhtD8E8.png)
 
@@ -36,7 +39,7 @@ This tutorial is written around normal difficulty. There's a few settings I'd li
 That's it. Don't go clicking on random settings! The defaults are default for a reason. When you're ready, start the new career. The tutorial will be using all default options for simplicity.
 
 
-## Initial Career Setup
+## 2: Initial Career Setup
 
 ![](https://imgur.com/ibVZnPT.png)
 
@@ -53,7 +56,7 @@ You can't see anything because it's night time. Note that the displayed time in 
 ![](https://imgur.com/5ZM9lCj.png)
 
 
-## Choosing A Launch Site
+## 3: Choosing A Launch Site
 
 If you plan on launching from Cape Canaveral, you can skip this step as the cape is already selected. The tutorial will use the cape. If you want to change it, click on the tracking station.
 
@@ -70,7 +73,7 @@ If you're not sure where to start your career, here are some recommendations bas
 Once you have selected your site, you can back out of the tracking station.
 
 
-## Choosing Your Starting Programs
+## 4: Choosing Your Starting Programs
 
 To start our space program, we need to pick a few starting programs. Before we begin, we might as well advance time to the morning using the warp to sunrise button in the upper left.
 
@@ -112,7 +115,7 @@ Now that we know what we want to pick, we need to decide if we want the program 
 Now you can review your selected programs. Incomplete objectives are red. When you have completed them, you can finish the program to free its slot... or maybe hold on to it and keep getting some free funding! The choice is yours. But that's a decision for another day.
 
 
-## Accept Your First Contracts
+## 5: Accept Your First Contracts
 
 Go to mission control and click on the available contracts tab.
 
@@ -121,12 +124,17 @@ Go to mission control and click on the available contracts tab.
 We have 2 contracts to choose from, based on the programs we selected:
 
 * **First Launch:** Go up faster than 50 m/s.
-* **Karman Line:** Reach 100km.
+* **Karman Line:** Reach 100 km.
 
 These two contracts are kind of related, and can be done with one rocket. Note that "double dipping" several contracts with one rocket is rather rare in PLC, but this is one time it is available to us, so we should try to accomplish both of these with one rocket.
 
 Take a look at the rewards. You no longer receive money from contracts! The funding comes from your programs. The contracts mainly give reputation which increases your yearly subsidy a little. However sometimes you get more than that. Check out the Karman Line contract. Besides some reputation, we also get 10 applicants (more on them later) and some leaders!
 
-Accept both contracts. Note that you have a total of 3 contract slots to start with.
+Accept both contracts. Note that you have a total of 3 contract slots to start with. Now that we know what we need to do, what kind of rocket should we build? With starting tech, we have 2 general archetypes available:
 
-There's more to do with setting up our new space program, but for now, let's go into the VAB and build our first rocket!
+* **Sounding Rocket:** Small, cheap, and unguided. Good for launching very small payloads vertically into space.
+* **Downrange Rocket:** Larger, more expensive, but guided. Good for launching heavier payloads far downrange from the launchpad.
+
+A very good stratgey in your early space program, is to *never build a downrange rocket when a sounding rocket can do the job.* Knowing that, our mission is to go up faster than 50 m/s, and go higher than 100 km. Does this sound like something a sounding rocket can do?
+
+There's more to do with setting up our new space program, but for now, since we have an idea of what kind of rocket we need to build, let's head into the VAB!
