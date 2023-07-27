@@ -139,7 +139,7 @@ Slowly hire 1 at a time by clicking the "hire" button. See what it does to your 
 
 Since hiring a 21st researcher is going to cost us money, we want to stop and think about it. How much money do we need in the bank? Well, we accepted 2 rocketry programs. To complete both are going to require a much larger rocket than an Aerobee, and we're going to be building that rather shortly. So for now, let's hold on to the money we have in the bank. If you look at the researcher cost, and our subsidy, we're using about half of it already. We're going to need to hire some engineers soon, so having some spare subsidy for them sounds like a safe thing to plan for. It might seem scary that our first research is going to take about a year, but don't worry, we will hire more researchers in the future which will dramatically reduce the amount of time it takes to research things.
 
-Click on the combined tab. This lists the 2 relevant dates of our space program. The Aerobee will be done first.
+Click on the combined tab. This lists the 2 relevant dates of our space program. The Aerobee LC will be done first.
 
 ![](https://imgur.com/nLyJXcf.png)
 
