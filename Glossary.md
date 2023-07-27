@@ -13,7 +13,8 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 **Apogee**: The apoapsis of an orbit around the Earth. Perigee is the opposite.  
 **Aposelene**: The apoapsis of an orbit around the Moon. Periselene is the opposite.  
 **LES**: Launch Escape System  
-**SM**: Service Module  
+**SM**: Service module  
+**TVC**: Thrust vector control. A method of steering a rocket by changing which way the thrust is pointed. The primary methods are either by gimbaling the whole engine to point a different direction, or by using thrust veins that dip into the exhaust.    
 **Kerolox**: Using kerosene and liquid oxygen as propellants.  
 **Ethalox/alcolox**: Using ethanol and liquid oxygen as propellants.  
 **Hydrolox**: Using liquid hydrogen and liquid oxygen as propellants.   
