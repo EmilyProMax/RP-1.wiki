@@ -14,3 +14,6 @@ This chapter contains some preliminary setup for your new career, covering thing
 
 [**2. Building A Sounding Rocket**](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
 This chapter covers how to design and sim your first rocket, a small and fairly simple sounding rocket.
+
+[**3. Managing A Space Program**](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)
+This chapter covers all of the managerial tasks of the space program, which includes a lot of the new content for PLC.
