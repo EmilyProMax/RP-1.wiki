@@ -206,17 +206,15 @@ Now our Aerobee is listed under both the integration tab, and the combined tab. 
 
 ![](https://imgur.com/lLT42P9.png)
 
+Once a rocket (or plane) is complete, it will be put into storage. Planes can fly from the runway immediately, but rockets need to be rolled onto the pad first. This takes more time and funds. You can press the * to get access to more options with this rocket. If you click "edit" and modify the rocket in the VAB.
+
 You might have noticed through the warp that the expected date of completion was getting sooner. This is because your engineers were gaining experience at the Aerobee LC, and their efficiency increased. Open up the staffing window to check. They started at an efficiency of 15%, but now they're at 19.2%! They will continue to improve until they hit the cap, which is currently 30%.
 
 ![](https://imgur.com/wcfnVt5.png)
 
 Also, check out the budget. Our subsidy increased to 72.6 during the time we warped. Remember that the integration teams (engineers) are now idle, so their costs are much lower. We've also saved up a bunch of money, to 67k funds.
 
-Once a rocket (or plane) is complete, it will be put into storage. Planes can fly from the runway immediately, but rockets need to be rolled onto the pad first. This takes more time and funds. Once you start the roll out process, you can warp forward again to when the rocket is ready. If you change(d) your mind about the launch, you can click the countdown where the roll out button used to be, and this will start rolling the rocket back to storage.
-
-You can press the * to get access to more options with this rocket. If you click "edit" and modify the rocket in the VAB.
-
-When the rocket is ready you will see a green launch button. You can access the rollback button by holding ALT. If your roll out finished at night, feel free to warp to sunrise so you can see what's going on. When you're ready, press launch to transition to the flight scene.
+Once you start the roll out process, you can warp forward again to when the rocket is ready. If you change(d) your mind about the launch, you can click the countdown where the roll out button used to be, and this will start rolling the rocket back to storage. When the rocket is ready you will see a green launch button. You can access the rollback button by holding ALT. If your roll out finished at night, feel free to warp to sunrise so you can see what's going on. When you're ready, press launch to transition to the flight scene.
 
 
 ## 6: First Launch
