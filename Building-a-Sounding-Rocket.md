@@ -1,3 +1,5 @@
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)
+
 # Introduction
 
 A sounding rocket is an unguided suborbital rocket that is small and cheap, making it a great rocket to complete contracts with. Commonly referred to as an Aerobee, or more simply as a "bee."
@@ -303,4 +305,4 @@ The goal of this rocket is making it above 100km in order to complete the Karman
 
 That finishes the design of our Aerobee, but before we build and fly it, we need to do a deep dive into PLC's new features, which will be the subject of the next chapter.
 
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings) --- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)
