@@ -1,6 +1,6 @@
 # Introduction
 
-A downrange rocket is a sub-orbital rocket that can potentially complete either the Downrange Distance LV Development, Low Space Film Return, or Advanced Biological Suborbital Experiment contracts. It is much larger and more expensive than a sounding rocket, so never build a downrange rocket for a contract that a sounding rocket can complete.
+A downrange rocket is a sub-orbital rocket that can potentially complete the Downrange Distance LV Development, Low Space Film Return, or Advanced Biological Suborbital Experiment contracts. It is much larger and more expensive than a sounding rocket, so never build a downrange rocket for a contract that a sounding rocket can complete.
 
 ## Contents
 
@@ -29,15 +29,15 @@ Like we did with the sounding rocket, lets look for a real life example to inspi
 
 * **Fuel tank:** The middle of the rocket.
 
-* **Engine, boat tail fairing, and fins:** The bottom of the rocket. The V-2 engine is **much** larger than the Aerobee's, so it looks kind of ugly "naked." You can make it streamlined with a boat tail fairing. This is optional; there's slight (and questionable) aerodynamic benefits, but mainly it looks nice. The V-2 has 4 fins "attached" to the fairing. Fins are best placed as close to the bottom of the rocket as you can get them. Without the fairing the fins will "hover" over the engine, which looks weird. If we mount the fins near the bottom of the tank, but above the engine, they won't be hovering anymore, but will be too high up on the rocket, and it will be unstable.
+* **Engine, boat tail fairing, and fins:** The bottom of the rocket. The V-2’s engine is **much** larger than the Aerobee's, so it looks kind of ugly "naked." You can make it streamlined with a boat tail fairing. This is optional; there's slight (and questionable) aerodynamic benefits, but mainly it looks nice. The V-2 has 4 fins "attached" to the fairing. Fins are best placed as close to the bottom of the rocket as you can get them. Without the fairing the fins will "hover" over the engine, which looks weird. If we mount the fins near the bottom of the tank, but above the engine, they won't be hovering anymore, but will be too high up on the rocket, and it will be unstable.
 
 Overall, the process is fairly similar to when we built the Aerobee, except now we're building an engine fairing. You can save time by modifying an existing rocket, such as our Aerobee, into a V-2, but that can run you into trouble if you forget something. I prefer to build new rockets from scratch, and then modify them as time goes on for the missions they will fly.
 
-Start a new craft file, and place a procedural avionics part, but don't worry about configuring it for now. Now that we placed a part, we can save a new craft file, and give it a unique name. How about "V-2"? Keep in mind there are some example craft files that you might overwrite, so maybe choose a different name. The tutorial isn't going to use the examples, so I'm fine with overwritting them.
+Start a new craft file, and place a procedural avionics part, but don't worry about configuring yet. Now that we placed a part, we can save a new craft file, and give it a unique name. How about "V-2"? Keep in mind there are some example craft files that you might overwrite, so maybe choose a different name if you would like to keep them.
 
-Put a conventional fuel tank underneath the avionics. In the payload tab, find the boat-tail adapter, press S twice to flip it upside down, then attach it to the fuel tank. We need it upside down because the engine fairing is pointed down, not up. I'm using the same coloring scheme as the sounding rocket chapter to help you distinguise between the components, but feel free to style your rocket how you see fit. Avionics are yellow and fuel tank is red.
+Put a conventional fuel tank underneath the avionics. In the payload tab, find the boat-tail adapter, press S twice to flip it upside down, then attach it to the fuel tank. We need it upside down because the engine fairing is pointed down, not up. I'm using the same coloring scheme as the sounding rocket chapter to help you distinguish between the components, but feel free to style your rocket how you see fit. Avionics are yellow and fuel tank is red.
 
-Of the starting V-2 class engines, you have the choice between the A-4 and the RD-100. They're similar, so check our their stats and choose what you like. Not sure? If you're planning on usuing American engines, pick the A-4. If you want to use Soviet engines, pick the RD-100. Still not sure? The tutorial is going to stick to American tech, meaning the A-4. Attach your choice on the node directly next to the fairing base (not the floating node.)
+Of the starting V-2 class engines, you have the choice between the A-4 and the RD-100. They're similar, so check our their stats and choose what you like. Not sure? If you're planning on using American engines, pick the A-4. If you want to use Soviet engines, pick the RD-100. Still not sure? The tutorial is going to stick to American tech, meaning the A-4. Attach your choice on the node directly next to the fairing base (not the floating node.)
 
 ![](https://imgur.com/Hi6aXsc.png)
 
@@ -116,7 +116,7 @@ There is a mass and cost penalty to having more avionics control than you need, 
 If you look in the PAW you can see some info on our avionics, such as the utilization of 23.4%, meaning we have the rest of the space for payload, which in this case is 402 liters. The contract requires 500 units (liters,) meaning we don't have enough space in the nose for the payload. We have some options:
 
 * Make the avionics bigger. Unwise. It's already a good shape, and avionics are very expensive, we don't want to make even more so just for some payload.
-* Put what we can in the avionics and suppliment it elsewhere. Okay.
+* Put what we can in the avionics and supplement it elsewhere. Okay.
 * Leave the avionics alone and make a special tank for all of the payload. Ideal. A payload tank is cheaper than the tank in the avionics.
 
 I'll go with the third option in order to show you the most efficient way to put sounding payload into space. Remove the fuel tank from the avionics for a moment. Put a new conventional tank below the avionics, then snap the rest of the rocket back on. Besides Service Module tanks (SM,) the type included in avionics, you can also put sounding payload into HP tanks. Set the new tank to HP steel. I've colored mine blue to make it stand out from the other parts.
@@ -255,7 +255,7 @@ Make sure to get all your windows set up the way you like it before launch. It c
 
 ![](https://imgur.com/KcxFZgv.png)
 
-When you're ready, press spacebar, and let mechjeb handle the launch. First, the engine will start to spool up. When it's at full power, mechjeb with stage the launch clamps and let it fly. My rocket got a little kick from the launch clamp, while although undesireable, was quickly corrected by the autopilot. These clamps can be a little buggy, so maybe use a different clamp if you want to stop this. For simplicity I'll leave it as it is.
+When you're ready, press spacebar, and let mechjeb handle the launch. First, the engine will start to spool up. When it's at full power, mechjeb with stage the launch clamps and let it fly. My rocket got a little kick from the launch clamp, while although undesirable, was quickly corrected by the autopilot. These clamps can be a little buggy, so maybe use a different clamp if you want to stop this. For simplicity I'll leave it as it is.
 
 Like we did with the Aerobee, monitor things like your science, making sure it's being gathered and transmitted back home. Make sure the EC lasts until it falls below 40 km. Keep an eye on the stability of the rocket, make sure it's flying straight most of the time. And most important of all, make sure it completes the contract. If you look at the contract window, you can see a line that tells you what the downrange distance is. This data exists in other places as well, such as mechjeb's "flight recorder." You can also make a custom mechjeb window with the downrange distance added. For now I will just monitor the contract.
 
@@ -332,15 +332,15 @@ Remember how we unlocked 10 new applicants? Let's put them to use! Go into the s
 
 ![](https://imgur.com/BnA3Hn7.png)
 
-That cut some time off the research! Open up the budget window. We're spending 100 funds a day to build that V-2 LC, quite expensive! We're still in the green, but not by as much as we were. We expect to have some very large expenses soon, the tooling of our V-2 costing 24,930, and the hiring of up to 77 engineers for the V-2 LC, costing 300 x 77, for a total of 23,100. Thus, we shouldn't be too agressive with our funds, just yet. Leaving our researchers at 30 for now seems prudent.
+That cut some time off the research! Open up the budget window. We're spending 100 funds a day to build that V-2 LC, quite expensive! We're still in the green, but not by as much as we were. We expect to have some very large expenses soon, the tooling of our V-2 costing 24,930, and the hiring of up to 77 engineers for the V-2 LC, costing 300 x 77, for a total of 23,100. Thus, we shouldn't be too aggressive with our funds, just yet. Leaving our researchers at 30 for now seems prudent.
 
-When you're ready, pass the time as you see fit until the V-2 LC is complete. Time to hire a bunch of people! Open up the staff and budget windows window and start hiring engineers. We want to look at the net at the bottom of the budget. We need to stay positive. How positive comes down to stratgy and experience. We were about +100 during the V-2 LC construction, and saved up money just fine. Slowly hire engineers and see what it does to our budget. We want to have 77 unassigned engineers.
+When you're ready, pass the time as you see fit until the V-2 LC is complete. Time to hire a bunch of people! Open up the staff and budget windows window and start hiring engineers. We want to look at the net at the bottom of the budget. We need to stay positive. How positive comes down to strategy and experience. We were about +100 during the V-2 LC construction, and saved up money just fine. Slowly hire engineers and see what it does to our budget. We want to have 77 unassigned engineers.
 
 After doing so, the surplus dropped to +194, but keep in mind idle workers cost much less, so we won't know the true number until we start building V-2's. Assign all 77 of them to the V-2 LC. We're down to 57k of funds.
 
 ![](https://imgur.com/DoRkU9Q.png)
 
-Enter the VAB, and tool the rocket. We will spend the unlock credit we have acrued. Switch the LC on the integration window to the V-2 LC so the right LC builds this rocket. Take a look at the build stats.
+Enter the VAB, and tool the rocket. We will spend the unlock credit we have accrued. Switch the LC on the integration window to the V-2 LC so the right LC builds this rocket. Take a look at the build stats.
 
 ![](https://imgur.com/n8o5i8j.png)
 
@@ -355,7 +355,7 @@ Before we start warping, open up the budget window again. Now that those enginee
 
 Looks like that balance was reached at 70 researchers, with 22k in the bank. Seems good! Now that we have many more researchers, they're going to get new technology a lot faster than before. Let's go to the RnD center and queue up our science into something.
 
-If you recall from earlier, the next diffifult milestone for our space program is getting 3000 km downrange. We need two more technologies in addition to material science, and that is post-war rocketry testing and early tracking systems, so add both. We still have a point left, so let's grab early solid rocket engines. It'll be a small help to our Aerobees. Back out of RnD and check out the research list.
+If you recall from earlier, the next difficult milestone for our space program is getting 3000 km downrange. We need two more technologies in addition to material science, and that is post-war rocketry testing and early tracking systems, so add both. We still have a point left, so let's grab early solid rocket engines. It'll be a small help to our Aerobees. Back out of RnD and check out the research list.
 
 ![](https://imgur.com/9F6qiDi.png)
 
@@ -367,7 +367,7 @@ Now with 70 researchers, the pace of unlocks is a lot faster, something new ever
 
 ![](https://imgur.com/ieV7zIF.png)
 
-When you're done, warp through each item until the V-2 is complete. You may want to stop or slow down time from time to time and hire more researchers, as you accrue finds to hire them, and your subsidy increases, allowing you to pay more in salaries. Note that you can hire researchers during warp, so if you get into a clicking routine of some sort, you don't have to interupt your warp.
+When you're done, warp through each item until the V-2 is complete. You may want to stop or slow down time from time to time and hire more researchers, as you accrue finds to hire them, and your subsidy increases, allowing you to pay more in salaries. Note that you can hire researchers during warp, so if you get into a clicking routine of some sort, you don't have to interrupt your warp.
 
 Also, pay attention to how the predicted date of our first V-2 gets sooner as the efficiency of the LC increases!
 
@@ -382,9 +382,9 @@ Looks like it ended up being early morning, which is fine by me. If it's night, 
 
 ![](https://imgur.com/MDhTeI2.png)
 
-Make sure the mechjeb settings are correct vs what you wrote down, and enage the autopilot. You may want to open up the test flight window to see what's going on with the engine. There's a very good chance this launch will end in failure... it's the way of the early days of rocketry.
+Make sure the mechjeb settings are correct vs what you wrote down, and engage the autopilot. You may want to open up the test flight window to see what's going on with the engine. There's a very good chance this launch will end in failure... it's the way of the early days of rocketry.
 
-Since we simmed this already, it's as simple as repeating what we did previously. Fingers crossed! Luckilly this rocket has some margin to it, so if the engine fails, it still might complete it's contract.
+Since we simmed this already, it's as simple as repeating what we did previously. Fingers crossed! Luckily this rocket has some margin to it, so if the engine fails, it still might complete it's contract.
 
 ![](https://imgur.com/BwcWhXA.png)
 
