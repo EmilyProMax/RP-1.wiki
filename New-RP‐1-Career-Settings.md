@@ -126,7 +126,7 @@ We have 2 contracts to choose from, based on the programs we selected:
 * **First Launch:** Go up faster than 50 m/s.
 * **Karman Line:** Reach 100 km.
 
-These two contracts are kind of related, and can be done with one rocket. Note that "double dipping" several contracts with one rocket is rather rare in PLC, but this is one time it is available to us, so we should try to accomplish both of these with one rocket.
+These two contracts are kind of related, and can be done with one rocket. Note that "double dipping" several contracts with one rocket is rare in this stage of the space program, but this is one time it is available to us, so we should try to accomplish both of these with one rocket.
 
 Take a look at the rewards. You no longer receive money from contracts! The funding comes from your programs. The contracts mainly give reputation which increases your yearly subsidy a little. However sometimes you get more than that. Check out the Karman Line contract. Besides some reputation, we also get 10 applicants (more on them later) and some leaders!
 
