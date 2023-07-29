@@ -276,3 +276,5 @@ Notice how when you accept the contract, all the others disappear. This is to pr
 It's extremely useful to accept the contract you intend to complete before you start work on the rocket. This way when you sim with the contract open, and you can be certain if the rocket can complete it or not. If you change your mind about a contract, you can just cancel it without penalty, and choose a different one instead.
 
 In the next chapter of the tutorial we will cover how to build a downrange rocket!
+
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket) --- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)
