@@ -138,3 +138,5 @@ Accept both contracts. Note that you have a total of 3 contract slots to start w
 A very good strategy in your early space program, is to *never build a downrange rocket when a sounding rocket can do the job.* Knowing that, our mission is to go up faster than 50 m/s, and go higher than 100 km. Does this sound like something a sounding rocket can do?
 
 There's more to do with setting up our new space program, but for now, since we have an idea of what kind of rocket we need to build, let's head into the VAB!
+
+[Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
