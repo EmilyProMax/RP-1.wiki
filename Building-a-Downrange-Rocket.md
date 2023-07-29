@@ -191,7 +191,7 @@ Enable the CoM and CoL indicators. There's an additional indicator that can help
 
 The red marker is the Dry Center of Mass. However, for this to be correct we need to configure RCS Build Aid. Under "resources," select the sounding payload. When you select something, you **exclude** it from the dry mass calculation. In other words, you're telling RCS Build Aid it's something that **WILL NOT** be consumed. If you don't see the DCoM marker, under "markers," click DCoM. You need to keep the RCS Build Aid window open to keep these markers up.
 
-![](https://imgur.com/WL3EUl9.png)
+![](https://imgur.com/ehuo5Bk.png)
 
 Notice how the CoM moves **DOWN** as the fuel is consumed. This is very bad for stability! It means the rocket will lose stability as it burns fuel, when it needs it the most (high atmosphere.) I've included a picture of our Aerobee for comparison.
 
