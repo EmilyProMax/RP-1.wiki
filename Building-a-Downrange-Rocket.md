@@ -353,7 +353,7 @@ Before we start warping, open up the budget window again. Now that those enginee
 
 ![](https://imgur.com/6fxhDXR.png)
 
-That balance was reached at 70 researchers, with 22k in the bank. Now that we have many more researchers, they're going to get new technology a lot faster than before. Let's go to the RnD center and queue up our science into something.
+That balance was reached at 70 researchers, with 22k in the bank. Because we have many more researchers, we're going to get new technology a lot faster than before. Let's go to the RnD center and queue up our science into something.
 
 If you recall from earlier, the next difficult milestone for our space program is getting 3000 km downrange. We need two more technologies in addition to material science, and that is post-war rocketry testing and early tracking systems, so add both. We still have a point left, so let's grab early solid rocket engines. It'll be a small help to our Aerobees. Back out of RnD and check out the research list.
 
