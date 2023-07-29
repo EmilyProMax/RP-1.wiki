@@ -215,8 +215,6 @@ Adding ballast is undesirable in rocket design, but it is what it is. Sometimes 
 
 Grab the medium launch clamp and attach it to the engine, or alternately use Modular Launch Pads if you want to make it look prettier. Press B to center and lower the rocket. Use the move tool if you like to get it lined up with the floor.
 
-![](https://imgur.com/CwsPG2F.png)
-
 Set the staging so the engine fires *first,* then the launch clamp. The engine will need time to spool up to full thrust before we release it, so don't stage both at the same time.
 
 ![](https://imgur.com/mzuiJVZ.png)
