@@ -77,7 +77,7 @@ Once you have selected your site, you can back out of the tracking station.
 
 ## 4: Choosing Your Starting Programs
 
-To start our space program, we need to pick a few starting programs. Before we begin, we might as well advance time to the morning using the warp to sunrise button in the upper left.
+Before we begin, we might as well advance time to the morning using the warp to sunrise button in the upper left.
 
 ![](https://imgur.com/dEPMwHe.png)
 
@@ -88,7 +88,7 @@ Much better! Look at the top of the screen for our available resources. You can 
 * **Science:** Used to unlock better technology. You start with 2 science and can begin research immediately!
 * **Confidence:** Spent on faster versions of programs, which pay better. Earned through optional contracts and science.
 
-You can manage your programs from the admin building, so let's go there now. 
+The main source of funding is from "programs," which are commitments you can make to secure funding for a period of time. To manage programs, go to the admin building.
 
 ![](https://imgur.com/VjJbnrX.png)
 
