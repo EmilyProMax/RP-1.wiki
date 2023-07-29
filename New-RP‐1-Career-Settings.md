@@ -135,6 +135,6 @@ Accept both contracts. Note that you have a total of 3 contract slots to start w
 * **Sounding Rocket:** Small, cheap, and unguided. Good for launching very small payloads vertically into space.
 * **Downrange Rocket:** Larger, more expensive, but guided. Good for launching heavier payloads far downrange from the launchpad.
 
-A very good stratgey in your early space program, is to *never build a downrange rocket when a sounding rocket can do the job.* Knowing that, our mission is to go up faster than 50 m/s, and go higher than 100 km. Does this sound like something a sounding rocket can do?
+A very good strategy in your early space program, is to *never build a downrange rocket when a sounding rocket can do the job.* Knowing that, our mission is to go up faster than 50 m/s, and go higher than 100 km. Does this sound like something a sounding rocket can do?
 
 There's more to do with setting up our new space program, but for now, since we have an idea of what kind of rocket we need to build, let's head into the VAB!
