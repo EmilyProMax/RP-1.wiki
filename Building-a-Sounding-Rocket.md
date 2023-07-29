@@ -26,13 +26,13 @@ Let's analyze its individual components and abstract them into something we can 
 * **Engine:** The rocket motor is below the tank, flanked by 3 fins. This completes the first rocket assembly.
 * **Solid Booster:** It has a thrust structure (decoupler) on top, then the rocket motor flanked by another 3 fins.
 
-Before we begin, we should save this craft as something other than "Untitled Space Craft." It's good practice to keep separate save files for all your crafts, and not just save on top of existing designs, as sometimes you may want to borrow elements of older designs for new ones, among other reasons. Let's call this one "Aerobee." Later, if we modify the design, we can add more to the name to describe its mission. Feel free to put the integration window where you like, or close it. We won't be using it for a while.
-
 Just about everything in RP-1 is either procedural, or allows you to change many aspects of any given part. Unless you know exactly what kind of rocket you are designing, it can be intimidating making these custom parts. For now, let's just place the parts in order and worry about the size second.
 
 All rockets need some form of avionics, which usually go at or near the top of the rocket, so let's place that first. It's the metal disk in the "pods" category. Don't worry about adjusting any elements of this part, we will take care of that a little later. The tutorial will color each item a simple solid color to help you see the divisions between the different rocket components. At the end of the chapter I will cover how to change the colors of the parts.
 
-Before we continue, it's important to note that now that we have placed avionics, a new set of windows is available to us. Look at the top right of the screen for the "mechjeb" drop down box. It only shows up after you place avionics or a pod!
+Before we continue, now that we have placed a part, we should save this craft as something other than "Untitled Space Craft." It's good practice to keep separate save files for all your crafts, and not just save on top of existing designs. Let's call this one "Aerobee." Later, if we modify the design, we can add more to the name to describe its mission. Feel free to put the integration window where you like, or close it. We won't be using it for a while.
+
+Now that we have placed avionics, a new set of windows is available to us. Look at the top right of the screen for the "mechjeb" drop down box. It only shows up after you place avionics or a pod!
 
 ![](https://imgur.com/stnmqit.png)
 
@@ -187,7 +187,7 @@ Hold Alt to make a copy of the fin you made and put 3 in symmetry at the bottom 
 
 ![](https://imgur.com/srSJwfS.png)
 
-We need a launch clamp of some sort to hold the rocket on the pad. These are in the structural tab. Feel free to use whatever you wish, as one could certainly spend a lot of time here making a pretty launch tower. However the tutorial will choose the "small launch clamp" for simplicity, and place it on the bottom of the Tiny Tim. It should look very close to example images at this point. You can use Modular Launch Pads to add additional parts to make your launch pad look prettier, if you wish. It's just for looks and screenshots. All that is required is some sort of launch clamp.
+We need a launch clamp of some sort to hold the rocket on the pad. These are in the structural tab. Feel free to use whatever you wish, as one could certainly spend a lot of time here making a pretty launch tower. However the tutorial will choose the "small launch clamp" for simplicity, and place it on the bottom of the Tiny Tim. At this point it should look very close to example image in the beginning of the chapter. You can use Modular Launch Pads to add additional parts to make your launch pad look prettier, if you wish. It's just for looks and screenshots. All that is required is some sort of launch clamp.
 
 ![](https://imgur.com/L7sJLXc.png)
 
@@ -200,7 +200,7 @@ Now it's perfectly in the center and aligned with the floor.
 
 ## 6: Staging
 
-Ullage refers to the bubble of gas in a closed container of liquid, such as a fuel tank. In order to keep the feed lines for your engine submerged in fuel and oxidizer, it's important that the ullage stay at the top of the tank. Normally during a launch, a combination of gravity and acceleration from the rocket engine will ensure that the feed lines remain submerged. However, staging events can create problems with ullage if not properly planned for. There are three main ways of dealing with ullage, including hot staging (starting the upper stage while the lower is still burning, as in Soyuz), using ullage motors (small solid rocket motors used to settle propellants at the bottom of the tanks prior to ignition of the upper stage, as in Saturn), and using RCS (typically used only in vacuum or near vacuum conditions, as in Apollo).
+Ullage refers to the bubble of gas in a closed container of liquid, such as a fuel tank. In order to keep the feed lines for your engine submerged in fuel and oxidizer, it's important that the ullage stay at the top of the tank. Normally during a launch, a combination of gravity and acceleration from the rocket engine will ensure that the feed lines remain submerged. However, staging events can create problems with ullage if not properly planned for. There are three main ways of dealing with ullage: hot staging (starting the upper stage while the lower is still burning, as in Soyuz), using ullage motors (small solid rocket motors used to settle propellants at the bottom of the tanks prior to ignition of the upper stage, as in Saturn), and using RCS (typically used only in vacuum or near vacuum conditions, as in Apollo).
 
 On this rocket, if we light the Tiny Tim first, let it burn out, then the Aerobee next, the aerodynamic forces will push against the rocket, slowing it down, and the rocket fuel will slosh to the top of the tank. If the fuel moves to the top, the bubble moves to the bottom... shutting down the engine and triggering a message that you have vapor in your feed lines. To avoid this, we can use hot staging and light both engines at the same time. Because we have an open interstage decoupler, the Aerobee's exhaust has somewhere to go, for a time. Note that any thrust provided by the Aerobee is blocked by the Tiny Tim, so that is why adding a little bit beyond "rated burn time plus 5" works well here.
 
@@ -219,7 +219,7 @@ As an added bonus, you can recolor the Tiny Tim too! At the bottom of its paw is
 
 We need to sim our rocket to see if it works, before we even *think* about building it. Sims are free, but rockets are not, so sim as many times as you have to. "Measure Twice, Cut Once." To do so we need to look at the integration window. If you closed it, you can open it again with the gear icon on the toolbar. Don't worry about the data in the window, for now. Click on "simulate."
 
-![](https://imgur.com/RfORM85.png)
+![](https://imgur.com/L4cbnX0.png)
 
 A config window will pop up. You can use these settings to start a sim in orbit, or even in the future. Most important is the "enable part failures" button. This turns engine failures on and off for sims. They're always on for the real launch. There's pros and cons to having sim failures turned on:
 
@@ -235,7 +235,7 @@ Since dynamic pressure failures are disabled for this tutorial, I will sim with 
 
 Because things are going to happen very quickly during launch, and the fact that this isn't "Kerbal Spacebar Program," we should configure mechjeb to handle this launch. If you haven't yet, there's a few initial settings we need to look at.
 
-Click on the mechjeb drop down box. Now that we are in the flight scene, we have a lot more options available to us. Open the windows you see fit, or follow the tutorial. I like to open up the "orbit info" and "surface info" windows in addition to the "vessel info" window. Also, I like to switch the delta v stats to "short" to make it take up less space in the flight scene. (I accidentally selected the "custom" stats, but in this case, they are functionally identical to the "short" stats). Here is an example of how I orient my windows:
+Click on the mechjeb drop down box. Now that we are in the flight scene, we have a lot more options available to us. Open the windows you see fit, or follow the tutorial. I like to open up the "orbit info" and "surface info" windows in addition to the "vessel info" window. Also, I like to switch the delta v stats to "short" to make it take up less space in the flight scene.
 
 ![](https://imgur.com/tdplQ8L.png)
 
@@ -281,7 +281,7 @@ Also note that mechjeb will say "CONTROL DISABLED (AVIONICS)" in scary red lette
 
 ![](https://imgur.com/AYHOugq.png)
 
-Follow the rocket through its flight path, all the way back towards to the ground and under 40 km of altitude. Make sure it's transmitting science. The avionics PAW is an easy way to check on this. The experiments should say "running," and you should not be accumulating any data because it's being transmitted back. It will just say "Data:" with nothing after it. In fact you can click this button to open up the data window:
+Follow the rocket through its flight path, all the way back to under 40 km of altitude. Make sure it's transmitting science. The avionics PAW is an easy way to check on this. The experiments should say "running," and you should not be accumulating any data because it's being transmitted back. It will just say "Data:" with nothing after it. In fact you can click this button to open up the data window:
 
 ![](https://imgur.com/U0aoLrM.png)
 
@@ -297,7 +297,7 @@ When you're done, you can revert to launch to try again, or revert to the VAB to
 
 * **Variance and Residuals:** With variance, there is some randomness to how the engine burns fuel. It won't burn the perfect ratio, so you may have more of one resource than another left over. In addition, it's not possible to burn every last drop of fuel, which is known as residuals. Pump fed engines are pretty consistent, but pressure fed engines like the Aerobee are considerably less so. Solids are the worst in this regard. It's normal for some fuel to remain after the engine shuts off. What this means is some sounding rockets will go higher than others. Knowing that, don't accept a contract right on the limit of what your rocket can do, because it might have some bad residuals and you won't get the performance you expected. Also, keep in mind these variables are fixed upon loading your rocket into the flight scene. If you "revert to launch" the variables will remain the same, and so too will the performance. To truly test the rocket more than once, you need to revert to the VAB, and then run another sim.
 
-The goal of this rocket is making it above 100km in order to complete the Karman Line contract. It should easily complete the first launch requirements of 50 m/s and going above 100 km. If you found some problems with the design, go back to the VAB and fix them, and then start a new sim. **ALWAYS** sim after any changes! Make sure the rocket completes the mission before you commit to it! Never assume "it will be fine" because that's how you fail contracts.
+The goal of this rocket is making it above 100km in order to complete the Karman Line contract, completing First Launch by going above 50 m/s is just a component of that, which it can do with ease. If you found some problems with the design, go back to the VAB and fix them, and then start a new sim. **ALWAYS** sim after any changes! Make sure the rocket completes the mission before you commit to it! Never assume "it will be fine" because that's how you fail contracts.
 
 ![](https://imgur.com/YdM50uP.jpg)
 
