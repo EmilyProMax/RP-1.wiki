@@ -199,19 +199,15 @@ Notice how the CoM moves **DOWN** as the fuel is consumed. This is very bad for 
 
 Notice how the CoM moves **UP** as it burns fuel? This means the rocket will get increasingly stable, which is ideal.
 
-Early engines like the A-4 are very heavy. When fuel is burned, that heavy engine keeps the CoM down further than it would be on newer rockets. Remember how the V-2 came with a 975 kg warhead? Taking this out has created an imbalance in our rocket.
+Early engines like the A-4 are very heavy. When fuel is burned, that heavy engine keeps the CoM down further than it would be on newer rockets. Remember how the V-2 came with a 975 kg warhead? Taking this out has created an imbalance in our rocket, so let's put some of that mass back into the nose.
 
-Let's create an interactive example of the relationship between mass in the nose vs the mass in the engine. Open up the tank UI for the avionics. Near the bottom you'll see some LeadBallast. Add it all in. In RCS Build Aid, make sure LeadBallast is checked, so it will not be "consumed" like a fuel, for placing the DCoM in the correct location.
+Open up the tank UI for the avionics. Near the bottom you'll see some LeadBallast. Click add to fill the remaining empty space with lead. In RCS Build Aid, make sure LeadBallast is checked, so it will not be "consumed" like a fuel, for placing the DCoM in the correct location.
 
 ![](https://imgur.com/VGZa0BI.png)
 
-This is way too much and has messed up the rocket. Drag the utilization slider back and forth to simulate different amounts of lead in the nose. Look at what it does to the CoM and DCoM. Although having the DCoM move up like it did in the Aerobee is a dream for this rocket, what we *can* do is at least prevent the DCoM from going down. Find a nice utilization that does this. For me, 5% works well. The CoM and DCoM indicators are overlapping.
+This is way too much and has messed up the rocket. Pay extra special attention that LeadBallast **DOES NOT** appear as a resource like EC or sounding payload, so make sure you remember if you ever put lead in anything. This is a good reason to start from scratch with a brand new rocket, so things like lead won't sneak their way into future designs. The only way to check is to look at the tank UI and see if there's any lead in there.
 
-![](https://imgur.com/4aZPzpD.png)
-
-Make note of the "wet mass" of the avionics. This shows the mass of everything inside the avionics' SM tank. 523 kg in my case. Pay extra special attention that LeadBallast **DOES NOT** appear as a resource like EC or sounding payload, so make sure you remember if you ever put lead in anything. This is a good reason to start from scratch with a brand new rocket, so things like lead won't sneak their way into future designs. The only way to check is to look at the tank UI and see if there's any lead in there.
-
-Anyway, this gives us a ballpark number we need, about 523 kg of wet mass. However, using the utilization slider in this case is unwise, since it also messes up our EC. Slide the utilization back to the max of 50% and go into the tank UI. Type in "40" for LeadBallast and click update. This will put exactly 40 liters of lead into the tank, and gives us a wet mass of 522 kg, almost exactly what we were aiming for. Double check that you still have 400 EC.
+You can type in a specific amount of liters for resources in the real fuels UI. Try different amounts of lead and clicking update, making note of how that changes the CoM and DCoM balance. Our goal is to prevent the DCoM from moving down, so try 40 liters of LeadBallast. This will add about 450 kg of ballast, and make the CoM and DCoM markers overlap. They don't have to overlap to make a rocket stable, it's just how it worked out this time.
 
 ![](https://imgur.com/Wrc7c0a.png)
 
