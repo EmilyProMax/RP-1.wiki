@@ -9,11 +9,10 @@ This document will describe all of the new features of PLC. You'll learn how to 
 There's a lot of information here, so it has been split into chapters. Take your time and read carefully.
 
 ### Table of Contents
-[**1. New RP-1 Career Settings**](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings)
-This chapter contains some preliminary setup for your new career, covering things such as the difficulty and launch site selection.
+* 1: [**New RP-1 Career Settings**](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings) - This chapter contains some preliminary setup for your new career, covering things such as the difficulty and launch site selection.
 
-[**2. Building A Sounding Rocket**](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
-This chapter covers how to design and sim your first rocket, a small and fairly simple sounding rocket.
+* 2: [**Building A Sounding Rocket**](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket) - This chapter covers how to design and sim your first rocket, a small and fairly simple sounding rocket.
 
-[**3. Managing A Space Program**](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)
-This chapter covers all of the managerial tasks of the space program, which includes a lot of the new content for PLC.
+* 3: [**Managing A Space Program**](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program) - This chapter covers all of the managerial tasks of the space program, which includes a lot of the new content for PLC.
+
+* 4: [**Building A Downrange Rocket**](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket) - This chapter covers how to build a guided downrange rocket and fly it with mechjeb.
