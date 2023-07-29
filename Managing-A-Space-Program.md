@@ -19,7 +19,7 @@ This chapter builds upon the Aerobee we built in the sounding rocket chapter. On
 
 ![](https://imgur.com/D8cwQtj.png)
 
-Luckily, it auto populates the fields based on the rocket we have designed, so generally, we don't need to mess with anything! There's a lot here, and I will go through it all:
+Luckily, it auto populates the fields based on the rocket we have designed, so generally, we don't need to mess with anything!
 
 * **Name:** Choose a name that works for you. Example names include "Aerobee LC" or "Sounding Rocket LC."
 
@@ -35,7 +35,7 @@ Luckily, it auto populates the fields based on the rocket we have designed, so g
 
 * **Resources:** Your launch pad must have the facilities to fuel your rocket, also known as Ground Support Equipment, or GSE for short. This shows the max resources it has on hand. If you upgrade your rocket to require more, you may need to upgrade the LC's GSE to the new limits. Note that some resources are "free" in this regard and don't need GSE, such as Nitrogen. The defaults are fine.
 
-* **Human-Rated:** To human rate a rocket requires a whole new level of extensive checks to ensure it is as safe as possible for human use. This is a large increase to cost. Since this rocket will not carry humans, it does not need to be human rated. If you want to human rate your LC, you need to upgrade your LC or build a new one.
+* **Human-Rated:** To human rate a rocket requires a whole new level of extensive checks to ensure it is as safe as possible for human use. This is a large increase to cost. Since this rocket will not carry humans, it does not need to be human rated. If you want to human rate your LC, you need to upgrade it or build a new one.
 
 * **Max Engineers:** The maximum amount of people you can assign to this LC. More engineers means building rockets faster. Larger rockets need more engineers, and have higher limits. This gives you an idea of how many people you need to fully utilize this LC. We will cover staff shortly!
 
@@ -98,6 +98,7 @@ Running a space program well is all about managing the budget. Your goal is not 
 
 ![](https://imgur.com/4b3YZbN.png)
 
+
 ## 3: Research
 
 Before we assign some staff, let's enter the RnD center and pick something to begin research on!
@@ -133,7 +134,7 @@ Open up the staffing and budget windows. If you click on the research tab, you'l
 
 The staffing window has two tabs, engineers and researchers. Currently we have none of either. However what we do have are 20 applicants. Applicants can be hired for free. (You still pay them a salary.) If you have no applicants, then you must pay a one time fee of 300 funds to hire somebody, in addition to their regular salary thereafter. Until our Aerobee LC is built, we have no need for engineers, but let's hire some researchers! How about 20 to start?
 
-Slowly hire 1 at a time by clicking the "hire" button. See what it does to your budget and predicted time of your research completing. Notice how once you have gone through your 20 applicants, the cost is now 300 funds. The text at the bottom of the window gives you hints about keys to hire more people per click. Note how that when you hover over the hire button, the predicted time is updated to show you what you will get if you click again.
+Slowly hire 1 at a time by clicking the "hire" button. See what it does to your budget and predicted time of your research completing. Notice how once you have gone through your 20 applicants, the cost is now 300 funds. The text at the bottom of the window gives you hints about keys you can press to hire more people per click. Note how that when you hover over the hire button, the predicted time is updated to show you what you will get if you click again.
 
 ![](https://imgur.com/Nb5hSeP.png)
 
@@ -151,7 +152,7 @@ When you're ready, click "warp to complete" to warp to the next item in the list
 
 ![](https://imgur.com/hGF3drL.png)
 
-Your numbers might be different from mine, but you should have gained some funds in the bank account due to running a positive balance on the budget, and made some progress with your research. Now that we have an LC, we need to assign some engineers to it. In the staffing window, click the engineer tab. Now you can toggle between the hangar (for planes) and your new Aerobee LC. Select the LC. It can support 10 engineers, and starts at an efficiency of 15%, and can rise to 30% with time, as your engineers gain experience working at this LC.
+Your numbers might be different from mine, but you should have gained some funds in the bank account due to running a positive balance on the budget, and made some progress with your research. Now that we have an LC, we need to assign some engineers to it. In the staffing window, click the engineers tab. Now you can toggle between the hangar (for planes) and your new Aerobee LC. Select the LC. It can support 10 engineers, and starts at an efficiency of 15%, and can rise to 30% with time, as your engineers gain experience working at this LC.
 
 ![](https://imgur.com/U4UwhYp.png)
 
@@ -168,7 +169,7 @@ Take a look at the integration window. Remember it's the KCT gear icon if you ne
 
 ![](https://imgur.com/eQMRMsC.png)
 
-* **Itegration Time:** How long it will take to build this rocket.
+* **Integration Time:** How long it will take to build this rocket.
 
 * **Rollout Time:** How long it will take to prepare this rocket for launch.
 
@@ -182,11 +183,11 @@ Take a look at the integration window. Remember it's the KCT gear icon if you ne
 
 * **Unlock Credit:** How much credit (free money) you can apply to make unlocks/tooling cheaper for this rocket. You get credits as a function of paying staff salaries. More staff generates more unlock credit, and waiting longer accrues more credit.
 
-These numbers are pretty big, huh? We can do something about that! Tooling a rocket makes all future builds faster and cheaper. If you intend on building more than one of anything, then it's almost always a good idea to tool it. Since we will build more Aerobees beyond just this one, let's tool it. Open up the RP-1 window and go to the tooling tab if it isn't already selected.
+These numbers are pretty big, huh? We can do something about that! Tooling a rocket makes all future builds faster and cheaper. If you intend on building more than one of something it's almost always a good idea to tool it. Since we will build more Aerobees beyond just this one, let's tool it. Open up the RP-1 window and go to the tooling tab if it isn't already selected.
 
 ![](https://imgur.com/rr6pgeD.png)
 
-This lists any untooled parts, how much it will cost to tool them, and the benefit of doing so. Covering how to minimize tooling costs goes a bit beyond the scope of this chapter, but in short, try to avoid changing the dimensions of tooled parts. And if you must change the size of something, make it longer, so that the cost of retooling it is minimized. This is why it's so important to sim. Make sure the rocket is perfect before you ever think about tooling or building it.
+This lists any untooled parts, how much it will cost to tool them, and the benefit of doing so. Covering how to minimize tooling costs goes a bit beyond the scope of this chapter, but in short, try to avoid changing the dimensions of tooled parts. And if you must change the size of something, make it longer, so that the cost of retooling is minimized. This is why it's so important to sim. Make sure the rocket is perfect before you ever think about tooling or building it.
 
 You can press the preview button in the tooling window to see how it'll effect your times and costs in the integration window. What a difference! It goes down from 737 days to just 87, and all of the costs are dramatically reduced.
 
@@ -206,7 +207,7 @@ Now our Aerobee is listed under both the integration tab, and the combined tab. 
 
 ![](https://imgur.com/lLT42P9.png)
 
-Once a rocket (or plane) is complete, it will be put into storage. Planes can fly from the runway immediately, but rockets need to be rolled onto the pad first. This takes more time and funds. You can press the * to get access to more options with this rocket. If you click "edit" and modify the rocket in the VAB.
+Once a rocket (or plane) is complete, it will be put into storage. Planes can fly from the runway immediately, but rockets need to be rolled onto the pad first. This takes more time and funds. You can click the * icon get access to more options with this rocket. If you click "edit" and modify the rocket in the VAB.
 
 You might have noticed through the warp that the expected date of completion was getting sooner. This is because your engineers were gaining experience at the Aerobee LC, and their efficiency increased. Open up the staffing window to check. They started at an efficiency of 15%, but now they're at 19.2%! They will continue to improve until they hit the cap, which is currently 30%.
 
@@ -225,17 +226,17 @@ Another window you may wish to open is the TestFlight window, it has a toolbar b
 
 ![](https://imgur.com/s5bGn2b.png)
 
-When you're ready, launch the rocket. Ideally it will pass the Karman Line (100 km.) Mine made it to 129 km this time, which is more than enough to complete the contracts. Like in the sim, follow the rocket through its full flight. So long as it's collecting science, don't abandon it. When it's below 40 km, you can use the range safety button in the avionics PAW to destroy the rocket. Return to the space center.
+When you're ready, launch the rocket. Ideally it will pass the Karman Line (100 km.) Mine made it to 129 km this time, which is more than enough to complete the contracts. Like in the sim, follow the rocket through its full flight, so you can gather the maximum amount of science possible. When it's below 40 km, you can use the range safety button in the avionics PAW to destroy the rocket. Return to the space center.
 
 ![](https://imgur.com/n7TDoCE.png)
 
-We have not really covered engine failures and reliability much, and it's out of the scope of this chapter. The main thing to remember is to always stay within the rated burn time, plus 5 seconds. Also keep in mind early engines are unreliable, and as you fly engines, their reliability will increase. If you get a failure, it's no big deal. That DU (data units) will make future engines of this type more reliable. Just put another rocket in the queue and keep launching them until you complete the contracts.
+If you get a failure, you will gain additional DU (data units) will make future engines of this type more reliable. Just put another rocket in the queue and keep launching them until you complete the contracts. The main thing to remember is to always stay within the rated burn time, plus 5 seconds. Also keep in mind early engines are unreliable, and as you fly engines, their reliability will increase.
 
 ![](https://imgur.com/m5fZurc.png)
 
 You'll be greeted with a neat newspaper and a pic of your rocket! When you're ready, click continue.
 
-We have 7 new messages (the icon is in the button right,) so click that and read through all the things we accomplished. Pay attention to what we were paid in, mostly reputation. If you check out the budget, our subsidy has increased to 79.6 as a result. Remember that you can hover over the resource counters at the top of the screen to get more info on them. We have also gained some science and confidence.
+We have 7 new messages (the icon is in the bottom right,) so click that and read through all the things we accomplished. Pay attention to what we were paid in, mostly reputation. If you check out the budget, our subsidy has increased to 79.6 as a result. Remember that you can hover over the resource counters at the top of the screen to get more info on them. We have also gained some science and confidence.
 
 
 ## 7: Early Contracts
@@ -244,7 +245,7 @@ We have 7 new messages (the icon is in the button right,) so click that and read
 
 Go into the admin building. Notice how "Karman Line" is now green for both of our programs. Once you have completed all objectives, you can finish the program. What next? There are many paths forward, but looking at your programs can help give you an idea on ultimate objectives. We will look at these in detail in a bit.
 
-You've probably noticed we have some leaders to choose from! For now we can just pick an admin from the list. Check out their details. Once you hire one, there is a ticking clock and then they retire, so keep that mind mind. That said, don't loose any sleep over who you want to pick. Just find one you like and click the check mark to appoint them to the position. The tutorial will go with Wernher von Braun. You can use the tabs in the lower left to check out your accepted and completed contracts, as well as your leaders.
+You've probably noticed we have some leaders to choose from! For now we can just pick an admin from the list. Check out their details. Once you hire one, there is a ticking clock and then they retire, so keep that mind. That said, don't loose any sleep over who you want to pick. Just find one you like and click the check mark to appoint them to the position. The tutorial will go with Wernher von Braun. You can use the tabs in the lower left to check out your accepted and completed contracts, as well as your leaders.
 
 ![](https://imgur.com/XOIrkcF.png)
 
@@ -260,13 +261,13 @@ I'll summarize each mission and it's (general) tech requirements:
 
 * **Downrange Distance LV:** Similar to the above contract, but much shorter distances, and with some sounding payload. Easy.
 
-* **First Low Space Film Return:** Put a film camera into space (140 km) and bring it back down safely. Kind of like the above contract but you have come back down. Fairly easy.
+* **First Low Space Film Return:** Put a film camera into space (140 km) and recover it. Kind of like the above contract but you have come back down safely. Fairly easy.
 
 * **First Low Space Bio Experiment:** Put a bio experiment above the Karman Line (100 km) and bring it back down safely. Moderate. We don't have the experiment researched yet.
 
 * **Altitude Sounding Rocket:** Similar to the Karman Line contract, but now has a payload requirement. Fairly easy, but we need more tech first.
 
-Of those, what sounds good? Suborbital Trajectory & Return requires getting above 140km with a parachute. This is just barely out of the reach of our Aerobee. It looks like we need a different type of rocket, the downrange rocket, for many of these contracts. Of the available contracts, I think Downrange Distance LV is best to start with, for tutorial reasons. You may decide you'd rather build some more Aerobees, or maybe the Film Return rocket. There are many paths forward.
+Of those, what sounds good? Suborbital Trajectory & Return requires getting above 140km with a parachute. This is just barely out of the reach of our Aerobee. It looks like we need a different type of rocket, the downrange rocket, for many of these contracts. Of the available contracts, I think Downrange Distance LV is best to start with, for tutorial reasons. You may decide you'd rather build more Aerobees, or maybe the Film Return rocket. There are many paths forward.
 
 When you're ready, accept your choice. The tutorial is going with Downrange Distance LV Development (Intermediate,) which requires a rocket that can carry 500 units (liters) of SoundingPayload 150km downrange. Additionally, the contract requires the rocket be fully controlled (guided) for the first 50s, and we must reach 140km of altitude.
 
