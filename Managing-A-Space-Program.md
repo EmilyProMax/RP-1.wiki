@@ -245,7 +245,7 @@ We have 7 new messages (the icon is in the bottom right,) so click that and read
 
 Go into the admin building. Notice how "Karman Line" is now green for both of our programs. Once you have completed all objectives, you can finish the program. What next? There are many paths forward, but looking at your programs can help give you an idea on ultimate objectives. We will look at these in detail in a bit.
 
-You've probably noticed we have some leaders to choose from! For now we can just pick an admin from the list. Check out their details. Once you hire one, there is a ticking clock and then they retire, so keep that mind. That said, don't loose any sleep over who you want to pick. Just find one you like and click the check mark to appoint them to the position. The tutorial will go with Wernher von Braun. You can use the tabs in the lower left to check out your accepted and completed contracts, as well as your leaders.
+You've probably noticed we have some leaders to choose from! For now we can just pick an admin from the list. Check out their details, and don't loose any sleep over who you want to pick. Just find one you like and click the check mark to appoint them to the position. The tutorial will go with Wernher von Braun. You can use the tabs in the lower left to check out your accepted and completed contracts, as well as your leaders.
 
 ![](https://imgur.com/XOIrkcF.png)
 
