@@ -1,3 +1,5 @@
+[Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
+
 # Introduction
 
 In this chapter we will cover all of the initial settings of a new space program, hopefully helping you avoid common pitfalls. Then we will discuss programs and contracts, as we need to make some choices before we even know what kind of rocket to build first.
@@ -139,4 +141,4 @@ A very good strategy in your early space program, is to *never build a downrange
 
 There's more to do with setting up our new space program, but for now, since we have an idea of what kind of rocket we need to build, let's head into the VAB!
 
-[Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
+[Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
