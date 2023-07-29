@@ -15,6 +15,11 @@
 * __[New RP-1 Career Setup](New-Career-Settings)__
 
 ### Getting Started
+* __[Early Career Tutorial](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)__
+  * __[Career Settings](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings)__
+  * __[Building A Sounding Rocket](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)__
+  * __[Managing A Space Program](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)__
+  * __[Building A Downrange Rocket](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)__
 * __[New Career Settings](New-Career-Settings)__
 * __[First Rocket & Early Career Tutorial](RP-1-v2.x-First-Rocket-and-Early-Career-Tutorial)__ (WIP)
 * __[Early Career Tutorial](https://github.com/KSP-RO/RP-1/wiki/RP-1-v2.x-Early-Career-Tutorial)__
