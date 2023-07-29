@@ -302,3 +302,5 @@ The goal of this rocket is making it above 100km in order to complete the Karman
 ![](https://imgur.com/YdM50uP.jpg)
 
 That finishes the design of our Aerobee, but before we build and fly it, we need to do a deep dive into PLC's new features, which will be the subject of the next chapter.
+
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings) --- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)
