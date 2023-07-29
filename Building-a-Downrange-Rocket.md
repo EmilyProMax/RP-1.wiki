@@ -207,7 +207,9 @@ Open up the tank UI for the avionics. Near the bottom you'll see some LeadBallas
 
 This is way too much and has messed up the rocket. Pay extra special attention that LeadBallast **DOES NOT** appear as a resource like EC or sounding payload, so make sure you remember if you ever put lead in anything. This is a good reason to start from scratch with a brand new rocket, so things like lead won't sneak their way into future designs. The only way to check is to look at the tank UI and see if there's any lead in there.
 
-You can type in a specific amount of liters for resources in the real fuels UI. Try different amounts of lead and clicking update, making note of how that changes the CoM and DCoM balance. Our goal is to prevent the DCoM from moving down, so try 40 liters of LeadBallast. This will add about 450 kg of ballast, and make the CoM and DCoM markers overlap. They don't have to overlap to make a rocket stable, it's just how it worked out this time.
+You can type in a specific amount of liters for resources in the real fuels UI. Try different amounts of lead and click update, making note of how that changes the CoM and DCoM balance. Our goal is to prevent the DCoM from moving down, so try 40 liters of LeadBallast. This will add about 450 kg of ballast, and make the CoM and DCoM markers overlap. They don't have to overlap to make a rocket stable, it's just how it worked out this time.
+
+Make sure you still have 400 EC. If you accidently removed it, you can put it back in with the real fuels UI, it's at the top.
 
 ![](https://imgur.com/Wrc7c0a.png)
 
