@@ -1,3 +1,5 @@
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)
+
 # Introduction
 
 Programs and Launch Complexes added a ton of new features to RP-1, and we're going to cover all of them here. To manage your space program, you need to build launch complexes, hire staff, manage budgets, research new technology, and tool/launch rockets, among other things!
@@ -277,4 +279,4 @@ It's extremely useful to accept the contract you intend to complete before you s
 
 In the next chapter of the tutorial we will cover how to build a downrange rocket!
 
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket) --- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)
