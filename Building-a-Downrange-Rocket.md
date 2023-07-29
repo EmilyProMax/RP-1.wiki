@@ -37,7 +37,7 @@ Start a new craft file, and place a procedural avionics part, but don't worry ab
 
 Put a conventional fuel tank underneath the avionics. In the payload tab, find the boat-tail adapter, press S twice to flip it upside down, then attach it to the fuel tank. We need it upside down because the engine fairing is pointed down, not up. I'm using the same coloring scheme as the sounding rocket chapter to help you distinguish between the components, but feel free to style your rocket how you see fit. Avionics are yellow and fuel tank is red.
 
-Of the starting V-2 class engines, you have the choice between the A-4 and the RD-100. They're similar, so check our their stats and choose what you like. Not sure? If you're planning on using American engines, pick the A-4. If you want to use Soviet engines, pick the RD-100. Still not sure? The tutorial is going to stick to American tech, meaning the A-4. Attach your choice on the node directly next to the fairing base (not the floating node.)
+Of the starting V-2 class engines, you have the choice between the A-4 and the RD-100. They're similar, so check out their stats and choose what you like. Not sure? If you're planning on using American engines, pick the A-4. If you want to use Soviet engines, pick the RD-100. Still not sure? The tutorial is going to stick to American tech, meaning the A-4. Attach your choice on the node directly next to the fairing base (not the floating node.)
 
 ![](https://imgur.com/Hi6aXsc.png)
 
@@ -88,19 +88,19 @@ Now we need to lengthen the tank to get the full burn time of the engine. This e
 
 ## 3: Near Earth Avionics
 
-* **Shape:** Like the Aerobee, this will function as our nose cone, so let's make it nose cone-shaped. Select "smooth cone," set the top to 0 and the bottom to 1.4m. How long to make it is up to you. The V-2 is a much more powerful rocket, and isn't as sensitive to optimization like the Aerobee is, so we don't need a nose that is 5 times longer than it is wide. Plus, it would be a lot of empty space we really don't need, and make the LC more expensive than it needs to be. How about 3 times longer? That means a nose that is 4.2m long.
+* **Shape:** Like the Aerobee, this will function as our nose cone, so let's make it nose cone-shaped. Select "smooth cone," set the top to 0 and the bottom to 1.4m. How long to make it is up to you. The V-2 is a much more powerful rocket, and isn't as sensitive to optimization like the Aerobee is, so we don't need a nose that is 5 times longer than it is wide. Plus, it would be a lot of empty space we really don't need, and make the LC more expensive than it has to be. How about 3 times longer? That means a nose that is 4.2m long.
 
 ![](https://imgur.com/MfvnID5.png)
 
 * **Controllable Mass:** Open up the avionics config window if it's not already open. Set the avionics to "near earth." Near earth avionics differ in that you need to select a controllable mass. Controlling more mass requires heavier avionics, but the heavier it gets, the more efficiently it controls compared to it's own mass. Deciding how much to control is an important decision.
 
-* **Furure-Proofing Avionics:** You might think the best thing to do is set the controllable mass to the mass of the rocket... and that is certainly ideal... for this rocket. But what about other downrange rockets? They won't be identical to this one. Avionics (especially near earth/deep space) are very expensive. You don't want to tool this any more than you have to. We can future proof the avionics if we set controllable mass to the maximum we expect this rocket to ever need. The rocket will nominally be around 15t, so how about we make avionics for 20t? Now no matter what we do with this rocket in the future, the avionics we tool here will work tomorrow as well.
+![](https://imgur.com/RVQlsA1.png)
+
+* **Future-Proofing Avionics:** You might think the best thing to do is set the controllable mass to the mass of the rocket... and that is certainly ideal... for this rocket. But what about other downrange rockets? They won't be identical to this one. Avionics (especially near earth/deep space) are very expensive. You don't want to tool this any more than you have to. We can future proof the avionics if we set controllable mass to the maximum we expect this rocket to ever need. The rocket will nominally be around 15t, so how about we make avionics for 20t? Now no matter what we do with this rocket in the future, the avionics we tool here will work tomorrow as well.
 
 There is a mass and cost penalty to having more avionics control than you need, but not as much as you might expect. 15t avionics are 392kg, and this rocket's delta v is 3,328 m/s. With 20t avionics it's 435kg and the delta v is 3,302 m/s, meaning we are only paying 26 delta v for this future proof. Avionics are extremely expensive to tool, and this is a small price to pay if it means we only have to tool once! Type in 20 for controllable mass.
 
 * **EC:** Near earth avionics uses a lot more EC than a science core, so 400 is a healthy amount. Additional tank volume doesn't matter since we already have a nose cone shape, so select apply (preserve dimensions.)
-
-![](https://imgur.com/RVQlsA1.png)
 
 * **Antenna:** Go into the avionics PAW and to the communication section. Downgrade the antenna to 20 dBm for the same reasons as we did so on the Aerobee, the rocket just won't get that far away, so it doesn't need the gain.
 
@@ -115,11 +115,11 @@ There is a mass and cost penalty to having more avionics control than you need, 
 
 If you look in the PAW you can see some info on our avionics, such as the utilization of 23.4%, meaning we have the rest of the space for payload, which in this case is 402 liters. The contract requires 500 units (liters,) meaning we don't have enough space in the nose for the payload. We have some options:
 
-* Make the avionics bigger. Unwise. It's already a good shape, and avionics are very expensive, we don't want to make even more so just for some payload.
+* Make the avionics bigger. Unwise. It's already a good shape, and avionics are very expensive, we don't want to make it even more so just for some payload.
 * Put what we can in the avionics and supplement it elsewhere. Okay.
 * Leave the avionics alone and make a special tank for all of the payload. Ideal. A payload tank is cheaper than the tank in the avionics.
 
-I'll go with the third option in order to show you the most efficient way to put sounding payload into space. Remove the fuel tank from the avionics for a moment. Put a new conventional tank below the avionics, then snap the rest of the rocket back on. Besides Service Module tanks (SM,) the type included in avionics, you can also put sounding payload into HP tanks. Set the new tank to HP steel. I've colored mine blue to make it stand out from the other parts.
+I'll go with the third option in order to show you the most efficient way to put sounding payload into space. Unsnap the fuel tank from the avionics for a moment. Put a new conventional tank below the avionics, then snap the rest of the rocket back on. Besides Service Module tanks (SM,) the type included in avionics, you can also put sounding payload into HP tanks. Set the new tank to HP steel. I've colored mine blue to make it stand out from the other parts.
 
 ![](https://imgur.com/keYSKpx.png)
 
@@ -150,9 +150,9 @@ Making fins for a V-2 is similar to an Aerobee, but we won't have to struggle wi
 
 ![](https://imgur.com/M2TVf6b.png)
 
-Hover over the wing's main body and press J to modify them. Let's make a rough shape first. Set the length to 1.25m, width (root) to 1.5m, width (tip) to 0.05m, and thickness at root and tip to 0.100.  (Remember that FAR doesn't like 0's.)
+Hover over the wing's main body and press J to modify them. Let's make a rough shape first. Set the length to 1.25m, width (root) to 1.5m, width (tip) to 0.05m, and thickness at root and tip to 0.100m.  (Remember that FAR doesn't like 0's.)
 
-You should have something roughly fin-shaped now. I colored mine to make their components easier to see as I did with the Aerobee. The white part is what you have to hover over to interact with the fin. Because the fin is so much larger, it's a lot easier to click on than the Aerobee fin.
+You should have something roughly fin-shaped now. I colored mine to make their components easier to see as I did with the Aerobee. The white part is what you have to hover over to interact with the fin. Because the fin is so much larger, it's a lot easier to click on than the Aerobee's fin.
 
 ![](https://imgur.com/fL3rLOw.png)
 
@@ -172,15 +172,15 @@ Now that it's positioned, let's make it the final shape. Extend the width (root)
 
 ![](https://imgur.com/9YgnIAo.png)
 
-Then change the offset (tip) so the fins are flush with the bottom of the fairing. (0.925)
+Then change the offset (tip) so the fins are flush with the bottom of the fairing. (0.925m)
 
 ![](https://imgur.com/rhU0Zk7.png)
 
-You might need to play with the move/rotate tools again, or change the offset, for the final fit. When it's all done, all we need to do to adjust the CoL is change the length of the fins. Feel free to reduce the mass strength ratio of the fins to save a little mass if you wish, but it's less critical here compared to an Aerobee. Just make sure they don't break off during the launch! I'll leave them at default.
+You might need to play with the move/rotate tools again, or change the offset, for the final fit. When it's all done, all we need to do to adjust the CoL is change the length of the fins. Feel free to reduce the mass strength ratio of the fins to save a little mass, but it's less critical here compared to an Aerobee. Make sure they don't break off during the launch! I'll leave them at default.
 
 ![](https://imgur.com/ZXqVTyS.png)
 
-Looking good! The IRL V-2 fins have more complex geometry than this, but this is good enough for our purposes.
+Looking good! The IRL V-2 fins have some more complex geometry, but this is good enough for our purposes.
 
 
 ## 6: Dry Center of Mass and RCS Build Aid
@@ -197,11 +197,11 @@ Notice how the CoM moves **DOWN** as the fuel is consumed. This is very bad for 
 
 Notice how the CoM moves **UP** as it burns fuel? This means the rocket will get increasingly stable, which is ideal.
 
-Early engines like the A-4 are very heavy. When fuel is burned, that heavy engine keeps the CoM down further than it would be on newer engines. Remember how the V-2 came with a 975 kg warhead? Taking this out has created an imbalance in our rocket.
+Early engines like the A-4 are very heavy. When fuel is burned, that heavy engine keeps the CoM down further than it would be on newer rockets. Remember how the V-2 came with a 975 kg warhead? Taking this out has created an imbalance in our rocket.
 
 Let's create an interactive example of the relationship between mass in the nose vs the mass in the engine. Open up the tank UI for the avionics. Near the bottom you'll see some LeadBallast. Add it all in. In RCS Build Aid, make sure LeadBallast is checked, so it will not be "consumed" like a fuel, for placing the DCoM in the correct location.
 
-![](hthttps://imgur.com/VGZa0BI.png)
+![](https://imgur.com/VGZa0BI.png)
 
 This is way too much and has messed up the rocket. Drag the utilization slider back and forth to simulate different amounts of lead in the nose. Look at what it does to the CoM and DCoM. Although having the DCoM move up like it did in the Aerobee is a dream for this rocket, what we *can* do is at least prevent the DCoM from going down. Find a nice utilization that does this. For me, 5% works well. The CoM and DCoM indicators are overlapping.
 
@@ -209,13 +209,13 @@ This is way too much and has messed up the rocket. Drag the utilization slider b
 
 Make note of the "wet mass" of the avionics. This shows the mass of everything inside the avionics' SM tank. 523 kg in my case. Pay extra special attention that LeadBallast **DOES NOT** appear as a resource like EC or sounding payload, so make sure you remember if you ever put lead in anything. This is a good reason to start from scratch with a brand new rocket, so things like lead won't sneak their way into future designs. The only way to check is to look at the tank UI and see if there's any lead in there.
 
-Anyway, this gives us a ballpark number we need, about 523 kg of wet mass. However, using the utilization slider in this case is unwise, since it also messes up our EC. Slide the utilization back to the max of 50% and go back into the tank UI. Type in "40" for LeadBallast and click update. This will put exactly 40 liters of lead into the tank, and gives us a wet mass of 522 kg, almost exactly what we were aiming for. Double check that you still have 400 EC.
+Anyway, this gives us a ballpark number we need, about 523 kg of wet mass. However, using the utilization slider in this case is unwise, since it also messes up our EC. Slide the utilization back to the max of 50% and go into the tank UI. Type in "40" for LeadBallast and click update. This will put exactly 40 liters of lead into the tank, and gives us a wet mass of 522 kg, almost exactly what we were aiming for. Double check that you still have 400 EC.
 
 ![](https://imgur.com/Wrc7c0a.png)
 
 Adding ballast is undesirable in rocket design, but it is what it is. Sometimes sacrifices are made for balance. Later, when we upgrade this rocket with better technology, we can reduce or even remove the ballast. You won't need ballast for any of your multi stage rockets, as the mass of the stages on top ensure the CoM always moves up throughout the launch. 
 
-Grab the medium launch clap and attach it to the engine, or alternately use Modular Launch Pads if you want to make it look prettier. Press B to center and lower the rocket. Use the move tool if you like to get it lined up with the floor.
+Grab the medium launch clamp and attach it to the engine, or alternately use Modular Launch Pads if you want to make it look prettier. Press B to center and lower the rocket. Use the move tool if you like to get it lined up with the floor.
 
 ![](https://imgur.com/CwsPG2F.png)
 
@@ -228,19 +228,15 @@ With that, the V-2 is complete! Let's save and sim it!
 
 ## 7: Flying a Downrange Rocket With Mechjeb
 
-This is a fully-guided rocket, so there's more settings in mechjeb we need to set to automate it. Make sure you read the sounding rocket chapter first, as these settings building upon those used there. Mechjeb isn't that great with suborbital rockets like this, so we will have to play with it a bit to get a nice, consistent launch profile.
+This is a fully-guided rocket, so there's more in mechjeb we need to set in order to automate it. Make sure you read the sounding rocket chapter first, as these settings build upon those used there. Mechjeb isn't that great with suborbital rockets like this, so we will have to play with it a bit to get a nice, consistent launch profile.
 
 * **Basic Settings:** Make sure the mode is set to "Classic Ascent." Set orbit altitude to 1000km, or some other high number the rocket has no hope of reaching. Mechjeb will shut off the engine too early if the AP reaches this. Set the orbit inclination to "current." Enable autostage, with the delays and "stop at stage" at 0. This is so it automatically spools up the engine and releases the launch clamp.
 
 * **Ascent Path:** At the bottom, select "edit ascent path." This opens up the ascent path editor. We can fine tune the suborbital trajectory with this tool. Make sure "automatic altitude turn" is enabled. Drag the altitude and velocity sliders to the left. This sets the minimum speed before the rocket will start the gravity turn. Early rockets like this have a very high SLT (1.85 at launch in this case,) and can start their gravity turn immediately. Rockets with a lower SLT should have a higher start velocity.
 
-If one of your control axis is pegged like this, then your start velocity is probably too high or too low.
-
-![](https://i.imgur.com/VYurRXa.png)
-
 * **Flight Path:** This can be useful in adjusting the final trajectory higher or lower, in a small way. Set to 20 for now. It's more relevant with orbital class rockets.
 
-* **Turn Shape:** How aggressively the rocket will perform the gravity turn. This is the main setting which will control what kind of flight path you get. For an orbital rocket you generally you want this as low as possible while not overheating or losing too much to drag. It means something different for a suborbital rocket; it decides the ballistic trajectory. Let's set it to 35% for now.
+* **Turn Shape:** How aggressively the rocket will perform the gravity turn. This is the main setting which will control what kind of flight path you get. For an orbital rocket you generally want this as low as possible while not overheating or losing too much to drag. It means something different for a suborbital rocket; it decides the ballistic trajectory. Let's set it to 35% for now.
 
 The most efficient pitch that maximizes the downrange distance of something on a ballistic trajectory is 45 degrees. On planetary scales, the ideal number is actually lower than 45 due to the curvature of the Earth. In general 35-45 degrees will produce similar results. That said, we have a minimum altitude of 140km to reach in order to complete the contract, which may require sacrificing some downrange distance. You might have to launch several times to get the numbers dialed in.
 
@@ -251,7 +247,7 @@ The most efficient pitch that maximizes the downrange distance of something on a
 
 ## 8: Diagnosing the Flight
 
-Make sure to get all your windows set up the way you like it before launch. It can be hard to remember the results of a flight, or changes a rocket might need, so take notes of the results of the flight. For example, if one of the fins broke off, write this down to remind yourself to increase the fin strength back in the VAB.
+Make sure to get all of your windows set up the way you like before launch. It can be hard to remember the results of a flight, or changes a rocket might need, so take notes of the results of the flight. For example, if one of the fins broke off, write this down to remind yourself to increase the fin strength back in the VAB.
 
 ![](https://imgur.com/KcxFZgv.png)
 
@@ -267,27 +263,29 @@ Pay close attention to the nav ball, making sure it's mostly straight with progr
 
 ![](https://imgur.com/KA1kc3d.png)
 
-...And also keep an eye on the inputs, they should be at their limits. The engine is working hard to keep it straight, but the A-4 has a poor gimbal so this is to be expected.
+...And also keep an eye on the inputs, they shouldn't be at their limits. The engine is working hard to keep it straight, but the A-4 has a poor gimbal so this is to be expected.
 
 ![](https://imgur.com/YDaeCkv.png)
+
+If one of your control axis is pegged like this during flight, then your start velocity is probably too high or too low.
+
+![](https://i.imgur.com/VYurRXa.png)
 
 If the fins and ballast do their jobs, the rocket should stay mostly straight for its rise to space. It's okay if it tumbles in the upper atmosphere, as there isn't much air to slow the rocket down.
 
 ![](https://imgur.com/ILyJoth.png)
 
-We do have a problem, however, it only got up to 133 km. Our contract requires 140 km. We should let the flight conclude to see what kind of downrange distance we got.
-
-We got about 390 km before it splashed into the ocean. We only needed 150 km, so we have a lot of energy to play with. Let's revert to launch. We need to tell mechjeb to go higher, at the expense of our downrange distance. The biggest change to the trajectory is the "turn shape," so let's change that to 45% and see what happens.
+We do have a problem, however, it only got up to 133 km. Our contract requires 140 km. We got about 390 km before it splashed into the ocean. We only needed 150 km, so we have a lot of energy to play with. Let's revert to launch. We need to tell mechjeb to go higher, at the expense of our downrange distance. The biggest change to the trajectory is the "turn shape," so let's change that to 45% and see what happens.
 
 ![](https://imgur.com/o3DzpJq.png)
 
 ![](https://imgur.com/jLg3CJA.png)
 
-Fantastic! We reached 150 km, which is above the 140 km minimum. Also, we completed the contract at AP, didn't even have to ride it back down! However, we still should, so we gather science and see what the final downrange distance is. Because the contract completed, we can no longer use that to see how far downrange we are. You can open up the flight recorder to check.
+Fantastic! We reached 150 km, which is above the 140 km minimum. Also, we completed the contract at AP, and didn't even have to ride it back down! However, we still should, so we gather science and see what the final downrange distance is. Because the contract completed, we can no longer use that to see how far downrange we are. You can open up the flight recorder to check.
 
 ![](https://imgur.com/klvw30a.png)
 
-We got about 360 km downrange. This means changing turn shape from 35% to 45% sacrificed about 30 km downrange to gain 20 km of max altitude. Good enough!
+We got about 360 km downrange. This means changing the turn shape from 35% to 45% sacrificed about 30 km downrange to gain 20 km of max altitude. Good enough!
 
 When you've figured out the right flight profile, it's important to write these numbers down somewhere. Mechjeb has a habit of changing settings between launches, not to mention that different launches might require different settings! For this rocket (and contract,) the relevant info is:
 
@@ -334,7 +332,7 @@ Remember how we unlocked 10 new applicants? Let's put them to use! Go into the s
 
 That cut some time off the research! Open up the budget window. We're spending 100 funds a day to build that V-2 LC, quite expensive! We're still in the green, but not by as much as we were. We expect to have some very large expenses soon, the tooling of our V-2 costing 24,930, and the hiring of up to 77 engineers for the V-2 LC, costing 300 x 77, for a total of 23,100. Thus, we shouldn't be too aggressive with our funds, just yet. Leaving our researchers at 30 for now seems prudent.
 
-When you're ready, pass the time as you see fit until the V-2 LC is complete. Time to hire a bunch of people! Open up the staff and budget windows window and start hiring engineers. We want to look at the net at the bottom of the budget. We need to stay positive. How positive comes down to strategy and experience. We were about +100 during the V-2 LC construction, and saved up money just fine. Slowly hire engineers and see what it does to our budget. We want to have 77 unassigned engineers.
+When you're ready, pass the time as you see fit until the V-2 LC is complete. Now it's time to hire a bunch of people! Open up the staff and budget windows and start hiring engineers. We want to look at the net at the bottom of the budget. We need to stay positive. How positive comes down to strategy and experience. We were about +100 during the V-2 LC construction, and saved up money just fine. Slowly hire engineers and see what it does to our budget. We want to have 77 unassigned engineers.
 
 After doing so, the surplus dropped to +194, but keep in mind idle workers cost much less, so we won't know the true number until we start building V-2's. Assign all 77 of them to the V-2 LC. We're down to 57k of funds.
 
@@ -353,7 +351,7 @@ Before we start warping, open up the budget window again. Now that those enginee
 
 ![](https://imgur.com/6fxhDXR.png)
 
-Looks like that balance was reached at 70 researchers, with 22k in the bank. Seems good! Now that we have many more researchers, they're going to get new technology a lot faster than before. Let's go to the RnD center and queue up our science into something.
+That balance was reached at 70 researchers, with 22k in the bank. Now that we have many more researchers, they're going to get new technology a lot faster than before. Let's go to the RnD center and queue up our science into something.
 
 If you recall from earlier, the next difficult milestone for our space program is getting 3000 km downrange. We need two more technologies in addition to material science, and that is post-war rocketry testing and early tracking systems, so add both. We still have a point left, so let's grab early solid rocket engines. It'll be a small help to our Aerobees. Back out of RnD and check out the research list.
 
@@ -363,13 +361,11 @@ Here you can see when nodes will unlock. You can change the order of the researc
 
 Do you see those colored dots? Mouse over one. They tell you what your research penalty is. If you fall behind IRL dates, you will get a bonus to research to help you catch up. If you get ahead of IRL dates, research will be limited to keep you from getting too far ahead.
 
-Now with 70 researchers, the pace of unlocks is a lot faster, something new every few months! Look at the combined list, to give you an idea of when our rocket will finish in relation to these researches.
+With 70 researchers, the pace of unlocks is a lot faster, with something new every few months! Look at the combined list, to give you an idea of when our rocket will finish in relation to these researches.
 
 ![](https://imgur.com/ieV7zIF.png)
 
-When you're done, warp through each item until the V-2 is complete. You may want to stop or slow down time from time to time and hire more researchers, as you accrue finds to hire them, and your subsidy increases, allowing you to pay more in salaries. Note that you can hire researchers during warp, so if you get into a clicking routine of some sort, you don't have to interrupt your warp.
-
-Also, pay attention to how the predicted date of our first V-2 gets sooner as the efficiency of the LC increases!
+When you're done, warp through each item until the V-2 is complete. You may want to stop or slow down warp and hire more researchers, as you accrue funds to hire them, and your subsidy increases, allowing you to pay more in salaries. Also, pay attention to how the predicted date of our first V-2 gets sooner as the efficiency of the LC increases!
 
 ![](https://imgur.com/hww1jMX.png)
 
@@ -388,9 +384,9 @@ Since we simmed this already, it's as simple as repeating what we did previously
 
 ![](https://imgur.com/BwcWhXA.png)
 
-Success! We completed the contract and some of the milestones in addition! Also, remember to let the rocket fly all the way back below 40 km, because it's gathering science this entire time. You can use the range safety to blow the rocket up, and don't forget to return to the space center, not revert.
+Success! We completed the contract and some of the milestones in addition! Remember to let the rocket fly all the way back below 40 km, because it's gathering science this entire time. You can use the range safety to blow the rocket up, and don't forget to return to the space center, not revert.
 
-If you had an engine failure and did not complete the contract, you have some options available to you. You could build another V-2 and try again, but due to how long they take to build, and the fact we have some new technologies, you may want to pursue a different contract instead. Remember, you can cancel any contract without penalty if you change your mind about it.
+If you had an engine failure and did not complete the contract, you have some options available to you. You could build another V-2 and try again, but due to how long they take to build, and the fact that we have some new technologies, you may want to pursue a different contract instead. Remember, you can cancel any contract without penalty if you change your mind about it.
 
 At KSC, check out the messages to see what contracts you completed. We have more reputation, science, and confidence! Our science queue is almost empty, and since we have more science, go back to RnD and add something to the list. After this point, our paths will probably start to diverge, if they have not already! That's okay. This isn't a "perfect run" of RP-1. There are many different ways to play, and I hope I inspired you to walk your own path. That said, I'll give you another hint. We need the advanced bio capsule to complete the last contract of our suborbital research program, so I'll spend 3 science to put this in our research queue.
 
@@ -398,6 +394,6 @@ Check out the admin building. We can hire some new leaders! Read through the new
 
 ![](https://imgur.com/VN08pIB.png)
 
-You now know everything you need to push forwards, so I will no longer guide you step-by-step about how you should manage your space program. That said, there's more learn. In the next chapter I will discuss how to upgrade our Aerobee with the tech we unlocked, and modify it to complete more difficult contracts.
+You now know everything you need to push forwards, so I will no longer guide you step-by-step about how you should manage your space program. That said, there's more to learn. In the next chapter I will discuss how to upgrade our Aerobee with the tech we unlocked, and modify it to complete more difficult contracts.
 
 [Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)
