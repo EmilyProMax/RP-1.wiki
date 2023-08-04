@@ -93,6 +93,8 @@ Now that we know what our engine needs, let's configure the tank. The Aerobee ne
 
 * **Fuel:** Below the "choose tank type" button should be the "fill" button with the name(s) of any engine(s) that are on your rocket. Click this to easily fill the tank with the proper mixture of fuel(s) for the selected engines. We only have one engine, so there's only one button. However, when you have more than one engine, make sure you carefully select the correct one. Sometimes engines use the same fuels, but in different mixtures, so selecting the correct engine is very important. Click the button to fill the tank with ANFA22, IRFNA-III, and Nitrogen. The units of all resources with the exception of EC are displayed in liters. Certain gas resources, such as Nitrogen, are shown at 1 atm, but they are stored much higher than that.
 
+If the fill button isn't there, make sure you're using HP tanks. If you have an HP engine but not HP tanks, it won't show. Keep in mind if you have a non-HP engine, it *will* still show up, so you can't use this alone to make sure you're using the correct tanks for an engine.
+
 * **Shape:** You can change various aspects of its shape in the Procedural Tanks section of the PAW. We need to make this rocket, rocket-shaped! A cylinder is a good shape, but this tank is too wide. Let's reduce its diameter to 0.3m. Use the arrows on the side to adjust the tank size. You can click and hold on the bar itself to make small changes. If they aren't there, check that you have not accidently checked the # at the top of the PAW, which puts the PAW into type-in-numbers mode. Use whatever mode you prefer.
 
 ![](https://imgur.com/JqxYq9F.png)
