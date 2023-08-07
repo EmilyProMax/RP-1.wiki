@@ -84,7 +84,7 @@ Before we begin, we might as well advance time to the morning using the warp to 
 Much better! Look at the top of the screen for our available resources. You can hover over each for a description. From left to right:
 
 * **Funds:** The currency for all aspects of the day to day operation of your space program. Earned through funding from your selected programs.
-* **Reputation:** Controls how much subsidy you receive. Earned through completing contracts and programs early.
+* **Reputation:** Controls how much subsidy you receive. Earned through completing contracts, and also completing programs early.
 * **Science:** Used to unlock better technology. You start with 2 science and can begin research immediately!
 * **Confidence:** Spent on faster versions of programs, which pay better. Earned through optional contracts and science.
 
