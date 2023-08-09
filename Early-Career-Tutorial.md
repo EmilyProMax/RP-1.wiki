@@ -1,6 +1,6 @@
 ![](https://imgur.com/IhXTk7s.png)
 
-This tutorial is for RP-1 v2.6.4, the "Programs And Launch Complexes" version of RP-1.  As the mods are updated, certain parts of this tutorial may become out of date. The intended audience is anyone who is new to RP-1, but if you're new to PLC, there's some new info in here.
+This tutorial is for RP-1 v2.6.4, the "Programs And Launch Complexes" version of RP-1. As the mods are updated, certain parts of this tutorial may become out of date, especially the numbers. The concepts, however, will remain accurate. The intended audience is anyone who is new to RP-1, but if you're an experienced player and just want to learn about the new PLC features, you can probably go straight to chapter 3.
 
 Before you go any further, make sure you've read and followed these [install instructions](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.3) **to the letter.** RP-1 is a very carefully crafted experience that is easily broken if you don't follow instructions carefully.
 
