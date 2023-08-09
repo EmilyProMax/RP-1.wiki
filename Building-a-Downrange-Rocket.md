@@ -1,4 +1,4 @@
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets)
 
 # Introduction
 
@@ -394,4 +394,4 @@ Check out the admin building. We can hire some new leaders! Read through the new
 
 You now know everything you need to push forwards, so I will no longer guide you step-by-step about how you should manage your space program. That said, there's more to learn. In the next chapter I will discuss how to upgrade our Aerobee with the tech we unlocked, and modify it to complete more difficult contracts.
 
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets)
