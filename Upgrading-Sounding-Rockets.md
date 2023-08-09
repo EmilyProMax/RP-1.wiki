@@ -2,7 +2,7 @@
 
 # Introduction
 
-In this chapter we are going to upgrade our sounding rocket archetype with the first tech nodes of engines, solid motors, material science, and avionics. This will allow it to complete the Suborbital Return, Low Space Bio, and Altitude contracts. This chapter builds heavily upon what was done in the sounding rocket chapter.
+In this chapter we are going to upgrade our sounding rocket archetype with the first tech nodes of engines, solid motors, material science, and avionics. This will allow it to complete the Suborbital Return, Low Space Bio, and Altitude contracts. This builds heavily upon what was done previously in the sounding rocket chapter.
 
 
 ## Contents
@@ -27,15 +27,15 @@ In this chapter we are going to upgrade our sounding rocket archetype with the f
 
 Any time you unlock something, you should check it out in RnD to remind yourself what it gave you. I advanced time to unlock all four of the above mentioned nodes for the purposes of this tutorial, but you may only have a few of them. That's fine, so long as you have it in your research queue, you can still use those upgrades for planning purposes in the VAB. Here's what we got:
 
-![](https://imgur.com/hguugd1.png)
-
 * **Post War Rocketry Testing:** There's a lot of new engines here, both as unique parts (such as the XLR41) and as config upgrades (such as the RD-101.) Configs upgrade an existing part, to keep the total amount of parts down. Two previously mentioned engines, the first being the American upgrade, and the second being the Soviet upgrade, are relevant to the downrange rocket we built. The XASR is a config upgrade for the Aerobee, which we need for our sounding rocket. Feel free to play around with the other engines to learn what they can do. You don't have to buy them to test them out in sims!
 
 * **Early Solid Rocket Engines:** The Aerojet 2.5KS-18000 unlocks here, an optional upgrade to our Tiny Tim booster we are using on the sounding rocket.
 
 * **Post War Materials Science:** We unlocked a new tank, the Service Module (SM,) but it's expensive and not relevant to this part of the career. We unlocked a new conventional tank config, Aluminum Fuselage. Also note the engineer efficiency upgrade. It's not a part, but kind of like a config upgrade in the sense it's showing you what you got from the node.
 
-* **Early Tracking Systems:** We unlocked a new config for our science core. You can read the description for how this config compares to what came before it. It got lighter, and consumes less EC, but costs more. Also we unlocked the Biological Sample Capsule, which can use to complete some contracts and gather science.
+* **Early Tracking Systems:** We unlocked a new config for our science core. It got lighter, and consumes less EC, but costs more. Also we unlocked the Biological Sample Capsule, which we can use to complete some contracts and gather science.
+
+![](https://imgur.com/hguugd1.png)
 
 Now that we have a list of what to upgrade, go into the VAB and open up your standard Aerobee design. Immediately save the file as something new, such as "Aerobee 2," so these changes will not overwrite our original design. We may want to use it again for something, or to look back on it.
 
@@ -43,7 +43,7 @@ Now that we have a list of what to upgrade, go into the VAB and open up your sta
 
 You may wish to write down the stats of the original rocket, so you can compare the upgraded one and see if it's worth it. Our sounding rocket's stats:
 
-* **Delta V:** 2,127
+* **Delta V:** 2,127 m/s
 * **Altitude:** About 130 km
 
 
@@ -72,7 +72,7 @@ Switch the config to the XASR and move on up to the fuel tank. You might have no
 
 ![](https://imgur.com/Cip7LRn.png)
 
-You may notice that the utilization is no longer maxed out. This is because our new tanks can utilize more of the internal space! Make sure this slider is maxed out, in this case it goes up from 75% to 84%. Finally, click the fill button for the XASR to put the correct mixture of fuels in.
+You may notice that the utilization is no longer maxed out. This is because our new tanks can utilize more of the internal space! Make sure this slider is at the max of the tank, in this case it goes up from 75% to 84%. Finally, click the fill button for the XASR to put the correct mixture of fuels in.
 
 ![](https://imgur.com/Y1MA9WD.png)
 
@@ -84,7 +84,7 @@ We now have a burn time, 32s plus the 2.5s for the 2.5KS-18000. We're looking fo
 
 Taken together, we're looking for a little more than 45s of burn time. But what number do we want to see in the mechjeb stats for the final stage? In this case, the 2.5KS-18000 is reported to burn for 2.6s (more on this when we test it.) So we need to take that away from the 45s, leaving us with "a little more than 42.5s." We only have 32s, so we need to make the tank bigger. We could just stretch the tank, but to better prepare this rocket for future contracts, how about we make the diameter bigger, to 0.38m?
 
-Why 0.38m? It'll be a convenient size to help us with future contracts! This is an "odd" size that the buttons will not automatically click to. You can carefully drag the slider to get to 0.380, but this can be a little hard to do. To make it easy, click on the # button, switching the PAW to type-in mode. Now you can just type "0.38" to get what we need!
+This is an "odd" size that the buttons will not automatically click to. You can carefully drag the slider to get to 0.380, but this can be a little hard to do. To make it easy, click on the # button, switching the PAW to type-in mode. Now you can just type "0.38" to get what we need!
 
 ![](https://imgur.com/zb0T00B.png)
 
@@ -114,7 +114,7 @@ We made a significant change to the rocket, so we need to check the center of ma
 
 ![](https://imgur.com/RmMF2LB.png)
 
-The CoM is technically below the CoL, but it needs to be a "healthy" amount below, and this isn't that. Because we made our rocket wider, it won't be as aerodynamic, so it needs bigger fins. Hover over the body of the fin (colored white in this tutorial) and press J to configure it. All we need to do is change the length to make it bigger and pull down the CoL. Try 0.550m.
+The CoM is technically above the CoL, but it needs to be a "healthy" amount above, and this isn't that. Because we made our rocket wider, it won't be as aerodynamic, so it needs bigger fins. Hover over the body of the fin (colored white in this tutorial) and press J to configure it. All we need to do is change the length to make it bigger and pull down the CoL. Try 0.550m.
 
 ![](https://imgur.com/qRRBVQd.png)
 
@@ -122,9 +122,9 @@ One other thing you may wish to do is bump up the fin strength a little, if you 
 
 ![](https://imgur.com/pYYR5mX.png)
 
-The increased fin mass dropped delta v from 2,802 to 2,767.
+Snap the rocket back together and look it over and make sure it's ready to go. This is the last of our upgrades! The increased fin mass dropped delta v from 2,802 to 2,767.
 
-Snap the rocket back together and look it over and make sure it's ready to go. This is the last of our upgrades. Before we sim, let's make sure these upgrades are actually worth it. We started with 2,127 delta v, and now we have 2,767, so that's a huge improvement, and totally worth it! Save the file and load a sim.
+Before we sim, let's make sure these upgrades are actually worth it. We started with 2,127 delta v, and now we have 2,767, so that's a huge improvement, and totally worth it! Save the file and load a sim.
 
 ![](https://imgur.com/g9evv1N.png)
 
@@ -145,7 +145,7 @@ If we carry the 2.5KS-18000 all the way to the end of it's burn, we're wasting t
 
 Launch a few times and make sure the rocket flies properly, and fix anything that's wrong. If the rocket flips over, make the fins bigger. If the fins overheat or break, make them stronger.
 
-Open up any windows you may wish to monitor. One such window is the engine PAW for the 2.5KS-18000. Look at the "rated thrust" field to see in real time what is happening due to the thrust curve. Notice how as the thrust decreases, fuel consumption gets slower and slower, and mechjeb's delta v does not report this lack of fuel consumption properly, thinking the stage is a faction of a second from being empty when it really isn't. Once it reaches 0.1s, or whatever the drop solids early setting is, it will stage it away. With any solid, you may need to experiment to find the optimal setting for this.
+Open up any windows you may wish to monitor. One such window is the engine PAW for the 2.5KS-18000. Look at the "rated thrust" field to see in real time what is happening due to the thrust curve. Notice how as the thrust decreases, fuel consumption gets slower and slower, and mechjeb's delta v does not report this lack of fuel consumption properly, thinking the stage is (constantly) a fraction of a second from being empty when it really isn't. Once it reaches 0.1s, or whatever the drop solids early setting is, it will stage it away. With any solid, you may need to experiment to find the optimal setting for this.
 
 ![](https://imgur.com/nTCFvtJ.png)
 
@@ -174,7 +174,7 @@ Go into mission control and look over the contracts. We can pick one now if we h
 
 We have two things we need to do:
 
-* **Suborbital Trajectory:** In practical terms, this means going above 140 km during the flight
+* **Suborbital Trajectory:** In practical terms, this means going above 140 km during the flight.
 * **Return Home Safely:** At least part of the rocket must return to the ground intact. In practical terms, this means we must return the avionics back safely, because a rocket without avionics is just debris, and cannot complete contracts.
 
 To accomplish this, we need to decouple the nose of the rocket away from the body, and add a parachute. By only trying to recover the nose, we can make the contract much easier, and the parachute much smaller. In general, you shouldn't try to do any more than what the contract is asking you to do. It may not seem like a big deal right now, but when you're landing on the moon, and traveling the solar system, even a few extra kg beyond the mission requirements might cause you problems!
@@ -182,7 +182,7 @@ To accomplish this, we need to decouple the nose of the rocket away from the bod
 
 ## 8: RealChutes And Its Very Old UI
 
-Go back to the VAB and open up our Aerobee 2, and save it as something unique for our mission, such as "Aerobee 2 - Suborbital Recovery." This is so we aren't overwriting the original design, in case we want to do use it for something else. Unsnap the fuel tank for a moment, and place the awkwardly-named "parachute - stack (double)" under the avionics. It's the wrong size, but like everything in RP-1, we can adjust it. For now, don't snap the rest of the rocket back on. To configure the parachute properly, we need it in the same configuration as it will be during the flight, in this case, just the nose cone and the parachute itself.
+Go back to the VAB and open up our Aerobee 2, and save it as something unique for our mission, such as "Aerobee 2 - Suborbital Recovery." This is so we aren't overwriting the original design, in case we want to use it for something else. Unsnap the fuel tank for a moment, and place the awkwardly-named "parachute - stack (double)" under the avionics. It's the wrong size, but like everything in RP-1, we can adjust it. For now, don't snap the rest of the rocket back on. To configure the parachute properly, we need it in the same configuration as it will be during the flight, in this case, just the nose cone and the parachute itself.
 
 If you tried to right click on the parachute, you will get an error message. The RealChute UI is **VERY** old, and you can't adjust it with the PAW.
 
@@ -192,9 +192,7 @@ Instead, click on the action groups button, and then left click on the parachute
 
 ![](https://imgur.com/uLcHRkd.png)
 
-There's a lot of settings here, and you'll probably have to experiment with them to learn everything. For now, I will briefly cover the most important ones. Note that many sections are doubled, because our chute part has two unique chutes in it. We want them to be identical, so make the settings the same.
-
-At the top of the window you can see the mass and cost of the parachute. Click on "select preset" to open up a window with some default options. This will get us close to what we need. Click on "double main 0.625" and then select preset. This will make the chute smaller, and set some other things as well.
+There's a lot of settings here, and you'll probably have to experiment with them to learn everything. For now, I will briefly cover the most important ones. At the top of the window you can see the mass and cost of the parachute. Click on "select preset" to open up a window with some default options. This will get us close to what we need. Click on "double main 0.625" and then select preset. This will make the chute smaller, and set some other things as well.
 
 ![](https://imgur.com/HmxuBh2.png)
 
@@ -206,11 +204,13 @@ However it's still too big. On the main window click "previous size" to make it 
 
 ![](https://imgur.com/yEBQtVt.png)
 
-Remember how we picked "double main 0.625" for our chute preset, and how this part is called "parachute - stack (double)?" This means is this particular part actually has two chutes in it! As a result, you'll see some of the chute config window twice, one for each chute. You can make each chute different, or the two of the same! We will make two of the same. RealChutes uses all of these settings to calculate the perfect parachute size based on your application.
+Remember how we picked "double main 0.625" for our chute preset, and how this part is called "parachute - stack (double)?" This means this particular part actually has two chutes in it! As a result, you'll see some of the chute config window twice, one for each chute. You can make each chute different, or the same! We will do the latter. RealChutes uses all of these settings to calculate the perfect parachute size based on your application.
+
+![](https://imgur.com/BUNymqe.png)
 
 * **Target Planet:** Where the chute will ultimately deploy. Sets the atmosphere model used to calculate the parachute size.
 
-* **Current Material:** Default is usually fine, but you'll want kevlar high temperature applications like Venus.
+* **Current Material:** Default is usually fine, but you'll want kevlar for high temperature applications like Venus.
 
 * **Landing Altitude:** Used to calculate size of chute required based on the air pressure at the point of landing. On Earth it's usually 0, but when landing on other planets, you may wish to have a higher number in case you try to land in a high place.
 
@@ -220,7 +220,7 @@ Remember how we picked "double main 0.625" for our chute preset, and how this pa
 
 * **Wanted Touchdown Speed:** How fast you want to land. When doing something like a drogue chute, you can use this to determine exactly how it functions. For now, 6 m/s is fine.
 
-* **Parachutes Used** How many actual chutes will deploy at the same time. We have one part with two chutes, which means this number should be two.
+* **Parachutes Used:** How many actual chutes will deploy at the same time. We have one part with two chutes, which means this number should be two.
 
 * **Pre Deployment Altitude:** How high the chute will deploy in a drogue-like state. If this is too high, it may be ripped off due to heat or aero forces.
 
@@ -228,7 +228,6 @@ Remember how we picked "double main 0.625" for our chute preset, and how this pa
 
 The defaults are mostly good. However, one thing you may wish to adjust is the "pre deployment" and "deployment" altitudes. 25 km is rather high to be opening a parachute, so how about 2 km and 1 km for the settings? It calculates the size of the parachute required based on the craft as it currently is in the VAB, and the settings described above.
 
-![](https://imgur.com/BUNymqe.png)
 
 When you've got the settings as you want them, click "apply settings" in the bottom left. It will adjust the size of the parachute (the part on our rocket will remain the same size.) The mass and cost of the assembly will change, which then changes the mass of the craft, meaning you need to click on this button a few times in a row to get the "perfect" parachute. You don't even need to click on the dialog box that opens up between clicks, just click on "apply settings" about 3 times in a row to get it right.
 
@@ -240,21 +239,22 @@ Adjust the decoupler shape to "cylinder" and then reduce its diameter to 0.38m, 
 
 ![](https://imgur.com/W7AbIGi.png)
 
-The rocket is mostly done, but we need to adjust the staging. First, make sure both engines and the launch clamp ignite on the ground. Next, the interstage decoupler below the XASR. Next, the decoupler that separates the nose from the rocket. Finally, the parachute. It should look like this:
+The rocket is mostly done!
 
 ![](https://imgur.com/mWgI7aw.png)
+
+We need to adjust the staging. First, make sure both engines and the launch clamp ignite on the ground. Next, the interstage decoupler below the XASR. Next, the decoupler that separates the nose from the rocket. Finally, the parachute. It should look like this:
 
 ![](https://imgur.com/YyHqdx8.png)
 
 
 ## 9: Mechjeb's Stop At Stage Setting
 
-
-When you're ready, open up a sim and get it set up as you like. I recommend opening op the contract tab so you can track to make sure this rocket completes the contract you intend it to.
+When you're ready, open up a sim and get it set up as you like. I recommend opening up the contract tab so you can track to make sure this rocket completes the contract you intend it to.
 
 ![](https://imgur.com/xF27Vjh.png)
 
-We have one more mechjeb setting to add, "stop at stage." If we leave this at 0, mechjeb will decouple the nose immediately after the engine shuts off. We'd rather it not do that, because if we leave the nose connected to the main rocket, it will borrow from its momentum and be pushed out of the atmosphere in a stable state. If we set "stop at stage" to 2, it will stage up to and including stage 2, which in this case, is the interstage decoupler. After this it will no longer stage, leaving us to do it.
+We have one more mechjeb setting to add, "stop at stage." If we leave this at 0, mechjeb will decouple the nose immediately after the engine shuts off. We'd rather it not do that, because if we leave the nose connected to the main rocket, it will borrow from its momentum and be pushed out of the atmosphere in a stable state. If we set "stop at stage" to 2, it will stage up to and including stage 2, which in this case, is the interstage decoupler. After this it will no longer stage, leaving us to do it manually.
 
 ![](https://imgur.com/F3qPJvO.png)
 
@@ -291,7 +291,7 @@ Here it's telling us we don't have the correct fuel (ANFA37) at our Aerobee LC, 
 
 ![](https://imgur.com/aTVGBu0.png)
 
-Click on the upgrade button on the integration window, which will bring up the LC settings window. It will automatically adjust it as required for our rocket. If you look down near the bottom, it says "commonality" is 83%. This says how close this LC is to the existing one. We don't want to completely change the LC, so 83% sounds pretty reasonable, and tells us we didn't do anything drastic. If we did change something big, such as the mass or size limits, the commonality will drop drastically. You lose engineer efficiency when you change the LC they work at, so it's best to keep LC changes small.
+Click on the upgrade button on the integration window, which will bring up the LC settings window. It will automatically adjust it as required for our rocket. If you look down near the bottom, it says "commonality" is 83%. This says how close this LC is to the existing one. We don't want to completely change the LC, so 83% sounds pretty reasonable, and tells us we didn't do anything drastic. If we changed something big, such as the mass or size limits, the commonality will drop drastically. You lose engineer efficiency when you change the LC they work at, so it's best to keep LC changes small.
 
 ![](https://imgur.com/MbAeHhH.png)
 
@@ -299,11 +299,11 @@ Click on renovate. It will put the LC into the build queue, which will take a li
 
 ![](https://imgur.com/2svSf1k.png)
 
-Afterwards, you can tool and then build the rocket like normal. Because some time has passed since our last new rocket, there's a lot of unlock credit to spend, making all of this cheap or even free! We've got some tooling to do for the new tanks...
+Afterwards, you can tool and then build the rocket like normal. Because some time has passed since our last new rocket, there's a lot of unlock credit to spend, making all of this cheap or even free! We've got some tooling to do for the new tanks and avionics...
 
 ![](https://imgur.com/PDyVRbA.png)
 
-When we try to build it asks to unlock the new parts for us automatically...
+When we try to build, it asks to unlock the new parts for us automatically...
 
 ![](https://imgur.com/CG6D0e5.png)
 
@@ -322,9 +322,9 @@ Read over the contract requirements to figure out what we need to accomplish.
 
 To summarize, *first* we need to:
 
-* **Reach 100 km:** We simply need to pass the Karman Line for this contract
-* **Sounding Payload:** We need to have 35 units of sounding payload
-* **Biological Experiment:** We need to have the first bio experiment on board
+* **Reach 100 km:** We simply need to pass the Karman Line for this contract.
+* **Sounding Payload:** We need to have 35 units of sounding payload.
+* **Biological Experiment:** We need to have the first bio experiment on board.
 
 Then after we do this, the second part of the contract is:
 
@@ -336,15 +336,19 @@ First, give it a new name. How about "Aerobee 2 - Low Space Bio"? It may help to
 
 ![](https://imgur.com/JXY728c.png)
 
+Snap the rocket back on, and then unsnap the decoupler, leaving the parachute. Since we changed the mass by adding the bio experiment, open up the realchute UI and click on apply settings a few times to get the new chute settings dialed in.
+
+![](https://imgur.com/gBIdChP.png)
+
 Snap the rocket back on, and then unsnap the tank, leaving the decoupler.
 
 ![](https://imgur.com/eaFiU2I.png)
 
-We need some sounding payload. Since the contract does not require us to return it to the ground, there's no reason to try, it would just add mass to the parachute. Snap a new conventional tank below the decoupler, and adjust its size as we did on the downrange rocket, to get at least 35 units of sounding payload on board. Remember that sounding payload must go in an HP tank. Also remember we unlocked lighter Aluminum tanks, so feel free to make the payload tank Aluminum HP!
+We need some sounding payload. Since the contract does not require us to return it to the ground, there's no reason to try, it would just add mass to the parachute. Snap a new conventional tank below the decoupler.
 
 ![](https://imgur.com/sitG1zb.png)
 
-I colored mine blue again to make it easier to see. It should be as high as reasonably possible on the rocket to move the center of mass higher.
+Adjust its size as we did on the downrange rocket, to get at least 35 units of sounding payload on board. Remember that sounding payload must go in an HP tank. Also remember we unlocked lighter Aluminum tanks, so feel free to make the payload tank Aluminum HP! It should be as high as reasonably possible on the rocket to move the center of mass higher. I colored mine blue again to make it easier to see.  
 
 ![](https://imgur.com/2ISPIu8.png)
 
@@ -377,7 +381,7 @@ Read over the contract requirements to figure out what we need to accomplish. In
 
 ![](https://imgur.com/19ZtNJi.png)
 
-* **Reach 80 km:** We only need to reach 80 km
+* **Reach 80 km:** The altitude requirement starts low, and increases with the higher difficulty contract(s)
 * **Sounding Payload:** We need to have 75 units of sounding payload. For an Aerobee, this is actually quite a lot, both in mass and in volume.
 
 Luckily, this time we don't have to return safely! Open up the bio experiment rocket we just completed, and save it as a new craft, such as "Aerobee 2 - Altitude." We've already added sounding payload to this rocket, so why do it again for a new rocket? We just need to remove the parts we no longer need. Unsnap the payload tank, remove the bio experiment, parachute, and decoupler, then snap the rest of the rocket back on.
@@ -396,7 +400,7 @@ Follow it through the flight and make sure it completes the contract. Mine got t
 
 ![](https://imgur.com/5O7ylDE.png)
 
-Note that this contract, as well as the downrange contract, has a cool down timer, which limits your reward if you launch too often, and gives you a bonus if it has been a while since you completed it. Also note that if you complete these contracts on "difficult," then the next contract's *intermediate* version will now be that, and the version contract will be even harder.
+Note that this contract, as well as the downrange contract, has a cool down timer, which limits your reward if you launch too often, and gives you a bonus if it has been a while since you completed it. Also note that if you complete these contracts on "difficult," then the next contract's *intermediate* version will now be that, and the new difficult version of the contract will be even harder.
 
 Be wary of this contract, as it can be deceptively hard at the higher difficulty settings.
 
