@@ -17,4 +17,4 @@ There's a lot of information here, so it has been split into chapters. Take your
 
 * 4: [**Building A Downrange Rocket**](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket) - This chapter covers how to build a guided downrange rocket and fly it with mechjeb.
 
-* 5: [**Upgrading Sounding Rockets**](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) - This chapter covers how to upgrading your existing sounding rockets with better technology to complete more difficult contracts.
+* 5: [**Upgrading Sounding Rockets**](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) - This chapter covers how to upgrade your existing sounding rockets with better technology to complete more difficult contracts.
