@@ -16,3 +16,5 @@ There's a lot of information here, so it has been split into chapters. Take your
 * 3: [**Managing A Space Program**](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program) - This chapter covers all of the managerial tasks of the space program, which includes a lot of the new content for PLC.
 
 * 4: [**Building A Downrange Rocket**](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket) - This chapter covers how to build a guided downrange rocket and fly it with mechjeb.
+
+* 5: [**Upgrading Sounding Rockets**](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) - This chapter covers how to upgrading your existing sounding rockets with better technology to complete more difficult contracts.
