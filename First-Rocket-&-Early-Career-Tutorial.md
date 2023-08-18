@@ -1,4 +1,4 @@
-# This page is for legacy RP-1. The RP-1 v2.4+ version is available here: [RP 1 v2.x First Rocket and Early Career Tutorial](https://github.com/KSP-RO/RP-1/wiki/RP-1-v2.x-First-Rocket-and-Early-Career-Tutorial)
+# This page is out of date. It was for legacy RP-1. The current tutorial can be found [here](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial).
 
 ![](https://imgur.com/IhXTk7s.png)
 
