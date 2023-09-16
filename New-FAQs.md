@@ -173,7 +173,7 @@ While you _can_ put sounding payload in service modules, if you're putting sound
 You need about 6000 m/s dV to complete this one. If you need help designing this rocket, follow the [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial#fourth-milestone-contract--3000-km-downrange).
 
 ### How do I see how far downrange I am without accepting the contract?
-Open the MechJeb menu in flight and turn on the Flight Recorder window - it'll say in there.
+Open the MechJeb menu in flight and turn on the Flight Recorder window or the Ascent Stats window. Unlike the Flight Recorder window, the Ascent Stats window has unlimited memory, so it won't stop recording your downrange distance after a time.
 
 ### Why is it so hard to get into orbit?
 ![: I'd generalize this to "If you want to do something your rocket currently can't quite do, just decide which upper stage you can remove guidance from." ](https://media.discordapp.net/attachments/320197886614700033/697879194335707146/unknown.png)
