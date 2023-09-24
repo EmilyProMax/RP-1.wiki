@@ -16,7 +16,7 @@ In this chapter we will cover all of the initial settings of a new space program
 
 ![](https://imgur.com/XhtD8E8.png)
 
-Hopefully your install went well and you're looking at KSP's main screen. It's normal for Earth to not have any clouds here, so don't worry. Go into KSP's main settings window. Under the general tab, set "default throttle in pre-launch" to 100%. You nearly always want the throttle at 100% at launch, so this will save you some headaches.
+Hopefully your install went well and you're looking at KSP's main screen. It's normal for Earth to not have any clouds here, so don't worry. Go into KSP's main settings window. Under the general tab, set "default throttle in pre-launch" to 100%. You nearly always want the throttle at 100% at launch, so this will save you some headaches. You should definitely also turn advanced tweakables on (directly above the default throttle setting), as many settings for different mods use it.
 
 ![](https://imgur.com/u4sZ7iv.png)
 
