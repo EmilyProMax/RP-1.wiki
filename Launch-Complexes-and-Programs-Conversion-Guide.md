@@ -13,7 +13,7 @@ This page is intended to outline the differences between an old RP-1 career and 
 * You can fire engineers and researchers to reduce your upkeep
 * Each LC has a maximum build rate defined by its efficiency and its staffing limit which scales with the tonnage limit. At a fixed BP cost per LV mass and maximum staffing a LC with a higher mass limit will build slower than a LC with a smaller limit.
 * Each staffed LC (including the Hangar) can build craft simultaneously, allowing earlier access to multiple build queues. However, it is important to note that each LC will only be able to build 1 craft at a time.
-* There is no longer a maximum science limit associated with the R&D upgrade level. Instead, upgrading R&D increases the maximum staffing level. Upgrading R&D no longer increases your rate of research.
+* There are no longer R&D upgrades. 
 * LCs have individual efficiencies that naturally increase over time as the engineers there work (it doesn't increase when the LC is idle). Gaining efficiency in a LC will also increase it in similar LCs--identical LCs gain the full amount, while only partly-similar LCs (for example, human- vs non-human-rated Titan pads) gain a portion of that increase.
 * The minimum and maximum efficiency of LCs is determined by Materials Science nodes. Researching improved materials science can dramatically improve your LC efficiency. See the 'upgrades' in the Materials Science nodes for details.
 * Researcher efficiency is purely tied to Electronics nodes. See the 'upgrades' in the Electronics nodes for details.
