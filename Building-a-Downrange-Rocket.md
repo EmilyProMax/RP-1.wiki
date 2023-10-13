@@ -39,7 +39,7 @@ Start a new craft file, and place a procedural avionics part, but don't worry ab
 
 Put a conventional fuel tank underneath the avionics. In the payload tab, find the boat-tail adapter, press S twice to flip it upside down, then attach it to the fuel tank. We need it upside down because the engine fairing is pointed down, not up. I'm using the same coloring scheme as the sounding rocket chapter to help you distinguish between the components, but feel free to style your rocket how you see fit. Avionics are yellow and fuel tank is red.
 
-Of the starting V-2 class engines, you have the choice between the A-4 and the RD-100. They're similar, so check out their stats and choose what you like. Not sure? If you're planning on using American engines, pick the A-4. If you want to use Soviet engines, pick the RD-100. Still not sure? The tutorial is going to stick to American tech, meaning the A-4. Attach your choice on the node directly next to the fairing base (not the floating node.)
+The A-4 is the only V-2 class engine available at the start, but if you research Post-War Rocketry Testing, you have the choice between the A-4, the RD-100, and the XLR41. They're similar, so check out their stats and choose what you like. Not sure? If you're planning on using American engines, pick the A-4. If you want to use Soviet engines, pick the RD-100. Still not sure? The tutorial is going to stick to American tech, meaning the A-4. Attach your choice on the node directly next to the fairing base (not the floating node.)
 
 ![](https://imgur.com/Hi6aXsc.png)
 
@@ -104,8 +104,6 @@ There is a mass and cost penalty to having more avionics control than you need, 
 
 * **EC:** Near earth avionics uses a lot more EC than a science core, so 400 is a healthy amount. Additional tank volume doesn't matter since we already have a nose cone shape, so select apply (preserve dimensions.)
 
-* **Antenna:** Go into the avionics PAW and to the communication section. Downgrade the antenna to 20 dBm for the same reasons as we did so on the Aerobee, the rocket just won't get that far away, so it doesn't need the gain.
-
 ![](https://imgur.com/hvoV871.png)
 
 * **Experiments:** Open up the experiments configuration window and add a barometer and thermometer, just as we did with the Aerobee. There's more science up there to gather! Make sure to enable them, as well as telemetry analysis, so they will all transmit science automatically.
@@ -115,13 +113,7 @@ There is a mass and cost penalty to having more avionics control than you need, 
 
 ## 4: Sounding Payload
 
-If you look in the PAW you can see some info on our avionics, such as the utilization of 23.4%, meaning we have the rest of the space for payload, which in this case is 402 liters. The contract requires 500 units (liters,) meaning we don't have enough space in the nose for the payload. We have some options:
-
-* Make the avionics bigger. Unwise. It's already a good shape, and avionics are very expensive, we don't want to make it even more so just for some payload.
-* Put what we can in the avionics and supplement it elsewhere. Okay.
-* Leave the avionics alone and make a special tank for all of the payload. Ideal. A payload tank is cheaper than the tank in the avionics.
-
-I'll go with the third option in order to show you the most efficient way to put sounding payload into space. Unsnap the fuel tank from the avionics for a moment. Put a new conventional tank below the avionics, then snap the rest of the rocket back on. Besides Service Module tanks (SM,) the type included in avionics, you can also put sounding payload into HP tanks. Set the new tank to HP steel. I've colored mine blue to make it stand out from the other parts.
+The contract requires 500 units (liters) of sounding payload, meaning we don't have enough space in the nose for the payload. We will need an extra tank for it. Unsnap the fuel tank from the avionics for a moment. Put a new conventional tank below the avionics, then snap the rest of the rocket back on. You can also put sounding payload into HP tanks, so set the new tank to HP steel. I've colored mine blue to make it stand out from the other parts.
 
 ![](https://imgur.com/keYSKpx.png)
 
