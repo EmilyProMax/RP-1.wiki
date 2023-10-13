@@ -154,7 +154,7 @@ When you're ready, click "warp to complete" to warp to the next item in the list
 
 ![](https://imgur.com/hGF3drL.png)
 
-Your numbers might be different from mine, but you should have gained some funds in the bank account due to running a positive balance on the budget, and made some progress with your research. Now that we have an LC, we need to assign some engineers to it. In the staffing window, click the engineers tab. Now you can toggle between the hangar (for planes) and your new Aerobee LC. Select the LC. It can support 10 engineers, and starts at an efficiency of 15%, and can rise to 30% with time, as your engineers gain experience working at this LC.
+Your numbers might be different from mine, but you should have gained some funds in the bank account due to running a positive balance on the budget, and made some progress with your research. Now that we have an LC, we need to assign some engineers to it. In the staffing window, click the engineers tab. Now you can toggle between the hangar (for planes) and your new Aerobee LC. Select the LC. It can support 10 engineers, and starts at an efficiency of 10%, and can rise to 25% with time, as your engineers gain experience working at this LC.
 
 ![](https://imgur.com/U4UwhYp.png)
 
@@ -211,7 +211,7 @@ Now our Aerobee is listed under both the integration tab, and the combined tab. 
 
 Once a rocket (or plane) is complete, it will be put into storage. Planes can fly from the runway immediately, but rockets need to be rolled onto the pad first. This takes more time and funds. You can click the * icon get access to more options with this rocket. If you click "edit" and modify the rocket in the VAB.
 
-You might have noticed through the warp that the expected date of completion was getting sooner. This is because your engineers were gaining experience at the Aerobee LC, and their efficiency increased. Open up the staffing window to check. They started at an efficiency of 15%, but now they're at 19.2%! They will continue to improve until they hit the cap, which is currently 30%.
+You might have noticed through the warp that the expected date of completion was getting sooner. This is because your engineers were gaining experience at the Aerobee LC, and their efficiency increased. Open up the staffing window to check. They started at an efficiency of 10%, but now they're at 19.2%! They will continue to improve until they hit the cap, which is currently 25%.
 
 ![](https://imgur.com/wcfnVt5.png)
 
