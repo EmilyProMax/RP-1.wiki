@@ -240,7 +240,7 @@ Some types of avionics are more simple and only function near the earth, (up to 
 At the bottom of the KCT menu there's an indicator that tells you what LC and what launch pad you're on. Press the "new" button to build another.
 
 ### Why can't I put any astronauts in a capsule?
-Make sure you've trained them first. You'll need to do proficiency training first (can take a **very** long time, but never expires) and then mission training before each flight. Some very early parts like the first plane cockpits do not require training.
+Make sure you've trained them first. You'll need to do proficiency training first (can take a **very** long time, but never expires) and then mission training before each flight. 
 
 ### Why does KSP freeze and/or crash when I try to reroot parts in the VAB?
 Never reroot radially attached procedural parts!
