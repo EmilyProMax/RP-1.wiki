@@ -26,12 +26,13 @@
 
 1. Press the "Refresh" button in CKAN.
 2. **In CKAN, go to Settings->Compatible Game Versions and check _only_ 1.12.**
-3. Via CKAN, select search for and select **Realistic Progression One (RP-1) Express Install**. (make sure it says express, if you cannot click express then you have done something wrong and need to reread these instructions)
+3. Via CKAN, select search for and select **Realism Overhaul/Realistic Progression 1 (RO/RP-1) Express Install**. (make sure it says express, if you cannot click express then you have done something wrong and need to reread these instructions)
 4. Press green "Apply changes" button to switch to the Changeset tab.
 5. Click Apply again to confirm.
 6. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Continue.
-7. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 8GB of memory. If you have 16GB of memory or more and a reasonably fast CPU and GPU, select High. 
-8. Click Continue again and all your mods will download and install. **NOTE** this will take some time, especially for the High-Res choice which involves multiple GB of downloads.
+7. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 8GB of memory. If you have 16GB of memory or more and a reasonably fast CPU and GPU, select High.
+8. You will be presented with a choice of career. You may either select RP-1 (recommended, if you wish to play career as well as sandbox) or No Career.
+9. Click Continue again and all your mods will download and install. **NOTE** this will take some time, especially for the High-Res choice which involves multiple GB of downloads.
 
 ## §5: First Launch of KSP
 
