@@ -31,7 +31,7 @@ Change its size until the utilization is below 100%. As this part doesn't give a
 
 *Fig. 3: Adding a battery*
 
-You can choose the amount of the batteries based on the expected duration of the mission, either using kerbalism's planner, or simple Math. This SM tank can also be used to add the payload resources or propellants, but those are usually better in a dedicated tank for them. One useful way of always having some space for batteries, is to put the desired utilization slider lower than 100%, and when you click *Resize to Utilization* it will adjust the length of the part to fit that utilization.
+You can choose the amount of the batteries based on the expected duration of the mission, either using kerbalism's planner, or simple Math. One useful way of always having some space for batteries, is to put the desired utilization slider lower than 100%, and when you click *Resize to Utilization* it will adjust the length of the part to fit that utilization.
 
 The main use cases are detailed below: 
 * **Unguided sounding rockets**: They will be the only avionics part in the rocket, and need enough battery and a built-in antenna, along with the experiments you will use.
@@ -55,9 +55,9 @@ Deep space avionics is the most advanced procedural avionics, and it only become
 Configuring a Deep space avionics part is very similar to a Near-Earth one. You will note that under power usage, both the active and hibernating values will be shown. Additionally, deep-space avionics is much more expensive than Near-Earth, so only use it when you need it - namely, for long-term satellites that need to be shutdown and deep space probes. For any other use, including upper stages that will have a long coast, Near-Earth avionics with bigger batteries is more efficient.
 
 ## Tooling and reuse ##
-Procedural avionics need to be tooled. That means that each time you change the tech level, controllable mass or dimensions of a procedural avionics part, you will need to pay the tooling cost. Additionally, if you change the service module tank level of the part, you will need to retool that SM tank, which may be quite expensive.
+Procedural avionics need to be tooled. That means that each time you change the tech level, controllable mass or dimensions of a procedural avionics part, you will need to pay the tooling cost. Additionally, if you change the battery tank level of the part, you will need to retool that tank, which may be quite expensive.
 
-Given the above, it is not useful to tweak the Near-Earth avionics in your LVs too much - set it to a value that fits your LV with maximum payload, tool it, and use it for as long as possible. Additionally, if the Service Module in it is being used only for batteries during the ascent, it is very likely not worth it upgrading it to SM-II and up, as that will mean another new tooling. 
+Given the above, it is not useful to tweak the Near-Earth avionics in your LVs too much - set it to a value that fits your LV with maximum payload, tool it, and use it for as long as possible.
 
 ## Built-in experiments and antennas ##
 If you are playing with Kerbalism and Real Antennas, Procedural avionics parts include, in addition to the avionics and the service module tank, a built-in omnidirectional antenna, and the option to add up to four additional experiments. 
