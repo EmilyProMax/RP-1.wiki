@@ -24,4 +24,4 @@ The admin building starts with room for two starting programs, and you should ta
 ## Parting Notes
 Familiarize yourself briefly with the various App icons, particularly the ones for Space Center Management (the gear) and for Space Program Management (the RP-1 logo).  Much of the management of your space program will be through the windows accessed by these two icons.
 
-You're now ready to begin. [Let's go!](https://github.com/KSP-RO/RP-1/wiki/RP-1-v2.x-First-Rocket-and-Early-Career-Tutorial)
+You're now ready to begin. [Let's go!](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)
