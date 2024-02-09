@@ -31,3 +31,7 @@ Carnasa’s Kerbal Gets Real is a new current series (as of July 2020) using a b
 ### ↱ [The Destroyers RP-1 Career](https://www.youtube.com/watch?v=eOBeCB76mjI&list=PLXj7R4YGyh9lgRy2089wilNZmVJVXWLeE)
 
 Destroyers playthrough of RP-1 is one focused on speed, being one of the fastest at the time of writing (February 2021). Each episode is an edited cinematic roughly 10 minutes long.
+
+### ↱ [Raiz Space RP-1 PLC Career](https://www.youtube.com/playlist?list=PL3_9DyRP49hA2MTY38DhleB6ZJPeDdDCf)
+
+In this series, he plays as the ESA. One of the first youtubers to play career mode in the new PLC update for RP-1. There are so far about 90 episodes in the playlist. He has also started another playthrough, where he makes different decisions compared to this one. This is the [JAXA playthrough](https://www.youtube.com/playlist?list=PL3_9DyRP49hD_FRQOxLu9RHGSKUCHGxHg)
