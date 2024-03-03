@@ -35,8 +35,8 @@
 |Triton|40.0|29.0|50km|21.0|110km|23.0|1,500km|18.0|11.0 
 |*Pluto*|50.0|29.0|50km|21.0|110km|30.0|1,200km|25.0|12.0
 |Charon|50.0|||||30.0|600km|25.0|12.0
-
 |=====
+
 *Out of SOI so very difficult to get space high science. (reported to be occasionally possible with (unloaded?) crafts moving near Phobos/Deimos SOI)
 
 
