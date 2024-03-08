@@ -18,8 +18,8 @@ _**The base installation includes everything you need to play RP-1, so please tr
 
 **4. [Other High-Quality Parts Mods](#4-other-high-quality-parts-mods)**
 
-*[Rocket Parts](#Rocket-Parts)
-*[Misc Parts](#Misc-Parts)
+* [Rocket Parts](#Rocket-Parts)
+* [Misc Parts](#Misc-Parts)
 
 **5. [Quality-of-Life Mods](#5-quality-of-life-mods)**
 
@@ -29,61 +29,61 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 
 
 ## §1: Principia
-*[Principia](https://github.com/mockingbirdnest/Principia#principia), *Requires Manual Install, check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, sun-synchronous orbits, and perturbation due to mascons. 
+* [Principia](https://github.com/mockingbirdnest/Principia#principia), *Requires Manual Install, check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, sun-synchronous orbits, and perturbation due to mascons. 
 
   * Reading the Principia wiki (linked in the sidebar) is highly recommended.
   * Because Principia is written in C++, not in C#, you can't install it like other GitHub mods. Click the link, scroll down to the readme, and follow the download instructions.
 
 ## §2: Major Gameplay Additions
-*[kOS](https://forum.kerbalspaceprogram.com/index.php?/topic/165628-ksp-112x-kos-v1400-kos-scriptable-autopilot-system/) - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
+* [kOS](https://forum.kerbalspaceprogram.com/index.php?/topic/165628-ksp-112x-kos-v1400-kos-scriptable-autopilot-system/) - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 
 ## §3: Pretty Graphics & Sound Mods
-*[Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-112x-docking-sounds-v2113-1302023/) - Adds sound effects to docking. The thread also contains alternative sounds.
+* [Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-112x-docking-sounds-v2113-1302023/) - Adds sound effects to docking. The thread also contains alternative sounds.
 
 ## §4: Other High-Quality Parts Mods
 
 ### Rocket Parts
 Although ROEngines will provide most of the engines you could ever want for your RP-1 career, here are a few mods that offer new options.
-*[Cryo Engines](https://forum.kerbalspaceprogram.com/index.php?/topic/106089-112x-cryogenic-engines-liquid-hydrogen-and-methane-rockets-jan-22-2022/) - This mod pack includes many current and near future methalox and hydrolox engines, such as Vulcain 2, LE-9, RL-60, STBE-3, Raptor, and Avio M10.
-*[Kerbal Atomics](https://forum.kerbalspaceprogram.com/index.php?/topic/130503-112x-kerbal-atomics-fancy-nuclear-engines-january-22%C2%A02022/) - Although not fully configured, this mod pack provides some more exotic NTR options, such as liquid-core NTRs and the Low-Pressure NTR.
-*[Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Although not fully configured, this mod pack provides many modern booster engines, such as the RD-701/704, AR-1, RS-84, and STBE-1, and TR-107.
-*[ROEngines Extended](https://github.com/Capkirk123/ROEngines-Extended) - A quick and dirty mod that clones existing ROEngines parts to create some more obscure engines, including the AR-22, RD-263, RL-200, RS-44, and RS-76.
+* [Cryo Engines](https://forum.kerbalspaceprogram.com/index.php?/topic/106089-112x-cryogenic-engines-liquid-hydrogen-and-methane-rockets-jan-22-2022/) - This mod pack includes many current and near future methalox and hydrolox engines, such as Vulcain 2, LE-9, RL-60, STBE-3, Raptor, and Avio M10.
+* [Kerbal Atomics](https://forum.kerbalspaceprogram.com/index.php?/topic/130503-112x-kerbal-atomics-fancy-nuclear-engines-january-22%C2%A02022/) - Although not fully configured, this mod pack provides some more exotic NTR options, such as liquid-core NTRs and the Low-Pressure NTR.
+* [Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Although not fully configured, this mod pack provides many modern booster engines, such as the RD-701/704, AR-1, RS-84, and STBE-1, and TR-107.
+* [ROEngines Extended](https://github.com/Capkirk123/ROEngines-Extended) - A quick and dirty mod that clones existing ROEngines parts to create some more obscure engines, including the AR-22, RD-263, RL-200, RS-44, and RS-76.
 
 ### Misc Parts
 Various high-quality parts mods that provide unique parts for your RP-1 career.
-*[Hullcam](https://forum.kerbalspaceprogram.com/index.php?/topic/145633-1111-hullcam-vds-continued/) - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
-*[InternalRCS](https://forum.kerbalspaceprogram.com/index.php?/topic/172990-13x-14x-internal-rcs/) - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
-*[Near Future Construction](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds various constellation-inspired large structural parts for large ships or space stations.
-*[Near Future Electrical](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds nuclear reactors. Best paired with [Kerbalism System Heat](https://github.com/judicator/KerbalismSystemHeat) for much better heat management with System Heat.
-*[Near Future Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds antennas and other probe parts, including some extremely large folding antennas.
-*[Near Future Solar](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds large solar panels, and ROSolar will use its models if it is present.
-*[Shuttle Orbiter Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-111-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v116/) - A high quality (but stockalike) Space Shuttle mod from benjee10
-*[Space Shuttle System](https://forum.kerbalspaceprogram.com/index.php?/topic/132975-122-space-shuttle-system-new-release-26012017/), *Requires Manual Install* - A high quality, photorealistic Space Shuttle Mod from DECQ. Outdated, but still works fine on KSP 1.12.3
-*[Buran Energia Mod](https://forum.kerbalspaceprogram.com/index.php?/topic/199703-18-112x-buran-energia-fully-usable-21-rssro-compatible/) - A high quality, photorealistic Buran and Energia mod from DECQ and Alcentar.
-*[Soviet Spacecraft](https://forum.kerbalspaceprogram.com/index.php?/topic/133579-18x-112x-soviet-spacecraft-soyuzvostokvoskhodloklkparom-8-26-21/) - Contains most Soviet spacecraft, including Vostok, Voskhod, Soyuz 7k-OK, LOK, and T, and TKS/VA.
-*[Salyut Stations](https://forum.kerbalspaceprogram.com/index.php?/topic/79732-18x-112x-salyut-stations-salyutalmaz-8-26-21/) - Contains parts for Soviet Salyut/Almaz stations.
+* [Hullcam](https://forum.kerbalspaceprogram.com/index.php?/topic/145633-1111-hullcam-vds-continued/) - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
+* [InternalRCS](https://forum.kerbalspaceprogram.com/index.php?/topic/172990-13x-14x-internal-rcs/) - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
+* [Near Future Construction](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds various constellation-inspired large structural parts for large ships or space stations.
+* [Near Future Electrical](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds nuclear reactors. Best paired with [Kerbalism System Heat](https://github.com/judicator/KerbalismSystemHeat) for much better heat management with System Heat.
+* [Near Future Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds antennas and other probe parts, including some extremely large folding antennas.
+* [Near Future Solar](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds large solar panels, and ROSolar will use its models if it is present.
+* [Shuttle Orbiter Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-111-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v116/) - A high quality (but stockalike) Space Shuttle mod from benjee10
+* [Space Shuttle System](https://forum.kerbalspaceprogram.com/index.php?/topic/132975-122-space-shuttle-system-new-release-26012017/), *Requires Manual Install* - A high quality, photorealistic Space Shuttle Mod from DECQ. Outdated, but still works fine on KSP 1.12.3
+* [Buran Energia Mod](https://forum.kerbalspaceprogram.com/index.php?/topic/199703-18-112x-buran-energia-fully-usable-21-rssro-compatible/) - A high quality, photorealistic Buran and Energia mod from DECQ and Alcentar.
+* [Soviet Spacecraft](https://forum.kerbalspaceprogram.com/index.php?/topic/133579-18x-112x-soviet-spacecraft-soyuzvostokvoskhodloklkparom-8-26-21/) - Contains most Soviet spacecraft, including Vostok, Voskhod, Soyuz 7k-OK, LOK, and T, and TKS/VA.
+* [Salyut Stations](https://forum.kerbalspaceprogram.com/index.php?/topic/79732-18x-112x-salyut-stations-salyutalmaz-8-26-21/) - Contains parts for Soviet Salyut/Almaz stations.
 
 ## §5: Quality-of-Life Mods
-*[BetterTimeWarp](https://forum.kerbalspaceprogram.com/index.php?/topic/154935-112x-bettertimewarpcontinued-customizable-time-warp-and-lossless-physics-warp/) - Adds the ability to reconfigure normal and physical time warp rates, allowing it to be adapted to RSS scale.
-*[Docking Port Alignment Indicator](https://forum.kerbalspaceprogram.com/index.php?/topic/40423-181-docking-port-alignment-indicator-version-685-updated-121419/) - Adds a camera that gives the relative velocity (forward/back and side-to-side) and angle to a target docking port, making it much easier to dock.
-*[Editor Extensions Redux](https://forum.kerbalspaceprogram.com/index.php?/topic/127378-112x-editor-extensions-redux-released-with-selectroot-merge-stripsymmetry-nooffsetlimits/#comment-2314915) - Gives more symmetry options, finer part angle control, and other VAB/SPH quality of life features.
-*[Historian Expanded](https://forum.kerbalspaceprogram.com/index.php?/topic/138848-181-historian-expanded/) - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
-*[HyperEdit](https://forum.kerbalspaceprogram.com/index.php?/topic/34785-112-hyperedit-v158-july-10-2018-cheat-teleporter-orbitplanet-editor-more/) - Same as stock, good for testing, debugging, and saving yourself from the occasional Kraken attack. (may not be up to date to 1.12)
-*[Kerbal Alarm Clock](https://forum.kerbalspaceprogram.com/index.php?/topic/22809-112x-kerbal-alarm-clock-v31300-april-10/) - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
-*[Kronal Vessel Viewer Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/190989-18x-19x-kronal-vessel-viewer-kvv-011-a-mod-of-a-different-color-02020-mar-14/) - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right. (may not be up to date to 1.12)
-*[NavHud](https://forum.kerbalspaceprogram.com/index.php?/topic/167039-112x-navhud-renewed/) - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing, making sure your solar panels are orientated correctly, and docking vessels using its included aligning indicator.
-*[Time Control](https://forum.kerbalspaceprogram.com/topic/143763-112-time-control-211/) - Similar mechanics to Better Time Warp, but also allows you to pause the physics and use slow-motion.
-*[WASD Editor Camera Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/121386-112x-wasd-editor-camera-continued-new-dependencies/#comment-2190864) - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
-*[Waypoint Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/194876-112x-waypoint-manager-new-dependency-added/) - Display waypoints in flight and create custom waypoints. Essential for making targeted landings on other bodies and on Earth.
-*[Wernher Checklist Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/157192-112x-werner-checker-continued-customizable-editor-pre-flight-checklist/) - Adds a checklist to the VAB that detects if certain parts (solar panels, RCS, parachutes, payload, etc.) are on your vessel before you launch and also adds a pre-flight checklist that you can access while on the pad and in flight. Helps to prevent a mistake from becoming a scrub and having to roll back to the VAB.
+* [BetterTimeWarp](https://forum.kerbalspaceprogram.com/index.php?/topic/154935-112x-bettertimewarpcontinued-customizable-time-warp-and-lossless-physics-warp/) - Adds the ability to reconfigure normal and physical time warp rates, allowing it to be adapted to RSS scale.
+* [Docking Port Alignment Indicator](https://forum.kerbalspaceprogram.com/index.php?/topic/40423-181-docking-port-alignment-indicator-version-685-updated-121419/) - Adds a camera that gives the relative velocity (forward/back and side-to-side) and angle to a target docking port, making it much easier to dock.
+* [Editor Extensions Redux](https://forum.kerbalspaceprogram.com/index.php?/topic/127378-112x-editor-extensions-redux-released-with-selectroot-merge-stripsymmetry-nooffsetlimits/#comment-2314915) - Gives more symmetry options, finer part angle control, and other VAB/SPH quality of life features.
+* [Historian Expanded](https://forum.kerbalspaceprogram.com/index.php?/topic/138848-181-historian-expanded/) - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
+* [HyperEdit](https://forum.kerbalspaceprogram.com/index.php?/topic/34785-112-hyperedit-v158-july-10-2018-cheat-teleporter-orbitplanet-editor-more/) - Same as stock, good for testing, debugging, and saving yourself from the occasional Kraken attack. (may not be up to date to 1.12)
+* [Kerbal Alarm Clock](https://forum.kerbalspaceprogram.com/index.php?/topic/22809-112x-kerbal-alarm-clock-v31300-april-10/) - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
+* [Kronal Vessel Viewer Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/190989-18x-19x-kronal-vessel-viewer-kvv-011-a-mod-of-a-different-color-02020-mar-14/) - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right. (may not be up to date to 1.12)
+* [NavHud](https://forum.kerbalspaceprogram.com/index.php?/topic/167039-112x-navhud-renewed/) - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing, making sure your solar panels are orientated correctly, and docking vessels using its included aligning indicator.
+* [Time Control](https://forum.kerbalspaceprogram.com/topic/143763-112-time-control-211/) - Similar mechanics to Better Time Warp, but also allows you to pause the physics and use slow-motion.
+* [WASD Editor Camera Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/121386-112x-wasd-editor-camera-continued-new-dependencies/#comment-2190864) - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
+* [Waypoint Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/194876-112x-waypoint-manager-new-dependency-added/) - Display waypoints in flight and create custom waypoints. Essential for making targeted landings on other bodies and on Earth.
+* [Wernher Checklist Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/157192-112x-werner-checker-continued-customizable-editor-pre-flight-checklist/) - Adds a checklist to the VAB that detects if certain parts (solar panels, RCS, parachutes, payload, etc.) are on your vessel before you launch and also adds a pre-flight checklist that you can access while on the pad and in flight. Helps to prevent a mistake from becoming a scrub and having to roll back to the VAB.
 
 ## §6: The Blacklist: Mods to Avoid
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
 
-*RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
-*SCANsat - SCANsat v20.x consumes an extreme amount of memory when used with RSS (Often in excess of 32 GB). If you are using SCANsat, you should disable visual maps by going to the Gamedata/SCANsat/PluginData/Settings.cfg and setting `VisibleMapsActive` to `false`, which will help reduce memory usage.
-*SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
-*Stage Recovery/FMRS - Throws off early-game balance, spams your log, adds lag. Don't use it.
-*Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
-*KRASH - simulations are now handled by RP-1.
-*Kerbal Engineer Redux - Some bugs with the RCS calculations in KER cause it to occasionally trigger crashes. It also slightly misreports delta-V, due to not properly accounting for some RealFuels features. There is a fixed version on the RP-1 discord if you really need it. (pinned in #rp1-legacy)
+* RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
+* SCANsat - SCANsat v20.x consumes an extreme amount of memory when used with RSS (Often in excess of 32 GB). If you are using SCANsat, you should disable visual maps by going to the Gamedata/SCANsat/PluginData/Settings.cfg and setting `VisibleMapsActive` to `false`, which will help reduce memory usage.
+* SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
+* Stage Recovery/FMRS - Throws off early-game balance, spams your log, adds lag. Don't use it.
+* Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
+* KRASH - simulations are now handled by RP-1.
+* Kerbal Engineer Redux - Some bugs with the RCS calculations in KER cause it to occasionally trigger crashes. It also slightly misreports delta-V, due to not properly accounting for some RealFuels features. There is a fixed version on the RP-1 discord if you really need it. (pinned in #rp1-legacy)
