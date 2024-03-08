@@ -82,7 +82,7 @@ The following is a list of mods, which, despite being commonly recommended for u
 * RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
 * SCANsat - SCANsat v20.x consumes an extreme amount of memory when used with RSS (Often in excess of 32 GB). If you are using SCANsat, you should disable visual maps by going to the Gamedata/SCANsat/PluginData/Settings.cfg and setting `VisibleMapsActive` to `false`, which will help reduce memory usage.
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
-* Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
+* Stage Recovery/FMRS - Throws off early-game balance, spams your log, adds lag. Don't use it.
 * Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
-* KRASH - simulations are now handled by RP-1
+* KRASH - simulations are now handled by RP-1.
 * Kerbal Engineer Redux - Some bugs with the RCS calculations in KER cause it to occasionally trigger crashes. It also slightly misreports delta-V, due to not properly accounting for some RealFuels features. There is a fixed version on the RP-1 discord if you really need it. (pinned in #rp1-legacy)
