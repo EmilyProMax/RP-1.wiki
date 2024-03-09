@@ -38,7 +38,10 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * [kOS](https://forum.kerbalspaceprogram.com/index.php?/topic/165628-ksp-112x-kos-v1400-kos-scriptable-autopilot-system/) - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 
 ## §3: Pretty Graphics & Sound Mods
+* [Chatterer](https://forum.kerbalspaceprogram.com/topic/83290-112x-chatterer-v0999-keep-talking-20-mar-2020/)/[Chatterer Extended](https://forum.kerbalspaceprogram.com/topic/160545-142-chatterer-extended-more-kerbalized-chatter-for-chatterer-v06/) - Adds realistic beeps and SSTV ambiance noise to your missions, along with nonsensical chatter if you have Kerbals on board.
+* [Custom Parachute Message](https://forum.kerbalspaceprogram.com/topic/200770-112x-custom-parachute-message-encode-message-to-your-parachute-just-like-perseverance-v101/) - Adds the [Perseverance](https://en.wikipedia.org/wiki/Mars_2020) parachute shader to all RealChute parts (except for the Stack Chute) and allows you to customize the parachute with text, coordinates, and colors.
 * [Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-112x-docking-sounds-v2113-1302023/) - Adds sound effects to docking. The thread also contains alternative sounds.
+* [Pood's Milky Way Skybox](https://forum.kerbalspaceprogram.com/topic/169919-13-112-poods-skyboxes-v130-17th-jan-2019/) - One of three skyboxes by Poodmund, this one closely resembles the real night sky.
 
 ## §4: Other High-Quality Parts Mods
 
@@ -52,7 +55,8 @@ Although ROEngines will provide most of the engines you could ever want for your
 ### Misc Parts
 Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Hullcam](https://forum.kerbalspaceprogram.com/index.php?/topic/145633-1111-hullcam-vds-continued/) - Allows you to lock the view to a camera mounted on your rocket for Saturn V and SpaceX style shots.
-* [InternalRCS](https://forum.kerbalspaceprogram.com/index.php?/topic/172990-13x-14x-internal-rcs/) - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body ala the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). 
+* [InternalRCS](https://forum.kerbalspaceprogram.com/index.php?/topic/172990-13x-14x-internal-rcs/) - A pack that adds a number of small configurable RCS parts that mount flush with your rocket's body like the Space Shuttle's [orbital maneuvering system](https://howthingsfly.si.edu/sites/default/files/image-large/Shuttle_front_RCS_lg.jpg). (some models within ROEngines's Modular RCS (notably those from Restock) are also capable of doing the same thing)
+* [Kerbal Foundries2](https://forum.kerbalspaceprogram.com/topic/155056-18x-kerbal-foundries-continued-tracks-wheels-and-gear/) - Adds more landing gear (mostly wheels) for planes.
 * [Near Future Construction](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds various constellation-inspired large structural parts for large ships or space stations.
 * [Near Future Electrical](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds nuclear reactors. Best paired with [Kerbalism System Heat](https://github.com/judicator/KerbalismSystemHeat) for much better heat management with System Heat.
 * [Near Future Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds antennas and other probe parts, including some extremely large folding antennas.
@@ -70,7 +74,9 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Historian Expanded](https://forum.kerbalspaceprogram.com/index.php?/topic/138848-181-historian-expanded/) - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
 * [HyperEdit](https://forum.kerbalspaceprogram.com/index.php?/topic/34785-112-hyperedit-v158-july-10-2018-cheat-teleporter-orbitplanet-editor-more/) - Same as stock, good for testing, debugging, and saving yourself from the occasional Kraken attack. (may not be up to date to 1.12)
 * [Kerbal Alarm Clock](https://forum.kerbalspaceprogram.com/index.php?/topic/22809-112x-kerbal-alarm-clock-v31300-april-10/) - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
+* [Kerbal Wind](https://forum.kerbalspaceprogram.com/topic/195587-1123-kerbal-wind-continued/) - Simulates wind and turbulence, especially useful for realism when flying planes
 * [Kronal Vessel Viewer Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/190989-18x-19x-kronal-vessel-viewer-kvv-011-a-mod-of-a-different-color-02020-mar-14/) - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right. (may not be up to date to 1.12)
+* [Lunar Transfer Planner](https://github.com/KSP-RO/LunarTransferPlanner) - Greatly simplifies the process of planning when to launch a mission to the Moon, almost required for Principia.
 * [NavHud](https://forum.kerbalspaceprogram.com/index.php?/topic/167039-112x-navhud-renewed/) - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing, making sure your solar panels are orientated correctly, and docking vessels using its included aligning indicator.
 * [Time Control](https://forum.kerbalspaceprogram.com/topic/143763-112-time-control-211/) - Similar mechanics to Better Time Warp, but also allows you to pause the physics and use slow-motion.
 * [WASD Editor Camera Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/121386-112x-wasd-editor-camera-continued-new-dependencies/#comment-2190864) - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
