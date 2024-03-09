@@ -29,7 +29,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 
 
 ## §1: Principia
-* [Principia](https://github.com/mockingbirdnest/Principia#principia), *Requires Manual Install, check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, sun-synchronous orbits, and perturbation due to mascons. 
+* [Principia](https://github.com/mockingbirdnest/Principia#principia), *Requires Manual Install, check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, sun-synchronous orbits, and perturbation due to mascons.
 
   * Reading the Principia wiki (linked in the sidebar) is highly recommended.
   * Because Principia is written in C++, not in C#, you can't install it like other GitHub mods. Click the link, scroll down to the readme, and follow the download instructions.
@@ -61,8 +61,8 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Near Future Electrical](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds nuclear reactors. Best paired with [Kerbalism System Heat](https://github.com/judicator/KerbalismSystemHeat) for much better heat management with System Heat.
 * [Near Future Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds antennas and other probe parts, including some extremely large folding antennas.
 * [Near Future Solar](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Adds large solar panels, and ROSolar will use its models if it is present.
-* [Shuttle Orbiter Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-111-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v116/) - A high quality (but stockalike) Space Shuttle mod from benjee10
-* [Space Shuttle System](https://forum.kerbalspaceprogram.com/index.php?/topic/132975-122-space-shuttle-system-new-release-26012017/), *Requires Manual Install* - A high quality, photorealistic Space Shuttle Mod from DECQ. Outdated, but still works fine on KSP 1.12.3
+* [Shuttle Orbiter Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-111-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v116/) - A high quality (but stockalike) Space Shuttle mod from benjee10.
+* [Space Shuttle System](https://forum.kerbalspaceprogram.com/index.php?/topic/132975-122-space-shuttle-system-new-release-26012017/), *Requires Manual Install* - A high quality, photorealistic Space Shuttle Mod from DECQ. Outdated, but still works fine on KSP 1.12.3.
 * [Buran Energia Mod](https://forum.kerbalspaceprogram.com/index.php?/topic/199703-18-112x-buran-energia-fully-usable-21-rssro-compatible/) - A high quality, photorealistic Buran and Energia mod from DECQ and Alcentar.
 * [Soviet Spacecraft](https://forum.kerbalspaceprogram.com/index.php?/topic/133579-18x-112x-soviet-spacecraft-soyuzvostokvoskhodloklkparom-8-26-21/) - Contains most Soviet spacecraft, including Vostok, Voskhod, Soyuz 7k-OK, LOK, and T, and TKS/VA.
 * [Salyut Stations](https://forum.kerbalspaceprogram.com/index.php?/topic/79732-18x-112x-salyut-stations-salyutalmaz-8-26-21/) - Contains parts for Soviet Salyut/Almaz stations.
@@ -74,7 +74,7 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Historian Expanded](https://forum.kerbalspaceprogram.com/index.php?/topic/138848-181-historian-expanded/) - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
 * [HyperEdit](https://forum.kerbalspaceprogram.com/index.php?/topic/34785-112-hyperedit-v158-july-10-2018-cheat-teleporter-orbitplanet-editor-more/) - Same as stock, good for testing, debugging, and saving yourself from the occasional Kraken attack. (may not be up to date to 1.12)
 * [Kerbal Alarm Clock](https://forum.kerbalspaceprogram.com/index.php?/topic/22809-112x-kerbal-alarm-clock-v31300-april-10/) - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
-* [Kerbal Wind](https://forum.kerbalspaceprogram.com/topic/195587-1123-kerbal-wind-continued/) - Simulates wind and turbulence, especially useful for realism when flying planes
+* [Kerbal Wind](https://forum.kerbalspaceprogram.com/topic/195587-1123-kerbal-wind-continued/) - Simulates wind and turbulence, especially useful for realism when flying planes.
 * [Kronal Vessel Viewer Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/190989-18x-19x-kronal-vessel-viewer-kvv-011-a-mod-of-a-different-color-02020-mar-14/) - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right. (may not be up to date to 1.12)
 * [Lunar Transfer Planner](https://github.com/KSP-RO/LunarTransferPlanner) - Greatly simplifies the process of planning when to launch a mission to the Moon, almost required for Principia.
 * [NavHud](https://forum.kerbalspaceprogram.com/index.php?/topic/167039-112x-navhud-renewed/) - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing, making sure your solar panels are orientated correctly, and docking vessels using its included aligning indicator.
@@ -86,7 +86,6 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 ## §6: The Blacklist: Mods to Avoid
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
 
-* RSSRunwayFix - A fantastic mod, but no need to install it any more! Now it's baked into RSS.
 * SCANsat - SCANsat v20.x consumes an extreme amount of memory when used with RSS (Often in excess of 32 GB). If you are using SCANsat, you should disable visual maps by going to the Gamedata/SCANsat/PluginData/Settings.cfg and setting `VisibleMapsActive` to `false`, which will help reduce memory usage.
 * SSTU - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
 * Stage Recovery/FMRS - Throws off early-game balance, spams your log, adds lag. Don't use it.
