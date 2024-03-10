@@ -6,6 +6,7 @@ So, you've checked out [the introduction](https://github.com/KSP-RO/RP-1/wiki) a
 Recommended mods:
 Some of these are baked into other mods in RO, or might be incompatible. If your RO/RP-1 install doesn't contain one or two of these mods explicitly, don't freak out. This list is chosen to not increase difficulty all that much. Some of these mods have dependencies that aren't listed, but if you install them with [CKAN](https://github.com/ksp-ckan/ckan/releases/latest) ([info](https://forum.kerbalspaceprogram.com/topic/197082-ckan-the-comprehensive-kerbal-archive-network-v1332-laplace-ksp-2-support)), which you will need to use for RO as well, it will automatically handle that. 
 (NOTE, MAYBE THIS SHOULD LINK TO [THIS PAGE](https://github.com/KSP-RO/RP-1/wiki/Extra-Mods-to-Consider)?
+
 AtmosphereAutopilot  
 B9 Aerospace Procedural Wings  
 Editor Extensions Redux  
