@@ -11,6 +11,8 @@ AtmosphereAutopilot
 B9 Aerospace Procedural Wings  
 Editor Extensions Redux  
 Ferram Aerospace Research Continued (FAR)  
+Galileo's Planet Pack (and other Kopernicus-based planet packs)
+JNSQ Planet Pack (with Bluedog Design Bureau for more parts)
 Kerbal Alarm Clock  
 Kerbalism Science  
 kOS (if you might use kOS in RO/RP-1)  
@@ -18,5 +20,7 @@ Mechjeb 2
 Principia (if you might use Principia in RO/RP-1)  
 Procedural Fairings  
 RCS Build Aid  
+Real Solar System with SMURFF (to only fix mass fractions for realism)
+Sigma Dimensions and Rescale (2.7x rescale and BDB parts or 6.4x-10x and SMURFF)
 Transfer Window Planner
 
