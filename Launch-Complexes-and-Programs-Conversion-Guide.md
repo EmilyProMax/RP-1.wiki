@@ -39,7 +39,7 @@ This page is intended to outline the differences between an old RP-1 career and 
 
 # Misc
 * Minimum fairing density is now tied to your materials science research.
-* After 3000 km downrange, there's a new contract for 4500 km downrange that also requires you carry some sounding payload.
+* After 3000 km downrange, there's a new contract for 5000 km downrange that also requires you carry some sounding payload.
 * You can no longer double-dip with sounding contracts, except for the first launch and Karman line contracts, which can be completed simultaneously.
 * There are some newspapers that will pop up after completing certain milestones, though the late-game ones have not yet been written.
 * There are new contracts to prove to the public that your rockets are reliable enough to carry crew. Look for them in the crewed orbit program.
