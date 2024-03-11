@@ -16,6 +16,7 @@ JNSQ Planet Pack (with Bluedog Design Bureau for more parts)
 Kerbal Alarm Clock  
 Kerbalism Science  
 kOS (if you might use kOS in RO/RP-1)  
+MandatoryRCS  
 Mechjeb 2  
 Principia (if you might use Principia in RO/RP-1)  
 Procedural Fairings  
