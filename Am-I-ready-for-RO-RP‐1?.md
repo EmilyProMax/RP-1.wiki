@@ -3,7 +3,7 @@ So, you've checked out [the introduction](https://github.com/KSP-RO/RP-1/wiki) a
 2. **The UIs for some mods in the RO pack:** Just add these to a stockish install and play around with them. A recommended modlist is in the next section
 3. **Some of the challenges of real life rocketry:** Scott Manley's "[Things KSP Doesn't Teach](https://www.youtube.com/playlist?list=PLpt0AVbiqiExIYFTg1GRPSpsRWSyGokBK)" series and "[Ignition!](https://archive.org/details/ignition_201612)" by John D Clark are two good options for this, though many users end up learning this from playing the game for themselves and reading the wiki as they do so.
 
-Recommended mods:
+Recommended mods for learning RO without jumping right in:  
 Some of these are baked into other mods in RO, or might be incompatible. If your RO/RP-1 install doesn't contain one or two of these mods explicitly, don't freak out. This list is chosen to not increase difficulty all that much. Some of these mods have dependencies that aren't listed, but if you install them with [CKAN](https://github.com/ksp-ckan/ckan/releases/latest) ([info](https://forum.kerbalspaceprogram.com/topic/197082-ckan-the-comprehensive-kerbal-archive-network-v1332-laplace-ksp-2-support)), which you will need to use for RO as well, it will automatically handle that. 
 (NOTE, MAYBE THIS SHOULD LINK TO [THIS PAGE](https://github.com/KSP-RO/RP-1/wiki/Extra-Mods-to-Consider)?)
 
@@ -14,6 +14,7 @@ Ferram Aerospace Research Continued (FAR)
 Kerbal Alarm Clock  
 Kerbalism Science  
 Mechjeb 2  
+Persistent Rotation  
 Procedural Fairings  
 RCS Build Aid  
 Transfer Window Planner  
