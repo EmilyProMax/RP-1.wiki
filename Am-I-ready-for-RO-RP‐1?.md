@@ -13,9 +13,9 @@ Editor Extensions Redux
 Ferram Aerospace Research Continued (FAR)  
 Kerbal Alarm Clock  
 Kerbalism Science  
-kOS (if you might use kOS in RO/RP-1)
+kOS (if you might use kOS in RO/RP-1)  
 Mechjeb 2  
-Principia (if you might use Principia in RO/RP-1)
+Principia (if you might use Principia in RO/RP-1)  
 Procedural Fairings  
 RCS Build Aid  
 Transfer Window Planner
