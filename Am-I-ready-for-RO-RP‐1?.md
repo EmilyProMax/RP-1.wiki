@@ -14,7 +14,6 @@ Ferram Aerospace Research Continued (FAR)
 Kerbal Alarm Clock  
 Kerbalism Science  
 Mechjeb 2  
-Persistent Rotation  
 Procedural Fairings  
 RCS Build Aid  
 Transfer Window Planner  
