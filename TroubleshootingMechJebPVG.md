@@ -101,14 +101,14 @@ That means that it is up to the human user to get the rocket out of the atmosphe
 To set this up, you should open the flight recorder window and ensure that "Time" is displayed in the upper left and not "Downrange" (using "Downrange" distance compresses all the interesting bits and makes it more difficult to interpret).  Select the Q, AoA and Pitch graphs, and you should see graphs similar to the ones below.  If you do a due-east launch and see a flat line for the AoA graph, it is likely that your rocket does not have the pitch axis aligned correctly and either use the AoS (angle of sideslip) graph, or else use the roll control in the ascent guidance and adjust by 90 degrees, or adjust your command pod by 90 degrees in the VAB.
 
 ### Overlofted Launch
-![PVG launch overloft](https://cdn.discordapp.com/attachments/485125363253641228/644725416539586605/PVG_launch_overloft.png)
+![PVG_launch_overloft](https://github.com/KSP-RO/RP-1/assets/21954392/e7fce8bf-ed7e-486e-965c-6a77e9aa1001)
 
 This is a launch which is "overlofted" and has pitched over too slowly.  By the time PVG is transitioning to vacuum guidance as it comes out of Max Q it has to pitch down aggressively.  You can see the steep transition between 90-95% of MaxQ until the Q-alpha limiter kicks in.  Eventually dynamic pressure drops enough that the Q-alpha limiter is no longer kicking in and guidance becomes equal to vacuum guidance and the purple AoA line becomes a smooth parabola again.
 
 To adjust this, simply increase the Pitch Rate.  Sometimes the Pitch rate may need to be increase to over 2 degrees/sec for particularly high TWR rockets in the early game and/or Soviet path.
 
 ### Overpitched Launch
-![PVG launch flat](https://cdn.discordapp.com/attachments/485125363253641228/644725444817715223/PVG_launch_flat.png)
+![PVG_launch_flat](https://github.com/KSP-RO/RP-1/assets/21954392/80886335-60eb-4728-bb52-138ede232930)
 
 This is a launch which is too aggressively pitched over.  Before the rocket hits max Q the rocket has pitched over so aggressively that it has already "met" the vacuum guidance prediction.  This rocket is at a risk of flying a too steep trajectory and overheating or breaking up due to aerodynamic stresses or simply not being able to escape the atmosphere and having aerodynamic constraints pull the trajectory back down to Earth.  In order to attempt to save the launch, PVG shifts to vacuum guidance early, subject to the Q-alpha constraint to not flip the rocket.  This is what is shown by the purple line deviating from zero before max Q.  This is not an extreme example and rockets may deviate even sooner -- which will typically result in failure due to aerodynamic stress or heating.  To attempt to save such a rocket launch Q-alpha can be increased to 4000 or so, but that risks the rocket flipping.
 
@@ -116,7 +116,8 @@ In order to fix this problem one should decrease the Pitch Rate, generally in in
 
 
 ### Optimal Launch
-![PVG launch good](https://cdn.discordapp.com/attachments/485125363253641228/644725380997185546/PVG_launch_good.png)
+![PVG_launch_good](https://github.com/KSP-RO/RP-1/assets/21954392/c2388fe7-4b50-478d-b37a-da5e9630d22d)
+
 
 This is a near-optimal launch.  The pitch program is composed of a vertical rise until the Pitch Start speed (of 50 m/s) is met, which is followed by a pitchover maneuver based on the Pitch Rate setting (this is the downwards bump in the purple AoA line)  Very quickly surface velocity of the rocket will "catch up" with this fixed rate Pitch Rate, once it does the manual Pitch rate is no longer followed and the rocket follows a zero Angle-of-Attack gravity turn through max Q (the flat purple AoA line through Max Q, and the slight "knee" in the pitch graph).
 
