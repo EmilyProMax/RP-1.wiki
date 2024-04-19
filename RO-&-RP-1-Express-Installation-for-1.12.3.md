@@ -21,7 +21,7 @@
 ## §3: CKAN Popups
 * "The following mods have had their metadata changed since last update": Just click "Yes", it will complete very quickly and have little effect.
 * "Module Ferram Aerospace Research Continued wants to overwrite the following..." Just click "Yes". It should be fine.
-* "Ferram Aerospace Research Continued requires TweakScale-Redist, which can be provided by multiple mods" Click the 2nd option (TweakScale Rescaled Redistributable)
+* "Ferram Aerospace Research Continued requires TweakScale-Redist, which can be provided by multiple mods" Click the 2nd option. (TweakScale Rescaled Redistributable)
 
 ## §4: Main Installation
 
