@@ -13,6 +13,6 @@ These instructions are really geared towards early game designs before you have 
 1) Burn due east and enter into the lowest circular orbit that you can. The goal is to get the PE on the equator, but it isn't necessary if your orbit is circular. (9300ish m/s dV)
 2) At the equator (use MJ to find time to equatorial AN/DN and plan your maneuver accordingly) create a maneuver node to raise your Ap to 35,786 km. It is better to not try to change your inclination with this burn as it is more expensive. (2500ish m/s dV)
 3) When you reach AP (which should be on the equator), Circularize your burn and change the inclination to 0 in the same burn. This can be done by setting up a maneuver to circularize, then a maneuver to change the inclination to 0 (after a fixed time of 0s) and then merging the two nodes with the MJ maneuver node editor. (1850ish m/s dV)
-4) Fine tune the resulting orbit to get as close to an orbital period of 23h, 56m, 4s, 0.0 inclination and 0.0 eccentricity as possible (typically less than 200 m/s dV)
+4) Fine tune the resulting orbit to get as close to an orbital period of 23h, 56m, 4.09s, 0.0 inclination and 0.0 eccentricity as possible (typically less than 200 m/s dV)
 
 The inclination change is combined with the circularization burn because you are traveling slower at the AP. That means it requires less dV to change the inclination than when you are close to the PE and traveling faster. (You can combine these burns using the MechJeb Maneuver Planner)
