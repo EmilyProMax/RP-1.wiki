@@ -1,6 +1,6 @@
 ## Researching Technologies in the R&D Complex
 
-Once you've invested some KCT upgrade points in your R&D rate, and you've earned some science points, what nodes should you research?  And in what order?  While there's not one “right” answer, there are some general principles to follow which should help get you started in a reasonable fashion. 
+Once you've hired some researchers for your R&D, and you've earned some science points, what nodes should you research?  And in what order?  While there's not one “right” answer, there are some general principles to follow which should help get you started in a reasonable fashion. 
 
 ![](https://imgur.com/kVmgRbX.png) 
 
