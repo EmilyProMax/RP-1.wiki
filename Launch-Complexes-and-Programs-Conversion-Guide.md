@@ -27,7 +27,7 @@ This page is intended to outline the differences between an old RP-1 career and 
     - Each program pays out a specific fixed amount over a fixed time window. The funding paid per month varies over the nominal duration of the project; some pay more early and less later, some pay less early and more later. If the objectives are not completed when the program duration runs out, funding will continue at a decreasing level for a bit longer.
 * A program unlocks a specific group of related contracts that include optional contracts that reward reputation and confidence, and contracts whose completion is required to complete the program and reward only reputation.
 * Completing a program early will lose some of the potential income, but will yield bonus reputation and let you take a new program.
-* Programs can be accepted at three speeds: Normal, Fast, or Breakneck Fast and Breakneck cost confidence to unlock, but offer faster access to funds (at the cost of tighter deadlines).
+* Programs can be accepted at three speeds: Normal, Fast, or Breakneck. Fast and Breakneck cost confidence to unlock, but offer faster access to funds (at the cost of tighter deadlines).
 * Starting off, optional contracts give confidence and reputation at a ratio of 5:1, and confidence is gained from science at a ratio of 4:1. Later-game contracts will have lower reputation-to-confidence ratios, and more science will lower your science-to-confidence ratios. (for science, >150-600 = 3:1, >600-3100 = 2:1, >3100 = 1:1)
 
 # Leaders
