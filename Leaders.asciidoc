@@ -1,9 +1,24 @@
-## Programs
+CURRENTLY WIP ALONG WITH 
+
+### Administration
 
 [%header]
 |===
-|Name|Contract 1|Contract 2|Contract 3|Contract 4|Contract 5|Contract 6|Contract 7
-|placeholder|placeholder|placeholder|placeholder||||
-|placeholder|placeholder|placeholder|placeholder|placeholder OR PLACEHOLDER|||
+|Name|Effect 1|Effect 2|Effect 3|Effect 4
+|Vladimir Chelomey|-15% Funds cost for program activation|+5% of launch complex efficiency gain|-7% Reputation from contracts|
+|placeholder|placeholder|placeholder|placeholder|placeholder
 |===
 
+### Chief Designer
+
+
+### Flight Director
+
+
+### Chief Scientist
+
+
+### Main Contractor
+
+
+### Subcontractors
