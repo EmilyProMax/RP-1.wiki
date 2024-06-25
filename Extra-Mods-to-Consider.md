@@ -51,6 +51,7 @@ Although ROEngines will provide most of the engines you could ever want for your
 * [Kerbal Atomics](https://forum.kerbalspaceprogram.com/index.php?/topic/130503-112x-kerbal-atomics-fancy-nuclear-engines-january-22%C2%A02022/) - Although not fully configured, this mod pack provides some more exotic NTR options, such as liquid-core NTRs and the Low-Pressure NTR.
 * [Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Although not fully configured, this mod pack provides many modern booster engines, such as the RD-701/704, AR-1, RS-84, and STBE-1, and TR-107.
 * [ROEngines Extended](https://github.com/Capkirk123/ROEngines-Extended) - A quick and dirty mod that clones existing ROEngines parts to create some more obscure engines, including the AR-22, RD-263, RL-200, RS-44, and RS-76.
+* [Stockish Project Orion](https://forum.kerbalspaceprogram.com/topic/192855-18x-111x-stockish-project-orion-v182-update-12292020/), *Requires Manual Install* - Ol' Boom Boom. Adds parts for the USAF Orion and a Medusa drive.
 
 ### Misc Parts
 Various high-quality parts mods that provide unique parts for your RP-1 career.
