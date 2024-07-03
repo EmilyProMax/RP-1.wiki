@@ -50,7 +50,7 @@ TO DO: put a screenshot here of the menu
 
 There are a few steps that everyone should take which are more general tips on using MechJeb with RSS/RO and not directly related to PVG launch guidance, but since many "PVG" issues turn out to be general setup issues, here are the first steps anyone should take with MechJeb for RSS/RO:
 
-* Currently you should be on KSP 1.11 or 1.10 (it may backport to 1.8/1.9 if you ignore the compat checker)
+* Currently you should be on KSP 1.12 - 1.10 (it may backport to 1.8/1.9 if you ignore the compat checker)
 * You need to be on the most recent dev version of MJ:  https://ksp.sarbian.com/jenkins/job/MechJeb2-Dev/
 * In the utilities menu:
   * The throttle limiters need to be all turned off after launch (or do not use them at all -- if you use the g-limiter you have to turn it off)
