@@ -68,6 +68,7 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Buran Energia Mod](https://forum.kerbalspaceprogram.com/index.php?/topic/199703-18-112x-buran-energia-fully-usable-21-rssro-compatible/) - A high quality, photorealistic Buran and Energia mod from DECQ and Alcentar.
 * [Soviet Spacecraft](https://forum.kerbalspaceprogram.com/index.php?/topic/133579-18x-112x-soviet-spacecraft-soyuzvostokvoskhodloklkparom-8-26-21/) - Contains most Soviet spacecraft, including Vostok, Voskhod, Soyuz 7k-OK, LOK, and T, and TKS/VA.
 * [Salyut Stations](https://forum.kerbalspaceprogram.com/index.php?/topic/79732-18x-112x-salyut-stations-salyutalmaz-8-26-21/) - Contains parts for Soviet Salyut/Almaz stations.
+* [SSPX](https://forum.kerbalspaceprogram.com/index.php?/topic/170211-*) - Adds many high quality customizable station parts beginning with early station modules and proceeding towards greenhouses and centrifuges.
 
 ## §5: Quality-of-Life Mods
 * [BetterTimeWarp](https://forum.kerbalspaceprogram.com/index.php?/topic/154935-112x-bettertimewarpcontinued-customizable-time-warp-and-lossless-physics-warp/) - Adds the ability to reconfigure normal and physical time warp rates, allowing it to be adapted to RSS scale.
