@@ -77,6 +77,7 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Historian Expanded](https://forum.kerbalspaceprogram.com/index.php?/topic/138848-181-historian-expanded/) - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
 * [HyperEdit](https://forum.kerbalspaceprogram.com/index.php?/topic/34785-112-hyperedit-v158-july-10-2018-cheat-teleporter-orbitplanet-editor-more/) - Same as stock, good for testing, debugging, and saving yourself from the occasional Kraken attack. (may not be up to date to 1.12)
 * [Kerbal Alarm Clock](https://forum.kerbalspaceprogram.com/index.php?/topic/22809-112x-kerbal-alarm-clock-v31300-april-10/) - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
+* Kerbal Engineer Redux - As of the 1.1.9.5 release, KER is now compatible with RP-1. This mod is similar to MechJeb, but it has smaller UIs that can display useful information, It may slightly misreport delta-V. (needs to be confirmed)
 * [Kerbal Wind](https://forum.kerbalspaceprogram.com/topic/195587-1123-kerbal-wind-continued/) - Simulates wind and turbulence, especially useful for realism when flying planes.
 * [Kronal Vessel Viewer Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/190989-18x-19x-kronal-vessel-viewer-kvv-011-a-mod-of-a-different-color-02020-mar-14/) - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right. (may not be up to date to 1.12)
 * [Lunar Transfer Planner](https://github.com/KSP-RO/LunarTransferPlanner) - Greatly simplifies the process of planning when to launch a mission to the Moon, almost required for Principia.
@@ -94,5 +95,4 @@ The following is a list of mods, which, despite being commonly recommended for u
 * Stage Recovery/FMRS - Throws off early-game balance, spams your log, adds lag. Don't use it.
 * Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
 * KRASH - simulations are now handled by RP-1.
-* Kerbal Engineer Redux - Some bugs with the RCS calculations in KER cause it to occasionally trigger crashes. It also slightly misreports delta-V, due to not properly accounting for some RealFuels features. There is a fixed version on the RP-1 discord if you really need it. ([pinned](https://discord.com/channels/319857228905447436/320197886614700033/994205569739132948) in #rp1-legacy)
 * Engine Lighting Relit - Not configured for RO, and spams the log with error messages.
