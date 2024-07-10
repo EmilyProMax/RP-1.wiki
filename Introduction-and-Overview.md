@@ -59,11 +59,11 @@ KSC upgrades are even more extensive now than they were previously.  There are 1
 
 ### Customized Tech Tree
 
-RP-1 uses a highly customized tech tree which which is far more complex than stock, and contains none of the stock tech tree nodes.  Parts are placed in the tech tree via whitelist only – that is, all parts are excluded unless someone has specifically configured it to work with RP-1.  The tech tree also contains “Blue Sky” nodes which represent significant advances in materials science and electronics.  Many desirable and advanced technologies are gated behind these Blue Sky nodes, but the nodes require a lot of science to research them.  And some parts (such as the Apollo capsule) are incredibly expensive to unlock.  
+RP-1 uses a highly customized tech tree which is far more complex than stock, and contains none of the stock tech tree nodes.  Parts are placed in the tech tree via whitelist only – that is, all parts are excluded unless someone has specifically configured it to work with RP-1.  The tech tree also contains “Blue Sky” nodes which represent significant advances in materials science and electronics.  Many desirable and advanced technologies are gated behind these Blue Sky nodes, but the nodes require a lot of science to research them.  And some parts (such as the Apollo capsule) are incredibly expensive to unlock.  
 
 To offset the funds cost of part and upgrade unlocks, and tooling (see below), RP-1 now includes a credit system, whereby a portion of the Researcher salaries used in researching nodes is available as a credit to reduce these costs (costs representative of development and setting up manufacturing lines).
 
-_Side discussion: Earlier tech tree nodes have generally received more more attention than nodes at the end of the tree.  Populating the latter half of the tech tree with balanced implementations of interesting and useful parts from compatible mods with RO/RP-1 configs is an ongoing effort._  
+_Side discussion: Earlier tech tree nodes have generally received more attention than nodes at the end of the tree.  Populating the latter half of the tech tree with balanced implementations of interesting and useful parts from compatible mods with RO/RP-1 configs is an ongoing effort._  
 
 ### Tooling    
 
