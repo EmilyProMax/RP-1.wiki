@@ -193,7 +193,7 @@ Notice how the CoM moves **UP** as it burns fuel? This means the rocket will get
 
 Early engines like the A-4 are very heavy. When fuel is burned, that heavy engine keeps the CoM down further than it would be on newer rockets. Remember how the V-2 came with a 975 kg warhead? Taking this out has created an imbalance in our rocket, so let's put some of that mass back into the nose.
 
-**TODO: tutorial needs updating. In a recent update avionics was changed to only hold EC.**
+**TODO: tutorial needs updating. In a recent update avionics was changed to only hold EC. For now, you can put a conventional tank under the avionics and fill it with LeadBallast.**
 
 Open up the tank UI for the avionics. Near the bottom you'll see some LeadBallast. Click add to fill the remaining empty space with lead. In RCS Build Aid, make sure LeadBallast is checked, so it will not be "consumed" like a fuel, for placing the DCoM in the correct location.
 
