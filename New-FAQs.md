@@ -11,7 +11,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [Where are procedural solids?](#where-are-procedural-solids)
    1. [I can't switch the KSC!](#i-cant-switch-the-ksc)
    1. [I can't see any continents in Map View or the continents are really hard to see.](#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
-   1. [Why does Earth have no atmosphere in the main menu screen?](#[why-doe-Earth-have-no-atmosphere-in-the-main-menu-screen)
+   1. [Why does Earth have no atmosphere in the main menu screen?](#[why-does-Earth-have-no-atmosphere-in-the-main-menu-screen)
 
 **2. First Questions**
    1. [Why is it so dark?](#why-is-it-so-dark)
