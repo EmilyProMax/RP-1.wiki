@@ -42,6 +42,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * [Custom Parachute Message](https://forum.kerbalspaceprogram.com/topic/200770-112x-custom-parachute-message-encode-message-to-your-parachute-just-like-perseverance-v101/) - Adds the [Perseverance](https://en.wikipedia.org/wiki/Mars_2020) parachute shader to all RealChute parts (except for the Stack Chute) and allows you to customize the parachute with text, coordinates, and colors.
 * [Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-112x-docking-sounds-v2113-1302023/) - Adds sound effects to docking. The thread also contains alternative sounds.
 * [Pood's Milky Way Skybox](https://forum.kerbalspaceprogram.com/topic/169919-13-112-poods-skyboxes-v130-17th-jan-2019/) - One of three skyboxes by Poodmund, this one closely resembles the real night sky.
+* [TUFX](https://forum.kerbalspaceprogram.com/topic/192212-19x-tufx-post-processing/) - A post-processing mod that allow you to apply several effects to your game, for giving a cinematic, photorealistic, or even cartoonish look to your game. This mod has default profiles but you can easily install other ones or create your own.
 
 ## §4: Other High-Quality Parts Mods
 
@@ -79,7 +80,7 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Kerbal Alarm Clock](https://forum.kerbalspaceprogram.com/index.php?/topic/22809-112x-kerbal-alarm-clock-v31300-april-10/) - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
 * Kerbal Engineer Redux - As of the 1.1.9.5 release, KER is now compatible with RP-1. This mod is similar to MechJeb, but it has smaller UIs that can display useful information, It may slightly misreport delta-V. (needs to be confirmed)
 * [Kerbal Wind](https://forum.kerbalspaceprogram.com/topic/195587-1123-kerbal-wind-continued/) - Simulates wind and turbulence, especially useful for realism when flying planes.
-* [Kronal Vessel Viewer Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/190989-18x-19x-kronal-vessel-viewer-kvv-011-a-mod-of-a-different-color-02020-mar-14/) - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right. (may not be up to date to 1.12)
+* [Kronal Vessel Viewer Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/190989-18x-19x-kronal-vessel-viewer-kvv-011-a-mod-of-a-different-color-02020-mar-14/) - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right. (works in 1.12)
 * [Lunar Transfer Planner](https://github.com/KSP-RO/LunarTransferPlanner) - Greatly simplifies the process of planning when to launch a mission to the Moon, almost required for Principia.
 * [NavHud](https://forum.kerbalspaceprogram.com/index.php?/topic/167039-112x-navhud-renewed/) - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing, making sure your solar panels are orientated correctly, and docking vessels using its included aligning indicator.
 * [Time Control](https://forum.kerbalspaceprogram.com/topic/143763-112-time-control-211/) - Similar mechanics to Better Time Warp, but also allows you to pause the physics and use slow-motion.
