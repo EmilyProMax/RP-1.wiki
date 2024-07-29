@@ -97,3 +97,4 @@ The following is a list of mods, which, despite being commonly recommended for u
 * Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
 * KRASH - simulations are now handled by RP-1.
 * Engine Lighting Relit - Not configured for RO, and spams the log with error messages.
+* Deadly Reentry - Not needed and may break game physics.
