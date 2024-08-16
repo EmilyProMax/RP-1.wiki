@@ -1,1 +1,1 @@
-Kerbal Space Program RO/RP-0
+Kerbal Space Program RO/RP-1. Join the [discord server](https://discord.gg/gz2sbBGMK7) for support.
