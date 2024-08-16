@@ -15,4 +15,4 @@ _Note: Don't skim-read our guides unless you want to miss important details. The
 
 ![RP1](https://github.com/KSP-RO/RP-0/blob/master/Source/RP-1%20Logo.png?v=4&s=50)
 
-![Conquer space soon](https://cdn.discordapp.com/attachments/329685702247841792/582575097332760586/unknown.png)
+![Conquer space soon](https://github.com/user-attachments/assets/5e3c44e0-fd37-4baf-ab9f-4c3b05286544)
