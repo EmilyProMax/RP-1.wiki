@@ -231,9 +231,9 @@ A config window will pop up. You can use these settings to start a sim in orbit,
 * **Pro:** The only way to test for dynamic pressure failures, if you enabled them in the TestFlight difficulty settings
 * **Con:** Wastes your time by forcing you to launch again if you get a failure
 
-Most players have sim failures turned off, and I recommend the same. The only exception is if you have dynamic pressure failures turned on, in which case you should sim with failures on so you will be alerted if your design runs afoul of dynamic pressure penalties.
+If you are new to RO then you most surely haven't experienced engine failures so far. There's many type of engine failures and causes for them and if you don't plan your rockets in advance you might have a hard time dealing with them. For this reason it's good practice for new players to simulate your rockets with failures enabled so that you can catch those problems early and solve them before moving on to integration.
 
-Since dynamic pressure failures are disabled for this tutorial, I will sim with failures off.
+Dynamic pressure failures where disabled in this old tutorial but they are enabled by default in the Express Install and you should plan for them.
 
 ![](https://imgur.com/NEVdznu.png)
 
