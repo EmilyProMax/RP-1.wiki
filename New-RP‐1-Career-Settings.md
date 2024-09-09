@@ -27,7 +27,7 @@ Start a new game and choose career mode. RP-1 is only balanced around this mode.
 The biggest change you can make to your experience is changing the difficulty. Besides making the overall economics and timeline of PLC harder, it also changes other settings in this menu to add difficulty, and in some cases, realism.
 
 * **Easy** is for new players who find normal difficulty too hard.
-* **Normal** is the standard difficulty.
+* **Normal** is the standard difficulty and is the recommended difficulty for new players.
 * **Moderate** is the common difficulty for experienced players.
 * **Hard** is a rare difficulty few experienced players use.
 
