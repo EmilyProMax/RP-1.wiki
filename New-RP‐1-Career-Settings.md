@@ -33,7 +33,6 @@ The biggest change you can make to your experience is changing the difficulty. B
 
 This tutorial is written around normal difficulty. There's a few settings I'd like to bring to your attention. You can always change these later after you start your career:
 
-* **MechJeb:** It is highly recommended to enable "Module disabling does not kill throttle (RSS/RO)" in Mechjeb settings. If this setting is not enabled, you may find that your engine cuts out unexpectedly when Mechjeb is disabled.
 * **Kerbalism (2):** Players often complain about getting spammed with "out of EC" messages from their probes. You can turn off the global notification for electrical charge here. This only effects new crafts, any existing crafts will need to be updated manually. (more on this later in the tutorial)
 * **RealismOverhaul:** The spec level setting determines how many engines are available. Consider setting it lower than "speculative" to limit the amount of engine choices to make it easier for you as you're learning. I recommend "operational" or "prototype" for new players. Keep in mind if you do this, you may hear about engines from other players that you do not have access to due to this setting.
 * **RP-1:** The procedural avionics window will auto open in the VAB. If you don't like that it does so, you can disable that here. You'll learn more about procedural avionics soon.
@@ -140,6 +139,6 @@ Accept both contracts. Note that you have a total of 3 contract slots to start w
 
 A very good strategy in your early space program, is to *never build a downrange rocket when a sounding rocket can do the job.* Knowing that, our mission is to go up faster than 50 m/s, and go higher than 100 km. Does this sound like something a sounding rocket can do?
 
-There's more to do with setting up our new space program, but for now, since we have an idea of what kind of rocket we need to build, let's head into the VAB!
+There's more to do with setting up our new space program, but for now, since we have an idea of what kind of rocket we need to build, let's head into the VAB! Additionally, before you make your first rocket, it is highly recommended to enable "Module disabling does not kill throttle (RSS/RO)" in Mechjeb settings. If this setting is not enabled, you may find that your engine cuts out unexpectedly when Mechjeb is disabled.
 
 [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
