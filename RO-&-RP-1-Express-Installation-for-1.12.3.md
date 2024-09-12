@@ -31,9 +31,9 @@
 5. Click Apply again to confirm.
 6. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Continue.
 7. You will be presented with the message "Ferram Aerospace Research Continued requires TweakScale-Redist, which can be provided by multiple mods". Select TweakScale Rescaled Redistributable.
-8. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 8GB of memory. If you have 16GB of memory or more and a reasonably fast CPU and GPU, select High.
+8. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 16 GB of memory. If you have 32 GB of memory or more and a reasonably fast CPU and GPU, select High.
 9. You will be presented with a choice of career. You may either select RP-1 (recommended, if you wish to play career as well as sandbox) or No Career.
-10. Click Continue again and all your mods will download and install. **NOTE** this will take some time, especially for the High-Res choice which involves multiple GB of downloads.
+10. Click Continue again and all your mods will download and install. **NOTE** this will take some time, as even the minimal install involves multiple GB of downloads, and the High-Res choice has considerably more.
 
 ## §5: First Launch of KSP
 
