@@ -13,7 +13,7 @@
 * SXT parts are [missing textures](https://media.discordapp.net/attachments/620690446540341261/908675790252699698/unknown.png), which can be fixed by running the Windows_CopyTextures.bat in the SXT folder
 * EVE doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
 * If your game freezes right before loading the main menu, give it time. If it persists more than a few minutes just close it and launch again.
-* If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues)
+* If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues) (Starting from CKAN has worked fine for me, is this still an issue?)
 * The Persistent Thrust mod can cause some engines to not produce any thrust. Avoid it.
 * KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam.
 * Parallax will indicate it is not compatible with the current version of KSP.  This is fine, and it will work as expected.
@@ -34,6 +34,9 @@
 8. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 16 GB of memory. If you have 32 GB of memory or more and a reasonably fast CPU and GPU, select High.
 9. You will be presented with a choice of career. You may either select RP-1 (recommended, if you wish to play career as well as sandbox) or No Career.
 10. Click Continue again and all your mods will download and install. **NOTE** this will take some time, as even the minimal install involves multiple GB of downloads, and the High-Res choice has considerably more.
+
+## A brief note on installing other mods
+The express install is sufficient for almost all players. I recommend only installing extra mods if you've played with the defaults and specifically find them lacking. Also, ASSUME ALL MODS NOT EXPLICITLY MARKED AS COMPATIBLE WITH RSS/RO/RP-1 WILL BE INCOMPATIBLE!
 
 ## §5: First Launch of KSP
 
