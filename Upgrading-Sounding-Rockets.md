@@ -14,7 +14,7 @@ In this chapter we are going to upgrade our sounding rocket archetype with the f
 * 5: [Check The CoM and CoL](#5-check-the-com-and-col)
 * 6: [Using Mechjeb To Drop Solids Early](#6-using-mechjeb-to-drop-solids-early)
 * 7: [Suborbital Return Requirements](#7-suborbital-return-requirements)
-* 8: [RealChutes And Its Very Old UI](#8-realchutes-and-its-very-old-ui)
+* 8: [RealChutes And Its UI](#8-realchutes-and-its-ui)
 * 9: [Mechjebs Stop At Stage Setting](#9-mechjebs-stop-at-stage-setting)
 * 10: [Modify An LC For A Rocket Upgrade](#10-modify-an-lc-for-a-rocket-upgrade)
 * 11: [Low Space Bio Requirements](#11-low-space-bio-requirements)
@@ -180,17 +180,11 @@ We have two things we need to do:
 To accomplish this, we need to decouple the nose of the rocket away from the body, and add a parachute. By only trying to recover the nose, we can make the contract much easier, and the parachute much smaller. In general, you shouldn't try to do any more than what the contract is asking you to do. It may not seem like a big deal right now, but when you're landing on the moon, and traveling the solar system, even a few extra kg beyond the mission requirements might cause you problems!
 
 
-## 8: RealChutes And Its Very Old UI
+## 8: RealChutes And Its UI
 
 Go back to the VAB and open up our Aerobee 2, and save it as something unique for our mission, such as "Aerobee 2 - Suborbital Recovery." This is so we aren't overwriting the original design, in case we want to use it for something else. Unsnap the fuel tank for a moment, and place the awkwardly-named "parachute - stack (double)" under the avionics. It's the wrong size, but like everything in RP-1, we can adjust it. For now, don't snap the rest of the rocket back on. To configure the parachute properly, we need it in the same configuration as it will be during the flight, in this case, just the nose cone and the parachute itself.
 
-If you tried to right click on the parachute, you will get an error message. The RealChute UI is **VERY** old, and you can't adjust it with the PAW.
-
-![](https://imgur.com/7AgqyWX.png)
-
-Instead, click on the action groups button, and then left click on the parachute. This will open up the UI on the left side of the screen.
-
-![](https://imgur.com/uLcHRkd.png)
+Right click on the parachute, and then select "Show Parachute Editor" in the PAW.
 
 There's a lot of settings here, and you'll probably have to experiment with them to learn everything. For now, I will briefly cover the most important ones. At the top of the window you can see the mass and cost of the parachute. Click on "select preset" to open up a window with some default options. This will get us close to what we need. Click on "double main 0.625" and then select preset. This will make the chute smaller, and set some other things as well.
 
