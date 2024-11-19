@@ -74,7 +74,6 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [SSPX](https://forum.kerbalspaceprogram.com/index.php?/topic/170211-*) - Adds many high quality customizable station parts beginning with early station modules and proceeding towards greenhouses and centrifuges.
 
 ## §5: Quality-of-Life Mods
-* [BetterTimeWarp](https://forum.kerbalspaceprogram.com/index.php?/topic/154935-112x-bettertimewarpcontinued-customizable-time-warp-and-lossless-physics-warp/) - Adds the ability to reconfigure normal and physical time warp rates, allowing it to be adapted to RSS scale.
 * [Docking Port Alignment Indicator](https://forum.kerbalspaceprogram.com/index.php?/topic/40423-181-docking-port-alignment-indicator-version-685-updated-121419/) - Adds a camera that gives the relative velocity (forward/back and side-to-side) and angle to a target docking port, making it much easier to dock.
 * [Editor Extensions Redux](https://forum.kerbalspaceprogram.com/index.php?/topic/127378-112x-editor-extensions-redux-released-with-selectroot-merge-stripsymmetry-nooffsetlimits/#comment-2314915) - Gives more symmetry options, finer part angle control, and other VAB/SPH quality of life features.
 * [Historian Expanded](https://forum.kerbalspaceprogram.com/index.php?/topic/138848-181-historian-expanded/) - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
