@@ -32,7 +32,7 @@
 <!--  * __[Building a Sounding Rocket](Building-a-Sounding-Rocket)__
   * __[Building a Downrange Rocket](Building-a-Downrange-Rocket)__
   * __[Early Orbital Rocket Tutorial](Early-Orbital-Rocket-Tutorial)__ -->
-* __[Extra Mods to Consider]
+* __[Extra Mods to Consider](https://github.com/KSP-RO/RP-1/wiki/Extra-Mods-to-Consider)__
 
 ### Learning More
 * __[Conversion Guide for Programs and Launch Complexes](https://github.com/KSP-RO/RP-1/wiki/Launch-Complexes-and-Programs-Conversion-Guide)__
