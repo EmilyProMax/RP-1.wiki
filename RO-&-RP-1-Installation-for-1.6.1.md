@@ -1,3 +1,5 @@
+# Note: This installation guide is extremely old. Please refer to https://github.com/KSP-RO/RP-1/wiki/Installation instead.
+
 Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.6.1.
 
 At this point, however, we strongly recommend using a 1.7.3 installation, a guide for which can be found [here](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.7.3).
