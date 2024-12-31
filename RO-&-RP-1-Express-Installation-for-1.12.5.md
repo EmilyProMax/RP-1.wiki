@@ -1,11 +1,12 @@
 ## §1: Preparing for Installation
 
-1. Install a new copy of KSP 1.12.3 (if available), or 1.12.5 (if that is the only choice). Do not try to install on top of your old modded KSP.
-   * In Steam, select 1.12.3 by selecting _1.12.3_ in the beta versions list.
-   * If you purchased the game through the KSP Store, re-run `KSPInstallerx64-1.12.3.exe` to create a fresh copy.
-   * If you only have access to KSP 1.12.5, that's ok, but still create a fresh install.
-2. If installed via Steam, copy everything in your Steam install directory to a new directory that you'll use for RO. You may want to remove stock saves from the **new** directory that you've copied things into.
-2. [Download CKAN](https://github.com/KSP-CKAN/CKAN/releases/latest) and [point it at your new KSP 1.12.3 installation](https://github.com/KSP-CKAN/CKAN/wiki/User-guide#Adding-game-folders).
+1. Move your existing KSP instance(s) to a directory separate from the one that KSP was installed in originally to prevent it from being uninstalled/changed by Steam/PD/Epic.
+2. Install a new copy of KSP 1.12.5 (1.12.4 and 1.12.3 are also fine). Do not try to install on top of your old modded KSP.
+   * If you purchased KSP through Steam, update to KSP 1.12.5 if you haven't already, and then uninstall and reinstall KSP.
+   * If you purchased KSP through the Private Division/KSP Store, re-run `KSPInstallerx64-1.12.5.exe` to create a fresh copy.
+   * If you purchased KSP through the Epic Games store, update to KSP 1.12.5 if you haven't already, and then uninstall and reinstall KSP.
+3. Move your new RO KSP instance to a separate directory from the one that KSP was installed in originally to prevent it from being uninstalled/changed by Steam/PD/Epic.
+4. [Download CKAN](https://github.com/KSP-CKAN/CKAN/releases/latest) and [point it at your new KSP 1.12.5 installation](https://github.com/KSP-CKAN/CKAN/wiki/User-guide#Adding-game-folders).
 
 ## §2: Known issues
 **This list contains bugs and issues reported by you, the community. Feel free to edit this section if you find bugs/issues.**
