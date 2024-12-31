@@ -31,7 +31,7 @@
 * "Module Ferram Aerospace Research Continued wants to overwrite the following..." Just click "Yes". It should be fine.
 
 ## A brief note on installing other mods
-The express install is sufficient for almost all players. I recommend only installing extra mods if you've played with the defaults and specifically find them lacking. Also, ASSUME ALL MODS NOT EXPLICITLY MARKED AS COMPATIBLE WITH RSS/RO/RP-1 WILL BE INCOMPATIBLE!
+The express install is sufficient for almost all players. We recommend only installing [extra mods](https://github.com/KSP-RO/RP-1/wiki/Extra-Mods-to-Consider) if you've played with the defaults and specifically find them lacking. For now, ASSUME ALL MODS NOT EXPLICITLY MARKED AS COMPATIBLE WITH RSS/RO/RP-1 WILL BE INCOMPATIBLE!
 
 ## §4: First Launch of KSP
 
@@ -41,15 +41,15 @@ The express install is sufficient for almost all players. I recommend only insta
 4. Once you make it to the main menu, go ahead and set up your settings the way you like. Lastly, create a test sandbox save and poke around to make sure that everything is working.
 
 ## §5: Known issues
-**This list contains bugs and issues reported by you, the community. Feel free to edit this section if you find bugs/issues.**
+**This list contains bugs and issues reported by the community. Feel free to edit this section if you find bugs/issues.**
 
 * SXT parts are [missing textures](https://media.discordapp.net/attachments/620690446540341261/908675790252699698/unknown.png), which can be fixed by running the Windows_CopyTextures.bat in the SXT folder
-* EVE doesn't load clouds over Earth as displayed in the main menu.  This is normal and expected.
+* EVE doesn't load clouds over Earth as displayed in the main menu. This is normal and expected.
 * If your game freezes right before loading the main menu, give it time. If it persists more than a few minutes just close it and launch again.
 * If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues) (Starting from CKAN has worked fine for me, is this still an issue?)
 * The Persistent Thrust mod can cause some engines to not produce any thrust. Avoid it.
-* KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam.
-* Parallax will indicate it is not compatible with the current version of KSP.  This is fine, and it will work as expected.
+* KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam. This may be fixed with KER 1.1.9.5.
+* Parallax will indicate it is not compatible with the current version of KSP. This is fine, and it will work as expected.
 
 ## §6: Next Steps
 
