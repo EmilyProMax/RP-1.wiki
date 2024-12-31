@@ -12,6 +12,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [I can't switch the KSC!](#i-cant-switch-the-ksc)
    1. [I can't see any continents in Map View or the continents are really hard to see.](#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
    1. [Why does Earth have no atmosphere in the main menu screen?](#why-does-Earth-have-no-atmosphere-in-the-main-menu-screen)
+   1. [Why does Ferram Aerospace Research Continued keep reinstalling itself in CKAN?](#why-does-ferram-aerospace-research-continued-keep-reinstalling-itself-in-CKAN)
 
 **2. First Questions**
    1. [Why is it so dark?](#why-is-it-so-dark)
@@ -99,6 +100,9 @@ If you are using TUFX, in Map View the Ambient Occlusion feature makes the land 
 
 ### Why does Earth have no atmosphere in the main menu screen?
 This is normal, unless your atmosphere is also missing when you try to launch a mission.
+
+### Why does Ferram Aerospace Research Continued keep reinstalling itself in CKAN?
+This is a [strange bug within FAR](https://github.com/dkavolis/Ferram-Aerospace-Research/issues/152#issuecomment-2566042211), where it likes to delete some files from its folders after you launch KSP, prompting CKAN to freak out and want to reinstall FAR again to replace those files. You can fix this by [creating a label in CKAN that has "Ignore missing files" selected](https://github.com/KSP-CKAN/CKAN/pull/4213), and then assigning this label to FAR>
 
 ## §2: First Questions
 ### Why is it so dark?
