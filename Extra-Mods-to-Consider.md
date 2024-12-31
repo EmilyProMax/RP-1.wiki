@@ -44,6 +44,7 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 * [Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-112x-docking-sounds-v2113-1302023/) - Adds sound effects to docking. The thread also contains alternative sounds.
 * [Pood's Milky Way Skybox](https://forum.kerbalspaceprogram.com/topic/169919-13-112-poods-skyboxes-v130-17th-jan-2019/) - One of three skyboxes by Poodmund, this one closely resembles the real night sky.
 * [TUFX](https://forum.kerbalspaceprogram.com/topic/192212-19x-tufx-post-processing/) - A post-processing mod that allow you to apply several effects to your game, for giving a cinematic, photorealistic, or even cartoonish look to your game. This mod has default profiles but you can easily install other ones or create your own.
+* [RP-1 TechTree Kompacted](https://forum.kerbalspaceprogram.com/topic/220632-1125-rp-1-techtree-kompacted-15-can-be-added-and-removed-from-save-game/) - A mod that visually rearranges the RP-1 tech tree and adds colors to make it easier to read, but does not change the actual order of getting these technologies.
 
 ## §4: Other High-Quality Parts Mods
 
