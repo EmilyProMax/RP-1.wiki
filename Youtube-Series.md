@@ -36,6 +36,6 @@ Destroyers playthrough of RP-1 is one focused on speed, being one of the fastest
 
 In this series, he plays as the ESA. One of the first youtubers to play career mode in the new PLC update for RP-1. There are so far about 90 episodes in the playlist. He has also started another playthrough, where he makes different decisions compared to this one. This is the [JAXA playthrough](https://www.youtube.com/playlist?list=PL3_9DyRP49hD_FRQOxLu9RHGSKUCHGxHg)
 
-### ↱ [CXG2827 RP-1 PLC Career]()
+### ↱ [CXG2827 RP-1 PLC Career](https://www.youtube.com/playlist?list=PLoNLTWbv9n0pBtevPhhrwKBiLW3wVTaFM)
 
 A Soviet-only career in the 3.14 release of PLC (2024). Played on Moderate difficulty, this is a blend of cinematic shots with regular in-game footage spanning 5-15 minutes per episode. Each episode covers one in-game year, and includes commentary on decision-making as it applies to running programs and managing launch complexes. 
