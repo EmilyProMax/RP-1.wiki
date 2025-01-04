@@ -25,7 +25,7 @@ _**The base installation includes everything you need to play RP-1, so please tr
 
 **6. [The Blacklist: Mods to Avoid](#6-the-blacklist-mods-to-avoid)**
 
-_Note: this mod list is intended as a menu, not a bucket list. While installing the mods from sections 1, 2, and 3 is _highly_ recommended, trying to install everything at the same time will likely cause a mess._
+_Note: this mod list is intended as a menu, not a bucket list. Trying to install everything at the same time will likely cause a mess._
 
 
 ## §1: Principia
@@ -36,11 +36,13 @@ _Note: this mod list is intended as a menu, not a bucket list. While installing 
 
 ## §2: Major Gameplay Additions
 * [kOS](https://forum.kerbalspaceprogram.com/index.php?/topic/165628-ksp-112x-kos-v1400-kos-scriptable-autopilot-system/) - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
+* [Test Lite](https://forum.kerbalspaceprogram.com/index.php?/topic/182244-*) - **Not recommended in RP-1 due to balance reasons, but still compatible**. A lightweight replacement to the Test Flight mod, best known for its Deterministic Mode that removes the random chance of engines failing and replaces it with them immediately failing at rated burn time plus 5 seconds. Useful if you are frustrated with Test Flight's randomness.
 
 ## §3: Pretty Graphics & Sound Mods
-* [Deferred](https://github.com/LGhassen/Deferred) - This mod adds deferred rendering support to KSP. Deferred rendering decouples geometry rendering from lighting, allowing for more modern lighting techniques to be used, and better lighting performance with many light sources. These updates allow for much more realistic metallic textures, ambient occlusion, and native planetshine.
+* CanaveralPads - This mod adds many historical and modern real life launch sites for areas around Cape Canaveral.
 * [Chatterer](https://forum.kerbalspaceprogram.com/topic/83290-112x-chatterer-v0999-keep-talking-20-mar-2020/)/[Chatterer Extended](https://forum.kerbalspaceprogram.com/topic/160545-142-chatterer-extended-more-kerbalized-chatter-for-chatterer-v06/) - Adds realistic beeps and SSTV ambiance noise to your missions, along with nonsensical chatter if you have Kerbals on board.
 * [Custom Parachute Message](https://forum.kerbalspaceprogram.com/topic/200770-112x-custom-parachute-message-encode-message-to-your-parachute-just-like-perseverance-v101/) - Adds the [Perseverance](https://en.wikipedia.org/wiki/Mars_2020) parachute shader to all RealChute parts (except for the Stack Chute) and allows you to customize the parachute with text, coordinates, and colors.
+* [Deferred](https://github.com/LGhassen/Deferred) - This mod adds deferred rendering support to KSP. Deferred rendering decouples geometry rendering from lighting, allowing for more modern lighting techniques to be used, and better lighting performance with many light sources. These updates allow for much more realistic metallic textures, ambient occlusion, and native planetshine.
 * [Docking Port Sound FX](https://forum.kerbalspaceprogram.com/index.php?/topic/113390-112x-docking-sounds-v2113-1302023/) - Adds sound effects to docking. The thread also contains alternative sounds.
 * [Pood's Milky Way Skybox](https://forum.kerbalspaceprogram.com/topic/169919-13-112-poods-skyboxes-v130-17th-jan-2019/) - One of three skyboxes by Poodmund, this one closely resembles the real night sky.
 * [RP-1 TechTree Kompacted](https://forum.kerbalspaceprogram.com/topic/220632-1125-rp-1-techtree-kompacted-15-can-be-added-and-removed-from-save-game/) - A mod that visually rearranges the RP-1 tech tree and adds colors to make it easier to read, but does not change the actual order of getting these technologies.
@@ -54,7 +56,9 @@ Although ROEngines will provide most of the engines you could ever want for your
 * [Kerbal Atomics](https://forum.kerbalspaceprogram.com/index.php?/topic/130503-112x-kerbal-atomics-fancy-nuclear-engines-january-22%C2%A02022/) - Although not fully configured, this mod pack provides some more exotic NTR options, such as liquid-core NTRs and the Low-Pressure NTR.
 * [Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Although not fully configured, this mod pack provides many modern booster engines, such as the RD-701/704, AR-1, RS-84, and STBE-1, and TR-107.
 * [Near Future Launch Propulsion](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - This mod pack contains a wide variety of ion engines.
+* [Restock+](https://forum.kerbalspaceprogram.com/index.php?/topic/182679-161-restock-revamping-ksps-art/) - This mod contains many engines that are configured with RO and RP-1.
 * [ROEngines Extended](https://github.com/Capkirk123/ROEngines-Extended) - A quick and dirty mod that clones existing ROEngines parts to create some more obscure engines, including the AR-22, RD-263, RL-200, RS-44, and RS-76.
+* [Rocket Motor Menagerie](https://forum.kerbalspaceprogram.com/topic/202266-112x-rocket-motor-menagerie-v110-stockalike-engine-pack/) - This mod contains a decent amount of RS-25 variants and other similar FRSC (fuel-rich staged combustion) engines.
 * [Stockish Project Orion](https://forum.kerbalspaceprogram.com/topic/192855-18x-111x-stockish-project-orion-v182-update-12292020/), *Requires Manual Install* - Ol' Boom Boom. Adds parts for the USAF Orion and a Medusa drive.
 
 ### Misc Parts
@@ -72,20 +76,25 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Buran Energia Mod](https://forum.kerbalspaceprogram.com/index.php?/topic/199703-18-112x-buran-energia-fully-usable-21-rssro-compatible/) - A high quality, photorealistic Buran and Energia mod from DECQ and Alcentar.
 * [Soviet Spacecraft](https://forum.kerbalspaceprogram.com/index.php?/topic/133579-18x-112x-soviet-spacecraft-soyuzvostokvoskhodloklkparom-8-26-21/) - Contains most Soviet spacecraft, including Vostok, Voskhod, Soyuz 7k-OK, LOK, and T, and TKS/VA.
 * [Salyut Stations](https://forum.kerbalspaceprogram.com/index.php?/topic/79732-18x-112x-salyut-stations-salyutalmaz-8-26-21/) - Contains parts for Soviet Salyut/Almaz stations.
-* [SSPX](https://forum.kerbalspaceprogram.com/index.php?/topic/170211-*) - Adds many high quality customizable station parts beginning with early station modules and proceeding towards greenhouses and centrifuges.
+* [Stockalike Station Parts Expansion Redux (SSPX)](https://forum.kerbalspaceprogram.com/index.php?/topic/170211-*) - Adds many high quality customizable station parts beginning with early station modules and proceeding towards greenhouses and centrifuges.
 
 ## §5: Quality-of-Life Mods
 * [Docking Port Alignment Indicator](https://forum.kerbalspaceprogram.com/index.php?/topic/40423-181-docking-port-alignment-indicator-version-685-updated-121419/) - Adds a camera that gives the relative velocity (forward/back and side-to-side) and angle to a target docking port, making it much easier to dock.
 * [Editor Extensions Redux](https://forum.kerbalspaceprogram.com/index.php?/topic/127378-112x-editor-extensions-redux-released-with-selectroot-merge-stripsymmetry-nooffsetlimits/#comment-2314915) - Gives more symmetry options, finer part angle control, and other VAB/SPH quality of life features.
 * [Historian Expanded](https://forum.kerbalspaceprogram.com/index.php?/topic/138848-181-historian-expanded/) - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
 * [HyperEdit](https://forum.kerbalspaceprogram.com/index.php?/topic/34785-112-hyperedit-v158-july-10-2018-cheat-teleporter-orbitplanet-editor-more/) - Same as stock, good for testing, debugging, and saving yourself from the occasional Kraken attack. (may not be up to date to 1.12)
-* [Kerbal Alarm Clock](https://forum.kerbalspaceprogram.com/index.php?/topic/22809-112x-kerbal-alarm-clock-v31300-april-10/) - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions.
+* [Kerbal Alarm Clock](https://forum.kerbalspaceprogram.com/index.php?/topic/22809-112x-kerbal-alarm-clock-v31300-april-10/) - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions. It may help to download [Stock Alarm Clock Disabler](https://forum.kerbalspaceprogram.com/topic/219015-112x-stock-alarm-clock-disabler/) as well.
 * Kerbal Engineer Redux - As of the 1.1.9.5 release, KER is now compatible with RP-1. This mod is similar to MechJeb, but it has smaller UIs that can display useful information, It may slightly misreport delta-V. (needs to be confirmed)
 * [Kerbal Wind](https://forum.kerbalspaceprogram.com/topic/195587-1123-kerbal-wind-continued/) - Simulates wind and turbulence, especially useful for realism when flying planes.
 * [Kronal Vessel Viewer Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/190989-18x-19x-kronal-vessel-viewer-kvv-011-a-mod-of-a-different-color-02020-mar-14/) - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right. (works in 1.12)
 * [Lunar Transfer Planner](https://github.com/KSP-RO/LunarTransferPlanner) - Greatly simplifies the process of planning when to launch a mission to the Moon, almost required for Principia.
 * [NavHud](https://forum.kerbalspaceprogram.com/index.php?/topic/167039-112x-navhud-renewed/) - Full-screen navball overlay. Helps a lot with lining up planes for a runway landing, making sure your solar panels are orientated correctly, and docking vessels using its included aligning indicator.
+* [Precise Maneuver by Morse](https://forum.kerbalspaceprogram.com/index.php?/topic/207261-*/) - Provides an improved GUI to fiddle with your maneuver nodes.
+* [TAC Fuel Balancer](https://forum.kerbalspaceprogram.com/topic/186526-112x-tac-fuel-balancer/) - This mod allows for easy transfer of fuels between fuel tanks, and balancing of fuels between tanks.
 * [Time Control](https://forum.kerbalspaceprogram.com/topic/143763-112-time-control-211/) - Similar mechanics to Better Time Warp, but also allows you to pause the physics and use slow-motion.
+* [The Janitor's Closet](https://forum.kerbalspaceprogram.com/topic/147463-112x-end-your-parts-list-nightmare-introducing-the-janitors-closet/) - Very useful for hiding parts in the VAB/SPH that you don't want to use anymore.
+* [Trajectories](https://forum.kerbalspaceprogram.com/index.php?/topic/162324-131-181) - A useful mod for predicting your landing spot on any celestial body, even accounting for atmospheric drag, lift, and drag. Mostly compatible with Principia.
+* Transfer Window Planner Fork - Nazfib's fork of TWP that allows you to compute transfers to other planets from a non-equatorial orbit. Nearly required for interplanetary maneuvers in RSS.
 * [Waypoint Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/194876-112x-waypoint-manager-new-dependency-added/) - Display waypoints in flight and create custom waypoints. Essential for making targeted landings on other bodies and on Earth.
 * [WASD Editor Camera Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/121386-112x-wasd-editor-camera-continued-new-dependencies/#comment-2190864) - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
 * [Wernher Checklist Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/157192-112x-werner-checker-continued-customizable-editor-pre-flight-checklist/) - Adds a checklist to the VAB that detects if certain parts (solar panels, RCS, parachutes, payload, etc.) are on your vessel before you launch and also adds a pre-flight checklist that you can access while on the pad and in flight. Helps to prevent a mistake from becoming a scrub and having to roll back to the VAB.
@@ -95,7 +104,7 @@ The following is a list of mods, which, despite being commonly recommended for u
 
 * SCANsat - SCANsat v20.x consumes an extreme amount of memory when used with RSS (Often in excess of 32 GB). If you are using SCANsat, you should disable visual maps by going to the Gamedata/SCANsat/PluginData/Settings.cfg and setting `VisibleMapsActive` to `false`, which will help reduce memory usage.
 * Shadow Space Technologies Unlimited (SSTU) - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
-* Stage Recovery/FMRS - Throws off early-game balance, spams your log, adds lag. Don't use it.
+* Stage RecoveryFMRS/Booster Guidance - Throws off early-game balance, spams your log, adds lag. Don't use it.
 * Textures Unlimited Recolor Depot (TURD) - Basically useless in RP-1, as you will use mostly Ven's or SXT parts, which this mod doesn't touch. Completely useless if you are using ReStock. Not a hard blacklisting, but generally not worth the extra load times.
 * KRASH - simulations are now handled by RP-1.
 * Engine Lighting Relit - Not configured for RO, and spams the log with error messages.
