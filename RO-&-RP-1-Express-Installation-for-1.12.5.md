@@ -55,8 +55,7 @@ The express install is sufficient for almost all players. We recommend only inst
 
 Congrats, you're done. Here's what you should do next: 
 
-1. Proceed to [New Career Setup](New-Career-Settings) if you are playing RP-1.
-2. Scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction. 
-3. If it's your first time playing RP-1, read the [tutorial](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) and the [FAQ](https://github.com/KSP-RO/RP-0/wiki/New-FAQs).
+1. Scroll back up and locate the wiki sidebar. The "**Getting Started**" section contains a wealth of information for help and instruction.
+2. Proceed to the Next Chapter of the RP-1 tutorial below, especially if playing for the first time.
 
 [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/New-Career-Settings)
