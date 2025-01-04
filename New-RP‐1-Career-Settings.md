@@ -1,4 +1,4 @@
-[Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
+[Previous Page](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
 
 # Introduction
 
@@ -141,4 +141,4 @@ A very good strategy in your early space program, is to *never build a downrange
 
 There's more to do with setting up our new space program, but for now, since we have an idea of what kind of rocket we need to build, let's head into the VAB! Additionally, before you make your first rocket, it is highly recommended to enable "Module disabling does not kill throttle (RSS/RO)" in Mechjeb settings. If this setting is not enabled, you may find that your engine cuts out unexpectedly at times.
 
-[Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
+[Previous Page](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
