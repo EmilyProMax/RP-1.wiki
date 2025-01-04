@@ -9,7 +9,7 @@
 
 ### RO/RP-1 Setup
 * __[Installation Guides](Installation)__
-  * __[v1.12.x Express](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.3)__
+  * __[v1.12.x Express](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5)__
   * __[CKAN 101](ckan-101)__
 * __[Am I ready for RO RP-1?](Am-I-ready-for-RO-RP‐1%3F)__
 * __[Extra Mods to Consider for experienced players](Extra-Mods-to-Consider)__
