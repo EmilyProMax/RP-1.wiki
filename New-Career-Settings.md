@@ -1,3 +1,4 @@
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
 
 Time to enter the sounding rocket business. So you have a stable install of RP-1, and want to start a new career. What settings should you use to experience RP-1 as it was intended by the devs?
 
