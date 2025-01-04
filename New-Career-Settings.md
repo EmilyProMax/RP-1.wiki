@@ -1,1 +1,1 @@
-https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings
+https://github.com/KSP-RO/RP-1/wiki/New-RP‐1-Career-Settings
