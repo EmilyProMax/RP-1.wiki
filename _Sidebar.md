@@ -22,7 +22,6 @@
   * __[Managing A Space Program](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)__
   * __[Building A Downrange Rocket](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)__
   * __[Upgrading Sounding Rockets](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets)__
-* __[New Career Settings](New-Career-Settings)__
 * __[FAQs](New-FAQs)__
 * __[A Primer on Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You)__
 * __[The How-To Guide](https://github.com/KSP-RO/RP-1/wiki/How-To-Guides#how-to)__
