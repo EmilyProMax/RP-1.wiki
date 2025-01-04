@@ -148,6 +148,6 @@ There's more to do with setting up our new space program, but for now, since we 
 
 It will also help you to familiarize yourself with the various toolbar App icons, particularly the ones for Space Center Management (the gear) and for Space Program Management (the RP-1 logo). Much of the management of your space program will be through the windows accessed by these two icons.
 
-You're now ready to begin, continue to the next chapter of this tutorial, found below.
+You're now ready to begin making rockets, continue to the next chapter of this tutorial found below.
 
 [Previous Page](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
