@@ -1,6 +1,6 @@
 Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
 
-This guide skips all mods that are installed by default when you [install RO/RP-1](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.3). If you have not installed RO/RP-1 using that guide, please do so first before returning here.
+This guide skips all mods that are installed by default when you [install RO/RP-1](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.5). If you have not installed RO/RP-1 using that guide, please do so first before returning here.
 
 _**The base installation includes everything you need to play RP-1, so please try a career or two using just those mods before branching out (unless you are already familiar with Principia, in which case grab Principia alone as an additional mod).**_
 
@@ -36,7 +36,7 @@ _Note: this mod list is intended as a menu, not a bucket list. Trying to install
 
 ## §2: Major Gameplay Additions
 * [kOS](https://forum.kerbalspaceprogram.com/index.php?/topic/165628-ksp-112x-kos-v1400-kos-scriptable-autopilot-system/) - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
-* [Test Lite](https://forum.kerbalspaceprogram.com/index.php?/topic/182244-*) - **Not recommended in RP-1 due to balance reasons, but still compatible**. A lightweight replacement to the Test Flight mod, best known for its Deterministic Mode that removes the random chance of engines failing and replaces it with them immediately failing at rated burn time plus 5 seconds. Useful if you are frustrated with Test Flight's randomness.
+* [Test Lite](https://forum.kerbalspaceprogram.com/index.php?/topic/182244-*) - **Not recommended in RP-1 due to balance reasons, but still compatible**. A lightweight **replacement** to the Test Flight mod (<u>must uninstall Test Flight if using Test Lite</u>), best known for its Deterministic Mode that removes the random chance of engines failing and replaces it with them immediately failing at rated burn time plus 5 seconds. Useful if you are frustrated with Test Flight's randomness.
 
 ## §3: Pretty Graphics & Sound Mods
 * CanaveralPads - This mod adds many historical and modern real life launch sites for areas around Cape Canaveral.
