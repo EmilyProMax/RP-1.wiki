@@ -186,6 +186,8 @@ Go back to the VAB and open up our Aerobee 2, and save it as something unique fo
 
 Right click on the parachute, and then select "Show Parachute Editor" in the PAW.
 
+![](https://imgur.com/a/0vQ2yzf.png)
+
 There's a lot of settings here, and you'll probably have to experiment with them to learn everything. For now, I will briefly cover the most important ones. At the top of the window you can see the mass and cost of the parachute. Click on "select preset" to open up a window with some default options. This will get us close to what we need. Click on "double main 0.625" and then select preset. This will make the chute smaller, and set some other things as well.
 
 ![](https://imgur.com/HmxuBh2.png)
