@@ -30,7 +30,7 @@ Side attach the engine and offset it back to center so less fairing height adjus
 ** If you get more than 5000m/s of Delta-V in this phase, it would be quite suboptimal! **
 ## The lower stage(s) 
 ![Screenshot_20221027-151256_Twitter](https://github.com/user-attachments/assets/90aa2977-b1b3-4f99-bcfe-1a1209986f41)
-**Even out the Delta-V packed on each stage. **
+ ** Even out the Delta-V packed on each stage.  **
 ### Non-booster design
 Try different available engines. Try to use up the full burn time. If Delta-V is not enough, add fuel. If SLT is not enough, add engines. If lower stage have too much deltaV (but total amount of deltaV is still not enough after this whole process, add a stage in between your upper stage and lower stage. Repeat until you are satisfied. 
 ### Booster design
