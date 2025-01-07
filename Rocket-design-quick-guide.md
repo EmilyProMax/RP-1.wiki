@@ -1,4 +1,4 @@
-**Disclaimer:**the writer prefer specifying a extra transfer stage for high-energy missions(i.e. Deep space and GTO missions). This does not guarantee financial efficiency.
+**Disclaimer:** the author prefers specifying a extra transfer stage for high-energy missions (i.e. Deep space and GTO missions). This does not guarantee financial efficiency.
 # Types of payload you'll want in LEO
 This will get you what payload mass and Delta-V your rocket would need.
 ## Another Rocket stage
@@ -20,17 +20,18 @@ If you have Douglas, Spam isogrid. If you don't, use Conventional tanks(mostly) 
 ## Engines
 Find an upper stage engine (with air-light capability). Basicly higher Isp and lighter upper stage is more optimal so choose the most efficient (and non-HP if possible) one you can choose.
 ## Diameter
-If possible, follow tooled diameters. However, if you haven't decided, don't use too long or too fat tanks  unless you have weak gimbal(RD0105) or spin-stabilized stages as this would end up in a higher dry mass(especially on hydrolox and HP stages). After decision, apply the diameter to all parts(fairing, Avionics, and tanks. 
+If possible, follow tooled diameters. However, if you haven't decided, don't use too long or too fat tanks unless you have weak gimbal(RD0105) or spin-stabilized stages as this would end up in a higher dry mass(especially on hydrolox and HP stages). After decision, apply the diameter to all parts(fairing, Avionics, and tanks. 
 ## Interstage
 You can choose if you want to use shrouds, but some might clip with the fairing structure on the lower stage.
 ### Solution
 Add truss and move it upwards.
 Adjust "Extra height".
 Side attach the engine and offset it back to center so less fairing height adjustments would be made.
-** If you get more than 5000m/s of Delta-V in this phase, it would be quite suboptimal! **
+**If you get more than 5000m/s of Delta-V in this phase, it would be quite suboptimal!**
 ## The lower stage(s) 
 ![Screenshot_20221027-151256_Twitter](https://github.com/user-attachments/assets/90aa2977-b1b3-4f99-bcfe-1a1209986f41)
- ** Even out the Delta-V packed on each stage.  **
+
+**Even out the Delta-V packed on each stage.**
 ### Non-booster design
 Try different available engines. Try to use up the full burn time. If Delta-V is not enough, add fuel. If SLT is not enough, add engines. If lower stage have too much deltaV (but total amount of deltaV is still not enough after this whole process, add a stage in between your upper stage and lower stage. Repeat until you are satisfied. 
 ### Booster design
