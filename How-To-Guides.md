@@ -12,6 +12,6 @@ This is not a how-to guide. This is a landing page to ensure that you, the reade
 * ↙ [Make First Orbit](New-FAQs#why-is-it-so-hard-to-get-into-orbit)
 * [Get to Geostationary Orbit](Getting-to-Geostationary-Orbit)
 * ↙ [Enter a Molniya or Tundra Orbit](New-FAQs#whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
-* ↙ [Airlaunch a Plane](https://github.com/KSP-RO/RP-1/wiki/Rocket-Design-Quick%E2%80%90Guide)
+* ↙ [Design a decent rocket](https://github.com/KSP-RO/RP-1/wiki/Rocket-Design-Quick%E2%80%90Guide)
 * [Land (Softly) on the Moon](Apollo-Landing-Tutorial)
 * ↱ [Use Earth's gravity to reach Jupiter](https://github.com/NathanKell/RealSolarSystem/wiki/Earth-and-Jupiter-gravity-assist)
