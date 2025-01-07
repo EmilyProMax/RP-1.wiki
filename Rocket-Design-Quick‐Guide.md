@@ -32,7 +32,7 @@ Side attach the engine and offset it back to center so less fairing height adjus
 
 **Even out the Delta-V packed on each stage.**
 ### Non-booster design
-Try different available engines. Try to use up the full burn time. If Delta-V is not enough, add fuel. If SLT is not enough, add engines. If lower stage have too much deltaV (but total amount of deltaV is still not enough after this whole process, add a stage in between your upper stage and lower stage. Repeat until you are satisfied. 
+Try different available engines. Try to use up the full burn time. If Delta-V is not enough, add fuel. If SLT is not enough, add engines. If lower stage have too much deltaV (but total amount of deltaV is still not enough after this whole process, add a stage in between your upper stage and lower stage. Low isp engines(open - cycle hypergols) usually need more staging. Repeat until you are satisfied. 
 ### Booster design
 If you have too little SLT, add moar boosters(or relatively, use a drop mass design) as this would keep Delta-V when mass is reduced. Even an engine dump may be useful!
 # Test and fly out
