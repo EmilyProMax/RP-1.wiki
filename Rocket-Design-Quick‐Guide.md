@@ -2,12 +2,11 @@
 # Types of payload you'll want in LEO
 This will get you what payload mass and Delta-V your rocket would need.
 ## Another Rocket stage
-Only needs at most ~9400m/s to LEO on the "rocket side" . Usually for transfering payload to another energetic orbit(a transfer orbit to another planet for example), the Delta-V requirements usually exceeds 3000 m/s. 
-Therefore, at least a few tonnes(4-12t) of fuel would be packed for launching a small probe to somewhere in early-mid game. 
+Achieving Low Earth Orbit in this category typically requires a velocity of around 9400 m/s on the "rocket side." When transferring payloads to more energetic orbits, such as a transfer orbit to another planet, the Delta-V requirements often exceed 3000 m/s. Consequently, launching a small probe to such destinations, particularly in the early to mid-game phase, usually necessitates packing at least a few tonnes (4-12t) of fuel on the payload side.
 ## MEO satelites
-Needs a more Delta-V abundant rocket ranging from 9500m/s to 11600m/s.Commercial satelites(except tundra and geostationary) and science satilites usually require a moderate amount of Delta-V to get into the targeted orbit. According to the PVG guide, you either Coast or use upper stage(s) to get there. Usually require ~800kg of LEO payload for most contract purposes. 
+Needs a more Delta-V abundant rocket ranging from 9500 m/s to 11600 m/s. Commercial satellites (except tundra and geostationary) and science satellites usually require a moderate amount of Delta-V to get into the targeted orbit. According to the PVG guide, you either coast or use another upper stage(s) to get there. Usually require ~800 kg of LEO payload for most contract purposes.
 ## Crewed vessels
-Requires not more than 9400m/s on the "rocket side" . This requires the lowest energy among them all. Usually only 200m/s of Delta-V need to be packed. Ranges from 1.5t(Mercury) to 8t(Soyuz)(Apollo and D-2 excluded).
+Requires no more than 9400 m/s on the "rocket side," making it the lowest energy requirement among them all. Typically, only 200 m/s of Delta-V needs to be packed. Payload ranges from 1.5t (Mercury) to 8t (Soyuz) (excluding Apollo and D-2).
 # Actually building the rocket
 ## Dummy payload
 Put a Navsat model in VAB. Adjust Nav Payload so that it fits the type of payload mass you want to deliver into LEO. (not using lead because it will cause fairing to be too small) 
@@ -35,7 +34,7 @@ Side attach the engine and offset it back to center so less fairing height adjus
 ### Non-booster design
 Try different available engines. Try to use up the full burn time. If Delta-V is not enough, add fuel. If SLT is not enough, add engines. If lower stage have too much deltaV (but total amount of deltaV is still not enough after this whole process, add a stage in between your upper stage and lower stage. Repeat until you are satisfied. 
 ### Booster design
-If you have too little SLT, add moar boosters. Even an engine dump may be useful. 
+If you have too little SLT, add moar boosters(or relatively, use a drop mass design) as this would keep Delta-V when mass is reduced. Even an engine dump may be useful!
 # Test and fly out
 See if theres any large amounts of remaining deltaV after a ride with Mechjeb PVG. If yes, remove some fuel on the "uneven" stage(Delta-V in excess compared to other stages) 
 Happy rocketing! 
