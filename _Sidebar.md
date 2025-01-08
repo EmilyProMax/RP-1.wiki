@@ -28,9 +28,6 @@
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
 * [New Player Advice](new-player-advice)
 * [Youtube Career Tutorials](Youtube-Series)
-<!--  * __[Building a Sounding Rocket](Building-a-Sounding-Rocket)__
-  * __[Building a Downrange Rocket](Building-a-Downrange-Rocket)__
-  * __[Early Orbital Rocket Tutorial](Early-Orbital-Rocket-Tutorial)__ -->
 * __[Extra Mods to Consider](https://github.com/KSP-RO/RP-1/wiki/Extra-Mods-to-Consider)__
 
 ### Learning More
