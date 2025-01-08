@@ -15,5 +15,4 @@ This is not a how-to guide. This is a landing page to ensure that you, the reade
 *  [Design a decent rocket](https://github.com/KSP-RO/RP-1/wiki/Rocket-Design-Quick%E2%80%90Guide)
 * [Land (Softly) on the Moon](Apollo-Landing-Tutorial)
 * ↱ [Use Earth's gravity to reach Jupiter](https://github.com/NathanKell/RealSolarSystem/wiki/Earth-and-Jupiter-gravity-assist)
-* ↱ [Make a Helicopter in RO]
-(https://github.com/KSP-RO/RealismOverhaul/wiki/RO-Helicopter-Guide)
+* ↱ [Make a Helicopter](https://github.com/KSP-RO/RealismOverhaul/wiki/RO-Helicopter-Guide)
