@@ -188,7 +188,7 @@ Right click on the parachute, and then select "Show Parachute Editor" in the PAW
 
 ![](https://i.imgur.com/IqA8kKS.png)
 
-There's a lot of settings here, and you'll probably have to experiment with them to learn everything. For now, I will briefly cover the most important ones. At the top of the window you can see the mass and cost of the parachute. Click on "select preset" to open up a window with some default options. This will get us close to what we need. Click on "double main 0.625" and then select preset. This will make the chute smaller, and set some other things as well. Note that the preset window cannot be moved, only the main RealChutes window can.
+There's a lot of settings here, and you'll probably have to experiment with them to learn everything. For now, I will briefly cover the most important ones. At the top of the window you can see the mass and cost of the parachute. Click on "select preset" to open up a window with some default options. This will get us close to what we need. Click on "double main 0.625" and then select preset. This will make the chute smaller, and set some other things as well. Note that the preset window cannot be moved, and only the main RealChute window can.
 
 ![](https://i.imgur.com/n2S8BF3.png)
 
@@ -223,7 +223,7 @@ The defaults are mostly good. However, one thing you may wish to adjust is the "
 
 When you've got the settings as you want them, click "apply settings" in the bottom left. It will adjust the size of the parachute (the part on our rocket will remain the same size.) The mass and cost of the assembly will change, which then changes the mass of the craft, meaning you need to click on this button a few times in a row to get the "perfect" parachute. You don't even need to click on the dialog box that opens up between clicks, just click on "apply settings" about 3 times in a row to get it right.
 
-The original chute cost 19.4 funds, and after our settings, it reduced to 4.4 funds. We need to add a decoupler to separate the nose and parachute from the rest of the rocket. Put a procedural decoupler below the parachute, and then snap the rocket back on.
+The original chute cost 408.2 funds, and after our settings, it reduced to 7.1 funds. We need to add a decoupler to separate the nose and parachute from the rest of the rocket. Put a procedural decoupler below the parachute, and then snap the rocket back on.
 
 ![](https://imgur.com/NQQycAS.png)
 
