@@ -186,23 +186,19 @@ Go back to the VAB and open up our Aerobee 2, and save it as something unique fo
 
 Right click on the parachute, and then select "Show Parachute Editor" in the PAW.
 
-![](https://imgur.com/a/0vQ2yzf.png)
+![](https://i.imgur.com/IqA8kKS.png)
 
-There's a lot of settings here, and you'll probably have to experiment with them to learn everything. For now, I will briefly cover the most important ones. At the top of the window you can see the mass and cost of the parachute. Click on "select preset" to open up a window with some default options. This will get us close to what we need. Click on "double main 0.625" and then select preset. This will make the chute smaller, and set some other things as well.
+There's a lot of settings here, and you'll probably have to experiment with them to learn everything. For now, I will briefly cover the most important ones. At the top of the window you can see the mass and cost of the parachute. Click on "select preset" to open up a window with some default options. This will get us close to what we need. Click on "double main 0.625" and then select preset. This will make the chute smaller, and set some other things as well. Note that the preset window cannot be moved, only the main RealChutes window can.
 
-![](https://imgur.com/HmxuBh2.png)
+![](https://i.imgur.com/n2S8BF3.png)
 
-![](https://imgur.com/xuDOnc4.png)
+However it's still too big. On the main window click "previous size" in the "Cycle part size" section to make it smaller until it perfectly matches our 0.38m rocket size!
 
-However it's still too big. On the main window click "previous size" to make it smaller until it perfectly matches our 0.38m rocket size!
-
-![](https://imgur.com/BRO6Dmf.png)
-
-![](https://imgur.com/yEBQtVt.png)
+![](https://i.imgur.com/0y4pDx1.png)
 
 Remember how we picked "double main 0.625" for our chute preset, and how this part is called "parachute - stack (double)?" This means this particular part actually has two chutes in it! As a result, you'll see some of the chute config window twice, one for each chute. You can make each chute different, or the same! We will do the latter. RealChutes uses all of these settings to calculate the perfect parachute size based on your application.
 
-![](https://imgur.com/BUNymqe.png)
+![](https://i.imgur.com/OrLBB0A.png)
 
 * **Target Planet:** Where the chute will ultimately deploy. Sets the atmosphere model used to calculate the parachute size.
 
