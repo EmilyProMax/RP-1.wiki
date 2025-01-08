@@ -1,3 +1,5 @@
+# Note, https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial contains a better set of tutorials, as this is slightly outdated.
+
 Welcome to RP-1! Now that you've set up your install, it's time to launch a rocket. To make this a little simpler, we recommend that you start with one of the included craft files. You can pick the Aerobee or Meteo, either one will work quite well. Load one up in the VAB, and then simulate it using KCT. Separate the SRB as soon as it burns out, and then let it coast to apogee (apoapsis around Earth). In this default state, you can expect an apogee around SOME NUMBER for the Aerobee or OTHER NUMBER for the Meteo. Because, like in real life, rockets can have some variance and will leave behind some extra propellant, you won't get quite the same number every time, but you will be close. With some hyper-optimization you can get BIGGER NUMBER with the Aerobee and OTHER BIG NUMBER with the Meteo, but for a beginner, a better target would be REASONABLE NUMBER with the Aerobee and OTHER REASONABLE NUMBER with the Meteo. How do you optimize a sounding rocket? Well, here's how:
 
 ### Drag
