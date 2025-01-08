@@ -13,11 +13,10 @@
   * __[CKAN 101](ckan-101)__
 * __[Am I ready for RO RP-1?](Am-I-ready-for-RO-RP‐1%3F)__
 * __[Extra Mods to Consider for experienced players](Extra-Mods-to-Consider)__
-* __[New RP-1 Career Setup](New-RP%E2%80%901-Career-Settings)__
 
 ### Getting Started
 * __[Early Career Tutorial](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)__
-  * __[Career Settings](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings)__
+  * __[New RP-1 Career Settings](https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings)__
   * __[Building A Sounding Rocket](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)__
   * __[Managing A Space Program](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)__
   * __[Building A Downrange Rocket](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)__
@@ -28,7 +27,6 @@
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
 * [New Player Advice](new-player-advice)
 * [Youtube Career Tutorials](Youtube-Series)
-* __[Extra Mods to Consider](https://github.com/KSP-RO/RP-1/wiki/Extra-Mods-to-Consider)__
 
 ### Learning More
 * __[Conversion Guide for Programs and Launch Complexes](https://github.com/KSP-RO/RP-1/wiki/Launch-Complexes-and-Programs-Conversion-Guide)__
