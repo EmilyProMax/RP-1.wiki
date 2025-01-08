@@ -13,7 +13,7 @@
   * __[CKAN 101](ckan-101)__
 * __[Am I ready for RO RP-1?](Am-I-ready-for-RO-RP‐1%3F)__
 * __[Extra Mods to Consider for experienced players](Extra-Mods-to-Consider)__
-* __[New RP-1 Career Setup](New-Career-Settings)__
+* __[New RP-1 Career Setup](New-RP-1-Career-Settings)__
 
 ### Getting Started
 * __[Early Career Tutorial](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)__
