@@ -20,7 +20,6 @@ In this chapter we are going to upgrade our sounding rocket archetype with the f
 * 11: [Low Space Bio Requirements](#11-low-space-bio-requirements)
 * 12: [Altitude Sounding Rocket Requirements](#12-altitude-sounding-rocket-requirements)
 
-
 ## 1: Available Upgrades
 
 ![](https://imgur.com/lEk6Lt0.png)
