@@ -8,7 +8,7 @@ You can do so by using the Kerbal Konstructs button in the VAB.
 The KK button while looking at KSC is not the right one. That is the Base Manager where you can repair buildings and see what vehicles you have stored. You want to be in the VAB.
 
 Before we go any further, let's discuss the differences between an RO/RP1 LC and a KK LC.
-- You must build an RO/RP1 LC appropriate for your rocket
+- [You must build an RO/RP1 LC appropriate for your rocket](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)
 - A KK LC (referred to as a base in KK) is just a location where you assign your RO/RP1 LC
 - You can assign any RO/RP1 LC no matter the size to any KK LC
 
