@@ -1,0 +1,4 @@
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)
+
+# Introduction
+The 3000km downrange contract will be your space program's first foray into orbital flight, and is a major milestone in your career. The rocket will be the first step towards launching an artificial satellite. Designing this rocket will require knowledge of basic orbital rocket design and flying it will help you learn MechJeb better for future applications. The rocket requires no more than the previous chapter's sounding rocket; namely, Post-War Rocketry Testing, Post-War Materials Science, and Early Tracking Systems.
