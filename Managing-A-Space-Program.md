@@ -43,7 +43,6 @@ Luckily, it auto populates the fields based on the rocket we have designed, so g
 
 Below this is general financial information about the LC and its construction. You shouldn't have needed to change anything but the name of the LC. When you're happy, click "build." We can't build our Aerobee until we have an LC to build it in, so exit the VAB for now.
 
-
 ## 2: KCT And The Budget
 
 Go back to the KSC scene and click the gear icon again to open up the space center management window. Here we can control all of the Kerbal Construction Time (KCT) functions of our space program.
@@ -202,6 +201,8 @@ When you're ready, press the tool all button. The pop up will tell us how much i
 After tooling, the window will have buttons for the different components that you have tooled thus far, each further detailing what the tooled parts are exactly. The integration window has updated with the new numbers, and the unlock credit is now 0 because we used it on tooling.
 
 Before we put this rocket on the assembly line, let's give it a unique name, to help us keep our rockets sorted. It would be kind of confusing if we had 3 different Aerobees in the queue! Let's call this one "Aerobee - Karman Line," and save it. When you're ready, click the green launch button. This does not launch the rocket, but instead put it in the queue to be built. A pop up warns us that we need to spend 7 funds to unlock the new parts/configs required. Don't laugh at this tiny number, starting parts only cost 1 fund. New parts, especially engines, get expensive quickly. Click the unlock button to put it in the queue.
+
+If you're playing at Cape Canaveral and you have the CanaveralPads mod installed, you may be interested in finding out how to [change your launch pad to one of the many present](https://github.com/KSP-RO/RP-1/wiki/Using-Different-LCs-at-the-Cape).
 
 The engineers working at the Aerobee LC will begin work on it immediately. Let's back out to the KSC scene again.
 
