@@ -75,6 +75,8 @@ _Figure 8 - On Pad w/ MechJeb PVG Settings_
 
 Enter KCTSim to test the rocket.  You can use [MechJeb PVG](https://github.com/KSP-RO/RP-0/wiki/TroubleshootingMechJebPVG) with this design, but be sure to deselect the "Omit Coast" box.  You may also wish to deselect the "Autostage" box if your second stage ignites prior to leaving the atmosphere, and stage your rocket manually.  A booster pitch start around 25 or 30 m/s using 0.5 deg/s should work well.  Note that the latter half of the first stage burn will have very high TWR, so don't flatten out too much if it looks like the nose fairings are going to burn off.
 
+If you're having problems with PVG, such as it burning up or down, please visit [A Primer on Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You).
+
 ![](https://i.imgur.com/lyHe0qq.png)
 _Figure 9 - Ascent_
 
