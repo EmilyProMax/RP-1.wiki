@@ -1,4 +1,6 @@
-By default, when you launch a rocket at the Cape, it uses the KSC launchpad. What about all those other launch complexes we see as we are ascending? Wouldn't it be cool to use the LC Project Mercury used in 1958 or even the LC Bumper 7 and 8 (V2/WAC-Corporal) launched from in 1950?
+# Note: This page assumes that you have the CanaveralPads mod installed. If you do not, then these additional launch complexes will not appear.
+
+By default, when you launch a rocket at Cape Canaveral, it uses the KSC launchpad. What about all those other launch complexes we see as we are ascending? Wouldn't it be cool to use the LC Project Mercury used in 1958 or even the LC Bumper 7 and 8 (V2/WAC-Corporal) launched from in 1950?
 
 You can do so by using the Kerbal Konstructs button in the VAB.
 ![image](https://i.imgur.com/6eMYehG.jpeg)
