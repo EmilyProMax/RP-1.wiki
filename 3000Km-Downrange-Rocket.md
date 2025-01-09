@@ -8,6 +8,6 @@ The 3000km downrange contract will be your space program's first foray into orbi
 
 * 1: [Contract Requirements](#1-contract-requirements)
 
-## Contract Requirements
+## 1: Contract Requirements
 
 this page is a WIP
