@@ -24,7 +24,7 @@
 * __[Using Different LC's at the Cape](https://github.com/KSP-RO/RP-1/wiki/Using-Different-LCs-at-the-Cape)__
 * __[FAQs](New-FAQs)__
 * __[A Primer on Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You)__
-* __[The How-To Guide](https://github.com/KSP-RO/RP-1/wiki/How-To-Guides#how-to)__
+* __[A List of How-To Guides](https://github.com/KSP-RO/RP-1/wiki/How-To-Guides#how-to)__
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
 * [New Player Advice](new-player-advice)
 * [Youtube Career Tutorials](Youtube-Series)
