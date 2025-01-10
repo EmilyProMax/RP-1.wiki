@@ -27,3 +27,6 @@ There is currently only an Express install guide specifically for KSP 1.12.5; RP
 *Kerbal Space Programv1.4.5 & v1.5.1**: There exists no RP-1 release for these versions of KSP.
 
 **[KSP v1.3.1 (RO/RP-1 v1.1) Installation Guide](RP-1-v1.1-Installation-Instructions)**: RP-1 v1.1, released May 2019, is the final version of RP-1 to support KSP v1.3.1. No further updates will be released for earlier versions. Development is complete.
+
+### Other Installation Guides
+**[KSP 1.12.5 (RP-1 v1.13.2.1 and below (Legacy)) Chinese Installation Guide](https://kekkj123.github.io/posts/Legacy_RP1_Installation_Guide/)**: A Chinese Installation guide for KSP 1.12.5 and RP-1 Legacy. Made by [KEKKJ123](https://github.com/KSP-RO/RP-1/issues/2431).
