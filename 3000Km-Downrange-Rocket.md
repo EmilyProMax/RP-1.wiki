@@ -12,6 +12,7 @@ The 3000km downrange contract will be your space program's first foray into orbi
 * 4: [Modifying The Upper Stage](#4-modifying-the-upper-stage)
 * 5: [Running A Sim](#5-running-a-sim)
 * 6: [Completing The Contract](#6-completing-the-contract)
+* 7: [The Next Step](#7-the-next-step)
 
 ## 1: Contract Requirements
 
@@ -69,7 +70,7 @@ So, to maintain stability, we need to shorten our Aerobee stage. Change the widt
 
 ![](https://i.imgur.com/Js9Obbz.png)
 
-Now we need a way to actually get the stage spinning. Luckily, RP-1 has specific SRB's used to spin up stages; in our instance, we'll need to use the smallest ones. Grab the Spin Motor (Small) and attach them in 4-way symmetry. Then grab the rotate tool and rotate them one "snap" by turning on snap mode. Anything more and the stage will spin to violently to actually be stable.
+Now we need a way to actually get the stage spinning. Luckily, RP-1 has specific SRB's used to spin up stages; in our instance, we'll need to use the smallest ones. Grab the Spin Motor (Small) and attach them in 4-way symmetry. Then grab the rotate tool and rotate them one "snap" by turning on snap mode. Anything more and the stage will spin too violently to actually be stable.
 
 ![](https://i.imgur.com/3HuE9XJ.png)
 
@@ -81,7 +82,7 @@ Before running a sim, we need to make sure our staging is correct. Since the RD-
 
 ![](https://i.imgur.com/h8EL8fA.png)
 
-We're all good to go! Let's simulate. We will keep using MechJeb Ascent Guidance, but there will be a little more complexity this time around. Since I'm using the [dev build of MechJeb](https://github.com/MuMech/MechJeb2?tab=readme-ov-file#development-version-of-mechjeb), the GUI looks a bit different, so don't worry if your screen looks a little different. All the important stuff is still in the same place. We can keep using the same ascent path as we used on our other downrange rockets. However, under the settings, make sure "Support Hotstaging" under Autostaging is checked. A lead time of 1 second is good balance between solid ullage and not exploding the tank, so set it to that (lead time refers to how much burn time the first stage has remaining before lighting the second stage).
+We're all good to go! Let's simulate. We will keep using MechJeb Ascent Guidance, but there will be a little more complexity this time around. Since I'm using the [dev build of MechJeb](https://github.com/MuMech/MechJeb2?tab=readme-ov-file#development-version-of-mechjeb), the GUI looks a bit different, so don't worry if your screen looks a little different. All the important stuff is still in the same place. We can keep using the same ascent path as we used on our other downrange rockets. However, under the settings, make sure "Support Hotstaging" under Autostaging is checked. A lead time of 1 second is good balance between providing ullage and not burning up the tank, so set it to that (lead time refers to how much burn time the first stage has remaining before lighting the second stage, similar to drop solids early).
 
 ![](https://i.imgur.com/k67ItSI.png)
 
@@ -89,7 +90,7 @@ Check your settings. When your ready, engage autopilot, press spacebar, and watc
 
 ![](https://i.imgur.com/wRo8cF8.png)
 
-Ascending perfectly...
+Climbing...
 
 ![](https://i.imgur.com/4ZMnstO.png)
 
@@ -105,8 +106,20 @@ You may have noticed your spacecraft oscillating slightly during the unguided ph
 
 ## 6: Completing The Contract
 
-All that's left now is to actually build the rocket! I won't go over all of the specifics; you should know by now. Tool the parts, modify the LC, and staff it with engineers. Assuming all goes well and no engines fail, you should have a successful flight, complete the contract, and will have access to the incredibly original 5,000km downrange contract. However, after finishing this contract, 5,000km should be no problem! Simply upgrade the engines and apply the same principles; it won't be much different from this. The other program, Suborbital Research, has a capstone contract as well, but it's not nearly as difficult or noteworthy as this one; just go really fast with upgraded engines.
+All that's left now is to actually build the rocket! Since our new engine burns a new fuel, Ethanol90, as well as exceeding our pad weight limit of 15 tons, we'll need to modify our LC. The modification could range in time needed depending on how you modified your LC before now, but it shouldn't take more than a month to complete; mine took 20 days.
 
-So, congratulations! You have just made your first step toward orbital rocketry! This is one of the first difficult contracts you will complete, and has hopefully prepared you for actual orbital rockets. The next chapter will cover how to build a proper orbital rocket and launch your first artificial satellite!
+![](https://i.imgur.com/wnb1cdH.png)
+
+You can change some properties around to get what you want. For example, I have modified the maximum tonnage to 24 tons instead of 22 tons. This is because the lower stage weighs about 19 tons by itself, meaning any V-2 with the RD-101 will weigh a minimum of 19 tons. Setting the maximum tonnage to 24 tons makes the minimum weight 18 tons, so it gives us a little more wiggle room while also guaranteeing that we can always build a rocket without needing to modify the LC (because the V-2 will always weigh at least 19 tons). Remember to assign staff after the LC finishes construction! Tooling the rocket will cost quite a few funds, 13,000, but hopefully you have accumulated some unlock credit to get it for free. After you've built the rocket and warped some 70 days, simply roll it out and let MechJeb take over!
+
+![](https://i.imgur.com/THwzP6N.png)
+
+Success! We completed 3,000km downrange with some altitude to spare. The rocket maxed out at 3,200km downrange, and with some optimal flying you could maybe push it to 3,500km. Unfortunately that isn't enough to complete the next contract and program capstone, the incredibly original 5,000km downrange milestone. However, this is still a great achievement; you have designed your first two-staged rocket and have stepped in the direction of orbital flight!
+
+## 7: The Next Step
+
+The next contracts after this are the 5,000km Downrange Milestone and the First Advanced Biological Suborbital Experiment contract. The first one is just 3,000km with upgraded engines and a little sounding payload, while the latter is even easier; just go really fast with an advanced biological capsule and some sounding payload. These are fairly easy compared to designing your first proper two-staged rocket, so we won't be going over those; just apply the same concepts!
+
+So, congrats! You have just made your first step toward orbital rocketry. This is one of the first difficult contracts you will complete, and has hopefully prepared you for actual orbital rockets. The next chapter will cover how to build a proper orbital rocket and launch your first artificial satellite!
 
 [Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)
