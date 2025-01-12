@@ -222,7 +222,7 @@ The defaults are mostly good. However, one thing you may wish to adjust is the "
 
 When you've got the settings as you want them, click "apply settings" in the bottom left. It will adjust the size of the parachute (the part on our rocket will remain the same size.) The mass and cost of the assembly will change, which then changes the mass of the craft, meaning you need to click on this button a few times in a row to get the "perfect" parachute. You don't even need to click on the dialog box that opens up between clicks, just click on "apply settings" about 3 times in a row to get it right.
 
-The original chute cost 408.2 funds, and after our settings, it reduced to 7.1 funds. We need to add a decoupler to separate the nose and parachute from the rest of the rocket. Put a procedural decoupler below the parachute, and then snap the rocket back on.
+The original chute cost 408.2 funds, and after our settings, it reduced to 18.4 funds. We need to add a decoupler to separate the nose and parachute from the rest of the rocket. Put a procedural decoupler below the parachute, and then snap the rocket back on.
 
 ![](https://imgur.com/NQQycAS.png)
 
