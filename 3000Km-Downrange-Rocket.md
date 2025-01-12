@@ -65,7 +65,7 @@ The final part is to configure the avionics. Our rocket weighs about 20 tons, so
 
 Our upper stage won't have control because of the use of Science-Core avionics; it'll be like a sounding rocket launched from midair. This is largely due to the weight of early game controllable avionics, which are still extremely crude and heavy. However, because we are tilting the rocket over, we must find a way to stabilize the upper stage without control, as it would simply tip over and fall if we did not. To do this, we will utilize spin-stabilization, which, as you can guess, uses rotation to stabilize an unguided stage. What this means, however, is that we must make the upper stage much more squat, and less thin. Why? Well, simply put, it's because long, thin objects have a much harder time maintaining stability than wide, short ones. You can read more about this phenomenon [here](https://github.com/KSP-RO/RP-1/wiki/Spin-Stabilization-for-Dummies).
 
-So, to maintain stability, we need to shorten our Aerobee stage. Change the width to 0.8m and length to 1.15m. This will give the engine 58 seconds of burn time, slightly above the rated 52 seconds (57 seconds really, because of the 5 free seconds). Expand the avionic's width to 0.8m as well, but we don't need to extend it; high up in the atmosphere, there isn't too much aerodynamic effect.
+So, to maintain stability, we need to shorten our Aerobee stage. Change the width to 0.8m and length to 1.15m. This will give the engine 58 seconds of burn time, slightly above the rated 52 seconds (57 seconds really, because of the 5 free seconds). Expand the avionics' width to 0.8m as well, but we don't need to extend it; high up in the atmosphere, there isn't too much aerodynamic effect.
 
 ![](https://i.imgur.com/Js9Obbz.png)
 
@@ -77,7 +77,7 @@ And we're done! Let's run a sim.
 
 ## 5: Running A Sim
 
-Before running a sim, we need to make sure our staging is correct. Since the RD-101 needs time to spool up, place it before the clamp. In addition, we will be hotstaging the Aerobee stage, meaning we will light the Aerobee engine a few seconds before the RD-101 has fully burned out, so that we can use its remaining thrust to provide ullage. So we need to place the Aerobee engine after the RD-101 engine, and then the last stage will be the decoupler and spin motors.
+Before running a sim, we need to make sure our staging is correct. Since the RD-101 needs time to spool up, stage it before the clamp. In addition, we will be hot staging the Aerobee stage, meaning we will light the Aerobee engine a few seconds before the RD-101 has fully burned out, so that we can use its remaining thrust to provide ullage. So we need to place the Aerobee engine after the RD-101 engine, and then the last stage will be the decoupler and spin motors.
 
 ![](https://i.imgur.com/h8EL8fA.png)
 
@@ -101,7 +101,7 @@ No ullage issues and a perfect path to space!
 
 Open up MechJeb's Ascent Stats to watch your downrange distance. If all went well, your spacecraft should have exceeded 1,000km in altitude and almost 3,500km in downrange distance! This is more than enough to complete the contract. The spacecraft burns up in the atmosphere, but that's okay; it was never meant to survive.
 
-You may have noticed your spacecraft oscillating slightly during the unguided phase, with the oscillation getting worse as the engine burned. This is inevitable, due to the variance in SRB's, but as long as it isn't too extreme, all will go well, which it did here!
+You may have noticed your spacecraft oscillating slightly during the unguided phase, with the oscillation getting worse as the engine burned. This is inevitable, due to the variance in SRB's, but as long as it isn't too extreme everything will be fine.
 
 ## 6: Completing The Contract
 
