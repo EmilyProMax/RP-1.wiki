@@ -40,7 +40,7 @@ However, we also need to strip the rocket of unnecessary equipment such as parac
 
 ## 3: Creating The Lower Stage
 
-We'll come back to the upper stage later, but for now, we need to design the lower stage. While I did say we are effectively stacking an Aerobee onto a V-2, we need to convert it into the form of a lower stage. If we look at our old V-2, the whole upper nose was an avionic. This is quite inefficient for space, and from now on, avionics will likely be placed at the widest part so that they add the minimum height. Grab two conventional tanks and an avionic, placing them under the decoupler in the order of tank, avionic, then another tank.
+We'll come back to the upper stage later, but for now, we need to design the lower stage. While I did say we are effectively stacking an Aerobee onto a V-2, we need to convert it into the form of a lower stage. If we look at our old V-2, the whole upper nose were avionics. This is quite inefficient for space, and from now on, avionics will likely be placed at the widest part so that they add the minimum height. Grab two conventional tanks and a procedural avionics part, placing them under the decoupler in the order of tank, avionics, then another tank.
 
 ![](https://i.imgur.com/TSYPdXr.png)
 
