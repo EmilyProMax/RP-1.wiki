@@ -22,7 +22,7 @@ First let's take a look at what the contract requires. After all, you can't desi
 
 ![](https://i.imgur.com/7A87Hys.png)
 
-Luckily, the requirements aren't too complex. It's mostly the same as previous downrange contracts, requiring full control for the first 50 seconds. The only exception is that we now have to travel a whopping 3,000 kilometers downrange, which is much more than any rocket we have designed thus far can achieve. This will require some unique designs and better technology, so let's get to it!
+Luckily, the requirements aren't too complex. It's mostly the same as previous downrange contracts, requiring full control for the first 50 seconds. The only exception is that we now have to travel a whopping 3,000 kilometers downrange, which is much more than any rocket we have designed thus far can achieve. To achieve the stated 6,000 m/s requirement, we will need some unique designs and better technology, so let's get to it!
 
 However, before we start building, we need to grab one more tech node; Early Rocketry. This node unlocks both the AJ10-27 config on the Aerobee engine, as well as the RD-101 config of the RD-100 engine. You may have more engine choices depending on what speculation level you chose, but this is assuming you chose "Operational," the lowest spec level. The following picture is an example of what your tech tree could possibly look like by now, but if you're behind, it's okay, as long as you have the required tech.
 
@@ -76,7 +76,7 @@ Now we need a way to actually get the stage spinning. Luckily, RP-1 has specific
 
 ![](https://i.imgur.com/3HuE9XJ.png)
 
-And we're done! Let's run a sim.
+And we're done! Checking our DeltaV stats, we have about 6,300 m/s of DeltaV, which, in theory,  should be just enough to complete the contract. Forget theory though; let's run a sim!
 
 ## 5: Running A Sim
 
