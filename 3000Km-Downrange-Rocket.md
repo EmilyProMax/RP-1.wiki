@@ -84,7 +84,7 @@ Before running a sim, we need to make sure our staging is correct. Since the RD-
 
 ![](https://i.imgur.com/h8EL8fA.png)
 
-We're all good to go! Let's simulate. We will keep using MechJeb Ascent Guidance, but there will be a little more complexity this time around. Since I'm using the [dev build of MechJeb](https://github.com/MuMech/MechJeb2?tab=readme-ov-file#development-version-of-mechjeb), the GUI looks a bit different, so don't worry if your screen looks a little different. All the important stuff is still in the same place. We can keep using the same ascent path as we used on our other downrange rockets. However, under the settings, make sure "Support Hotstaging" under Autostaging is checked. A lead time of 1 second is good balance between providing ullage and not burning up the tank, so set it to that (lead time refers to how much burn time the first stage has remaining before lighting the second stage, similar to drop solids early).
+We're all good to go! Let's simulate. We will keep using MechJeb Ascent Guidance, but there will be a little more complexity this time around. Since I'm using the [dev build of MechJeb](https://github.com/MuMech/MechJeb2?tab=readme-ov-file#development-version-of-mechjeb), the GUI looks a bit different, so don't worry if your screen looks a little different. All the important stuff is still in the same place. We can keep using the same ascent path as we used on our other downrange rockets. However, under the settings, make sure "Support Hotstaging" under Autostaging is checked. A lead time of 1 second is a good balance between providing ullage and not burning up the tank, so set it to that (lead time refers to how much burn time the first stage has remaining before lighting the second stage, similar to drop solids early).
 
 ![](https://i.imgur.com/k67ItSI.png)
 
@@ -108,7 +108,7 @@ You may have noticed your spacecraft oscillating slightly during the unguided ph
 
 ## 6: Completing The Contract
 
-All that's left now is to actually build the rocket! Since our new engine burns a new fuel, Ethanol90, as well as exceeding our pad weight limit of 15 tons, we'll need to modify our LC. The modification could range in time needed depending on how you modified your LC before now, but it shouldn't take more than a month to complete; mine took 20 days.
+All that's left now is to actually build the rocket! Since our new engine burns a new fuel, Ethanol90, as well as exceeding our pad weight limit of 15 tons, we'll need to modify our LC. The modification could take some time depending on how you modified your LC before now, but it shouldn't take more than a month to complete; mine took 20 days.
 
 ![](https://i.imgur.com/wnb1cdH.png)
 
