@@ -20,3 +20,5 @@ There's a lot of information here, so it has been split into chapters. Take your
 * 4: [**Building A Downrange Rocket**](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket) - This chapter covers how to build a guided downrange rocket and fly it with mechjeb.
 
 * 5: [**Upgrading Sounding Rockets**](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) - This chapter covers how to upgrade your existing sounding rockets with better technology to complete more difficult contracts.
+
+* 6: [**3000Km Downrange Milestone**](https://github.com/KSP-RO/RP-1/wiki/3000Km-Downrange-Milestone) - This chapter covers how to build a rocket to  complete the 3,000km Downrange Milestone, a program's first foray into proper orbital flight.
