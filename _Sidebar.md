@@ -21,6 +21,7 @@
   * __[Managing A Space Program](https://github.com/KSP-RO/RP-1/wiki/Managing-A-Space-Program)__
   * __[Building A Downrange Rocket](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)__
   * __[Upgrading Sounding Rockets](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets)__
+  * __[3000Km Downrange Milestone](https://github.com/KSP-RO/RP-1/wiki/3000Km-Downrange-Milestone)__
 * __[Using Different LC's at the Cape](https://github.com/KSP-RO/RP-1/wiki/Using-Different-LCs-at-the-Cape)__
 * __[FAQs](New-FAQs)__
 * __[A Primer on Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You)__
