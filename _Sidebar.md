@@ -42,7 +42,7 @@
 * [What is Tooling?](What-is-tooling%3F)
 
 ### Additional Articles & Links
-* ↱ __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__
+* ↱ __[RealAntennas Wiki](https://github.com/KSP-RO/RealAntennas/wiki)__
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
 * [Principia Videos](https://github.com/KSP-RO/RP-1/wiki/Principia-Video-Guides)
