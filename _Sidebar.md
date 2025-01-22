@@ -43,6 +43,7 @@
 
 ### Additional Articles & Links
 * ↱ __[RealAntennas Wiki](https://github.com/KSP-RO/RealAntennas/wiki)__
+  * [Antenna Planning Guide](https://github.com/KSP-RO/RealAntennas/wiki/Antenna-Planning-Guide)
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
 * [Principia Videos](https://github.com/KSP-RO/RP-1/wiki/Principia-Video-Guides)
@@ -53,7 +54,7 @@
 ### Contribution and Development Notes
 * [Part Browser](./Parts-Browser:-How-to-edit-part-configurations-for-RP1)
 * [Submitting PRs 101](./How-to:-submit-a-PR-to-a-KSP-RO-project-101)
-* [Which Mods Have RP0 Configurations?](Which-mods-have-RP0-Configurations%3F)
+* [Which Mods Have RP-1 Configurations?](Which-mods-have-RP1-Configurations%3F)
 * [Entry Cost Modifiers](Entry-Cost-Modifiers)
 * [Procedural Avionics](Procedural-Avionics)
 * ↱ [Spacecraft/Rocket Reference Material](https://drive.google.com/drive/folders/12aZ-omlRPEE_42HyiF2TJJ_8-sLAIKYs)
