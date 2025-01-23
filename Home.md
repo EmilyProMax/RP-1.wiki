@@ -15,4 +15,6 @@ _Note: Don't skim-read our guides unless you want to miss important details. The
 
 ![RP1](https://github.com/KSP-RO/RP-1/blob/master/Source/RP-1%20Logo.png?v=4&s=50)
 
+(In case you're curious, Deraney = NathanKell, Fenwick = PJF)
+
 ![Conquer space soon](https://i.imgur.com/pIMG7sb.png)
