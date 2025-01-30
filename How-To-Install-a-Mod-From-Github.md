@@ -21,7 +21,7 @@ Note: Some mods may need you to build the mod from the source code instead of ju
 
 ![](https://img001.prntscr.com/file/img001/NOdyooASTGKw-1ZWvS_uNg.png)
 
-### 2. Press the green "Clone or Download" button and choose the the zip option.
+### 2. Press the green "Code" button and choose the the zip option.
 
 ![](https://img001.prntscr.com/file/img001/s-WpDM8YQQiQ_PuHWX1cmQ.png)
 
