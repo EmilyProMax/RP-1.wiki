@@ -1,16 +1,29 @@
 Don't know how to install a mod from Github? Have no clue what folder belongs where? Never fear, here's a guide.
 
-There are two main ways to install a KSP mod off Github. We'll go over both of them: 1) downloading a branch and extracting the /GameData contents and 2) installing from a packaged release.
+There are two main ways to install a KSP mod off Github. We'll go over both of them: 1) installing from a packaged release and 2) downloading a branch and extracting the /GameData contents.
 
-## Grabbing a branch (the common way to install)
+## Downloading a release (the recommended way to install)
+
+### 1. On the release page (looks like this) there will be one or more zipped folders. Click it to download.
+
+_Note: for future reference, to navigate to the releases page from the main github repository page, click [the releases button](https://i.imgur.com/yiMHDFp.png)._
+
+![](https://img001.prntscr.com/file/img001/45IHGqnSQB6q6HquC8y70w.png)
+
+### 2. Extract it into GameData.
+
+The contents of the .zip will vary, but generally there will be a /GameData subfolder you will copy over into your KSP GameData like the normal method.
+
+## Grabbing a branch's source code (the less common way to install)
+Note: Some mods may need you to build the mod from the source code instead of just copying the GameData into your save folder. This is a complicated process, so using Releases is more recommended.
 
 ### 1. Choose the branch you want (you will generally want master).
 
-![](https://i.imgur.com/55c56l6.png)
+![](https://img001.prntscr.com/file/img001/NOdyooASTGKw-1ZWvS_uNg.png)
 
 ### 2. Press the green "Clone or Download" button and choose the the zip option.
 
-![](https://i.imgur.com/D5ijn6q.png)
+![](https://img001.prntscr.com/file/img001/s-WpDM8YQQiQ_PuHWX1cmQ.png)
 
 ### 3. In the downloaded zip, navigate to the GameData folder.
 
@@ -21,19 +34,7 @@ If you are updating or replacing a mod, you will likely need to delete the preex
 
 _Note: this isn't always the case, occasionally mods will just need to update a single file in an existing folder (ROTanks does this to /GameData/RealFuels/Plugins/RealFuels.dll), and thus will only contain that file in the packaged folder. In this case, removing the existing folder will break your install. Best practice is to always check that the contents of both folders looks reasonably similar before replacing the old one._
 
-![](https://i.imgur.com/gHEE0Ir.png)
-
-## Downloading a release (the less-common way to install)
-
-### 1. On the release page (looks like this) there will be one or more zipped folders. Click it to download.
-
-_Note: for future reference, to navigate to the releases page from the main github repository page, click [the releases button](https://i.imgur.com/yiMHDFp.png)._
-
-![](https://i.imgur.com/vR3R0GN.png)
-KRASH is the example because I can't be bothered to replace the image, but there is no longer any reason to install KRASH. KCT simulations (built into RP-1) are less buggy and more convenient.
-### 2. Extract it into GameData.
-
-The contents of the .zip will vary, but generally there will be a /GameData subfolder you will copy over into your KSP GameData like the normal method. 
+![](https://i.imgur.com/gHEE0Ir.png) 
 
 _Note: as for all things github, when in doubt, consult the mod wiki or repository readme (hopefully the mod author wrote one!) To find the readme, it will be in the downloaded branch/release folder as /README.md or displayed on in pretty markup on the main repository page when you scroll down._
 
