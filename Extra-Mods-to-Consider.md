@@ -51,7 +51,7 @@ _Note: this mod list is intended as a menu, not a bucket list. Trying to install
 ## §4: Other High-Quality Parts Mods
 
 ### Rocket Parts
-Although ROEngines will provide most of the engines you could ever want for your RP-1 career, here are a few mods that offer new options.
+Although ROEngines will provide most of the engines you could ever want for your RP-1 career, here are a few mods that offer new options. Do note that almost all of these are only relevant in the mid-to late game (post 1970), so if you're playing RP-1 rather than RO, it may make sense to wait to install these.
 * [Cryo Engines](https://forum.kerbalspaceprogram.com/index.php?/topic/106089-112x-cryogenic-engines-liquid-hydrogen-and-methane-rockets-jan-22-2022/) - This mod pack includes many current and near future methalox and hydrolox engines, such as Vulcain 2, LE-9, RL-60, STBE-3, Raptor, and Avio M10.
 * [Kerbal Atomics](https://forum.kerbalspaceprogram.com/index.php?/topic/130503-112x-kerbal-atomics-fancy-nuclear-engines-january-22%C2%A02022/) - Although not fully configured, this mod pack provides some more exotic NTR options, such as liquid-core NTRs and the Low-Pressure NTR.
 * [Kerwis Chinese Aerospace Pack](https://forum.kerbalspaceprogram.com/topic/205073-18x-112x-kerwis-chinese-aerospace-pack-relastic-chinese-spacecraft-and-launch-vehicles-v111wip/) - A small but very high quality modpack containing engines for the Long March series of rockets.
