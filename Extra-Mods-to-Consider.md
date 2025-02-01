@@ -7,7 +7,7 @@ _**The base installation includes everything you need to play RP-1, so please tr
 **NOTES**:
 * Some of these mods may already be in your install if you used the Express Install and followed its recommendations, please don't try to download a mod twice!
 * Unless otherwise mentioned, ***install all mods through CKAN***. This will ensure you have the most up-to-date version possible, and that all dependencies are correctly installed.
-* Some of these mods cannot be installed by CKAN. If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
+  * Some of these mods cannot be installed by CKAN. If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
 
 ### Table of Contents
 
