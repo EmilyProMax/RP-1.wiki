@@ -4,9 +4,10 @@ This guide skips all mods that are installed by default when you [install RO/RP-
 
 _**The base installation includes everything you need to play RP-1, so please try a career or two using just those mods before branching out (unless you are already familiar with Principia, in which case grab Principia alone as an additional mod).**_
 
-**NOTE**: Unless otherwise mentioned, ***install all mods through CKAN***. This will ensure you have the most up-to-date version possible, and that all dependencies are correctly installed.
-
-**NOTE**: Some of these mods cannot be installed by CKAN. If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
+**NOTES**:
+* Some of these mods may already be in your install if you used the Express Install and followed its recommendations, please don't try to download a mod twice!
+* Unless otherwise mentioned, ***install all mods through CKAN***. This will ensure you have the most up-to-date version possible, and that all dependencies are correctly installed.
+* Some of these mods cannot be installed by CKAN. If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
 
 ### Table of Contents
 
@@ -39,6 +40,7 @@ _Note: this mod list is intended as a menu, not a bucket list. Trying to install
 * [Test Lite](https://forum.kerbalspaceprogram.com/index.php?/topic/182244-*) - **Not recommended in RP-1 due to balance reasons, but still compatible**. A lightweight **replacement** to the Test Flight mod (<u>must uninstall Test Flight if using Test Lite</u>), best known for its Deterministic Mode that removes the random chance of engines failing and replaces it with them immediately failing at rated burn time plus 5 seconds. Useful if you are frustrated with Test Flight's randomness.
 
 ## §3: Pretty Graphics & Sound Mods
+* CanaveralPads - This mod adds many historical and modern real life launch sites for areas around Cape Canaveral. Also included with the High Graphics Express Install.
 * [Chatterer](https://forum.kerbalspaceprogram.com/topic/83290-112x-chatterer-v0999-keep-talking-20-mar-2020/)/[Chatterer Extended](https://forum.kerbalspaceprogram.com/topic/160545-142-chatterer-extended-more-kerbalized-chatter-for-chatterer-v06/) - Adds realistic beeps and SSTV ambiance noise to your missions, along with nonsensical chatter if you have Kerbals on board.
 * [Custom Parachute Message](https://forum.kerbalspaceprogram.com/topic/200770-112x-custom-parachute-message-encode-message-to-your-parachute-just-like-perseverance-v101/) - Adds the [Perseverance](https://en.wikipedia.org/wiki/Mars_2020) parachute shader to all RealChute parts (except for the Stack Chute) and allows you to customize the parachute with text, coordinates, and colors.
 * [Deferred](https://github.com/LGhassen/Deferred) - This mod adds deferred rendering support to KSP. Deferred rendering decouples geometry rendering from lighting, allowing for more modern lighting techniques to be used, and better lighting performance with many light sources. These updates allow for much more realistic metallic textures, ambient occlusion, and native planetshine.
@@ -80,9 +82,10 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 
 ## §5: Quality-of-Life Mods
 * [Docking Port Alignment Indicator](https://forum.kerbalspaceprogram.com/index.php?/topic/40423-181-docking-port-alignment-indicator-version-685-updated-121419/) - Adds a camera that gives the relative velocity (forward/back and side-to-side) and angle to a target docking port, making it much easier to dock.
+* [Editor Extensions Redux](https://forum.kerbalspaceprogram.com/index.php?/topic/127378-112x-editor-extensions-redux-released-with-selectroot-merge-stripsymmetry-nooffsetlimits/#comment-2314915) - Gives more symmetry options, finer part angle control, and other VAB/SPH quality of life features.
 * [Historian Expanded](https://forum.kerbalspaceprogram.com/index.php?/topic/138848-181-historian-expanded/) - Adds an informative and RO-integrated HUD/infobar to your screenshots. Highly configurable.
 * [HyperEdit](https://forum.kerbalspaceprogram.com/index.php?/topic/34785-112-hyperedit-v158-july-10-2018-cheat-teleporter-orbitplanet-editor-more/) - Same as stock, good for testing, debugging, and saving yourself from the occasional Kraken attack. (may not be up to date to 1.12)
-* [Stock Alarm Clock Disabler](https://forum.kerbalspaceprogram.com/topic/219015-112x-stock-alarm-clock-disabler/) does what the name suggests. A good option if you prefer KAC. 
+* [Kerbal Alarm Clock](https://forum.kerbalspaceprogram.com/index.php?/topic/22809-112x-kerbal-alarm-clock-v31300-april-10/) - Integrates with KCT and several RP-1 features to stop warp on alarms. Almost required for deep-space missions. It may help to download [Stock Alarm Clock Disabler](https://forum.kerbalspaceprogram.com/topic/219015-112x-stock-alarm-clock-disabler/) as well to remove clutter.
 * Kerbal Engineer Redux - As of the 1.1.9.5 release, KER is now compatible with RP-1. This mod is similar to MechJeb, but it has smaller UIs that can display useful information, It may slightly misreport delta-V. (needs to be confirmed)
 * [Kerbal Wind](https://forum.kerbalspaceprogram.com/topic/195587-1123-kerbal-wind-continued/) - Simulates wind and turbulence, especially useful for realism when flying planes.
 * [Kronal Vessel Viewer Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/190989-18x-19x-kronal-vessel-viewer-kvv-011-a-mod-of-a-different-color-02020-mar-14/) - Generates crisp orthorhombic projected images of your rockets. You might have to fiddle with your DirectX settings to get it working right. (works in 1.12)
