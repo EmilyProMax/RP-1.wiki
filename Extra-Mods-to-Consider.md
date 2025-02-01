@@ -1,13 +1,11 @@
-Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
-
-This guide skips all mods that are installed by default when you [install RO/RP-1](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.5). If you have not installed RO/RP-1 using that guide, please do so first before returning here.
+This guide skips most mods that are installed by default when you [install RO/RP-1](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.5). If you have not installed RO/RP-1 using that guide, please do so first before returning here.
 
 _**The base installation includes everything you need to play RP-1, so please try a career or two using just those mods before branching out (unless you are already familiar with Principia, in which case grab Principia alone as an additional mod).**_
 
 **NOTES**:
-* Some of these mods may already be in your install if you used the Express Install and followed its recommendations, please don't try to download a mod twice!
+* Some of these mods may already be in your install if you used the Express Install and downloaded its recommended mods, please don't try to download a mod twice!
 * Unless otherwise mentioned, ***install all mods through CKAN***. This will ensure you have the most up-to-date version possible, and that all dependencies are correctly installed.
-  * Some of these mods cannot be installed by CKAN. If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)!
+  * Some of these mods cannot be installed by CKAN. If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)! Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
 
 ### Table of Contents
 
