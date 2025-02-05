@@ -29,6 +29,7 @@
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
 * [New Player Advice](new-player-advice)
 * [Youtube Career Tutorials](Youtube-Series)
+* [Commercial Satellite Contracts with Skopos (Σκοπός)](https://github.com/mockingbirdnest/Skopos/wiki/Telecommunications)
 
 ### Learning More
 * __[Conversion Guide for Programs and Launch Complexes](https://github.com/KSP-RO/RP-1/wiki/Launch-Complexes-and-Programs-Conversion-Guide)__
