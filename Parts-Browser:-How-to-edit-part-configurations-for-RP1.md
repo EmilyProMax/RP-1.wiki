@@ -20,7 +20,8 @@ The full source code for the part browser can be found in the various `.py` file
 
 The parts table displays a list of all the parts that have RP-1 configurations. At the bottom you can move through the pages and change the number of items per page. *Note that selecting a high number of items per page will make the page slow to a crawl.* In the header row of the table, the parts can be filtered by a number of different categories. These will allow you to find the parts you wish to change, and then you can then edit the configurations using the "edit" button in the far right column. Additionally, if you are making completely new configs (eg. for a new mod), you can add a new part using the button at the top.
 
-![add part](https://media.discordapp.net/attachments/329685702247841792/528943592979562506/unknown.png)
+![add part](https://github.com/user-attachments/assets/3eff072d-e707-4aa7-b20a-ff699883e440)
+
 
 This table lists the various fields and what they do.
 |Category       |Description|
