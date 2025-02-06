@@ -29,7 +29,7 @@
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
 * [New Player Advice](new-player-advice)
 * [Youtube Career Tutorials](Youtube-Series)
-* [Commercial Satellite Contracts with Skopos (Σκοπός)](https://github.com/mockingbirdnest/Skopos/wiki/Telecommunications)
+* ↱ [Commercial Satellite Contracts with Skopos (Σκοπός)](https://github.com/mockingbirdnest/Skopos/wiki/Telecommunications)
 
 ### Learning More
 * __[Conversion Guide for Programs and Launch Complexes](https://github.com/KSP-RO/RP-1/wiki/Launch-Complexes-and-Programs-Conversion-Guide)__
@@ -44,8 +44,8 @@
 
 ### Additional Articles & Links
 * ↱ __[RealAntennas Wiki](https://github.com/KSP-RO/RealAntennas/wiki)__
-  * [Antenna Planning Guide](https://github.com/KSP-RO/RealAntennas/wiki/Antenna-Planning-Guide)
-  * [Antenna Debug Guide](https://github.com/KSP-RO/RealAntennas/wiki/Antenna-Debug-Guide)
+  * ↱ [Antenna Planning Guide](https://github.com/KSP-RO/RealAntennas/wiki/Antenna-Planning-Guide)
+  * ↱ [Antenna Debug Guide](https://github.com/KSP-RO/RealAntennas/wiki/Antenna-Debug-Guide)
 * ↱ [ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)
 * ↱ [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)
 * [Principia Videos](https://github.com/KSP-RO/RP-1/wiki/Principia-Video-Guides)
