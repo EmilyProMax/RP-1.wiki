@@ -18,7 +18,7 @@
 4. Press green "Apply" button to switch to the Changeset tab.
 5. Click Apply again to confirm.
 6. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Continue.
-7. You will be presented with the message "Ferram Aerospace Research Continued requires TweakScale-Redist, which can be provided by multiple mods". Select TweakScale Rescaled Redistributable.
+7. You will be presented with the message "Ferram Aerospace Research Continued requires TweakScale-Redist, which can be provided by multiple mods. Which TweakScale-Redist provider would you like to install?". Select TweakScale Rescaled Redistributable.
 
 <img align="right" width="400" src="https://github.com/user-attachments/assets/847f50cd-3ab0-47d8-88bd-adfe908d1e31">
 
