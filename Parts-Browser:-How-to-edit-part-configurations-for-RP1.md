@@ -7,7 +7,8 @@ The part browser has been recently packaged into an executable by mattwrobel. Yo
 
 This is what it should look like:
  
-![In browser (chrome)](https://cdn.discordapp.com/attachments/329685702247841792/528956010375675914/unknown.png)
+![In browser (chrome)](https://github.com/user-attachments/assets/35a84826-7ede-4aa9-b401-ee7c1678223f)
+
 
 If you can't use the .exe, or want to edit the source code for the part browser itself (not configs!), you can read [this section](#alternative-setup).
 
@@ -54,7 +55,8 @@ If there are no similar parts, you don't need to worry about Identical Part IDs,
 
 Once you've made your changes, you will see a list appear at the bottom of the page with the queue of changed items.
 
-![que up an entry](https://cdn.discordapp.com/attachments/329685702247841792/528958601981591553/unknown.png)
+![que up an entry](https://github.com/user-attachments/assets/7786f42c-e949-4d1e-8836-8c0ac3e6e53a)
+
 
 To make the changes "permanent", you'll need to click "Commit Changes to JSON Files". This will edit the JSON files in `RP-0/Source/Tech Tree/Parts Browser/data` so that when you load the data from the JSON files next time, the changes will persist. Finally, you need to click "Generate Configs" in the top left. This edits four .cfg files in `RP-0/GameData/Tree` (`TREE-Parts.cfg`, `TREE-Engines.cfg`, `ECM-Parts.cfg`, and `ECM-Engines.cfg`) that will actually apply the changes in game. Once you've tested everything and are ready to submit your changes for review, make a fork of the RP-1 repository and then create a pull request.
 
