@@ -34,6 +34,7 @@ _Note: this mod list is intended as a menu, not a bucket list. Trying to install
   * Because Principia is written in C++, not in C#, you can't install it like other GitHub mods. Click the link, scroll down to the readme, and follow the download instructions.
 
 ## §2: Major Gameplay Additions
+* [Actual Sites: Airports](https://forum.kerbalspaceprogram.com/topic/193362-actual-sites-airports-600-real-runways-for-rss-101-runway-ground-level-hotfix/) - This mod adds 600 runways across the entirety of Earth. Due to them lacking a KSC, they are lacking in some RP-1 features compared to the actual KSC Runway, however they are far better to land at than the ground when in a pinch.
 * [kOS](https://forum.kerbalspaceprogram.com/index.php?/topic/165628-ksp-112x-kos-v1400-kos-scriptable-autopilot-system/) - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 * [Test Lite](https://forum.kerbalspaceprogram.com/index.php?/topic/182244-*) - **Not recommended in RP-1 due to balance reasons, but still compatible**. A lightweight **replacement** to the Test Flight mod (<u>must uninstall Test Flight if using Test Lite</u>), best known for its Deterministic Mode that removes the random chance of engines failing and replaces it with them immediately failing at rated burn time plus 5 seconds. Useful if you are frustrated with Test Flight's randomness.
 
