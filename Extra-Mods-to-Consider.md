@@ -24,6 +24,11 @@ _**The base installation includes everything you need to play RP-1, so please tr
 
 **6. [The Blacklist: Mods to Avoid](#6-the-blacklist-mods-to-avoid)**
 
+**7. [Unlisted Mods](#7-unlisted-mods)**
+
+* [RO](#RO)
+* [RP-1](#RP-1)
+
 _Note: this mod list is intended as a menu, not a bucket list. Trying to install everything at the same time will likely cause a mess._
 
 
@@ -114,3 +119,20 @@ The following is a list of mods, which, despite being commonly recommended for u
 * Rocket Sound Enhancement - Not configured for RO, and will fight with ROWaterfall resulting in MM errors.
 * Engine Lighting Relit - Not configured for RO, and spams the log with error messages.
 * Deadly Reentry - Not needed and may break game physics.
+
+## §7: Unlisted Mods
+These folders and files contain the configs for nearly every mod that has compatible configs with RO and/or RP-1. These lists should only be used when you want to check if a mod you are considering has (some) compatibility, not as a list for adding new mods to your save, as many of these mods only have a few parts configured.
+
+### RO
+
+Note: Just because a mod has configurations with RO, it does not mean it has configurations with RP-1.
+
+[RO Dependent Mods](https://github.com/KSP-RO/RealismOverhaul/tree/master/GameData/RealismOverhaul/RO_DependentMods)
+
+[RO Recommended Mods](https://github.com/KSP-RO/RealismOverhaul/tree/master/GameData/RealismOverhaul/RO_RecommendedMods)
+
+[RO Suggested Mods](https://github.com/KSP-RO/RealismOverhaul/tree/master/GameData/RealismOverhaul/RO_SuggestedMods)
+
+### RP-1
+
+[Tech Tree Part Browser Data](https://github.com/KSP-RO/RP-1/tree/master/Source/Tech%20Tree/Parts%20Browser/data)
