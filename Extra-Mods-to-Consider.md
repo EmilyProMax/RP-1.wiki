@@ -3,7 +3,7 @@ This guide skips most mods that are installed by default when you [install RO/RP
 _**The base installation includes everything you need to play RP-1, so please try a career or two using just those mods before branching out (unless you are already familiar with Principia, in which case grab Principia alone as an additional mod).**_
 
 **NOTES**:
-* Some of these mods may already be in your install if you used the Express Install and downloaded its recommended mods, please don't try to download a mod twice!
+* Some of these mods may already be in your install if you used the Express Install and downloaded its required/recommended mods, please don't try to download a mod twice!
 * Unless otherwise mentioned, ***install all mods through CKAN***. This will ensure you have the most up-to-date version possible, and that all dependencies are correctly installed.
   * Some of these mods cannot be installed by CKAN. If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)! Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
 
@@ -62,7 +62,7 @@ Although ROEngines will provide most of the engines you could ever want for your
 * [Kerwis Chinese Aerospace Pack](https://forum.kerbalspaceprogram.com/topic/205073-18x-112x-kerwis-chinese-aerospace-pack-relastic-chinese-spacecraft-and-launch-vehicles-v111wip/) - A small but very high quality modpack containing engines for the Long March series of rockets.
 * [Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - Although not fully configured, this mod pack provides many modern booster engines, such as the RD-701/704, AR-1, RS-84, and STBE-1, and TR-107.
 * [Near Future Launch Propulsion](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - This mod pack contains a wide variety of ion engines.
-* [Restock+](https://forum.kerbalspaceprogram.com/index.php?/topic/182679-161-restock-revamping-ksps-art/) - This mod contains many engines that are configured with RO and RP-1.
+* [Restock+](https://forum.kerbalspaceprogram.com/index.php?/topic/182679-161-restock-revamping-ksps-art/) - This mod contains many engines that are configured with RO and RP-1. Also included with the Express Install.
 * [ROEngines Extended](https://github.com/Capkirk123/ROEngines-Extended) - A quick and dirty mod that clones existing ROEngines parts to create some more obscure engines, including the AR-22, RD-263, RL-200, RS-44, and RS-76.
 * [Rocket Motor Menagerie](https://forum.kerbalspaceprogram.com/topic/202266-112x-rocket-motor-menagerie-v110-stockalike-engine-pack/) - This mod contains a decent amount of RS-25 variants and other similar FRSC (fuel-rich staged combustion) engines.
 * [Stockish Project Orion](https://forum.kerbalspaceprogram.com/topic/192855-18x-111x-stockish-project-orion-v182-update-12292020/), *Requires Manual Install* - Ol' Boom Boom. Adds parts for the USAF Orion and a Medusa drive.
