@@ -78,9 +78,9 @@ RP-1 supports KSP 1.12.3/1.12.5 (if you can't downgrade to 1.12.3), and if you a
 Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link.
 
 ### My reflective parts seem dark and glitched. Is TexturesUnlimited broken?
-If your TU/ROTanks parts look like [this](https://cdn.discordapp.com/attachments/331813459417235457/630909455327821834/unknown.png), then you'll need to go to the graphics options from the main menu and raise your render quality. Also make sure "reflection refresh mode" isn't set to "Off".
+If your TU/ROTanks parts look like [this](https://imgur.com/a/wbVoZkV), then you'll need to go to the graphics options from the main menu and raise your render quality. Also make sure "reflection refresh mode" isn't set to "Off".
 
-### I just launched the game and the KSC is all [jittery and weird](https://media.discordapp.net/attachments/319857228905447436/648646186491838464/screenshot0.png). How do I fix this?
+### I just launched the game and the KSC is all [jittery and weird](https://imgur.com/a/jhOYO2W). How do I fix this?
 It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two scene changes will fix it, so just pop into the tracking station twice (might need to use the sidebar on the bottom left because it's probably hard to click on the messed up buildings).
 
 ### I can't enter any buildings, even with the sidebar buttons.
@@ -131,7 +131,7 @@ Use a launch clamp. It'll keep your charge fresh until launch, and it'll keep yo
 Electric Charge (EC), can be added to Service Module (SM) tanks.  Procedural Avionics cores have SM tanks built into them as long as your Avionics Utilization (the amount of the part taken up by avionics) is below 100%. The avionics configuration menu will let you add EC to a procedural avionics part.
 
 ### Why can I select every tank type?
-To help you plan ahead, you can now select tank types you haven't unlocked. You cannot build with them though. If you open the tank selection UI, it'll only show you the ones you have unlocked. The KCT window in the VAB will also tell you if your design has a locked part.
+To help you plan ahead, you can select tank types you haven't unlocked. You cannot build with them though. If you open the tank selection UI, it'll only show you the ones you have unlocked. The KCT window in the VAB will also tell you if your design has a locked part.
 
 ## §3: Building Sounding Rockets
 ### Why is my tiny rocket so expensive and takes so long to build?
@@ -184,7 +184,7 @@ You need about 6000 m/s dV to complete this one. If you need help designing this
 Open the MechJeb menu in flight and turn on the Flight Recorder window or the Ascent Stats window. Unlike the Flight Recorder window, the Ascent Stats window has unlimited memory, so it won't stop recording your downrange distance after a time.
 
 ### Why is it so hard to get into orbit?
-![: I'd generalize this to "If you want to do something your rocket currently can't quite do, just decide which upper stage you can remove guidance from." ](https://media.discordapp.net/attachments/320197886614700033/697879194335707146/unknown.png)
+"If you want to do something your rocket currently can't quite do, just decide which upper stage you can remove guidance from." - [LittleRocketMan](https://discord.com/channels/319857228905447436/320197886614700033/697878298994147430)
 
 Orbit is hard, taking about 9.2-9.4 km/s of delta-v to reach, once you account for drag and gravity losses during ascent. One thing that can help a lot is better and lighter tanks. The tanks that you will be building will improve with your research of Materials Science. The earliest procedural tanks (conventional ) have a very poor mass ratio. Mass Ratio is essentially how heavy the rocket is without fuel, or the dry mass compared to the wet mass. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks as soon as you can to get more Delta-v from each stage. Upgrading your tank materials from `sep-steel` to `sep-al` and beyond will massively improve your dV. By the time you get to orbital rockets, you will probably want to move into integral tanks for even better performance. Take a look at the [tank types wiki page](https://github.com/KSP-RO/RP-0/wiki/Tank-Types) for more information.
 
