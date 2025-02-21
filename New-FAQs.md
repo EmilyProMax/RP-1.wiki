@@ -106,7 +106,7 @@ This is a [strange bug within FAR](https://github.com/dkavolis/Ferram-Aerospace-
 
 ## §2: First Questions
 ### Why is it so dark?
-Because it's night. You can warp a few hours ahead to the next morning.
+The game starts at 00:00, with all time based in the UTC timezone. This is usually nighttime at the KSC. You can warp a few hours ahead to the next morning by hitting the next sunrise button in the top-left.
 
 ### Wait, where are my parts?
 If you don't have parts in the VAB (but you can unlock them from the tech tree), then you probably installed FilterExtensions. It adds an option to "hide locked parts in the VAB" in the difficulty settings that is checked by default. Try to find and uncheck that and see if that works.
