@@ -238,7 +238,7 @@ KCT airlaunch does not guarantee you won't tear your pilots apart with poorly-de
 [Here's a brief video demonstrating using use of the KCT Airlaunch function.](https://drive.google.com/file/d/1lt91tA-r3y1QaWFr3AA1forCAv8h-tQn/view)
 
 ### Why can I recover to the SPH but not the VAB?
-You _can_ recover to the VAB... when you get 80s era Shuttle tech. That was the first time a vertically-stacked rocket was reflown, and the reason we limit rocket reuse until it was feasible. 
+You _can_ recover to the VAB... when you get Advanced Capsules Era Materials Science. That was the first time that a major part of a vertically-stacked rocket was reflown (the Gemini SC-2 capsule in 1966), and the reason we limit rocket reuse until it was feasible. 
 
 ## §6: Advanced Questions
 ### Why did I lose all my avionics control on my lunar probe?
