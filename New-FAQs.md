@@ -72,7 +72,7 @@ First: make sure you've read the installation guide _CAREFULLY_ and followed it 
 Also, don't assume that everything got installed right--sometimes CKAN rolls installation back without the user noticing. Most of the time, if you can't find a mod in your toolbar, it's because it's simply not installed. Check your GameData folder first.
 
 ### What versions of KSP are supported by RP-1? 
-RP-1 supports KSP 1.12.3/1.12.5 (if you can't downgrade to 1.12.3), and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.10.1 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
+RP-1 supports KSP 1.12.5 (and 1.12.3 if you can't upgrade to 1.12.5), and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.10.1 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
 
 ### How do I properly install a mod from GitHub? 
 Good question. On the sidebar, there's a whole article that will teach you how. [Here's](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github) the link.
@@ -84,13 +84,13 @@ If your TU/ROTanks parts look like [this](https://imgur.com/a/wbVoZkV), then you
 It's a bug that happens when opening a save at a KSC not at Cape Canaveral. Two scene changes will fix it, so just pop into the tracking station twice (might need to use the sidebar on the bottom left because it's probably hard to click on the messed up buildings).
 
 ### I can't enter any buildings, even with the sidebar buttons.
-Follow the [install guide](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.3). Remove SSTU, SSTU Tools, and any other SSTU-related mods from your game.
+Follow the [install guide](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5). Remove SSTU, SSTU Tools, and any other SSTU-related mods from your game.
 
 ### My rocket disappears, the world goes dark, and NaNs are everywhere when I try to launch a rocket. What mod is causing this?
-Follow the [install guide](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.3) to the letter.
+Follow the [install guide](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5) to the letter.
 
 ### Where are procedural solids?
-Gone. We don't use them any more.
+Gone. We don't use them any more. They are impossible to balance, sorry.
 
 ### I can't switch the KSC!
 Install KSC Switcher. If you already have, clear your input locks using F7.
