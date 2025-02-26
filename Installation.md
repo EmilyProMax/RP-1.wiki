@@ -8,7 +8,7 @@ _Note: All installation instructions use CKAN as a tool to assist in the install
 
 There is currently only an Express install guide specifically for KSP 1.12.5; RP-1 Express Install is a one-click install with the standard mods, while the Advanced Installation Guide (See the KSP 1.10 guide, it mostly still applies) is for those who want more control over their install of RP-1, or those who want to play RO without RP-1.
 
-**[KSP v1.12.5 (Latest RP-1) Express Installation Guide](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.5)**. This is basically always the best way to install RO and RP-1.
+**[KSP v1.12.5 (Latest RP-1) Express Installation Guide](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5)**. This is basically always the best way to install RO and RP-1.
 
  
 ### Deprecated Installation Guides
