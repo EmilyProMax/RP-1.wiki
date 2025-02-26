@@ -1,9 +1,9 @@
 ## §1: Preparing for Installation
 
 1. Move your existing KSP instance(s) to a directory separate from the one that KSP was installed in originally to prevent it from being uninstalled/changed by Steam/PD/Epic.
-2. Install a new copy of KSP 1.12.5 (1.12.4 and 1.12.3 are also fine). Do not try to install on top of your old modded KSP. To be absolutely sure, your GameData folder must only have the Squad folder. (and SquadExpansion if you have the DLC(s))
+2. Install a new copy of KSP 1.12.5 (1.12.4 and 1.12.3 are also fine). Do not try to install on top of your old modded KSP. To be absolutely sure, your GameData folder must only have the Squad folder. (and SquadExpansion if you have a DLC)
    * If you purchased KSP through Steam, update to KSP 1.12.5 if you haven't already, and then uninstall and reinstall KSP.
-   * If you purchased KSP through the Private Division/KSP Store, re-run `KSPInstallerx64-1.12.5.exe` to create a fresh copy.
+   * If you purchased KSP through the Private Division/KSP Store, get a new download from there.
    * If you purchased KSP through the Epic Games store, update to KSP 1.12.5 if you haven't already, and then uninstall and reinstall KSP.
 3. Move your new RO KSP instance to a separate directory from the one that KSP was installed in originally to prevent it from being uninstalled/changed by Steam/PD/Epic.
 4. [Download CKAN](https://github.com/KSP-CKAN/CKAN/releases/latest) and [point it at your new KSP 1.12.5 installation](https://github.com/KSP-CKAN/CKAN/wiki/User-guide#Adding-game-folders).
