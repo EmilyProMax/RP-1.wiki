@@ -45,6 +45,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [I hit the moon with 40 kg of probe and the contract didn't complete. Why?](#i-hit-the-moon-with-40-kg-of-probe-and-the-contract-didnt-complete-why)
    1. [What's the most efficient way to get into a Molniya or Tundra orbit?](
 #whats-the-most-efficient-way-to-get-into-a-molniya-or-tundra-orbit)
+   1. [I've run out of programs!](#ive-run-out-of-programs)
 
 **5. KCT Recovery and Editing**
    1. [How do I recover a plane so I can fly it again?](#how-do-i-recover-a-plane-so-i-can-fly-it-again)
@@ -211,6 +212,12 @@ Molniya and Tundra orbits are very similar. Both are designed to linger over the
 Launch into a low circular orbit (150 km) with the right inclination. Your [argument of periapsis](https://en.wikipedia.org/wiki/Argument_of_periapsis) means you'll want an apogee high above the north pole and a perigee near the south pole. Thus, when you're at the maximum southern latitude you will reach (that would be 63.4° S), burn to raise your apogee to either just above GTO height (37-38Mm) for Molniya (approximately 2,400m/sec) and slightly less than double of that for Tundra (67Mm, approximately 2,770m/sec). You're unlikely to have connection during this burn, so create the maneuver node in advance and ask MJ to execute it.
 
 After that burn, you'll want to raise your perigee until your orbital period is half a sidereal day (or a whole for Tundra). This should requires less than 200m/sec. A low-thrust motor/RCS makes this burn more accurate.  Congrats, you've got a Molniya (Tundra) orbit.
+
+### I've run out of programs!
+If you've really run out of programs to accept, then congratulations. You have outpaced RP-1 developers in your save, and progressed to the end of your programs list when most players will never even make it to a crewed lunar landing. There are a few ways that you can get some more programs to scratch your contract-completing itch: (do note that these programs may be unfinished/unbalanced)
+- Go into `GameData/RP-1/Programs/Programs.cfg` and replace all `disabled_RP0_PROGRAM` with `RP0_PROGRAM`
+- Check out the [Work-in-Progress Programs](https://github.com/KSP-RO/RP-1/pulls?q=is%3Apr+is%3Aopen+program)
+- Make your own programs and contracts! It doesn't require any real programming skills, you just need to make some configs. Start by taking a look at some examples for current [programs](https://github.com/KSP-RO/RP-1/blob/3be415ae90102baaf8a797c43fd488af3829edc8/GameData/RP-1/Programs/Programs.cfg#L100-L150) and [contracts](https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Contracts/Sounding%20Rockets/SoundingRocketFilm.cfg). Once you've got something decent put together, make a [draft pull request](https://github.com/KSP-RO/RP-1/pulls) for others to test out your program and offer feedback.
 
 ## §5: KCT Recovery and Editing
 ### How do I recover a plane so I can fly it again?
