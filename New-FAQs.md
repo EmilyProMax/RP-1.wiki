@@ -64,7 +64,8 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 **7. Using Other Mods**
    1. Kerbalism: [Why can't I transfer samples in uncrewed vehicles?](#kerbalism-why-cant-i-transfer-samples-in-uncrewed-vehicles)
    1. kOS: [Why do my scripts always kill the throttle?](#kos-why-do-my-scripts-always-kill-the-throttle)
-   1. RealAntennas: [Why does my electric charge goes down so fast?](#realantennas-why-does-my-electric-charge-goes-down-so-fast)
+   1. Real Antennas: [Why does my electric charge go down so fast?](#real-antennas-why-does-my-electric-charge-go-down-so-fast)
+   1. Waypoint Manager: [Why do I have so many waypoints on the sun?](#waypoint-manager-why-do-i-have-so-many-waypoints-on-the-sun)
 
 ## §1: Installation & Troubleshooting
 
@@ -272,7 +273,7 @@ After a script ends, it resets the throttle to whatever it was originally. If yo
 
 This is described in the comment at the bottom of [this example script](https://ksp-kos.github.io/KOS_DOC/tutorials/quickstart.html#step-3-make-the-script-actually-do-something) from the kOS wiki (which is also linked in our sidebar).
 
-### Real Antennas: Why does my electric charge goes down so fast?
+### Real Antennas: Why does my electric charge go down so fast?
 If you came from RemoteTech, you probably have CommNet still off. You must enable CommNet in the game settings, then save and load the save you've just created. Don't forget to read the RA wiki--it's linked on the sidebar.
 
 ### Waypoint Manager: Why do I have so many waypoints on the sun?
