@@ -216,7 +216,7 @@ After that burn, you'll want to raise your perigee until your orbital period is 
 ### I've run out of programs!
 If you've really run out of programs to accept, then congratulations. You have outpaced RP-1 developers in your save, and progressed to the end of your programs list when most players will never even make it to a crewed lunar landing. There are a few ways that you can get some more programs to scratch your contract-completing itch: (do note that these programs may be unfinished/unbalanced)
 - Check out the [Work-in-Progress Programs](https://github.com/KSP-RO/RP-1/pulls?q=is%3Apr+is%3Aopen+program).
-- Go into `GameData/RP-1/Programs/Programs.cfg` and replace all `disabled_RP0_PROGRAM` with `RP0_PROGRAM`. Then, go into `GameData\RP-1\Contracts\Z Disabled Contracts`, and replace all files ending with `.cfg.disabled` (or `.cfg.DISABLED`) to `.cfg`.
+- Go into `GameData/RP-1/Programs/Programs.cfg` and replace all `disabled_RP0_PROGRAM` with `RP0_PROGRAM`. Then, go into `GameData\RP-1\Contracts\Z Disabled Contracts`, and rename all files ending with `.cfg.disabled` (or `.cfg.DISABLED`) to end with `.cfg`.
 - Make your own programs and contracts! It doesn't require any real programming skills, you just need to make some configs. Start by taking a look at some examples for current [programs](https://github.com/KSP-RO/RP-1/blob/3be415ae90102baaf8a797c43fd488af3829edc8/GameData/RP-1/Programs/Programs.cfg#L100-L150) and [contracts](https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Contracts/Sounding%20Rockets/SoundingRocketFilm.cfg). Once you've got something decent put together, make a [draft pull request](https://github.com/KSP-RO/RP-1/pulls) for others to test out your program and offer feedback.
 
 ## §5: KCT Recovery and Editing
