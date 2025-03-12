@@ -58,7 +58,6 @@
 * [Submitting PRs 101](./How-to:-submit-a-PR-to-a-KSP-RO-project-101)
 * [Which Mods Have RP-1 Configurations?](Which-mods-have-RP1-Configurations%3F)
 * [Entry Cost Modifiers](Entry-Cost-Modifiers)
-* [Procedural Avionics](Procedural-Avionics)
 * ↱ [Spacecraft/Rocket Reference Material](https://drive.google.com/drive/folders/12aZ-omlRPEE_42HyiF2TJJ_8-sLAIKYs)
 * ↱ [How to Configure Real Plume](https://www.youtube.com/watch?v=sNJubaaMTTE&list=PLwyb5lABjgUOk8srj5kA5FrWU7Fpa72vC&index=2)
 * ↱ [KCT Wiki](https://github.com/magico13/KCT/wiki)
