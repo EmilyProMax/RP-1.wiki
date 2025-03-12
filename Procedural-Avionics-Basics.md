@@ -41,7 +41,7 @@ Near-Earth avionics is also available from the start of the game along with Scie
 
 Configuring this part is slightly more involved than the Science-Core, but still quite simple. While Science-Core has a fixed volume, cost, power usage and mass for a given tech level, in a Near-Earth Avionics part these will depend on how much mass the part is configured to control. This is defined by the controllable mass slider, and as you change the amount of controllable mass, you can see how much of the part volume is being used for avionics, its cost, mass and power usage. As you increase controllable mass, you can see that the part mass and power usage does not increase linearly, but rather in a quadratic way. This is important to define optimal designs, as we will discuss further below.
 
-*Fig. 4: Configuring Near-Earth Avionics*
+#### *Configuring Near-Earth Avionics*
 
 To control a (space)craft, you will need a total controllable mass of at least the craft's total mass. This is true for any stage you want to control, and it is not necessary for the avionics to be in a single part - you can have avionics in different stages. Note that avionics units do not stack. This means that to control a rocket of 20 tons, at least one avionics unit must have a controllable mass of 20+ tons. You can still have separate lower and upper stage avionics, they just don't combine their controllable masses. You can check whether a craft has enough avionics in the RP-1 UI in the VAB, but keep in mind that the number shown there is for the whole craft, and you want to check whether some upper stage has enough avionics you need to have it isolated to show its numbers in the UI. 
 
