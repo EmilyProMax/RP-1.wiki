@@ -1,3 +1,5 @@
+## Note: This article is fairly outdated and geared more towards developers. Please refer to https://github.com/KSP-RO/RP-1/wiki/Procedural-Avionics-Basics instead.
+
 Procedural Avionics is an addition to RP-0 which allows you to build custom avionics units, instead of relying on pre-build avionics (think Procedural Parts, except for avionics). In fact, Procedural Avionics was built on top of Procedural Parts, we just took the Procedural Battery that RP-0 had and added a scalable avionics unit inside of it.
 
 ### Tonnage
