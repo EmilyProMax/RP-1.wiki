@@ -277,6 +277,7 @@ This is described in the comment at the bottom of [this example script](https://
 If you came from RemoteTech, you probably have CommNet still off. You must enable CommNet in the game settings, then save and load the save you've just created. Don't forget to read the RA wiki--it's linked on the sidebar.
 
 ### Waypoint Manager: Why do I have so many waypoints on the sun?
-This is a [strange bug](https://github.com/linuxgurugamer/WaypointManager/issues/11) that is consistently present with waypoint manager and RSS. Luckily, it's pretty harmless, so you just need to close the "Sun" tab and you won't be bombarded by the waypoints. You won't need to put any waypoints on the sun anyway.
+
+This is a bug with Waypoint Manager, RSS, and RA that was fixed with version [2.8.4.7](https://github.com/linuxgurugamer/WaypointManager/releases/tag/2.8.4.7), so you should update your version on CKAN. This version also brought a sad end to being able to display your Sun waypoints in Waypoint Manager, oh the agony!
 
 _Got more questions? Head over the [RP-1 discord server](https://discord.gg/F9xNZFY) and ask them there._
