@@ -1,4 +1,4 @@
-**Disclaimer:** the author prefers specifying a extra transfer stage for high-energy missions (i.e. Deep space and GTO missions). This does not guarantee financial efficiency.
+**Disclaimer:** the author prefers specifying an extra transfer stage for high-energy missions (i.e. Deep space and GTO missions). This does not guarantee financial efficiency.
 # Types of payload you'll want in LEO
 This will get you what payload mass and Delta-V your rocket would need.
 ## Another Rocket stage
