@@ -2,7 +2,7 @@
 # Types of payload you'll want in LEO
 This will get you what payload mass and Delta-V your rocket would need.
 ## Another Rocket stage
-Achieving Low Earth Orbit in this category typically requires a velocity of around 9400 m/s on the "rocket side". When transferring payloads to more energetic orbits, such as a transfer orbit to another planet, an additional ~3000 m/s may be required. Consequently, launching a small probe to such destinations, particularly in the early to mid-game phase, usually necessitates packing at least a few tonnes (4-12t) of fuel on the payload side.
+Achieving Low Earth Orbit in this category typically requires a velocity of around 9400 m/s on the "rocket side". When transferring payloads to more energetic orbits, such as a transfer orbit to the moon or another planet, significantly more delta-v is required (e.g., ~3.2 km/s for the moon, ~8.2 km/s for Neptune). Consequently, launching a small probe to such destinations, particularly in the early to mid-game phase, usually necessitates packing at least a few tonnes (4-12t) of fuel on the payload side.
 ## MEO satelites
 Needs a more Delta-V abundant rocket ranging from 9500 m/s to 11600 m/s. Commercial satellites (except tundra and geostationary) and science satellites usually require a moderate amount of Delta-V to get into the targeted orbit. According to the PVG guide, you either coast or use another upper stage(s) to get there. Usually require ~800 kg of LEO payload for most contract purposes.
 ## Crewed vessels
