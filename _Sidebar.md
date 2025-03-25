@@ -12,7 +12,7 @@
   * __[v1.12.x Express](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5)__
   * __[CKAN 101](ckan-101)__
 * __[Am I ready for RO RP-1?](Am-I-ready-for-RO-RP‐1%3F)__
-* __[Extra Mods to Consider for experienced players](Extra-Mods-to-Consider)__
+
 
 ### Getting Started
 * __[Early Career Tutorial](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)__
@@ -42,6 +42,7 @@
 * [Launch Complex and Programs](Launch-Complexes-and-Programs-Conversion-Guide)
 * [What is Tooling?](What-is-tooling%3F)
 
+
 ### Additional Articles & Links
 * ↱ __[RealAntennas Wiki](https://github.com/KSP-RO/RealAntennas/wiki)__
   * ↱ [Antenna Planning Guide](https://github.com/KSP-RO/RealAntennas/wiki/Antenna-Planning-Guide)
@@ -52,6 +53,7 @@
 * ↱ [kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)
 * [Space High/Low Science Body Information](https://github.com/KSP-RO/RP-1/wiki/Science-Body-Information)
 * [Glossary](https://github.com/KSP-RO/RP-1/wiki/Glossary)
+* __[Extra Mods to Consider for experienced players](Extra-Mods-to-Consider)__
 
 ### Contribution and Development Notes
 * [Part Browser](./Parts-Browser:-How-to-edit-part-configurations-for-RP1)
