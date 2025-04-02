@@ -40,7 +40,8 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [Why does my throttle cut off after I disable PVG?](#why-does-my-throttle-cut-off-after-i-disable-pvg)
 * [Coasts, Target Conditions and Booster ∆v](#coasts-target-conditions-and-booster-v)
 * [Incorrect Staging:  Sep Motors in the Wrong Stage](#incorrect-staging--sep-motors-in-the-wrong-stage)
-* [Launch to Plane and Principia:  Rocket Sitting on Pad](#launch-to-plane-and-principia--rocket-sitting-on-pad)
+* [Launch to Plane and Principia: Rocket Sitting on Pad](#launch-to-plane-and-principia--rocket-sitting-on-pad)
+* [Using Mechjeb to Execute Principia Maneuver Nodes](#using-mechjeb-to-execute-principia-maneuver-nodes)
 
 ## §1: Quick Start
 
@@ -273,6 +274,6 @@ What MJ really needs is an implementation of Jezewski's Optimal N-impulsive burn
 
 This also explains why RSS is so cheaty and teaches you all the wrong things, because doing it right is difficult.  You installed Principia though and decided you wanted to play in nightmare mode.
 
-### Using MechJeb to execute Principia Manuever Nodes
+### Using MechJeb to execute Principia Maneuver Nodes
 
 MechJeb now has the ability to execute Principia Maneuver Nodes.  The code technically has nothing to do with PVG, but this is probably a good place to document it for Principia players.  You should get a "Execute next Principia node" button in the Maneuver Planner + Node Editor.  Both inertially-fixed and tracking manœuvres are supported.
