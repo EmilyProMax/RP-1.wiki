@@ -39,7 +39,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * Difficulty of Short Burn Times
 * [Why does my throttle cut off after I disable PVG?](#why-does-my-throttle-cut-off-after-i-disable-pvg)
 * [Coasts, Target Conditions and Booster ∆v](#coasts-target-conditions-and-booster-v)
-* [Incorrect Staging: Sep Motors in the Wrong Stage](#incorrect-staging--sep-motors-in-the-wrong-stage)
+* [Incorrect Staging: Sep Motors in the Wrong Stage](#incorrect-staging-sep-motors-in-the-wrong-stage)
 * [Launch to Plane and Principia: Rocket Sitting on Pad](#launch-to-plane-and-principia--rocket-sitting-on-pad)
 * [Using Mechjeb to Execute Principia Maneuver Nodes](#using-mechjeb-to-execute-principia-maneuver-nodes)
 
@@ -54,14 +54,14 @@ There are a few steps that everyone should take which are more general tips on u
 * Currently you should be on KSP 1.12 - 1.10 (it may backport to 1.8/1.9 if you ignore the compat checker)
 * You need to be on the most recent dev version of MJ: https://ksp.sarbian.com/jenkins/job/MechJeb2-Dev/
 * In the utilities menu:
- * The throttle limiters need to be all turned off after launch (or do not use them at all -- if you use the g-limiter you have to turn it off)
- * Use RCS to ullage should always be set
- * Prevent unstable ignitions CAN be set, but should be turned off for sounding rocket era.
+  * The throttle limiters need to be all turned off after launch (or do not use them at all -- if you use the g-limiter you have to turn it off)
+  * Use RCS to ullage should always be set
+  * Prevent unstable ignitions CAN be set, but should be turned off for sounding rocket era.
 * In the settings menu select "module disabling does not kill throttle (RSS/RO)"
 * In the main KSP settings menu you should set the default throttle to 1.0 (technically the above mechjeb setting winds up restoring the default throttle, so it needs to be 1.0)
 * In the attitude adjustment menu make sure you are using the "better controller"
- * Whack the 45 degree phase margin button
- * Whack the restore all other defaults button
+  * Whack the 45 degree phase margin button
+  * Whack the restore all other defaults button
 * Ensure that you have enough avionics on all your stages
 * Ensure that your vessel is rooted to a part in the actual payload
 * Ensure that the delta-v stats of MJ make sense
