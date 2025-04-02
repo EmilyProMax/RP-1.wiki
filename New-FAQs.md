@@ -13,6 +13,8 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
    1. [I can't see any continents in Map View or the continents are really hard to see.](#i-cant-see-any-continents-in-map-view-or-the-continents-are-really-hard-to-see)
    1. [Why does Earth have no atmosphere in the main menu screen?](#why-does-Earth-have-no-atmosphere-in-the-main-menu-screen)
    1. [Why does Ferram Aerospace Research Continued keep reinstalling itself in CKAN?](#why-does-ferram-aerospace-research-continued-keep-reinstalling-itself-in-CKAN)
+   1. [Why is the game not loading/stuck on "waiting for Burst compiler"?](#why-is-the-game-not-loadingstuck-on-waiting-for-burst-compiler)
+
 
 **2. First Questions**
    1. [Why is it so dark?](#why-is-it-so-dark)
@@ -105,6 +107,9 @@ This is normal, unless your atmosphere is also missing when you try to launch a 
 
 ### Why does Ferram Aerospace Research Continued keep reinstalling itself in CKAN?
 This is a [strange bug within FAR](https://github.com/dkavolis/Ferram-Aerospace-Research/issues/152#issuecomment-2566042211), where it likes to delete some files from its folders after you launch KSP, prompting CKAN to freak out and want to reinstall FAR again to replace those files. You can fix this by [creating a label in CKAN that has "Ignore missing files" selected](https://github.com/KSP-CKAN/CKAN/pull/4213), and then assigning this label to FAR>
+
+### Why is the game not loading/stuck on "waiting for Burst compiler"?
+If your game is stuck in the loading screen on bootup and hasn't loaded after a max of 20 minutes (especially if the loading bar hasn't changed), it is likely that the load has failed. If the loading bar is stuck on "waiting for Burst compiler", then updating to [KSPBurst 1.5.5.2](https://github.com/KSPModdingLibs/KSPBurst/releases/tag/v1.5.5.2) should fix your problem. If it isn't, quit out, find your KSP.log, and then try posting that file in a support channel on the discord.
 
 ## §2: First Questions
 ### Why is it so dark?
