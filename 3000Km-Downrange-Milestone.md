@@ -1,6 +1,6 @@
 [Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)
 
-## Note: The following tutorial uses [ZTheme](https://github.com/zapSNH/ZTheme), a mod that replaces KSP's GUI with a dark theme. It is NOT included with RP-1 Express Install by default and you will have to install it by yourself if you want it. It is NOT required.
+## Note: The following tutorial uses [ZTheme](https://github.com/zapSNH/ZTheme), a mod that replaces KSP's GUI with a dark theme. It is not included with RP-1 Express Install by default and you will have to install it by yourself if you want it. It is NOT required.
 
 
 # Introduction
