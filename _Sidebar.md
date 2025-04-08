@@ -38,7 +38,6 @@
 * [Tech Research Advice](Researching-Technologies)
 * [Basics of Avionics](Procedural-Avionics-Basics)
 * [Tank Types](Tank-Types)
-* [Upgrading the VAB and R&D Complex](Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points)
 * [Launch Complex and Programs](Launch-Complexes-and-Programs-Conversion-Guide)
 * [What is Tooling?](What-is-tooling%3F)
 
