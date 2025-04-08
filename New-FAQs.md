@@ -23,6 +23,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why am I still in the VAB when I try to launch a rocket?](#why-am-i-still-in-the-vab-when-i-try-to-launch-a-rocket)
 * [I'm on the launchpad, but my electric charge/liquid oxygen goes down. How do I fix this?](#im-on-the-launchpad-but-my-electric-chargeliquid-oxygen-goes-down-how-do-i-fix-this)
 * [Where do I get batteries from?](#where-do-i-get-batteries-from)
+* [How do I turn off this alert about my probes having low electric charge?](#how-do-i-turn-off-this-alert-about-my-probes-having-low-electric-charge)
 * [Why can I select every tank type?](#why-can-i-select-every-tank-type)
 
 **3. Building Sounding Rockets**
@@ -135,6 +136,10 @@ Use a launch clamp. It'll keep your charge fresh until launch, and it'll keep yo
 
 ### Where do I get batteries from?
 Electric Charge (EC), can be added to Service Module (SM) tanks.  Procedural Avionics cores have SM tanks built into them as long as your Avionics Utilization (the amount of the part taken up by avionics) is below 100%. The avionics configuration menu will let you add EC to a procedural avionics part.
+
+
+### How do I turn off this alert about my probes having low electric charge?
+This is an alert from Kerbalism warning you about having low electric charge. You can turn it on/off for all future crafts launched by going to "Kerbalism (2)" in the difficulty settings. For craft you have already launched, you can turn it on/off by going to the Kerbalism app in the toolbar, selecting your craft, and then going to the "CFG" menu.
 
 ### Why can I select every tank type?
 To help you plan ahead, you can select tank types you haven't unlocked. You cannot build with them though. If you open the tank selection UI, it'll only show you the ones you have unlocked. The KCT window in the VAB will also tell you if your design has a locked part.
