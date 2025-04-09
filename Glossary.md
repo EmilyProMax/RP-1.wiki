@@ -21,6 +21,8 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 * **Hydrolox**: Using liquid hydrogen and liquid oxygen as propellants.
 * **Hypergolic**: Propellants that will spontaneously combust if mixed.
 * **Ullage**: The empty space in a tank. In microgravity, it's hard to keep the gas opposite the pipes from leading to the engines, which can prevent engines from lighting. Methods of dealing with this problem may also use this, for example "ullage motors".
+* **TLI**: Trans-Lunar Injection. May also refer to transfers to other bodies by replacing theL with the letter of another body, such as Venus, making it TVI.
+* **LOI**: Lunar Orbit Insertion.
 
 ## Space Agencies:
 
