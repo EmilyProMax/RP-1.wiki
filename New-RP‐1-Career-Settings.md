@@ -104,7 +104,7 @@ It's a lot to take in, but here's an overview of how you progress in RP-1 with P
 
 * Accept program to earn daily funding.
 * Complete the program's contracts using that funding.
-* Finish the program, opening up slots for a new program.
+* Finish the program, exchanging remaining funds for some reputation, opening up slots for a new program.
 * Accept a new program for more daily funding than what you were getting previously.
 * Repeat until you put humans on the moon, and beyond!
 
