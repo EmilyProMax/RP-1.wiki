@@ -18,13 +18,12 @@
 4. Press green "Apply" button to switch to the Changeset tab.
 5. Click Apply again to confirm.
 6. You will be presented with a set of Recommended mods. These are the mods we recommend installing with RO/RP-1 and thus they default to being selected. You may, however, choose to deselect any you don't wish to install, though you are encouraged to leave them at the default values. When done, click Continue.
-7. You will be presented with the message "Ferram Aerospace Research Continued requires TweakScale-Redist, which can be provided by multiple mods. Which TweakScale-Redist provider would you like to install?". Select TweakScale Rescaled Redistributable.
 
 <img align="right" width="400" src="https://github.com/user-attachments/assets/847f50cd-3ab0-47d8-88bd-adfe908d1e31">
 
-8. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 16 GB of memory. If you have 32 GB of memory or more and a reasonably fast CPU and GPU, select High.
-9. You will be presented with a choice of career. You may either select RP-1 (recommended, if you wish to play career as well as sandbox) or No Career.
-10. Click Continue again and all your mods will download and install. **NOTE** this will take some time, as even the minimal install involves multiple GB of downloads, and the High-Res choice has considerably more.
+7. You will be presented with a choice of graphics level. Choose based on your computer's power level and memory. Medium should work for all but the slowest computers, or those with less than 16 GB of memory. If you have 32 GB of memory or more and a reasonably fast CPU and GPU, select High.
+8. You will be presented with a choice of career. You may either select RP-1 (recommended, if you wish to play career as well as sandbox) or No Career.
+9. Click Continue again and all your mods will download and install. **NOTE** this will take some time, as even the minimal install involves multiple GB of downloads, and the High-Res choice has considerably more.
 
 ## §3: CKAN Popups
 * "The following mods have had their metadata changed since last update": Just click "Yes", it will complete very quickly and have little effect.
@@ -48,7 +47,6 @@ The express install is sufficient for almost all players. We recommend only inst
 * If your game freezes right before loading the main menu, give it time. If it persists more than a few minutes just close it and launch again.
 * If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues) (Starting from CKAN has worked fine for me, is this still an issue?)
 * The Persistent Thrust mod can cause some engines to not produce any thrust. Avoid it.
-* KER can cause random crashes in the flight scene. This is usually accompanied by `RCS exceeded loop count` logspam. This may be fixed with KER 1.1.9.5.
 * Parallax will indicate it is not compatible with the current version of KSP. This is fine, and it will work as expected.
 
 ## §6: Next Steps
