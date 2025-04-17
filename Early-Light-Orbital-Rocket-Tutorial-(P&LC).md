@@ -1,4 +1,4 @@
-_Note: This tutorial was written for RP-1 P&LC 3.12, and is based on https://github.com/KSP-RO/RP-1/wiki/Early-Orbital-Rocket-Tutorial_
+_Note: This tutorial was written for RP-1 P&LC 3.21, and is based on https://github.com/KSP-RO/RP-1/wiki/Early-Orbital-Rocket-Tutorial_
 
 ## Introduction
 
