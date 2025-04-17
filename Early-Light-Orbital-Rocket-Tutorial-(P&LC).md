@@ -99,7 +99,7 @@ _Figure 11. Launchpad parts._
 
 Our engine can't ignite without any launch clamps, so you can either add some simple clamps to the sides, or properly dress up your rocket with some Modular Launchpad parts, as seen above.
 
-Now that we've got all our parts placed, it is time to check our staging. Put the LR79 and S-3D Vernier Exhaust in the 5th stage, all the launchpad clamps and parts in the 4th, the XLR35-RM-1 in the 3rd, its corresponding decoupler in the 2nd, the fairing halves in the 1st stage, and the payload decoupler in the 0th stage.
+Now that we've got all our parts placed, it is time to check our staging. Put the LR79 and S-3D Vernier Exhaust in the 5th stage, all the launchpad clamps and parts in the 4th, the XLR35-RM-1 in the 3rd, its corresponding decoupler in the 2nd, the fairing halves in the 1st stage, and the payload decoupler in the 0th stage. Having the engine and decoupler in different stages will allow us to **hotstage**, giving the **XLR35-RM-1** engine time to spool up before the **LR79** burns out. This improves attitude control.
 
 ![image](https://github.com/user-attachments/assets/d343c5f3-799a-4282-8501-3e53b828ad3b)
 
