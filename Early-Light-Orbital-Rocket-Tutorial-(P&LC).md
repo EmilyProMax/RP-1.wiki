@@ -36,7 +36,7 @@ Next, we're going to add a decoupler, fairing base, and two fairing halves. The 
 
 _Figure 3 - Decoupler mass savings._
 
-This rocket uses a 1.2m diameter for the payload fairing. There are a couple reasons for doing this, including reutilizing existing 1.25m tooling that you'll already have if you've been flying X-planes. Additionally, we'll make some edits to the Procedural Fairing settings. Make sure you have bought the **Aluminum Fairings and Stringers** upgrade in the **Early Materials Science** node in R&D, as this will allow you to reduce your fairing mass from 46kg to 34kg. Every kg counts on early rockets! Beyond the mass reduction, the fairing also has a custom pointy shape. Feel free to try your own shapes, and observe the aerodynamics and aesthetic effects.
+This rocket uses a 1.2m diameter for the payload fairing. There are a couple reasons for doing this, including reutilizing existing 1.25m tooling that you'll already have if you've been flying X-planes. There is a 4% leeway up and down for diameter tooling, meaning that 1.25m tooling gets you any diameter between 1.2m (0.96*1.25) and 1.3m (1.04*1.25). Additionally, we'll make some edits to the Procedural Fairing settings. Make sure you have bought the **Aluminum Fairings and Stringers** upgrade in the **Early Materials Science** node in R&D, as this will allow you to reduce your fairing mass from 46kg to 34kg. Every kg counts on early rockets! Beyond the mass reduction, the fairing also has a custom pointy shape. Feel free to try your own shapes, and observe the aerodynamics and aesthetic effects.
 
 ![image](https://github.com/user-attachments/assets/4a4aaf65-285c-478b-af33-6c6eac248636)
 
