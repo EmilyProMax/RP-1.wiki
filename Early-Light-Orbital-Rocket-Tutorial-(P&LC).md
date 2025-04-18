@@ -79,7 +79,7 @@ _Figure 8 - Interstage._
 
 _Figure 9 - Lower stage._
 
-Start the lower stage with a second procedural avionics unit, using the same Near-Earth Avionics Prototypes configuration as the upper stage. Increase the controllable mass to around 60 tons, and give it a few hundred EC so it won't run out of power during the launch. 
+Start the lower stage with a second procedural avionics unit, using the same Near-Earth Avionics Prototypes configuration as the upper stage. Increase the controllable mass to around 60 tons, and give it a few hundred EC so it won't run out of power during the launch. Disable the antenna. You only need the one in the upper stage.
 
 Place another **Modular Tank (Isogrid Structure)** fuel tank beneath the avionics, with 95% utilization in standard Al Gridded Tank configuration. Make it 2.7m in diameter and increase the length of the tank to 7.6m. Then, like we did for the upper stage, switch to the **3:2-Short Nose**. Finally, click the **Select Mount** button in the PAW and select the **Shroud (XL)** mount. This mount will improve both aerodynamics and aesthetics.
 
@@ -115,15 +115,15 @@ To test our design, we will simulate it with the **Simulate** button in the **In
 If you're having problems with PVG, such as it burning up or down, please visit [A Primer on Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You).
 
 ![image](https://github.com/user-attachments/assets/e1878b26-9f1c-455e-94d6-3cfc62d563c7)
-_Figure 9 - Ascent._
+_Figure 14 - Ascent._
 
 ![image](https://github.com/user-attachments/assets/63e256b2-4b82-415f-b103-800174edcf56)
-_Figure 10 - Staging._
+_Figure 15 - Staging._
 
 This demonstration rocket is launching into a 180x180km 28.55 deg inclination orbit. If you are delivering an actual payload, make sure to detach the satellite from the upper stage, or permanently disable the avionics of your remaining Near Earth avionics unit (otherwise the upper stage avionics will drain the batteries quickly), and you're done! If you're now in orbit for the first time (even just in a simulation), be sure to savor the moment.
 
 ![image](https://github.com/user-attachments/assets/300eab9f-4809-4cf4-8a95-b82d5bf2b013)
-_Figure 11 - Payload in orbit._
+_Figure 16 - Payload in orbit._
 
 Once you've figured out a launch profile that works, go back into the VAB and design a payload to fulfill whatever contract requirements you have. If you are a little short on dV for some orbits, add some HTP RCS to the upper stage along with an unguided final kickstage. Finally, tool everything, begin LC construction, and once that finishes place some rockets into the build queue. Hopefully the RNG will behave when it's time to launch for real, and your engines will function all the way to orbit. If they don't, just remember that every failure adds DU, increasing the chance the next rocket will succeed.
 
