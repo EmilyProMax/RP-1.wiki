@@ -83,7 +83,7 @@ Start the lower stage with a second procedural avionics unit, using the same Nea
 
 Place another **Modular Tank (Isogrid Structure)** fuel tank beneath the avionics, with 95% utilization in standard Al Gridded Tank configuration. Make it 2.7m in diameter and increase the length of the tank to 7.6m. Then, like we did for the upper stage, switch to the **3:2-Short Nose**. Finally, click the **Select Mount** button in the PAW and select the **Shroud (XL)** mount. This mount will improve both aerodynamics and aesthetics.
 
-Select an LR79 engine and place it on the bottom of the rocket stack. Use the PAW of the tank to fill it with the correct mix of kerosene and liquid oxygen. Note that this engine will have the starting S-3 configuration, which is less powerful and less reliable than subsequent configurations. If you have configured your rocket correctly, the first stage burn time is half a second under three minutes, and that the SLT (Sea Level Thrust) is somewhere in the range of 1.16. Upgrade the LR79 as soon as you unlock the 1958 Orbital Rocketry node. The second configuration ("S-3D") is more reliable and powerful, allowing you to launch larger payloads, provided you make other required adjustments (such as tank lengthening) to your rocket. 
+Select an LR79 engine and place it on the bottom of the rocket stack. Use the PAW of the tank to fill it with the correct mix of kerosene and liquid oxygen. Note that this engine will have the starting S-3 configuration, which is less powerful and less reliable than subsequent configurations. If you have configured your rocket correctly, the first stage burn time is half a second under three minutes, and the SLT (Sea Level Thrust) is somewhere in the range of 1.16. Please note that because the LR79 is a ground lit engine, depending on your version of Mechjeb, these stats will only be visible in the **Delta-V Stats** window once you have attached launch clamps, which we will do in the **Finishing touches** section. Upgrade the LR79 as soon as you unlock the 1958 Orbital Rocketry node. The second configuration ("S-3D") is more reliable and powerful, allowing you to launch larger payloads, provided you make other required adjustments (such as tank lengthening) to your rocket. 
 
 To finish up the lower stage, set the LR79 exhaust type to Jupiter and attach a S-3D Vernier Exhaust to provide roll control.
 
@@ -91,7 +91,7 @@ To finish up the lower stage, set the LR79 exhaust type to Jupiter and attach a 
 
 _Figure 10. Roll control vernier._
 
-## Finishing Touches
+## Finishing touches
 
 ![image](https://github.com/user-attachments/assets/7257832b-3e4c-4a34-9199-e87b379e2b9b)
 
