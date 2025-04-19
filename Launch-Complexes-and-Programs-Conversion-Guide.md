@@ -2,7 +2,7 @@
 
 *Note: this page may replace [an older guide](https://github.com/KSP-RO/RP-0/wiki/Upgrading-the-VAB-and-R&D-Complex-with-KCT-Upgrade-Points).*
 
-This page is intended to outline the differences between an old RP-1 career and the developmental programs and launch complexes (P&LC/PLC) career with [RP-1 2.0](https://github.com/KSP-RO/RP-1/releases/tag/v2.0.0.0). Launch complexes replace the old pad system to tie together vehicle construction and integration with pads. Programs replaces the old contract system with a pseudo-budget system.
+This page is intended to outline the differences between an old RP-1 career and the new developmental programs and launch complexes (P&LC/PLC) career with [RP-1 2.0](https://github.com/KSP-RO/RP-1/releases/tag/v2.0.0.0). Launch complexes replace the old pad system to tie together vehicle construction and integration with pads. Programs replaces the old contract system with a pseudo-budget system.
 
 # Launch Complexes, R&D, and Staffing
 * Instead of having a single monolithic VAB capable of building any rocket you like, you must create an LC to build, integrate, and launch a specific launch vehicle (LV). You can build additional pads for an LC, but those pads cannot be used by another LC. You can, however, build identical LCs if you want to increase your launch rate of that particular launch vehicle. Efficiency (see below) is shared amongst these LCs.
