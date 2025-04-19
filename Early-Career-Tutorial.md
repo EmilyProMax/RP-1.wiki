@@ -22,3 +22,5 @@ There's a lot of information here, so it has been split into chapters. Take your
 * 5: [**Upgrading Sounding Rockets**](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) - This chapter covers how to upgrade your existing sounding rockets with better technology to complete more difficult contracts.
 
 * 6: [**3000Km Downrange Milestone**](https://github.com/KSP-RO/RP-1/wiki/3000Km-Downrange-Milestone) - This chapter covers how to build a rocket to  complete the 3,000km Downrange Milestone, a program's first foray into proper orbital flight.
+
+* 7: [**Early Light Orbital Rocket Tutorial**](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC)) - This chapter covers how to build an rocket that puts a probe into orbit for the `Early Satellites (Light)` program.
