@@ -2,7 +2,7 @@
 
 # Introduction
 
-[Programs and Launch Complexes](https://github.com/KSP-RO/RP-1/wiki/Launch-Complexes-and-Programs-Conversion-Guide) (PLC or PL&C) added a ton of new features to RP-1, and we're going to cover all of them here. To manage your space program, you need to build launch complexes, hire staff, manage budgets, research new technology, and tool/launch rockets, among other things!
+The [Programs and Launch Complexes](https://github.com/KSP-RO/RP-1/wiki/Launch-Complexes-and-Programs-Conversion-Guide) (PLC or PL&C) update added a ton of new features to RP-1, and we're going to cover all of them here. To manage your space program, you need to build launch complexes, hire staff, manage budgets, research new technology, and tool/launch rockets, among other things!
 
 ## Contents
 
