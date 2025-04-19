@@ -2,7 +2,7 @@ _Note: This tutorial was written for RP-1 P&LC 3.21, and is based on https://git
 
 ## Introduction
 
-After you've completed your sounding rocket development, the next big step is to launch a satellite into orbit. To demonstrate one way of accomplishing this important milestone, this tutorial will show you how to build an early orbit-capable rocket (fit for the `Early Satellites (Light)` program). Please note that this is simply one way of progressing in an RP-1 career. There are many paths to success!
+After you've completed your sounding rocket development, the next big step is to launch a satellite into orbit. To demonstrate one way of accomplishing this important milestone, this tutorial will show you how to build an early orbit-capable rocket fit for the `Early Satellites (Light)` program. Please note that this is simply one way of progressing in an RP-1 career. There are many paths to success!
 
 ![image](https://github.com/user-attachments/assets/4509eeb9-06b1-480c-bcb1-90b91ab3b9bc)
 
