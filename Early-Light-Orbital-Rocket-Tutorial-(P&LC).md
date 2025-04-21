@@ -55,7 +55,7 @@ Next, select a **Modular Tank (Isogrid Structure)** fuel tank, and place it bene
 
 _Figure 6 - Nose selection._
 
-Next, we will an XLR11 engine variant to power this stage, specifically the XLR35-RM-1. Surface attach the engine to the bottom of the fuel tank, select the move tool (2 on the keyboard by default), verify it is in **Absolute** mode, and center the engine. 
+Next, we will add an XLR11 engine variant to power this stage, specifically the XLR35-RM-1. Surface attach the engine to the bottom of the fuel tank, select the move tool (2 on the keyboard by default), verify it is in **Absolute** mode, and center the engine. 
 
 https://github.com/user-attachments/assets/56aaa3ab-a0cb-4c23-b273-5b353dc96688
 
