@@ -1,4 +1,4 @@
-![In the little time I dabbled into RO I noticed that whenever you get stuck you should try and replicate an IRL design. It's the RO alternative of MORE BOASTERSZ](https://media.discordapp.net/attachments/320197886614700033/697878644558659624/unknown.png?width=526&height=84)
+[In the little time I dabbled into RO I noticed that whenever you get stuck you should try and replicate an IRL design. It's the RO alternative of MORE BOASTERSZ](https://discord.com/channels/319857228905447436/320197886614700033/690679178432872539) - Savanas
 
 Are you new to RP-1 and the deep strategy layer it adds to KSP Career Mode?  Are you feeling overwhelmed with the choices, and not sure what to do?  Do you feel like you're lagging behind and not progressing as fast as you'd like in your new career?  If so, this page is for you.  
 
