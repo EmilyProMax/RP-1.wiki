@@ -57,7 +57,7 @@
 
 ### Contribution and Development Notes
 * [Part Browser](./Parts-Browser:-How-to-edit-part-configurations-for-RP1)
-* [Submitting PRs 101](How-to:-submit-a-PR-to-a-KSP-RO-project-101)
+* [Submitting PRs 101](./How-to:-submit-a-PR-to-a-KSP-RO-project-101)
 * [Which Mods Have RP-1 Configurations?](Which-mods-have-RP1-Configurations%3F)
 * [Entry Cost Modifiers](Entry-Cost-Modifiers)
 * ↱ [Spacecraft/Rocket Reference Material](https://drive.google.com/drive/folders/12aZ-omlRPEE_42HyiF2TJJ_8-sLAIKYs)
