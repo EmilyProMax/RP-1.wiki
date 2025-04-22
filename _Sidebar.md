@@ -25,7 +25,7 @@
   * __[Early Light Orbital Rocket](Early-Light-Orbital-Rocket-Tutorial-(P&LC))__
 * __[Using Different LC's at the Cape](Using-Different-LCs-at-the-Cape)__
 * __[FAQs](New-FAQs)__
-* __[A Primer on Ascent](A-Primer-on-Ascent:-Your-Periapsis-and-You)__
+* __[A Primer on Ascent](./A-Primer-on-Ascent:-Your-Periapsis-and-You)__
 * __[A List of How-To Guides](How-To-Guides#how-to)__
 * ↱ __[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)__
 * [New Player Advice](new-player-advice)
