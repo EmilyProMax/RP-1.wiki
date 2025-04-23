@@ -30,7 +30,7 @@
 * **[A List of How-To Guides](How-To-Guides#how-to)**
 * **[New Player Advice](new-player-advice)**
 * **[Youtube Career Tutorials](Youtube-Series)**
-* ↱ [Commercial Satellite Contracts with Skopos (Σκοπός)](https://github.com/mockingbirdnest/Skopos/wiki/Telecommunications)
+* ↱ **[Commercial Satellite Contracts with Skopos (Σκοπός)](https://github.com/mockingbirdnest/Skopos/wiki/Telecommunications)**
 
 ### Learning More
 * **[Conversion Guide for Programs and Launch Complexes](Launch-Complexes-and-Programs-Conversion-Guide)**
