@@ -26,14 +26,14 @@ Start a new game and choose <u>**Career Mode**</u>. RP-1 is only balanced around
 
 The biggest change you can make to your experience is changing the difficulty. Besides making the overall economics and timeline of RP-1 harder, it also changes other settings in this menu to add difficulty, and in some cases, realism.
 
-* **Easy** is for new players who find normal difficulty too hard.
-* **Normal** is the standard difficulty and is the recommended difficulty for new players.
-* **Moderate** is the common difficulty for experienced players.
+* **Easy** is the recommended difficulty for new players.
+* **Normal** is the recommended difficulty for someone with a few careers under their belt.
+* **Moderate** is the recommended difficulty for experienced players.
 * **Hard** is a rare difficulty few experienced players use.
 
 _Note: If you're a veteran of older versions of RP-1, this new version will seem to progress much more slowly. This is a deliberate design choice, as it was possible in previous versions to advance far faster than happened historically, such as making orbit before the end of 1951. While it's still possible to beat many historical milestones, it will be by smaller margins. A well managed career may not reach orbit until 1957 or later, especially if one chooses to wait for access to the historically accurate parts (e.g. 1956-1957 orbital rocketry, Isogrid Tanks etc.)._
 
-This tutorial is written around <u>**Normal**</u> difficulty. There's a few settings I'd like to bring to your attention. You can always change these later after you start your career:
+This tutorial is written around <u>**Normal**</u> difficulty. If you are a new player playing on <u>**Easy**</u> difficulty, the numbers on your side will be slightly different, but all concepts still apply. There's a few settings I'd like to bring to your attention. You can always change these later after you start your career:
 
 * **Kerbalism (2):** Players often complain about getting spammed with "out of EC" messages from their probes. You can turn off the global notification for electrical charge here. This only affects new crafts, any existing crafts will need to be updated manually. ([relevant FAQ](https://github.com/KSP-RO/RP-1/wiki/New-FAQs#how-do-i-turn-off-this-alert-about-my-probes-having-low-electric-charge))
 * **Kerbalism (1):** Leave the "Radiation" settings as they are, unless you want to have a really bad time. Ignore the settings under "Reliability" or "Science", which are handled by Test Flight/Lite and Real Antennas respectively, although you can turn off "Always allow sample transfers" for extra realism/difficulty.
