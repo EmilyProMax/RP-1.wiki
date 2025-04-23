@@ -1,5 +1,7 @@
 **NOTE: this page has recently been rewritten and it has not yet been verified for accuracy. Use at your own risk.**
 
+See also: [Part Browser README](https://github.com/KSP-RO/RP-1/blob/master/Source/Tech%20Tree/Parts%20Browser/README.md)
+
 The parts browser is a browser-based JSON interpreter tool included in the RP-1 source files that facilitates the editing and generation of RP-1 config files. It handles values including tech tree placement, costs, and entry cost modifiers.
 
 ## 1. Initial setup
