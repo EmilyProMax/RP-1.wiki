@@ -138,4 +138,8 @@ Note: Just because a mod has configurations with RO, it does not mean it has con
 
 [Tech Tree Part Browser Data](https://github.com/KSP-RO/RP-1/tree/master/Source/Tech%20Tree/Parts%20Browser/data)
 
-[RP-1 Tree](https://github.com/KSP-RO/RP-1/tree/master/GameData/RP-1/Tree)
+[RP-1 Tree Engines](https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Tree/TREE-Engines.cfg)
+
+[RP-1 Tree Parts](https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Tree/TREE-Parts.cfg)
+
+[RP-1 Tech SubConfigs](https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Tree/TREE-SubConfigs.cfg)
