@@ -6,7 +6,7 @@ There are two main ways to install a KSP mod off Github. We'll go over both of t
 
 ### 1. On the release page (looks like this) there will be one or more zipped folders. Click it to download.
 
-_Note: for future reference, to navigate to the releases page from the main github repository page, click [the releases button](https://i.imgur.com/yiMHDFp.png)._
+_Note: To navigate to the releases page from the main github repository page, click [the releases button](https://img001.prntscr.com/file/img001/zNn6ZmOfTViZiSYVbWPBYw.png)._
 
 ![](https://img001.prntscr.com/file/img001/45IHGqnSQB6q6HquC8y70w.png)
 
