@@ -4,13 +4,15 @@ There are two main ways to install a KSP mod off Github. We'll go over both of t
 
 ## Downloading a release (the recommended way to install)
 
-### 1. On the release page (looks like this) there will be one or more zipped folders. Click it to download.
+### 1. Navigate to the releases page by clicking on this this on the right hand of the screen
 
-_Note: To navigate to the releases page from the main github repository page, click [the releases button](https://img001.prntscr.com/file/img001/zNn6ZmOfTViZiSYVbWPBYw.png)._
+![](https://img001.prntscr.com/file/img001/zNn6ZmOfTViZiSYVbWPBYw.png)
+
+### 2. On the release page (looks like this) there will be one or more zipped folders. Click it to download.
 
 ![](https://img001.prntscr.com/file/img001/45IHGqnSQB6q6HquC8y70w.png)
 
-### 2. Extract it into GameData.
+### 3. Extract it into GameData.
 
 The contents of the .zip will vary, but generally there will be a /GameData subfolder you will copy over into your KSP GameData like the normal method.
 
