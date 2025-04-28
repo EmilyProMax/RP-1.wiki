@@ -52,5 +52,10 @@ At the bottom of that window press the _Location_ button. This opens up a window
 
 Now you are done. That is until you want to open another base and assign it an LC.
 
+You can also assign a specific craft to a LC by clicking on the "*" button on the left of it and then hitting "Select LaunchSite". This is the only way to select a location for crafts built from the Hangar.
+
+![image](https://github.com/user-attachments/assets/efac4b28-bd47-4038-8957-47f79e901fdb)
+
+
 $\color{#FF0000}{WARNING}$
 Do not assign an LC to the base named KSC2. Or maybe do... FAFI.
