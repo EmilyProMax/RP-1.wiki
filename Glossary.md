@@ -4,6 +4,8 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 
 * **COL**: Center of lift (Can be displayed in the VAB)
 * **COM/COG**: Center of mass/Center of gravity (Can be displayed in the VAB)
+* **EC**: Electric charge or effective cost (cost of rocket displayed in bottom-left of VAB), depending on context
+* **ECM**: Entry cost modifier, affects the unlock cost of parts
 * **MLI**: Multi-layer insulation
 * **PAW**: Part action window. It's the menu that pops up when you right-click a part.
 * **SLT**: Sea-level TWR
