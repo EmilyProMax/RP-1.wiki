@@ -13,6 +13,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why does Earth have no atmosphere in the main menu screen?](#why-does-Earth-have-no-atmosphere-in-the-main-menu-screen)
 * [Why does Ferram Aerospace Research Continued keep reinstalling itself in CKAN?](#why-does-ferram-aerospace-research-continued-keep-reinstalling-itself-in-CKAN)
 * [Why is the game not loading/stuck on "waiting for Burst compiler"?](#why-is-the-game-not-loadingstuck-on-waiting-for-burst-compiler)
+* [Why is CKAN giving me an error about an 'Unsatisfied dependency' with Tweakscale Redistributable?](#why-is-ckan-giving-me-an-error-about-an-unsatisfied-dependency-with-tweakscale-redistributable)
 
 
 **2. First Questions**
@@ -110,6 +111,9 @@ This is a [strange bug within FAR](https://github.com/dkavolis/Ferram-Aerospace-
 
 ### Why is the game not loading/stuck on "waiting for Burst compiler"?
 If your game is stuck in the loading screen on bootup and hasn't loaded after a max of 20 minutes (especially if the loading bar hasn't changed), it is likely that the load has failed. If the loading bar is stuck on "waiting for Burst compiler", then updating to [KSPBurst 1.5.5.2](https://github.com/KSPModdingLibs/KSPBurst/releases/tag/v1.5.5.2) should fix your problem. If it isn't, quit out, find your KSP.log, and then try posting that file in a support channel on the discord.
+
+### Why is CKAN giving me an error about an 'Unsatisfied dependency' with Tweakscale Redistributable?
+This is a [issue](https://github.com/KSP-CKAN/CKAN/issues/4354) with how CKAN handles a certain unusual usage of dependencies. In this case, all you need to do is uncheck "TweakScale Redistributable" (`TweakScale-Redist`) on the "Installed" column within CKAN, check "TweakScale Rescaled Redistributable" (`TweakScaleRescaled-Redist`) in that same column, and then hit "Apply".
 
 ## §2: First Questions
 ### Why is it so dark?
