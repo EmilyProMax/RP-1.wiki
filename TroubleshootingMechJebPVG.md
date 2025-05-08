@@ -28,8 +28,8 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 
 **5. Diagnosing Issues**
 * [Garbage In, Garbage Out](#garbage-in-garbage-out)
-* [My Rocket Went Way Over My Apoapsis: Not A Problem]
-* [My Rocket Is Burning Down: Not A Problem]
+* [My Rocket Went Way Over My Apoapsis: Not A Problem](#my-rocket-went-way-over-my-apoapsis-not-a-problem)
+* [My Rocket Is Burning Down: Not A Problem](#my-rocket-is-burning-down-not-a-problem)
 * [Excessive Short-Burning Boosters Causing Transition to Guidance too Early](#excessive-short-burning-boosters-causing-transition-to-guidance-too-early)
 * [Converged Optimizer Iteration Failed Due to Engine Failure](#converged-optimizer-iteration-failed-due-to-engine-failure)
 * [Throttle Limiters Killing Your Throttle](#throttle-limiters-killing-your-throttle)
