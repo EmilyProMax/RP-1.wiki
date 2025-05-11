@@ -69,6 +69,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * kOS: [Why do my scripts always kill the throttle?](#kos-why-do-my-scripts-always-kill-the-throttle)
 * Real Antennas: [Why does my electric charge go down so fast?](#real-antennas-why-does-my-electric-charge-go-down-so-fast)
 * Waypoint Manager: [Why do I have so many waypoints on the sun?](#waypoint-manager-why-do-i-have-so-many-waypoints-on-the-sun)
+* EVE: [Why are all of my clouds black?](#eve-why-are-all-of-my-clouds-black)
 
 ## §1: Installation & Troubleshooting
 
@@ -292,5 +293,9 @@ If you came from RemoteTech, you probably have CommNet still off. You must enabl
 ### Waypoint Manager: Why do I have so many waypoints on the sun?
 
 This is a bug with Waypoint Manager, RSS, and RA that was fixed with version [2.8.4.7](https://github.com/linuxgurugamer/WaypointManager/releases/tag/2.8.4.7), so you should update your version on CKAN. This version also brought a sad end to being able to display your Sun waypoints in Waypoint Manager, oh the agony!
+
+### EVE: Why are all of my clouds black?
+
+If all of your clouds are black and especially if you have HDR on in TUFX, try changing the _ShadowFactor option in EarthCloudsLow in your EVE settings to 1.0 or below. If you have RSSVE, try updating to RSSVE 2.2.0, which should change the default setting to 1.0 and fix the problem.
 
 _Got more questions? Head over the [RP-1 discord server](https://discord.gg/F9xNZFY) and ask them there._
