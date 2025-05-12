@@ -47,7 +47,7 @@
 * ↱ **[RealAntennas Wiki](https://github.com/KSP-RO/RealAntennas/wiki)**
   * ↱ **[Antenna Planning Guide](https://github.com/KSP-RO/RealAntennas/wiki/Antenna-Planning-Guide)**
   * ↱ **[Antenna Debug Guide](https://github.com/KSP-RO/RealAntennas/wiki/Antenna-Debug-Guide)**
-* ↱ **[ROKerbalism Science](https://github.com/Standecco/ROKerbalism/wiki/Science)**
+* ↱ **[ROKerbalism Science](https://github.com/KSP-RO/ROKerbalism/wiki/Science)**
 * ↱ **[Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts)**
 * **[Principia Videos](Principia-Video-Guides)**
 * ↱ **[kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)**
