@@ -35,7 +35,7 @@ RO revamps KSP to accurately reflect the properties and behavior of real rockets
 
 RP-1 adds a historically grounded tech tree, contract progression, and time/project/manufacturing concerns to provide you with the opportunity to guide your own astronautics program through the space race.
 
-### Is RP-1 Right For Me?
+### [Is RP-1 Right For Me?](https://github.com/KSP-RO/RP-1/wiki/Am-I-ready-for-RO-RP%E2%80%901%3F)
 
 Do you enjoy learning about real spaceflight history and hardware? Do you enjoy sifting through a lot of data to select the best parts for a particular design? Do you find stock career mode lacking because you can launch a capsule multiple times on day one of a new career, or launch a Saturn V and an Aerobee from the same launch complex? Do you wish for greater realism with things like challenging objectives, variable program budgets, engine failures, and astronauts who retire earlier if you never launch them into space? If these sorts of questions have you nodding your head, then RP-1 is probably right up your alley.
 
