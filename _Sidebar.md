@@ -6,6 +6,7 @@
 * ↱ **[RP-1 Forum Thread](https://forum.kerbalspaceprogram.com/index.php?/topic/190040-161-173-rp-1-realistic-progression-one-v12/)**
 * ↱ **[KSP-RO Discord](https://discord.gg/V73jjNd)**
 * ↱ **[Community Screenshot Gallery](https://imgur.com/gallery/QUMU6JA)**
+* **[Am I ready for RO/RP-1?](Am-I-ready-for-RO-RP‐1%3F)**
 
 ### RO/RP-1 Setup
 * **[Installation Guides](Installation)**
@@ -22,7 +23,6 @@
   * **[Upgrading Sounding Rockets](Upgrading-Sounding-Rockets)**
   * **[3000Km Downrange Milestone](3000Km-Downrange-Milestone)**
   * **[Early Light Orbital Rocket](Early-Light-Orbital-Rocket-Tutorial-(P&LC))**
-* **[Am I ready for RO RP-1?](Am-I-ready-for-RO-RP‐1%3F)**
 * ↱ **[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
 * **[Using Different LC's at the Cape](Using-Different-LCs-at-the-Cape)**
 * **[FAQs](New-FAQs)**
