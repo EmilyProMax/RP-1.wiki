@@ -155,8 +155,8 @@ This is an alert from Kerbalism warning you about having low electric charge. Yo
 To help you plan ahead, you can select tank types you haven't unlocked. You cannot build with them though. If you open the tank selection UI, it'll only show you the ones you have unlocked. The KCT window in the VAB will also tell you if your design has a locked part.
 
 ### Why can't I control my craft?
-There are several plausible reasons for these similarly-related problems, please check all of them:
-- You have a science core avionics (and it is too low tech to be controllable)
+There are several plausible reasons for this problem, please check all of them:
+- You only have a science core avionics (and it is too low tech to be controllable)
 - Your controllable avionics (Near Earth or Deep Space) is too small for your craft
 - You have run out of EC
 - You do not have an antenna or it is not powerful enough
