@@ -26,6 +26,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Where do I get batteries from?](#where-do-i-get-batteries-from)
 * [How do I turn off this alert about my probes having low electric charge?](#how-do-i-turn-off-this-alert-about-my-probes-having-low-electric-charge)
 * [Why can I select every tank type?](#why-can-i-select-every-tank-type)
+* [Why can't I control my craft?](#why-cant-i-control-my-craft)
 
 **3. Building Sounding Rockets**
 * [Why is my tiny rocket so expensive and takes so long to build?](#why-is-my-tiny-rocket-so-expensive-and-takes-so-long-to-build)
@@ -63,6 +64,8 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why can't I put any astronauts in a capsule?](#why-cant-i-put-any-astronauts-in-a-capsule)
 * [Why does KSP freeze and/or crash when I try to reroot parts in the VAB?](#why-does-ksp-freeze-andor-crash-when-i-try-to-reroot-parts-in-the-vab)
 * [How do I see biomes?](#how-do-i-see-biomes)
+* [What's the difference between Pilots/Scientists/Engineers in RP-1?](#whats-the-difference-between-pilotsscientistsengineers-in-rp-1)
+* [How do I collect science that I've already collected?](how-do-i-collect-science-that-ive-already-collected)
 
 **7. Using Other Mods**
 * Kerbalism: [Why can't I transfer samples in uncrewed vehicles?](#kerbalism-why-cant-i-transfer-samples-in-uncrewed-vehicles)
@@ -116,6 +119,9 @@ If your game is stuck in the loading screen on bootup and hasn't loaded after a 
 ### Why is CKAN giving me an error about an 'Unsatisfied dependency' with Tweakscale Redistributable?
 This is a [issue](https://github.com/KSP-CKAN/CKAN/issues/4354) with how CKAN handles a certain unusual usage of dependencies. In this case, all you need to do is uncheck "TweakScale Redistributable" (`TweakScale-Redist`) on the "Installed" column within CKAN, check "TweakScale Rescaled Redistributable" (`TweakScaleRescaled-Redist`) in that same column, and then hit "Apply".
 
+
+
+
 ## §2: First Questions
 ### Why is it so dark?
 The game starts at 00:00, with all time based in the UTC timezone. This is usually nighttime at the KSC. You can warp a few hours ahead to the next morning by hitting the next sunrise button in the top-left.
@@ -142,12 +148,24 @@ Use a launch clamp. It'll keep your charge fresh until launch, and it'll keep yo
 ### Where do I get batteries from?
 Electric Charge (EC), can be added to Service Module (SM) tanks.  Procedural Avionics cores have SM tanks built into them as long as your Avionics Utilization (the amount of the part taken up by avionics) is below 100%. The avionics configuration menu will let you add EC to a procedural avionics part.
 
-
 ### How do I turn off this alert about my probes having low electric charge?
 This is an alert from Kerbalism warning you about having low electric charge. You can turn it on/off for all future crafts launched by going to "Kerbalism (2)" in the difficulty settings. For craft you have already launched, you can turn it on/off by going to the Kerbalism app in the toolbar, selecting your craft, and then going to the "CFG" menu.
 
 ### Why can I select every tank type?
 To help you plan ahead, you can select tank types you haven't unlocked. You cannot build with them though. If you open the tank selection UI, it'll only show you the ones you have unlocked. The KCT window in the VAB will also tell you if your design has a locked part.
+
+### Why can't I control my craft?
+There are several plausible reasons for these similarly-related problems, please check all of them:
+- You have a science core avionics (and it is too low tech to be controllable)
+- Your controllable avionics (Near Earth or Deep Space) is too small for your craft
+- You have run out of EC
+- You do not have an antenna or it is not powerful enough
+- Your directional antenna is not facing Earth
+- Your craft is set as debris
+- Your RCS is not on/not staged/out of fuel
+- Your engine(s) are not on/not staged/out of fuel/have failed
+- Your astronauts are dead/untrained
+
 
 ## §3: Building Sounding Rockets
 ### Why is my tiny rocket so expensive and takes so long to build?
@@ -186,6 +204,9 @@ Select the parachute, configure it _for the payload you want to recover_ and App
 
 ### How can I get more dV out of my rocket?
 "Moar boosters" still works, but not nearly as well in Realism Overhaul as it does in stock KSP. Many times it's much more efficient to minimize payload mass and mass fraction or advance in the tech tree, than making a bigger rocket. The tanks that you will be able to build will improve with your research of Materials Science and your avionics will improve with the Avionics technologies. The earliest tanks have a very poor mass ratio. Mass Ratio is the dry mass compared to the wet mass. Similarly for Avionics, you will be able to use much lighter avionics as you advance. Due to the tyranny of the Rocket Equation, every kg matters. It is very important to upgrade your tanks and avionics as soon as you can to get more Delta-v from each stage. The first of these upgrades will massively improve your rocket's performance. However, as you go for more ambitious milestones, you will definitely need bigger rockets. The best way to do this is usually by using more advanced engines, with greater thrust and better Isp, instead of trying to create monstrous designs with early engines.
+
+
+
 
 ## §4: Completing Contracts
 ### How do I add the payload I need for a contract?
@@ -234,6 +255,9 @@ If you've really run out of programs to accept, then congratulations. You have o
 - Go into `GameData/RP-1/Programs/Programs.cfg` and replace all `disabled_RP0_PROGRAM` with `RP0_PROGRAM`. Then, go into `GameData\RP-1\Contracts\Z Disabled Contracts`, and rename all files ending with `.cfg.disabled` (or `.cfg.DISABLED`) to end with `.cfg`.
 - Make your own programs and contracts! It doesn't require any real programming skills, you just need to make some configs. Start by taking a look at some examples for current [programs](https://github.com/KSP-RO/RP-1/blob/3be415ae90102baaf8a797c43fd488af3829edc8/GameData/RP-1/Programs/Programs.cfg#L100-L150) and [contracts](https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Contracts/Sounding%20Rockets/SoundingRocketFilm.cfg). Once you've got something decent put together, make a [draft pull request](https://github.com/KSP-RO/RP-1/pulls) for others to test out your program and offer feedback.
 
+
+
+
 ## §5: KCT Recovery and Editing
 ### How do I recover a plane so I can fly it again?
 Use the KCT menu in the sidebar in flight mode. Under "SPH" there should be a big recover button. You can do the same thing for unlaunched rockets (for example, if you had an ignition failure and need to roll back and out again) to recover them to the VAB. If you click the normal Recover button, you can also choose *"Recover to SPH"*.
@@ -262,9 +286,12 @@ KCT airlaunch does not guarantee you won't tear your pilots apart with poorly-de
 ### Why can I recover to the SPH but not the VAB?
 You _can_ recover to the VAB... when you get Advanced Capsules Era Materials Science. That was the first time that a major part of a vertically-stacked rocket was reflown (the Gemini SC-2 capsule in 1966), and the reason we limit rocket reuse until it was feasible. 
 
+
+
+
 ## §6: Advanced Questions
 ### Why did I lose all my avionics control on my lunar probe?
-Some types of avionics are more simple and only function near the earth, (up to 2x GEO altitude - 72Mm). Make sure you're using Deep Space avionics if you're going further than that and want to keep control. 
+Near Earth avionics are more simple and only function up to 2x GEO altitude (72 Mm). Make sure you're using Deep Space avionics if you're going further than that and want to keep control. 
 
 ### How do I build another pad at the same LC?
 At the bottom of the KCT menu there's an indicator that tells you what LC and what launch pad you're on. Press the "new" button to build another.
@@ -277,6 +304,14 @@ Never reroot radially attached procedural parts!
 
 ### How do I see biomes?
 In the Alt+F12 cheat menu, there's a checkbox you can select to show biomes.
+
+### What's the difference between Pilots/Scientists/Engineers in RP-1?
+All of the benefits of the different types of astronauts in stock are removed in RP-1. All astronauts can run experiments, but none can do EVA repairs (needs to be confirmed). However, some experiments offered by Kerbalism in RP-1 require certain types of astronauts, such as the Power Drill experiment which requires Engineers.
+
+### How do I collect science that I've already collected?
+Kerbalism automatically turns off experiments when their science in a certain situation/biome has already been collected, but some contracts require you to collect science that you have already acquired. To get around this, click "Force Run" on the experiment, which will force Kerbalism to keep the experiment on and keeping collecting/transmitting science.
+
+
 
 ## §7: Using Other Mods
 ### Kerbalism: Why can't I transfer samples in uncrewed vehicles?
