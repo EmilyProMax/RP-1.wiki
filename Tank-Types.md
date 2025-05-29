@@ -8,11 +8,11 @@ Conventional (previously called separate) tanks, also known as stringer or fusel
 
 In the early career (sounding rocket era to around first orbit), you will have access to Sep-Steel tanks, and then later Sep-Al and Sep-Al2 tanks, which will bring your dry mass down and your utilization from the upper 80 percents to the low 90s. Upgrading your tank types is a quick and easy way to improve your delta v as you move onto larger and more ambitious rockets.
 
-### Integral Tanks
+### Isogrid (Integral) Tanks
 
-Integral tanks unlock later in the tech tree, but are much lighter than separate tanks. Their external load-bearing walls also serve as the walls for the internal fuel tanks, which results in higher utilization. First used on early American launchers, these tanks are common in the rocket industry and are still used by many launch vehicles to this day. Their slightly more complex manufacturing techniques means that they will be more expensive and take longer to build than separate tanks, but the delta v increases and mass saving are more than worth it. Larger diameters will also become more expensive to tool, so you may want to think about using diameters that you will continue to use on future rockets in order to save on tooling costs later on.
+Isogrid (previously called Integral) tanks unlock later in the tech tree, but are much lighter than separate tanks. Their external load-bearing walls also serve as the walls for the internal fuel tanks, which results in higher utilization. First used on early American launchers, these tanks are common in the rocket industry and are still used by many launch vehicles to this day. Their slightly more complex manufacturing techniques means that they will be more expensive and take longer to build than separate tanks, but the delta-v increases and mass saving are more than worth it. Larger diameters will also become more expensive to tool, so you may want to think about using diameters that you will continue to use on future rockets in order to save on tooling costs later on.
 
-As your space program progresses, you will find that integral tanks will become your go-to, middle of the road tanks, striking a good balance between mass and cost. They are also the lightest tank type that can be highly pressurized, making them useful for pressure fed engines.
+As your space program progresses, you will find that isogrid tanks will become your go-to, middle of the road tanks, striking a good balance between mass and cost. They are also the lightest tank type that can be highly pressurized, making them useful for pressure fed engines.
 
 ### Balloon Tanks
 
