@@ -124,4 +124,4 @@ The next contracts after this are the 5,000km Downrange Milestone and the First 
 
 So, congrats! You have just made your first step toward orbital rocketry. This is one of the first difficult contracts you will complete, and has hopefully prepared you for actual orbital rockets. The next chapter will cover how to build a proper orbital rocket and launch your first artificial satellite!
 
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
