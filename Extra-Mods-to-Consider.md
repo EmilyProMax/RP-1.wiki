@@ -37,6 +37,7 @@ _Note: this mod list is intended as a menu, not a bucket list. Trying to install
 
   * Reading the Principia wiki (linked in the sidebar) is highly recommended.
   * Because Principia is written in C++, not in C#, you can't install it like other GitHub mods. Click the link, scroll down to the readme, and follow the download instructions.
+  * Highly eccentric/inter-planetary trajectories will likely be changed after installing Principia, be warned.
 
 ## §2: Major Gameplay Additions
 * [Actual Sites: Airports](https://forum.kerbalspaceprogram.com/topic/193362-actual-sites-airports-600-real-runways-for-rss-101-runway-ground-level-hotfix/) - This mod adds 600 runways across the entirety of Earth. Due to them lacking a KSC, they are lacking in some RP-1 features compared to the actual KSC Runway, however they are far better to land at than the ground when in a pinch.
