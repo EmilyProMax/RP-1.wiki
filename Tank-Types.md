@@ -6,7 +6,7 @@ Fuel tanks in RO are fully procedural, meaning that their height, length, and ma
 
 Conventional (previously called separate) tanks, also known as stringer or fuselage tanks, are available from the start and are the most basic tank type. Historically used by early Soviet launchers, these tanks have no common bulkheads (i.e. the main outer structure houses a completely separate internal fuel tank), making them cheap and quick to manufacture. However, this comes at the cost of high dry mass and low utilization (and therefore low mass ratios and lower delta v). High pressure tanks used for pressure fed engines will suffer from an even higher dry mass required to withstand the pressure. They should therefore only be used on lower stages where the payload penalty for extra dry mass is not so severe.
 
-In the early career (sounding rocket era to around first orbit), you will have access to Sep-Steel tanks, and then later Sep-Al and Sep-Al2 tanks, which will bring your dry mass down and your utilization from the upper 80 percents to the low 90s. Upgrading your tank types is a quick and easy way to improve your delta v as you move onto larger and more ambitious rockets.
+In the early career (sounding rocket era to around first orbit), you will have access to Sep-Steel tanks, and then later Sep-Al and Sep-Al2 tanks, which will bring your dry mass down and your utilization from a high 80% to a low 90%. Upgrading your tank types is a quick and easy way to improve your delta v as you move onto larger and more ambitious rockets. However, you will have to [re-tool](https://github.com/KSP-RO/RP-1/wiki/What-is-tooling%3F) everything again.
 
 ### Isogrid (Integral) Tanks
 
