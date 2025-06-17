@@ -12,7 +12,7 @@ _Producing tooling means you don't have to hand-carve this for each rocket._
 * Tooling works in a range of 4%, so if you tool something at 1.00m you will have free tooling down to 0.960m and up to 1.04m.
 * Tooling a new width (diameter) is much more expensive than tooling a new length; it is far easier to stretch a tank than it is to produce the machinery to manufacturing one with a completely different diameter.
 * Re-tooling a diameter that you used in a previous tank tech level of the same family is discounted. If you tooled steel separate-structure tanks to a 2-meter diameter then 2-meter aluminum separate-structure tooling will be cheaper.
-* Separate structure, integral structure, and balloon tanks require very different manufacturing processes. Tooling cannot be shared _between_ the three families, but can be shared _within_ them.
+* Conventional structure, isogrid structure, and balloon tanks require very different manufacturing processes. Tooling cannot be shared _between_ the three families, but can be shared _within_ them.
 
 ## When should I tool?
 * Because tooling costs are so cheap for early tanks, it's recommended to tool all parts on your early rockets so you speed up your build times--even if you only intend on using a part once or twice.
