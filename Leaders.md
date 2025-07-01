@@ -66,7 +66,7 @@ Due to technical reasons, leaders cannot be seen in the Administration building 
 | JPL | Post-War Materials Science tech node | +10% to science, avionics, and electronics research speed | +10% Funds for vessel purchase and launch |
 | Rocketdyne | Early Human Spaceflight Materials Science tech node | +10% to hydrolox engine research speed | -10% to staged combustion engine research speed |
 
-### Subcontractors
+### Subcontractors (2 can be selected)
 | Name | Unlocks After | Effect 1| Effect 2 |
 |---|---|---|---|
 | Ilyushin Design Bureau | Post-War Materials Science tech node | -5% Funds researcher salaries | N/A |
