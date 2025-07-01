@@ -1,5 +1,3 @@
-CURRENTLY WIP ALONG WITH https://github.com/KSP-RO/RP-1/wiki/Programs
-
 ### Administration
 
 | Name | Unlocks After | Effect 1| Effect 2 | Effect 3 | Effect 4 |
