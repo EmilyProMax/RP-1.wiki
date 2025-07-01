@@ -1,3 +1,5 @@
+Due to technical reasons, leaders cannot be seen in the Administration building in-game before unlocking them. You can use this page to find out the perks and unlock requirements of leaders you cannot see yet.
+
 ### Administration
 
 | Name | Unlocks After | Effect 1| Effect 2 | Effect 3 | Effect 4 |
