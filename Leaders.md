@@ -56,7 +56,7 @@ Due to technical reasons, leaders cannot be seen in the Administration building 
 | Jack Parsons | Complete the "First Low Space Biological Experimentation" contract or the "Reach a Suborbital Trajectory & Return (uncrewed) contract" | +12% to solid rocket engine research speed | +40% to integration speed of solid rocket engine parts | +15% Reputation of reputation decay |N/A|
 | James Van Allen | Complete any of the "First Scientific Satellite" contracts | +10% to science (the very bottom row in R&D) research speed | +10% Science from transmission and vessel recovery | -7.5% Speed of integration |N/A|
 | Theodore von Kármán | Complete the "First Low Space Biological Experimentation" contract or the "Reach a Suborbital Trajectory & Return (uncrewed) contract" | +6% to solid rocket engine research speed | +6% to flight research speed | -5% Speed of VAB integration |N/A|
-| Vikram Sarabhai | Complete any of the "First Scientific Satellite" contracts | +15% Confidence gained from science | 40% to integration speed of instruments and avionics | +15% Funds for tooling |N/A|
+| Vikram Sarabhai | Complete any of the "First Scientific Satellite" contracts | +15% Confidence gained from science | +40% to integration speed of instruments and avionics | +15% Funds for tooling |N/A|
 | Qian Xuesen | Complete any of the "First Scientific Satellite" contracts | +15% to integration speed of EDL | +5% Speed of integration | -10% to integration speed of human-rated vehicles | +15% Reputation of reputation decay |
 
 ### Main Contractor
