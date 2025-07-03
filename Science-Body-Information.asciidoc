@@ -40,7 +40,7 @@
 *Out of SOI so very difficult to get space high science. (reported to be occasionally possible with (unloaded?) crafts moving near Phobos/Deimos SOI)
 
 
-Sources: https://github.com/KSP-RO/RP-0/blob/master/GameData/RP-0/Science/BodyScienceParams.cfg[BodyScienceParams.cfg] as of RP-0 v2.1.0 for science values, RSS v20.0.0 configs for boundaries, RSS configs for bodies with explicitly defined SoI values, and the https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence[stock] calculation for the rest of the SoI values (https://kopernicuswiki.org/Syntax/Properties[ref.]).
+Sources: https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Science/BodyScienceParams.cfg[BodyScienceParams.cfg] as of RP-0 v2.1.0 for science values, RSS v20.0.0 configs for boundaries, RSS configs for bodies with explicitly defined SoI values, and the https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence[stock] calculation for the rest of the SoI values (https://kopernicuswiki.org/Syntax/Properties[ref.]).
 
 
 |=====
