@@ -17,17 +17,17 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 ## Spaceflight:
 
 * **Apogee**: The apoapsis of an orbit around the Earth. Perigee is the opposite.
-* **Aposelene**: The apoapsis of an orbit around the Moon. Periselene is the opposite.
+* **Aposelene**: The apoapsis of an orbit around the Moon. Periselene is the opposite. Similar terms exist for a great many bodies, see Wikipedia for a full list.
 * **LES**: Launch Escape System
 * **SM**: Service module
-* **TVC**: Thrust vector control. A method of steering a rocket by changing which way the thrust is pointed. The primary methods are either by gimbaling the whole engine to point a different direction, or by using thrust veins that dip into the exhaust.
+* **TVC**: Thrust vector control. A method of steering a rocket by changing which way the thrust is pointed. The primary methods are either by gimbaling the whole engine to point a different direction, or by using thrust vanes that dip into the exhaust.
 * **Kerolox**: Using kerosene and liquid oxygen as propellants.
 * **Ethalox/alcolox**: Using ethanol and liquid oxygen as propellants.
 * **Hydrolox**: Using liquid hydrogen and liquid oxygen as propellants.
 * **Hypergolic**: Propellants that will spontaneously combust if mixed.
 * **Ullage**: The empty space in a tank. In microgravity, it's hard to keep the gas opposite the pipes from leading to the engines, which can prevent engines from lighting. Methods of dealing with this problem may also use this, for example "ullage motors".
 * **TLI**: Trans-Lunar Injection. May also refer to transfers to other bodies by replacing the L with the letter of another body, such as Venus, making it TVI.
-* **LOI**: Lunar Orbit Insertion.
+* **LOI**: Lunar Orbit Insertion. Like with TLI, the L can be replaced with the letter of another body.
 
 ## Space Agencies:
 
@@ -54,6 +54,7 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 * **MM**: Module Manager, a modding tool that can make it easy to change the properties of a part in another mod.
 * **NK**: Nathan Kell, a developer of RO mods.
 * **PLC**: Programs and Launch Complexes, a new game-changing mechanic in RP-1 2.0+. 
+* **Principia**: N-body and non-spherical gravity. Reading the concepts and other sidebar articles is strongly recommended.
 * **PVG**: Primer Vector Guidance, a mode for MechJeb's ascent guidance that will allow you to reach orbit in RO with autopilot. Read the articles in the side bar to figure out how to use it.
 * **RA**: Real Antennas
 * **RF**: Real Fuels
