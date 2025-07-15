@@ -1,5 +1,8 @@
 The purpose of this document is, mostly, to define the stuff that you can't super easily get off Wikipedia. There's still a decent bit of that, but this is designed to be relatively specific to RO. Stock KSP terms are also not included.
 
+## RP-1 Acronyms
+* **SCM**: Space Center Management (The gear icon in the toolbar)
+
 ## Rocket Design/VAB:
 
 * **COL**: Center of lift (Can be displayed in the VAB)
