@@ -1,1 +1,1 @@
-Kerbal Space Program RO/RP-1. Join the [discord server](https://discord.gg/gz2sbBGMK7) for support.
+Σκοπός for Kerbal Space Program. Join the [KSP-RO discord server](https://discord.gg/gz2sbBGMK7) and go to the [respective channel](https://discord.com/channels/319857228905447436/982749809482027129) for support.
