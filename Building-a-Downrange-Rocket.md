@@ -187,6 +187,8 @@ The red marker is the Dry Center of Mass. However, for this to be correct we nee
 
 Notice how the CoM moves **DOWN** as the fuel is consumed. This is very bad for stability! It means the rocket will lose stability as it burns fuel, when it needs it the most (high atmosphere.) I've included a picture of our Aerobee for comparison.
 
+However, if your rocket is stable enough to complete the task, you don't need the step below which will hurt your DV.
+
 ![](https://imgur.com/SgmuDho.png)
 
 Notice how the CoM moves **UP** as it burns fuel? This means the rocket will get increasingly stable, which is ideal.
