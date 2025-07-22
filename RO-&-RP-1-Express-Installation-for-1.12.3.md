@@ -1,1 +1,1 @@
-https://github.com/KSP-RO/RP-1/wiki/RO-%26-RP-1-Express-Installation-for-1.12.5
+Go to https://github.com/KSP-RO/RP-1/wiki/RO-%26-RP-1-Express-Installation-for-1.12.5
