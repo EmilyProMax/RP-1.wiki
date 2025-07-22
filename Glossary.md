@@ -1,5 +1,9 @@
 The purpose of this document is, mostly, to define the stuff that you can't super easily get off Wikipedia. There's still a decent bit of that, but this is designed to be relatively specific to RO. Stock KSP terms are also not included.
 
+## Intro:
+* **RO**: [Realism Overhaul](https://github.com/KSP-RO/RealismOverhaul/wiki), a collection of mods to make KSP more realistic.
+* **RP-1**: [Realistic Progression One](https://github.com/KSP-RO/RP-1/wiki/Introduction-and-Overview), a comprehensive mod for KSP that tries to mimic real-life progression as close as possible with the addition of many new mechanics and mods like RO.
+
 ## RP-1:
 * **SCM**: Space Center Management (The gear icon in the toolbar, previously known as KCT)
 
