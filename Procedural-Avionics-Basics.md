@@ -25,7 +25,7 @@ This part is very easy to understand and use. It has a fixed mass, cost and powe
 
 #### *Configuring a Science-Core*
 
-Change its size until the utilization is below 100%. As this part doesn't give controllable avionics, you don't need to worry about the controllable mass slider. Once the utilization is below 100% (which means all the telemetry equipment actually fits inside the part), you will have a Service Module tank occupying the remaining space. This is very useful to add a battery (open the tank UI and select electric charge). 
+Change its size until the utilization is below 100%. As this part doesn't give controllable avionics, you don't need to worry about the controllable mass slider. Once the utilization is below 100% (which means all the telemetry equipment actually fits inside the part), you will have a Battery tank occupying the remaining space. (open the tank UI and select electric charge). 
 
 #### *Adding a battery*
 
