@@ -113,6 +113,7 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 ## §6: The Blacklist: Mods to Avoid
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
 
+* BDB - Seems to cause numerous B9PartSwitch errors when installed. The various RO mods contain many BDB models with their own custom configs, so you're only missing out on a few parts anyway.
 * SCANsat - SCANsat v20.x consumes an extreme amount of memory when used with RSS (Often in excess of 32 GB). If you are using SCANsat, you should disable visual maps by going to the Gamedata/SCANsat/PluginData/Settings.cfg and setting `VisibleMapsActive` to `false`, which will help reduce memory usage.
 * Shadow Space Technologies Unlimited (SSTU) - Under no circumstances should you consider using SSTU. It simply doesn't work nor will it ever with RP-1. ROTanks provides some of the functionality you're looking for.
 * Stage Recovery - Throws off early-game balance, spams your log, adds lag. Don't use it.
