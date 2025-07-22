@@ -1,4 +1,4 @@
-_Note: This tutorial was largely written by Norcalplanner in March 2021 based on RP-1 and RO masters from mid-February, 2021 running on KSP 1.8.1. and is somewhat outdated, you may encounter issues._
+_Note: This tutorial was largely written by Norcalplanner in March 2021 based on RP-1 and RO masters from mid-February, 2021 running on KSP 1.8.1. and is somewhat outdated. Modern RP-1 users should go to https://github.com/KSP-RO/RP-1/wiki/Early-Orbital-Rocket-Tutorial instead._
 
 ## Introduction
 
