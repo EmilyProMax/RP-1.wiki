@@ -20,7 +20,7 @@ If *all* of the changes are contained within `GameData` (or, for RP-1, in `Sourc
 
 <img width="1056" height="196" alt="image" src="https://github.com/user-attachments/assets/b6fee43d-36ee-4d5d-a3bb-a912c7560bba" />
 
-Now, you can follow the standard process of [downloading a mod from the source code](https://github.com/KSP-RO/RP-1/wiki/How-To-Install-a-Mod-From-Github#grabbing-a-branchs-source-code-the-less-common-way-to-install), being careful not to delete any `.dll` files present in your original install.
+Now, you can follow the standard process of [downloading a mod from the source code](https://github.com/KSP-RO/RP-1/wiki/How-To-Install-a-Mod-From-Github#grabbing-a-branchs-source-code-the-less-common-way-to-install), being careful not to delete any `.dll` files present in your original install. If you're downloading multiple PRs and they edit the same file, try to combine them in the least destructive way possible, keeping attention to how the changes were structured originally.
 
 ---
 
