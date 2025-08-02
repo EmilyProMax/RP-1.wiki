@@ -17,7 +17,10 @@ There are two main ways to install a KSP mod off Github. We'll go over both of t
 The contents of the .zip will vary, but generally there will be a /GameData subfolder you will copy over into your KSP GameData like the normal method.
 
 ## Grabbing a branch's source code (the less common way to install)
-Note: Some mods may need you to build the mod from the source code instead of just copying the GameData into your save folder. This is a complicated process, so using Releases is more recommended.
+
+Some mods may not have a releases page, and will instead want you to download the mod straight from the source code.
+
+Note: If a mod has `.cs`, `.csproj`, or `.sln` files, and *doesn't* have a `.dll` file(s) within its source code nor a releases page, then you'll need to build the mod from the source code instead of simply copying the source code, or else the mod won't work. This is a complicated process, so check out the Mod's wiki for or ask the Mod how you should build the source code.
 
 ### 1. Choose the branch you want (you will generally want master).
 
