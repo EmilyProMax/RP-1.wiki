@@ -20,7 +20,7 @@ The contents of the .zip will vary, but generally there will be a /GameData subf
 
 Some mods may not have a releases page, and will instead want you to download the mod straight from the source code.
 
-Note: If a mod has `.cs`, `.csproj`, or `.sln` files, and *doesn't* have a `.dll` file(s) within its source code nor a releases page, then you'll need to build the mod from the source code instead of simply copying the source code, or else the mod won't work. This is a complicated process, so check out the Mod's wiki for info or ask the Mod how you should build the source code.
+Note: If a mod has `.cs`, `.csproj`, and/or `.sln` files, and *doesn't* have a `.dll` file(s) within its source code nor a releases page, then you'll need to build the mod from the source code instead of simply copying the source code, or else the mod won't work. This is a complicated process, so check out the Mod's wiki for info or ask the Mod how you should build the source code.
 
 ### 1. Choose the branch you want (you will generally want master).
 
