@@ -33,8 +33,8 @@ This page is intended to outline the differences between an old RP-1 career and 
 # Leaders
 * You can also appoint various leaders to run parts of your space program. New categories of leaders will unlock as you progress. 
 * Leaders will offer various bonuses and costs. Try to pick them around what you have planned for your space program.
-* Leaders can be removed at the cost of reputation, but this cost will go down over time.
-* After 10 years, leaders will retire. They'll go inactive for a year and then be available again.
+* Leaders can be removed at the cost of reputation, but this cost will go down over time. After 10 years, there will be no cost.
+* After a leader is removed, they'll go inactive for a year and then be available again.
 * Sometimes it's okay to not have a leader selected for some departments if none have benefits that seem useful to you.
 
 # Misc
