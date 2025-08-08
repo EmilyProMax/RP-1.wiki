@@ -10,7 +10,7 @@ To be able to submit changes to a project, you need to go to the github page of 
 
 
 ## Add your change
-With your new copy of the project, you need to add your change. This can be done in several ways, some of which are covered here.
+With your new copy of the project, you need to add your change. This can be done in several ways, some of which are covered here. If you're unsure on how to compile your code for testing purposes, try following [this guide](https://gist.github.com/HB-Stratos/f95fd86264013f82c66e6cd344452dbf). (make sure not to commit any changes that you had to make to your .csproj file)
 
 [Web-VSCode](https://github.com/KSP-RO/RP-0/wiki/How-to%3A-submit-a-PR-to-a-KSP-RO-project-101/#visual-studio-code-for-the-web)
 
