@@ -13,7 +13,7 @@ Due to technical reasons, leaders cannot be seen in the Administration building 
 
 | Name | Unlocks After | Effect 1| Effect 2 | Effect 3 | Effect 4 |
 |---|---|---|---|---|---|
-| Vladimir Chelomey| Karman Line contract | -15% Funds cost for program activation| +5% of launch complex efficiency gain| -7% Reputation from contracts|N/A|
+| Vladimir Chelomey| Karman Line contract | -15% Confidence cost for program activation| +5% of launch complex efficiency gain| -7% Reputation from contracts|N/A|
 | Valentin Glushko| Karman Line contract | -15% Funds cost for researcher salaries| +5% Reputation from contracts| +10% Reputation cost to remove an existing leader |N/A|
 | Sergei Korolev| Karman Line contract | -12% Funds for salary costs| +5% Reputation from contracts| -5% Funds from program funding|N/A|
 | Milton Rosen| Karman Line contract | +10% Speed for researching all technologies | +10% Confidence from science| -20% Time from program deadlines| -20% Funds program funds (keeps funds/year constant) |
