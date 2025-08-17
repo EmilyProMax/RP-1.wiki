@@ -55,6 +55,8 @@
 * **[Space High/Low Science Body Information](Science-Body-Information)**
 * **[Glossary](Glossary)**
 * **[Extra Mods to Consider for experienced players](Extra-Mods-to-Consider)**
+* **[How To Install a Mod From Github](How-To-Install-a-Mod-From-Github)**
+* **[How to Install a Pull Request](How-to-Install-a-Pull-Request)**
 
 ### Contribution and Development Notes
 * **[Part Browser](./Parts-Browser:-How-to-edit-part-configurations-for-RP1)**
