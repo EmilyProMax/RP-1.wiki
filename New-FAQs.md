@@ -33,6 +33,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why is my guidance unit so heavy?](#why-is-my-guidance-unit-so-heavy)
 * [Why are these parts so costly to unlock?](#why-are-these-parts-so-costly-to-unlock)
 * [Why won't my sounding rocket engine light? (Vapor in feed line problems)](#why-wont-my-sounding-rocket-engine-light)
+* [Why do my engines shut down immediately / Why does my throttle go to zero / Why do my rockets only work when manually staged?](#Why do my engines shut down immediately / Why does my throttle go to zero / Why do my rockets only work when manually staged?)
 * [How do I rescale my parachutes?](#how-do-i-rescale-my-parachutes)
 * [Why are RealChutes so damn expensive?](#why-are-realchutes-so-damn-expensive)
 * [How can I get more dV out of my rocket?](#how-can-i-get-more-dv-out-of-my-rocket)
@@ -195,6 +196,9 @@ If you've done those but get vapor-in-the-fuel-line issues, you're suffering fro
 There are a few methods you can use to stop ullage problems. The first, and perhaps the simplest, is to light the engine while the previous stage is firing, known as hotstaging. This is generally simpler and was used on rockets such as the R7. If you're building an Aerobee-esque rocket with a solid kick stage underneath it, as recommended in the [first launch guide](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket), you should fire it still in the ground, along with the Tiny Tim. Then, once the Tiny Tim burns out, you can decouple it and continue on your way. For liquid fueled engines with longer burn times, you will want to stage 1-2 seconds before burnout. The timing can take a little trial and error; mods like Better Time Warp which slow down time can also help you be more precise.
 
 If you need to ignite an engine after a coast and you can't hotstage, you can use either small solid separation motors or RCS. Be careful though - if you're low in the atmosphere, early RCS configs may not be powerful enough to overcome aerodynamic drag and maintain a positive acceleration. For this reason, hotstaging is recommended for early sounding rockets.
+
+### Why do my engines shut down immediately / Why does my throttle go to zero / Why do my rockets only work when manually staged?
+The most common reason is the default MechJeb settings. They're based on the assumption that you want to shut down a rocket upon loss of control, though in RO/RP-1 this is usually not the case. To fix, enable "Module disabling does not kill throttle (RSS/RO)" in Mechjeb settings.
 
 ### How do I rescale my parachutes?
 Go to the action groups screen, select the parachute, and choose "next/prev size" from that big menu.
