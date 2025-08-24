@@ -33,7 +33,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why is my guidance unit so heavy?](#why-is-my-guidance-unit-so-heavy)
 * [Why are these parts so costly to unlock?](#why-are-these-parts-so-costly-to-unlock)
 * [Why won't my sounding rocket engine light? (Vapor in feed line problems)](#why-wont-my-sounding-rocket-engine-light)
-* [Why do my engines shut down immediately / Why does my throttle go to zero / Why do my rockets only work when manually staged?](#Why do my engines shut down immediately / Why does my throttle go to zero / Why do my rockets only work when manually staged?)
+* [Why do my engines shut down immediately / Why does my throttle go to zero / Why do my rockets only work when manually staged?](#why-do-my-engines-shut-down-immediately--why-does-my-throttle-go-to-zero--why-do-my-rockets-only-work-when-manually-staged)
 * [How do I rescale my parachutes?](#how-do-i-rescale-my-parachutes)
 * [Why are RealChutes so damn expensive?](#why-are-realchutes-so-damn-expensive)
 * [How can I get more dV out of my rocket?](#how-can-i-get-more-dv-out-of-my-rocket)
