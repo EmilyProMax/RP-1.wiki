@@ -38,9 +38,9 @@ Now that we have placed avionics, a new set of windows is available to us. Look 
 
 ![](https://imgur.com/stnmqit.png)
 
-Click the buttons for "settings," "delta v stats," and "vessel info." Move them where you wish.
+Click the buttons for "Settings," "Delta V Stats," and "Vessel Info". Move them where you wish.
 
-With the settings window, enable "module disabling does not kill throttle." You can make the text larger or smaller with the "UI scale," but it will look the most appealing if you can leave it at 1. You can click on "top" to cycle where the drop down button stays. Once you're happy with it, close the settings window.
+With the settings window, enable "[Module disabling does not kill throttle](https://github.com/KSP-RO/RP-1/wiki/New-FAQs#why-do-my-engines-shut-down-immediately--why-does-my-throttle-go-to-zero--why-do-my-rockets-only-work-when-manually-staged)". You can make the text larger or smaller with the "UI scale," but it will look the most appealing if you can leave it at 1. You can click on "top" to cycle where the drop down button stays. Once you're happy with it, close the settings window.
 
 With the delta v stats window, click on "dhms" to switch it to seconds. Engine burn times are usually referred to in seconds so this will save you a little time calculating things in your head. Click "short stats" once to put it into "long stats" mode. Having this increased information can help other users assist you better. We don't need to change anything with the vessel info window, it's just nice to have. Feel free to close it if you don't want it open.
 
