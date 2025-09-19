@@ -22,6 +22,8 @@ _**The base installation includes everything you need to play RP-1, so please tr
 
 **5. [Quality-of-Life Mods](#5-quality-of-life-mods)**
 
+* [External Tools](#External-Tools)
+
 **6. [The Blacklist: Mods to Avoid](#6-the-blacklist-mods-to-avoid)**
 
 **7. [Unlisted Mods](#7-unlisted-mods)**
@@ -109,6 +111,11 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [Waypoint Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/194876-112x-waypoint-manager-new-dependency-added/) - Display waypoints in flight and create custom waypoints. Essential for making targeted landings on other bodies and on Earth.
 * [WASD Editor Camera Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/121386-112x-wasd-editor-camera-continued-new-dependencies/#comment-2190864) - A very different way to move around in the VAB and SPH, but can make crafting large and complex crafts much easier.
 * [Wernher Checklist Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/157192-112x-werner-checker-continued-customizable-editor-pre-flight-checklist/) - Adds a checklist to the VAB that detects if certain parts (solar panels, RCS, parachutes, payload, etc.) are on your vessel before you launch and also adds a pre-flight checklist that you can access while on the pad and in flight. Helps to prevent a mistake from becoming a scrub and having to roll back to the VAB.
+
+### External Tools
+* [KMAT](https://github.com/Zange10/KMAT) - A fairly new C-based gravity assist calculator.
+* [KSP MGA Planner](https://krafpy.github.io/KSP-MGA-Planner/) - Online gravity assist calculator, can be slow.
+* [KSPTOT](https://github.com/Arrowstar/ksptot) - Very competent (but large and decently slow) gravity assist calculator, along with other mission planning aspects.
 
 ## §6: The Blacklist: Mods to Avoid
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
