@@ -47,7 +47,6 @@ The express install is sufficient for almost all players. We recommend only inst
 * If your game freezes right before loading the main menu, give it time. If it persists more than a few minutes just close it and launch again.
 * If you have a Linux installation, you have to start the game from the local game directory, or the game will pick up the wrong physics files (resulting in procedural wings overheating at launchpad and other issues) (Starting from CKAN has worked fine for me, is this still an issue?)
 * The Persistent Thrust mod can cause some engines to not produce any thrust. Avoid it.
-* Parallax will indicate it is not compatible with the current version of KSP. This is fine, and it will work as expected.
 
 ## §6: Next Steps
 
