@@ -18,7 +18,7 @@ Now take a look at the left side of your screen to see what folders the changes 
 
 If *all* of the changes are contained within `GameData` (or, for RP-1, in `Source/Tech Tree`)*, then congratulations, you've got a **GameData-only PR**. All you need to do for this type of PR is open the repository that the PR is stored under.
 
-###### *More specifically, if none of the changes include a change to a file ending with `.cs`, `.csproj`, and/or `.sln`.
+###### *More specifically, if none of the changes include a change to a file ending with `.cs`, `.csproj`, and/or `.sln`. (assuming everything is in C#)
 
 <img width="1056" height="196" alt="image" src="https://github.com/user-attachments/assets/b6fee43d-36ee-4d5d-a3bb-a912c7560bba" />
 
