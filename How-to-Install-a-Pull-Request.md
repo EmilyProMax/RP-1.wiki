@@ -4,6 +4,8 @@ There's 2 types of Pull Requests that we need to consider first.
 
 ---
 
+## No compilation needed!
+
 For the first type, let's take a look at the [Early Lunar Habitation program](https://github.com/KSP-RO/RP-1/pull/2582) PR for RP-1, currently still in development as of the writing of this page.
 
 Open up the "Files Changed" tab to see what this PR changes.
@@ -23,6 +25,8 @@ If *all* of the changes are contained within `GameData` (or, for RP-1, in `Sourc
 Now, you can follow the standard process of [downloading a mod from the source code](https://github.com/KSP-RO/RP-1/wiki/How-To-Install-a-Mod-From-Github#grabbing-a-branchs-source-code-the-less-common-way-to-install), being careful not to delete any `.dll` files present in your original install. If you're downloading multiple PRs and they edit the same file, try to combine them in the least destructive way possible, keeping attention to how the changes were structured originally.
 
 ---
+
+## Compilation needed
 
 For the second type, let's take a look at [this PR](https://github.com/KSP-RO/RP-1/pull/2569) for RP-1. If you open up the "Files Changed" tab, you'll notice that there are files changed that are *not* in `GameData` or `Source/Tech Tree`.
 
