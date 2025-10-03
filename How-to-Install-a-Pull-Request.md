@@ -1,6 +1,6 @@
 So, you want to download and install your favorite PR (Pull Request) because it's got some handy new features you want to try, but you can't bother to wait until the mod releases to try it out as intended. Be warned, not all pull requests are of good quality, and some might just break your game. (I should know)
 
-There's 2 types of Pull Requests that we need to consider first.
+There's 2 types of Pull Requests that we need to consider.
 
 ---
 
