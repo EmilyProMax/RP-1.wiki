@@ -1,6 +1,7 @@
 _Do you have no clue what's going on? Is everything weird and new to you? Make sure you've read the [introduction](Introduction-and-Overview) first._
 ### Table of Contents
 **1. Installation & Troubleshooting**
+* [How do I get help from others?](#how-do-i-get-help-from-others)
 * [What versions of KSP are supported by RP-1?](#what-versions-of-ksp-are-supported-by-rp-1)
 * [How do I properly install a mod from GitHub?](#how-do-i-properly-install-a-mod-from-github)
 * [My reflective parts seem dark and glitched. Is TexturesUnlimited broken?](#my-reflective-parts-seem-dark-and-glitched-is-texturesunlimited-broken)
@@ -80,6 +81,12 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 First: make sure you've read the installation guide _CAREFULLY_ and followed it exactly. The express install is always the best way to install. Also make sure that none of the non-CKAN mods on the mod list were installed via CKAN or you're likely to have the wrong and outdated version of things. 
 
 Also, don't assume that everything got installed right--sometimes CKAN rolls installation back without the user noticing. Most of the time, if you can't find a mod in your toolbar, it's because it's simply not installed. Check your GameData folder first.
+
+### How do I get help from others?
+
+This depends on the type of help you need. If it's a problem relating to skill/knowledge (as in, wondering how to do something, wondering why you don't have enough delta-V), then please look around this wiki page and especially the links on the wiki sidebar. In discord/github, you can also look up previous chats/issues to see if someone has had your problem. (which is most likely the case) If it's a problem relating to a bug or unexpected error, then please post your [logs](https://gist.github.com/JonnyOThan/04c2074b56f78e56d115621effee30f9) as a text file. If they're too large to fit into discord/github, try putting them into a file-hosting service like google drive, and then sending that link to others. (making sure that the link is set to shareable) Posting your files as a .zip on discord is not recommended, as .zip files can be dangerous to download occasionally.
+
+Remember, a screenshot of your problem is worth a thousand words describing what that problem is, so include them! Make sure that the screenshots ***show the entire screen***, not just what you think is the problem.
 
 ### What versions of KSP are supported by RP-1? 
 RP-1 supports KSP 1.12.5 (and 1.12.3 if you can't upgrade to 1.12.5), and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.10.1 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
