@@ -88,6 +88,8 @@ This depends on the type of help you need. If it's a problem relating to skill/k
 
 Remember, a screenshot of your problem is worth a thousand words describing what that problem is, so include them! Make sure that the screenshots ***show the entire screen***, not just what you think is the problem.
 
+The best help/advice in regards to RP-1/RO/RSS can be found in the KSP-RO discord server, linked [here](https://discord.gg/gz2sbBGMK7) or down at the bottom of this page
+
 ### What versions of KSP are supported by RP-1? 
 RP-1 supports KSP 1.12.5 (and 1.12.3 if you can't upgrade to 1.12.5), and if you are installing/starting a new career you should definitely use this version. There are still legacy versions for KSP 1.10.1 or earlier, but those will not include the recent features added to KSP, and are frozen on the respective releases.
 
