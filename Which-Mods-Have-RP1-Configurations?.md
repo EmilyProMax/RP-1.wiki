@@ -3,7 +3,7 @@ Not all mods are compatible with each other Do not just install all of them.
 Also note that some older mods are configed but newer support is lacking
 
 
-NAME :: # of configs in TREE-Parts.cfg
+NAME :: # of configs in [TREE-Parts.cfg](https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Tree/TREE-Parts.cfg)
 * Advanced Jet Engines	29
 * Airplane Plus         6
 * Alcentar Add-ons      24
