@@ -28,6 +28,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [How do I turn off this alert about my probes having low electric charge?](#how-do-i-turn-off-this-alert-about-my-probes-having-low-electric-charge)
 * [Why can I select every tank type?](#why-can-i-select-every-tank-type)
 * [Why can't I control my craft?](#why-cant-i-control-my-craft)
+* [What's the weird halo around planets in the map view?]
 
 **3. Building Sounding Rockets**
 * [Why is my tiny rocket so expensive and takes so long to build?](#why-is-my-tiny-rocket-so-expensive-and-takes-so-long-to-build)
@@ -175,6 +176,9 @@ There are several plausible reasons for this problem, please check all of them:
 - Your RCS is not on/not staged/out of fuel
 - Your engine(s) are not on/not staged/out of fuel/have failed
 - Your astronauts are dead/untrained
+
+### What's the weird halo around planets in the map view?
+You're looking at the radiation belts that Kerbalism gives you the ability to see. Hit "B" to open up the menu for toggling on and off the different radiation zones. This will be important when it comes to not killing your kerbals from radiation poisoning.
 
 
 ## §3: Building Sounding Rockets
