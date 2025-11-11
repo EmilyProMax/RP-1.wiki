@@ -23,7 +23,7 @@
   * **[Upgrading Sounding Rockets](Upgrading-Sounding-Rockets)**
   * **[3000Km Downrange Milestone](3000Km-Downrange-Milestone)**
   * **[Early Light Orbital Rocket](Early-Light-Orbital-Rocket-Tutorial-(P&LC))**
-* ↱ **[Moving from Kerbin to Earth](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
+* ↱ **[Moving from Kerbin to Earth (False KSP Lessons)](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
 * **[Using Different LC's at the Cape](Using-Different-LCs-at-the-Cape)**
 * **[FAQs](New-FAQs)**
 * **[A Primer on Ascent](./A-Primer-on-Ascent:-Your-Periapsis-and-You)**
