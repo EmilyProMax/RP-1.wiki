@@ -53,9 +53,11 @@ Deep-Space avionics is the most advanced procedural avionics, and it only become
 Configuring a Deep-Space avionics part is very similar to a Near-Earth one. You will note that under power usage, both the active and hibernating values will be shown. (ex: "64.1 W / 3.21 W", where the right value is during hibernation) Additionally, Deep-Space avionics are far more expensive and heavy than Near-Earth, so only use it when you need it - namely, for long-term satellites that need to be shutdown and probes going into deep space. For any other use, including upper stages that will have a long coast, Near-Earth avionics with bigger batteries is more efficient.
 
 ## Tooling and reuse ##
-Procedural avionics need to be tooled. That means that each time you change the tech level, controllable mass or dimensions of a procedural avionics part, you will need to pay the tooling cost. Additionally, if you change the battery tank level of the part, you will need to retool that tank, which may be quite expensive.
+Procedural avionics need to be tooled. That means that each time you change the tech level, controllable mass or dimensions of a procedural avionics part, you will need to pay the tooling cost. 
 
-Given the above, it is not useful to tweak the Near-Earth avionics in your LVs too much. Set it to a value that fits your LV's maximum payload, tool it, and use it for as long as possible.
+Given the above, it is not useful to tweak the Near-Earth avionics in your LVs too much. Set it to a value that fits your LV's maximum payload, tool it, and use it for as long as possible - avionics tooling can be very expensive.
+
+The exception is retooling avionics where only the dimensions are changed (same tech level and controllable mass). This is heavily discounted when compared to tooling new avionics that don't match any existing tooled parts.
 
 ## Built-in experiments and antennas ##
 If you are playing with Kerbalism and Real Antennas, Procedural avionics parts include, in addition to the avionics and the service module tank, a built-in omnidirectional antenna, and the option to add up to four additional experiments. 
