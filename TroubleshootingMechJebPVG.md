@@ -75,6 +75,7 @@ There are a few steps that everyone should take which are more general tips on u
 
 #### PVG Settings:
 This menu starts with a list of stages and their dV values. These are the numbers you **must** enter in the configuration boxes in this menu. This is also where it will show information like (optimise) for Early Shutoff Stage and (unguided) for Unguided Stages based on your other settings. If you fail to configure these settings properly, PVG will not be able to provide a proper ascent solution.
+* Min ∆v, _m/s_ - Only stages with more ∆v than this will be considered by the optimizer. Raise this to a high enough value that it excludes stages that consist of things like ullage motors.
 * Last Stage, _stage number_ - The last stage that you want PVG to use.
 * Early Shutoff Stage, _stage number_ - The stage that you want PVG to shut off early. Unless the last stage is a solid booster, it should be the same as your "Last Stage".
 * Unguided Stages, _list of stage numbers_ - The stages that are unguided, if any. You can insert a comma-separated list 0,1,2, or a range of stages 0-2, or a combination of both.
