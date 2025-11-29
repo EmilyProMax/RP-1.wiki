@@ -53,47 +53,58 @@ TO DO: put a screenshot here of the menu
 
 There are a few steps that everyone should take which are more general tips on using MechJeb with RSS/RO and not directly related to PVG launch guidance, but since many "PVG" issues turn out to be general setup issues, here are the first steps anyone should take with MechJeb for RSS/RO:
 
-* Currently you should be on KSP 1.12 - 1.10 (it may backport to 1.8/1.9 if you ignore the compat checker)
-* You need to be on the most recent dev version of MJ: https://ksp.sarbian.com/jenkins/job/MechJeb2-Dev/
+* Currently you should be on KSP 1.12.3+
+* You need to be on the most recent version of MechJeb (2.15+): https://ksp.sarbian.com/jenkins/job/MechJeb2-Dev/
 * In the utilities menu:
   * The throttle limiters need to be all turned off after launch (or do not use them at all -- if you use the g-limiter you have to turn it off)
   * Use RCS to ullage should always be set
   * Prevent unstable ignitions CAN be set, but should be turned off for sounding rocket era.
 * In the settings menu select "module disabling does not kill throttle (RSS/RO)"
 * In the main KSP settings menu you should set the default throttle to 1.0 (technically the above mechjeb setting winds up restoring the default throttle, so it needs to be 1.0)
-* In the attitude adjustment menu make sure you are using the "better controller"
-  * Whack the 45 degree phase margin button
-  * Whack the restore all other defaults button
 * Ensure that you have enough avionics on all your stages
 * Ensure that your vessel is rooted to a part in the actual payload
 * Ensure that the delta-v stats of MJ make sense
 
 ### Controls
 
-* Reset Guidance - This is marked "DO NOT PRESS" because it is not safe to press under all circumstances (see discussion in section below)
-
+#### General Ascent Guidance Settings:
 * Target Periapsis, _km of altitude_ - Note that high periapsis targets become increasingly more and more difficult to achieve.
 * Target Apoapsis, _km of altitude_ - Values less than the periapsis down to zero result in circular orbits, negative values are hyperbolic.
-* Attach Altitude, _km of altitude_ - This can be used to pick a specific insertion altitude (useful mostly for shuttle style launches to e.g. 90x180 with attachment at 120km).
+* Burnout Altitude, _km of altitude_ - This can be used to pick a specific insertion altitude. It is the only option when 'Early Shutoff Stage' (in the PVG Settings submenu) is not checked. (useful mostly for shuttle style launches to e.g. 90x180 with attachment at 120km or launches in which you want to burn all your stages fully and don't care about the resulting apoapsis).
 * Orbit Inc, _degrees_ - Target inclination, note that inclination less than your launch site latitude rapidly becomes very expensive (broadly equivalent to a plane-change maneuver of the difference in degrees in low-Earth orbit).
-* Booster Pitch Start, _km/s_ - The initial pitch program is initiated after the rocket hits this speed after a vertical rise. Generally leave at 50 m/s (see discussion in section below).
-* Booster Pitch Rate, _deg/s_ - The rate at which to initially pitch over. This must be tuned broadly to the SLT (sea level thrust-to-weight ratio) of the rocket (see discussion in section below).
-* Guidance Interval, _sec_ - How often the optimizer runs. Leave this at 1 second. It does not permit using lower values, increasing this value would be for computers where the impact on performance is noticeable.
+
+#### PVG Settings:
+This menu starts with a list of stages and their dV values. These are the numbers you **must** enter in the configuration boxes in this menu. This is also where it will show information like (optimise) for Early Shutoff Stage and (unguided) for Unguided Stages based on your other settings. If you fail to configure these settings properly, PVG will not be able to provide a proper ascent solution.
+* Last Stage, _stage number_ - The last stage that you want PVG to use.
+* Early Shutoff Stage, _stage number_ - The stage that you want PVG to shut off early. Unless the last stage is a solid booster, it should be the same as your "Last Stage".
+* Unguided Stages, _list of stage numbers_ - The stages that are unguided, if any. You can insert a comma-separated list 0,1,2, or a range of stages 0-2, or a combination of both.
+* Coast Stage, _stage number_ - The stage that you want to coast with, either before burning it or after. If you don't need a coast, just leave it unchecked.
+* Fixed Coast Length, _seconds_ - If you want to force a specific coast length over what the optimizer decides, enter it here.
+* Spinup stage, _stage number_ - If you have RCS, this specifies which stage it should attempt to spin up, to which speed (ω in RPM)
+* Spinup lead time, _seconds_ - How long you think it will take to spin up.
+* Booster Pitch Start, _m/s_ - The initial pitch program is initiated after the rocket hits this speed after a vertical rise. The default of 50m/s is usually fine, but you can increase it for low SLT rockets, decrease it for high SLT rockets.
+* Booster Pitch Rate, _deg/s_ - The rate at which to initially pitch over. This must be tuned broadly to the SLT (sea level thrust-to-weight ratio) of the rocket. High SLT needs a higher pitch rate and vice versa. (see discussion in section below).
+* Q Trigger, _kPa_ - At which Q (dynamic pressure) will the rocket switch from the pitch program (open loop guidance) to closed loop guidance (PVG). Almost always leave this at 10 kPa.
+* PVG After Stage, _stage number_ - If you want to force the pitch program to last longer than the Q trigger and only end on a specific stage, use this option. Almost always leave this unchecked.
 * Qα limit, _Pa-rad_ - This is the equivalent of the Angle-of-Attack limiter. It is not optional. Values of 1000-4000 are reasonable for real rockets. Generally leave this at 2000. If rockets flip decrease this number for a tighter constraint, if the rockets is highly stable, it can be increased. 1000 Pa-rads is roughly 2 degrees of AoA at a max Q of 30 kPa.
-* Omit Coast - Use this if you are hotstaging a 2 stage-to-orbit rocket and your rocket cannot coast, or if the resulting coast is long and produces a burn-up trajectory (due to PVG being vacuum-only).
+* Draw trajectory on map - A visualisation of the trajectory your rocket will take and the orbit it will enter. Best to leave this checked and always check your expected orbit in map view before takeoff.
 
 ### Status Display
 
-* Rocket Stage Analysis - The lines show you how PVG has analyzed your rocket. The first number is the logical stage (first stage, second stage, etc). If it says "burn 2" it is referring to the KSP stage #2 (which corresponds to the ∆v stats display in MechJeb, and the staging controller in KSP). he next number is the planned burntime in seconds. The next number is the planned ∆v in m/s (vacuum ∆v, because PVG is vacuum-only). The number in parenthesis is the residual ∆v in m/s in that stage. It should be positive for the last stage, indicating that some propellant will be left over after the burn, and should be zero for all prior stages. If these numbers do not make sense then guidance has become confused, and Reset Guidance may actually be called for.
-
+* Rocket Stage Analysis - The lines show you how PVG has analyzed your rocket. The first number is the logical stage (first stage, second stage, etc). If it says "burn 2" it is referring to the KSP stage #2 (which corresponds to the ∆v stats display in MechJeb, and the staging controller in KSP). The next number is the planned burn time in seconds. The next number is the planned ∆v in m/s (vacuum ∆v, because PVG is vacuum-only). The number in parenthesis is the residual ∆v in m/s in that stage. It should be positive for the Early Shutoff Stage, indicating that some propellant will be left over after the burn, and should be zero for all other stages. If these numbers do not make sense then guidance has become confused, and you need to double-check your settings.
+* Orbit - This section shows your expected orbital parameters after ascent based on your current settings. Double check these numbers before takeoff.
+* vgo, _m/s_ - How much ∆v do we have left.
+* tgo _seconds_ - How much longer until orbital insertion finishes.
+* heading, _degrees_ - commanded heading.
+* pitch, _degrees_ - commanded pitch.
 * Guidance Status - This shows the state of the guidance controller state machine.
 * Converges - This is a count of how many times the optimizer has successfully solved the problem, it should increase by one every second.
 * Status - This is the status result from the alglib.net minlmoptimize() call to the Levenburg-Marquardt algorithm (this is for me, probably not you).
-* N - This is the last number of iterations required to converge the solution and the number in parens is the maximum iterations which has been seen.
+* N - This is the last number of iterations required to converge the solution and the number in parentheses is the maximum iterations which has been seen.
 * Staleness - This is how old the last successful guidance solution is. It should mostly be on "0s" and if it starts incrementing that implies guidance is actively failing (again consider Reset Guidance).
 * Znorm - This is the distance the optimizer stopped from the origin of the root finding problem on the last run, it should be on the order of 1e-8 or smaller.
 * Last Failure - If this is shown in red it displays the last failure of the optimizer. The optimizer MAY have recovered, so this shows the LAST failure. Check the staleness number and other indications to see if it is currently healthy or not. Some of the error messages like "Target Conditions Unreachable" are human-consumable. Some of them may indicate internal errors and bugs.
-* Autopilot Status - This shows the condition of the overall ascent guidance state machine (the transition from vertical rise, to pitch initiation, to gravity turn, to guidance).
+* Autopilot Status - This shows the condition of the overall ascent guidance state machine (the transition from vertical rise, to pitch initiation, to gravity turn, to guidance). If this tells you about a large attitude deviation, your rockets control systems are most likely insufficient.
 
 ## §2: Pitch Program Tuning
 
