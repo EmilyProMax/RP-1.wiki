@@ -47,7 +47,7 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 
 ## §1: Quick Start
 
-TO DO: put a screenshot here of the menu
+For a practical example, see the [Early Light Orbital Rocket Tutorial](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC)).
 
 ### Setting Up MechJeb
 
