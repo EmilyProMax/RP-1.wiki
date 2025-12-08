@@ -26,3 +26,5 @@ Finally, open KSP and open the RP-1 menu. Go to the "Career Log" tab. Enter your
 <img src="https://image.prntscr.com/image/2-2v1UFaSS6pRg20vUVrbA.png" height="400"/>
 
 Hit "Export to Web", and you're done! Keep in mind that the career log will not be uploaded automatically as you play; you will have to hit "export to web" every time you want to update the data on the website. It should update within a few seconds after you hit that button.
+
+In the website, you can hit "Logs" to see other people's career logs, or hit "Records" to see the best times that speedrunners have been able to accomplish.
