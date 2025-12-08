@@ -20,7 +20,7 @@ Scroll up and find your new career's token (the center value). Copy this to your
 
 <img src="https://image.prntscr.com/image/SPrWwTT3RNiTeUvpjFDEnQ.png"/>
 
-Finally, open KSP and open the RP-1 menu. Go to the "Career Log" tab. Enter your saved token into the "Token" box, and enter the following string in the "Server URL":
+Finally, open KSP and open the RP-1 menu. Go to the "Career Log" tab. Enter your saved token into the "Token" box, and enter the following string in the "Server URL" box:
 `https://rp1careerlog.azurewebsites.net/api/CareerLogs/`
 
 <img src="https://image.prntscr.com/image/2-2v1UFaSS6pRg20vUVrbA.png" height="400"/>
