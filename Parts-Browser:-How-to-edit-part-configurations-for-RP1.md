@@ -61,7 +61,7 @@ Once you've made your changes, you will see a list appear at the bottom of the p
 ![que up an entry](https://github.com/user-attachments/assets/7786f42c-e949-4d1e-8836-8c0ac3e6e53a)
 
 
-To make the changes "permanent", you'll need to click "Commit Changes to JSON Files". This will edit the JSON files in `RP-1/Source/Tech Tree/Parts Browser/data` so that when you load the data from the JSON files next time, the changes will persist. Finally, you need to click "Generate Configs" in the top left. This edits four .cfg files in `RP-1/GameData/RP-1/Tree` (`TREE-Parts.cfg`, `TREE-Engines.cfg`, `ECM-Parts.cfg`, and `ECM-Engines.cfg`) that will actually apply the changes in game. To test these changes, you will have to copy the files over to <your_KSP_install>/GameData/RP-1/Tree and overwrite what is already there. Once you've tested everything and are ready to submit your changes for review, make a fork of the RP-1 repository and then create a pull request.
+To make the changes "permanent", you'll need to click "Commit Changes to JSON Files". This will edit the JSON files in `RP-1/Source/Tech Tree/Parts Browser/data` so that when you load the data from the JSON files next time, the changes will persist. Finally, you need to click "Generate Configs" in the top left. This edits four .cfg files in `RP-1/GameData/RP-1/Tree` (`TREE-Parts.cfg`, `TREE-Engines.cfg`, `ECM-Parts.cfg`, and `ECM-Engines.cfg`) that will actually apply the changes in game. To test these changes, you will have to copy the files over to `<your_KSP_install>/GameData/RP-1/Tree` and overwrite what is already there. Once you've tested everything and are ready to submit your changes for review, make a fork of the RP-1 repository and then create a pull request.
 
 
 # 4. Alternative setup
