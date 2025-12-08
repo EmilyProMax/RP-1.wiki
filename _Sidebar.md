@@ -42,6 +42,7 @@
 * **[Launch Complex and Programs (RP-1 2.0+)](Launch-Complexes-and-Programs-Conversion-Guide)**
 * **[What is Tooling?](What-is-tooling%3F)**
 * **[A list of all Leaders](Leaders)**
+* **[Uploading your RP‐1 Save to the Career Log](Uploading-your-RP‐1-Save-to-the-Career-Log)**
 
 
 ### Additional Articles & Links
