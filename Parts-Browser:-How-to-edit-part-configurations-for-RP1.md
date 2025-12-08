@@ -5,7 +5,7 @@ See also: [Part Browser README](https://github.com/KSP-RO/RP-1/blob/master/Sourc
 The parts browser is a browser-based JSON interpreter tool included in the RP-1 source files that facilitates the editing and generation of RP-1 config files. It handles values including tech tree placement, costs, and entry cost modifiers.
 
 ## 1. Initial setup
-The part browser has been recently packaged into an executable by mattwrobel. You can find it in the [RP-1/Source/Tech Tree/Parts Browser](https://github.com/KSP-RO/RP-1/tree/master/Source/Tech%20Tree/Parts%20Browser) folder under the name "app.exe". To run it, simply [download the RP-1 repo](https://i.imgur.com/1uwzpZj.png), double click on the executable, and then go go to [http://localhost:5000/dashboard](http://localhost:5000/dashboard). 
+The part browser has been recently packaged into an executable by mattwrobel. You can find it in the [RP-1/Source/Tech Tree/Parts Browser](https://github.com/KSP-RO/RP-1/tree/master/Source/Tech%20Tree/Parts%20Browser) folder under the name "app.exe". To run it, simply [download the RP-1 repo](https://github.com/KSP-RO/RP-1/archive/refs/heads/master.zip), double click on the executable, and then go go to [http://localhost:5000/dashboard](http://localhost:5000/dashboard). 
 
 This is what it should look like:
  
