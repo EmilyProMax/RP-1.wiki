@@ -200,11 +200,15 @@ The fundamental rule of PVG is Garbage In, Garbage Out, and you are part of that
 
 ### My Rocket Went Way Over My Apoapsis: Not A Problem
 
+##### See also: [A Primer On Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You#e-why-is-pvg-burning-past-my-apoapsis--why-is-pvg-burning-down)
+
 Low TWR upper stages will loft well over their target apoapsis initially. For a 0.10 TWR upper stage lofting into a 185x185 km LEO target orbit, the Apoapsis may go over 700km (with a 25 minute burn finishing insertion over the coast of Africa when launched from KSC) before eventually flattening out to 185km throughout the course of the burn. This is how real rockets actually fly. Look into the trajectories of Atlas V launches with the single RL-10 upper stage. Issues around these lofted trajectories and the subsequent "black zones" of steep failure reentry trajectories are what killed the Ares I project. This is also why the Boeing Starliner project is using dual RL-10 Centaur upper stages to flatten out the trajectory.
 
 You can work to fix this by increasing the TWR of the upper stage, but you may reduce your overall payload to orbit by decreasing the mass ratio by including more engine in the upper stage, particularly with hydrolox. This is not in itself a problem to be solved though, if you get more payload to orbit with less engines and more lofting, then you have found the more optimal solution.
 
 ### My Rocket Is Burning Down: Not A Problem
+
+##### See also: [A Primer On Ascent](https://github.com/KSP-RO/RP-1/wiki/A-Primer-on-Ascent:-Your-Periapsis-and-You#e-why-is-pvg-burning-past-my-apoapsis--why-is-pvg-burning-down)
 
 High TWR upper stages suffer the other problem, if your total burntime to orbit is low and the burnout TWR of the rocket is high, then the rocket has a competing problem where it needs to gain enough vertical velocity in order to get to the altitude it needs, then it needs to kill that vertical velocity in order to insert into the orbit in time. Longer burning rockets and lower TWR rockets will remove this, but this trajectory is not an issue. High TWR rockets are still more efficient.
 
