@@ -15,6 +15,7 @@ _Do you have no clue what's going on? Is everything weird and new to you? Make s
 * [Why does Ferram Aerospace Research Continued keep reinstalling itself in CKAN?](#why-does-ferram-aerospace-research-continued-keep-reinstalling-itself-in-CKAN)
 * [Why is the game not loading/stuck on "waiting for Burst compiler"?](#why-is-the-game-not-loadingstuck-on-waiting-for-burst-compiler)
 * [Why is CKAN giving me an error about an 'Unsatisfied dependency' with Tweakscale Redistributable?](#why-is-ckan-giving-me-an-error-about-an-unsatisfied-dependency-with-tweakscale-redistributable)
+* [Why are my displays moving in a choppy manner?](#why-are-my-displays-moving-in-a-choppy-manner)
 
 
 **2. First Questions**
@@ -130,7 +131,8 @@ If your game is stuck in the loading screen on bootup and hasn't loaded after a 
 ### Why is CKAN giving me an error about an 'Unsatisfied dependency' with Tweakscale Redistributable?
 This is a [issue](https://github.com/KSP-CKAN/CKAN/issues/4354) with how CKAN handles a certain unusual usage of dependencies. In this case, all you need to do is uncheck "TweakScale Redistributable" (`TweakScale-Redist`) on the "Installed" column within CKAN, check "TweakScale Rescaled Redistributable" (`TweakScaleRescaled-Redist`) in that same column, and then hit "Apply".
 
-
+### Why are my displays moving in a choppy manner?
+This is an [issue](https://github.com/KSP-RO/RP-1/issues/2682) with certain Linux distros, those currently reported include Debian 13, Mint 22, and Fedora 43. The root problem is still unknown, the only way to fix this is by switching distros.
 
 
 ## §2: First Questions
