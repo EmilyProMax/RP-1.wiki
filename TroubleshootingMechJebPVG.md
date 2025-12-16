@@ -19,16 +19,14 @@ The limitations of PVG are that the indirect method that it uses is sensitive to
 * [Overpitched Launch](#overpitched-launch)
 * [Optimal Launch](#optimal-launch)
 
-**3. [When To Press The "Do Not Press" Button](#3-when-to-press-the-do-not-press-button)**
-
-**4. Best Practices**
+**3. Best Practices**
 * [Your Delta-V Stats Analysis Must Be Correct](#your-delta-v-stats-analysis-must-be-correct)
 * [PVG Must Be Able To Predict The Future And Cannot Read Your Mind](#pvg-must-be-able-to-predict-the-future-and-cannot-read-your-mind)
 * [No Stage And A Half Support](#no-stage-and-a-half-support)
 * [DO NOT ADJUST STAGING AFTER LIFTOFF](#do-not-adjust-staging-after-liftoff)
 * [Do Not Abuse the G-Limiter](#do-not-abuse-the-g-limiter)
 
-**5. Diagnosing Issues**
+**4. Diagnosing Issues**
 * [Garbage In, Garbage Out](#garbage-in-garbage-out)
 * [My Rocket Went Way Over My Apoapsis: Not A Problem](#my-rocket-went-way-over-my-apoapsis-not-a-problem)
 * [My Rocket Is Burning Down: Not A Problem](#my-rocket-is-burning-down-not-a-problem)
