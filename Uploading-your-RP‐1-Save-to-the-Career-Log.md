@@ -12,7 +12,7 @@ Once you've signed in, click on your name in the top right corner.
 
 <img src="https://image.prntscr.com/image/7KdjulFkTdSwy5FT3kCsUA.png" height="400"/>
 
-Scroll down and fill out these details to make a new career on the website. Hit "Save" when done.
+Scroll down and fill out these details to make a new career on the website. Hit "Save" when done. You can always change these details later as well.
 
 <img src="https://image.prntscr.com/image/w31f0vUjTZu6C3Moy1nLeg.png" height="400"/>
 
