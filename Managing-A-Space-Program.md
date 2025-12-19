@@ -225,7 +225,7 @@ Once you start the roll out process, you can warp forward again to when the rock
 
 Hopefully you carefully simmed this launch, as you will for all launches! If so, it's as simple as doing things exactly the same way you did in the sim. Open up MechJeb and make sure it's set up correctly. It has a habit of forgetting/changing settings, so don't assume it will stay the same.
 
-Another window you may wish to open is the TestFlight window, it has a toolbar button that looks like a rocket. It gives you an overview of the reliability of the various engines on your rocket, and it's also a convenient place to read about any ongoing engine failures.
+Another window you may wish to open is the TestFlight window, it has a toolbar button that looks like a rocket. It gives you an overview of the reliability of the various engines on your rocket, and it's also a convenient place to read about any ongoing engine failures. To move the TestFlight window open its Settings panel and uncheck "Lock MSD Position".
 
 ![](https://imgur.com/s5bGn2b.png)
 
