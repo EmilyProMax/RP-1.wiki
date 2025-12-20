@@ -28,7 +28,7 @@ Note: If a mod has `.cs`, `.csproj`, and/or `.sln` files, and *doesn't* have a `
 
 ### 2. Press the green "Code" button and choose the the zip option.
 
-![]https://i.imgur.com/lWZuwf8.png)
+![](https://i.imgur.com/lWZuwf8.png)
 
 ### 3. Unzip the zip folder
 On windows, this can be done by right-clicking on the folder and clicking "Extract All". On other platforms, use 7zip, WinRAR, or your favorite unzipping program.
