@@ -1,6 +1,6 @@
 Don't know how to install a mod from Github? Have no clue what folder belongs where? Never fear, here's a guide.
 
-There are two main ways to install a KSP mod off Github. We'll go over both of them: 1) installing from a packaged release and 2) downloading a branch and extracting the /GameData contents.
+There are two main ways to install a KSP mod off Github. We'll go over both of them: 1) installing from a packaged release and 2) downloading a branch and extracting the /GameData contents. We will then cover unzipping the folder to put into your KSP instance.
 
 ## Downloading a release (the recommended way to install)
 
@@ -12,9 +12,7 @@ There are two main ways to install a KSP mod off Github. We'll go over both of t
 
 ![](https://i.imgur.com/mmmbYPC.png)
 
-### 3. Extract it into GameData.
-
-The contents of the .zip will vary, but generally there will be a /GameData subfolder you will copy over into your KSP GameData like the normal method. Make sure to not have a GameData folder inside of another GameData folder.
+Now [unzip it and put it into your game folder](#unzipping-the-compressed-folder).
 
 ## Grabbing a branch's source code (the less common way to install)
 
@@ -30,17 +28,26 @@ Note: If a mod has `.cs`, `.csproj`, and/or `.sln` files, and *doesn't* have a `
 
 ![](https://i.imgur.com/lWZuwf8.png)
 
-### 3. Unzip the zip folder
+Now [unzip it and put it into your game folder](#unzipping-the-compressed-folder).
+
+---
+
+## Unzipping the compressed folder
+
+Once you actually get the .zip, you need to get it into your KSP instance.
+
+### 1. Unzip the zip folder
 On windows, this can be done by right-clicking on the folder and clicking "Extract All". On other platforms, use 7zip, WinRAR, or your favorite unzipping program.
 
 ![](https://i.imgur.com/9ebSURB.png)
 ![](https://i.imgur.com/VIZ1Abf.png)
 
-### 4. In the unzipped folder, navigate to the GameData folder.
+### 2. In the unzipped folder, navigate to the GameData folder.
+Make sure to not have a GameData folder inside of another GameData folder.
 
 ![](https://i.imgur.com/svtzw1M.png)
 
-### 5. Copy the contents into your KSP GameData folder. 
+### 3. Copy the contents into your KSP GameData folder. 
 If you are updating or replacing a mod, you will likely need to delete the preexisting folder(s) of the same name before you copy it over. 
 
 _Note: this isn't always the case, occasionally mods will just need to update a single file in an existing folder (ROTanks does this to /GameData/RealFuels/Plugins/RealFuels.dll), and thus will only contain that file in the packaged folder. In this case, removing the existing folder will break your install. Best practice is to always check that the contents of both folders looks reasonably similar before replacing the old one._
