@@ -6,15 +6,15 @@ There are two main ways to install a KSP mod off Github. We'll go over both of t
 
 ### 1. Navigate to the releases page by clicking on this this on the right hand of the screen
 
-![](https://img001.prntscr.com/file/img001/zNn6ZmOfTViZiSYVbWPBYw.png)
+![](https://i.imgur.com/49DDZId.png)
 
 ### 2. On the release page (looks like this) there will be one or more zipped folders. Click it to download.
 
-![](https://img001.prntscr.com/file/img001/45IHGqnSQB6q6HquC8y70w.png)
+![](https://i.imgur.com/mmmbYPC.png)
 
 ### 3. Extract it into GameData.
 
-The contents of the .zip will vary, but generally there will be a /GameData subfolder you will copy over into your KSP GameData like the normal method.
+The contents of the .zip will vary, but generally there will be a /GameData subfolder you will copy over into your KSP GameData like the normal method. Make sure to not have a GameData folder inside of another GameData folder.
 
 ## Grabbing a branch's source code (the less common way to install)
 
@@ -24,17 +24,17 @@ Note: If a mod has `.cs`, `.csproj`, and/or `.sln` files, and *doesn't* have a `
 
 ### 1. Choose the branch you want (you will generally want master).
 
-![](https://img001.prntscr.com/file/img001/NOdyooASTGKw-1ZWvS_uNg.png)
+![](https://i.imgur.com/vfA8pz3.png)
 
 ### 2. Press the green "Code" button and choose the the zip option.
 
-![](https://img001.prntscr.com/file/img001/s-WpDM8YQQiQ_PuHWX1cmQ.png)
+![]https://i.imgur.com/lWZuwf8.png)
 
 ### 3. Unzip the zip folder
 On windows, this can be done by right-clicking on the folder and clicking "Extract All". On other platforms, use 7zip, WinRAR, or your favorite unzipping program.
 
-![](https://img001.prntscr.com/file/img001/bOQ1xMI3T8u-UmC3Ddq4Jg.png)
-![](https://img001.prntscr.com/file/img001/UGkkYbb6R86LWgvBzodUBA.png)
+![](https://i.imgur.com/9ebSURB.png)
+![](https://i.imgur.com/VIZ1Abf.png)
 
 ### 4. In the unzipped folder, navigate to the GameData folder.
 
