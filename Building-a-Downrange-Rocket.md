@@ -39,10 +39,11 @@ Start a new craft file, and place a procedural avionics part, but don't worry ab
 
 Put a conventional fuel tank underneath the avionics. In the payload tab, find the boat-tail adapter, press S twice to flip it upside down, then attach it to the fuel tank. We need it upside down because the engine fairing is pointed down, not up. I'm using the same coloring scheme as the sounding rocket chapter to help you distinguish between the components, but feel free to style your rocket how you see fit. Avionics are yellow and fuel tank is red.
 
-The A-4 is the only V-2 class engine available at the start, but if you research Post-War Rocketry Testing, you have the choice between the A-4, the RD-100, and the XLR41. They're similar, so check out their stats and choose what you like. Not sure? If you're planning on using American engines, pick the A-4. If you want to use Soviet engines, pick the RD-100. Still not sure? The tutorial is going to stick to American tech, meaning the A-4. Attach your choice on the node directly next to the fairing base (not the floating node.)
+The Model 39 is the only V-2 class engine available at the start, but if you research Post-War Rocketry Testing, you have the choice between the Model 39, the RD-100, and the XLR41. They're similar, so check out their stats and choose what you like. Not sure? If you're planning on using American engines, pick the Model 39. If you want to use Soviet engines, pick the RD-100. Still not sure? The tutorial is going to stick to American tech, meaning the Model 39. Attach your choice on the node directly next to the fairing base (not the floating node.)
 
 ![](https://imgur.com/Hi6aXsc.png)
 
+[Note: this is an old screenshot, before the "A-4" engine got renamed to "Model 39" and its stats got updated.]
 
 ## 2: Engine and Fairing
 
@@ -50,7 +51,7 @@ Now that we have the basic components, let's build upwards like with the Aerobee
 
 * **Ullage:** This engine is subject to the movement of fuel within the tank.
 * **Ignitions Remaining: Ground Support Clamps** This engine only has one ignition, and it must be lit on the ground, attached to a launch clamp.
-* **Min Throttle: 100%** This engine can only operate at 100% throttle.
+* **Min Throttle: 31%** This engine can throttle somewhat; in this case, though it's not shown in-game, it has two thrust levels, at 100% and 31% (you cannot have a throttle in between these).
 * **Rated Burn Time: 70s** This engine is rated for 70 seconds of burn time. It can go longer, but with increasing risk of failure.
 
 The big differences compared to the Aerobee is that it **DOES NOT** require HP tanks, and that it **MUST** ignite from a launch clamp.
@@ -79,7 +80,7 @@ You can select "toggle open/closed" to open the fairings to get access to the en
 
 ![](https://imgur.com/e51q5Kk.png)
 
-Now that we know the width of the engine plus fairing, we know how wide to make the fuel tank. Match it in size (mine is 1.4m.) Make sure you're using regular steel tanks, not the HP version. Highly Pressurized should say "false." Make sure utilization is maxed. For this style of tank it is 83%. Now add the fuel with the fill button and your engine choice. In the A-4's case, that means Ethanol75, LqdOxygen, and HTP. Since we have a working engine, we now have some delta v.
+Now that we know the width of the engine plus fairing, we know how wide to make the fuel tank. Match it in size (mine is 1.4m.) Make sure you're using regular steel tanks, not the HP version. Highly Pressurized should say "false." Make sure utilization is maxed. For this style of tank it is 83%. Now add the fuel with the fill button and your engine choice. In the Model 39's case, that means Ethanol75, LqdOxygen, and HTP. Since we have a working engine, we now have some delta v.
 
 ![](https://imgur.com/zhp5NPl.png)
 
@@ -193,7 +194,7 @@ However, if your rocket is stable enough to complete the task, you don't need th
 
 Notice how the CoM moves **UP** as it burns fuel? This means the rocket will get increasingly stable, which is ideal.
 
-Early engines like the A-4 are very heavy. When fuel is burned, that heavy engine keeps the CoM down further than it would be on newer rockets. Remember how the V-2 came with a 975 kg warhead? Taking this out has created an imbalance in our rocket, so let's put some of that mass back into the nose.
+Early engines like the Model 39 are very heavy. When fuel is burned, that heavy engine keeps the CoM down further than it would be on newer rockets. Remember how the V-2 came with a 975 kg warhead? Taking this out has created an imbalance in our rocket, so let's put some of that mass back into the nose.
 
 **TODO: tutorial needs updating. In a recent update avionics was changed to only hold EC. For now, you can put a conventional tank under the avionics and fill it with LeadBallast.**
 
@@ -257,7 +258,7 @@ Pay close attention to the nav ball, making sure it's mostly straight with progr
 
 ![](https://imgur.com/KA1kc3d.png)
 
-...And also keep an eye on the inputs, they shouldn't be at their limits. The engine is working hard to keep it straight, but the A-4 has a poor gimbal so this is to be expected.
+...And also keep an eye on the inputs, they shouldn't be at their limits. The engine is working hard to keep it straight, but the Model 39 has a poor gimbal so this is to be expected.
 
 ![](https://imgur.com/YDaeCkv.png)
 
