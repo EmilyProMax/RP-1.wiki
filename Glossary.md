@@ -15,8 +15,10 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 * **ECM**: Entry cost modifier, affects the unlock cost of parts
 * **MLI**: Multi-layer insulation
 * **PAW**: Part action window. It's the menu that pops up when you right-click a part.
-* **SLT**: Sea-level TWR
 * **TWR**: Thrust-to-weight ratio
+* **SLT**: Sea-level TWR
+* **RBT**: Rated Burn Time. How long an engine was designed to run. In most cases reliability will drop rapidly after RBT+5 seconds.
+* **TBT**: Tested Burn Time. How long an engine was tested to be able to run continuously. Not all engines have this value. This value can be found by hovering over an engine config in the config list in the VAB. Engines will lose reliability much slower whilst over their RBT but under their TBT.
 
 ## Spaceflight:
 
