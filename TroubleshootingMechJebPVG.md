@@ -72,10 +72,10 @@ There are a few steps that everyone should take which are more general tips on u
 * Orbit Inc, _degrees_ - Target inclination, note that inclination less than your launch site latitude rapidly becomes very expensive (broadly equivalent to a plane-change maneuver of the difference in degrees in low-Earth orbit).
 
 #### PVG Settings:
-This menu starts with a list of stages and their dV values. These are the numbers you **must** enter in the configuration boxes in this menu. This is also where it will show information like (optimise) for Early Shutoff Stage and (unguided) for Unguided Stages based on your other settings. If you fail to configure these settings properly, PVG will not be able to provide a proper ascent solution.
+This menu starts with a list of stages and their dV values. You **must** use stage numbers from this list in the configuration boxes in this menu. Any other numbers will not work. This is also where it will show information like (optimise) for Early Shutoff Stage and (unguided) for Unguided Stages based on your other settings. If you fail to configure the following settings properly, PVG will not be able to provide a proper ascent solution.
 * Min ∆v, _m/s_ - Only stages with more ∆v than this will be considered by the optimizer. Raise this to a high enough value that it excludes stages that consist of things like ullage motors.
 * Last Stage, _stage number_ - The last stage that you want PVG to use.
-* Early Shutoff Stage, _stage number_ - The stage that you want PVG to shut off early. Unless the last stage is a solid booster, it should be the same as your "Last Stage".
+* Early Shutoff Stage, _stage number_ - The stage that you want PVG to shut off early. Unless the last stage is a solid booster, it should be the same as your "Last Stage". It cannot be a lower number than "Last Stage".
 * Unguided Stages, _list of stage numbers_ - The stages that are unguided, if any. You can insert a comma-separated list 0,1,2, or a range of stages 0-2, or a combination of both.
 * Coast Stage, _stage number_ - The stage that you want to coast with, either before burning it or after. If you don't need a coast, just leave it unchecked.
 * Fixed Coast Length, _seconds_ - If you want to force a specific coast length over what the optimizer decides, enter it here.
