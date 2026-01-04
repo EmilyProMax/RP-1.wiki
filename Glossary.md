@@ -9,15 +9,15 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 
 ## Rocket Design/VAB:
 
-* **COL**: Center of lift (Can be displayed in the VAB)
-* **COM/COG**: Center of mass/Center of gravity (Can be displayed in the VAB)
+* **CoL**: Center of Lift (Can be displayed in the VAB)
+* **CoM/CoG**: Center of Mass/Center of Gravity (Can be displayed in the VAB)
 * **BP**: Build Points, displayed in Integration Info with alt+f12 menu open. An LC's BP/s determines how fast a craft builds.
-* **EC**: Electric charge or effective cost (cost of rocket displayed in Integration Info window with alt+f12 menu open), depending on context
-* **ECM**: Entry cost modifier, affects the unlock cost of parts
-* **MLI**: Multi-layer insulation
-* **PAW**: Part action window. It's the menu that pops up when you right-click a part.
-* **TWR**: Thrust-to-weight ratio
-* **SLT**: Sea-level TWR
+* **EC**: Electric Charge or Effective Cost (cost of rocket displayed in Integration Info window with alt+f12 menu open), depending on context
+* **ECM**: Entry Cost Modifier, affects the unlock cost of parts
+* **MLI**: Multi-Layer Insulation
+* **PAW**: Part Action Window. It's the menu that pops up when you right-click a part.
+* **TWR**: Thrust-to-Weight Ratio
+* **SLT**: Sea-Level TWR
 * **RBT**: Rated Burn Time. How long an engine was designed to run. In most cases reliability will drop rapidly after RBT+5 seconds.
 * **TBT**: Tested Burn Time. How long an engine was tested to be able to run continuously. Not all engines have this value. This value can be found by hovering over an engine config in the config list in the VAB. Engines will lose reliability much slower whilst over their RBT but under their TBT.
 
