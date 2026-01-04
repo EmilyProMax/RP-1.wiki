@@ -11,7 +11,8 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 
 * **COL**: Center of lift (Can be displayed in the VAB)
 * **COM/COG**: Center of mass/Center of gravity (Can be displayed in the VAB)
-* **EC**: Electric charge or effective cost (cost of rocket displayed in bottom-left of VAB), depending on context
+* **BP**: Build Points, displayed in Integration Info with alt+f12 menu open. An LC's BP/s determines how fast a craft builds.
+* **EC**: Electric charge or effective cost (cost of rocket displayed in Integration Info window with alt+f12 menu open), depending on context
 * **ECM**: Entry cost modifier, affects the unlock cost of parts
 * **MLI**: Multi-layer insulation
 * **PAW**: Part action window. It's the menu that pops up when you right-click a part.
