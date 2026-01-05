@@ -52,7 +52,7 @@ For a practical example, see the [Early Light Orbital Rocket Tutorial](https://g
 There are a few steps that everyone should take which are more general tips on using MechJeb with RSS/RO and not directly related to PVG launch guidance, but since many "PVG" issues turn out to be general setup issues, here are the first steps anyone should take with MechJeb for RSS/RO:
 
 * Currently you should be on KSP 1.12.3+
-* You need to be on the most recent version of MechJeb (2.15+): https://ksp.sarbian.com/jenkins/job/MechJeb2-Release/
+* You need to be on the most recent version of MechJeb (2.15+) in CKAN. If you don't use CKAN, the link is here: https://ksp.sarbian.com/jenkins/job/MechJeb2-Release/
 * In the utilities menu:
   * The throttle limiters need to be all turned off after launch (or do not use them at all -- if you use the g-limiter you have to turn it off)
   * Use RCS to ullage should always be set
