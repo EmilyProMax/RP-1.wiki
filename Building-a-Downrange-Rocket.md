@@ -114,7 +114,9 @@ There is a mass and cost penalty to having more avionics control than you need, 
 
 ## 4: Sounding Payload
 
-The contract requires 500 units (liters) of sounding payload, meaning we don't have enough space in the nose for the payload. We will need an extra tank for it. Unsnap the fuel tank from the avionics for a moment. Put a new conventional tank below the avionics, then snap the rest of the rocket back on. You can also put sounding payload into HP tanks, so set the new tank to HP steel. I've colored mine blue to make it stand out from the other parts.
+The contract requires 500 units (liters) of sounding payload, meaning we don't have enough space in the nose for the payload. We will need an extra tank for it. Unsnap the fuel tank from the avionics for a moment. Put a new conventional tank below the avionics, then snap the rest of the rocket back on. Sounding payload only fits in HP tanks*, so set the new tank to HP steel. I've colored mine blue to make it stand out from the other parts.
+
+###### *They will also fit in Service Module (SM) tanks, but those are more expensive/heavy and you probably have not unlocked them yet.
 
 ![](https://imgur.com/keYSKpx.png)
 
