@@ -30,7 +30,7 @@ Any time you unlock something, you should check it out in RnD to remind yourself
 
 * **Early Solid Rocket Engines:** The Aerojet 2.5KS-18000 unlocks here, an optional upgrade to our Tiny Tim booster we are using on the sounding rocket.
 
-* **Post War Materials Science:** We unlocked a new tank, the Service Module (SM,) but it's expensive and not relevant to this part of the career. We unlocked a new conventional tank config, Aluminum Fuselage. Also note the engineer efficiency upgrade. It's not a part, but kind of like a config upgrade in the sense it's showing you what you got from the node.
+* **Post War Materials Science:** We unlocked a new tank, the Service Module (SM), but it's expensive and not relevant to this part of the career. We unlocked a new conventional tank config, Aluminum Fuselage. Also note the engineer efficiency upgrade. It's not a part, but kind of like a config upgrade in the sense it's showing you what you got from the node.
 
 * **Early Tracking Systems:** We unlocked a new config for our science core. It got lighter, and consumes less EC, but costs more. Also we unlocked the Biological Sample Capsule, which we can use to complete some contracts and gather science.
 
