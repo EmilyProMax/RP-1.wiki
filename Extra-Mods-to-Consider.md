@@ -38,7 +38,7 @@ _Note: this mod list is intended as a menu, not a bucket list. Trying to install
 * [Principia](https://github.com/mockingbirdnest/Principia#principia), *Requires Manual Install, check the README* - Replaces stock's patched conics approximation of celestial gravitation with a much more substantial n-body model, enabling Lagrange points, sun-synchronous orbits, and perturbation due to mascons.
 
   * Reading the Principia wiki (linked in the sidebar) is highly recommended.
-  * Because Principia is written in C++, not in C#, you can't install it like other GitHub mods. Click the link, scroll down to the readme, and follow the download instructions.
+  * Because Principia's authors didn't publish the mod to Github Releases page, you can't install it like other GitHub mods. Click the link, scroll down to the readme, and follow the download instructions.
   * Highly eccentric/inter-planetary trajectories will likely be changed after installing Principia, be warned.
 
 ## §2: Major Gameplay Additions
