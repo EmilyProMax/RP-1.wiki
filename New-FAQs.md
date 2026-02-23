@@ -88,7 +88,9 @@ Also, don't assume that everything got installed right--sometimes CKAN rolls ins
 
 This depends on the type of help you need. If it's a problem relating to skill/knowledge (as in, wondering how to do something, wondering why you don't have enough delta-V), then please look around this wiki page and especially the links on the wiki sidebar. In discord/github, you can also look up previous chats/issues to see if someone has had your problem. (which is most likely the case) If it's a problem relating to a bug or unexpected error, then please post your [logs](https://gist.github.com/JonnyOThan/04c2074b56f78e56d115621effee30f9) as a text file. If they're too large to fit into discord/github, try putting them into a file-hosting service like google drive, and then sending that link to others. (making sure that the link is set to shareable) Posting your files as a .zip on discord is not recommended, as .zip files can be dangerous to download occasionally.
 
-Remember, a screenshot of your problem is worth a thousand words describing what that problem is, so include them! Make sure that the screenshots ***show the entire screen***, not just what you think is the problem.
+Remember, a screenshot of your problem is worth a thousand words describing what that problem is, so include them! Make sure that the screenshots ***show the entire screen****, not just what you think is the problem.
+
+###### **A picture is worth a thousand words. A cropped picture is worth maybe 200, 500 at best* - [GoForPDI](https://discord.com/channels/319857228905447436/485125363253641228/1474820817807212554)
 
 The best help/advice in regards to RP-1/RO/RSS can be found in the KSP-RO discord server, linked [here](https://discord.gg/gz2sbBGMK7) or down at the bottom of this page.
 
