@@ -229,7 +229,9 @@ This is a fully-guided rocket, so there's more in mechjeb we need to set in orde
 
 * **Basic Settings:** Make sure the mode is set to "Classic Ascent." Set orbit altitude to 1000km, or some other high number the rocket has no hope of reaching. Mechjeb will shut off the engine too early if the AP reaches this. Set the orbit inclination to "current." Enable autostage, with the delays and "stop at stage" at 0. This is so it automatically spools up the engine and releases the launch clamp.
 
-* **Ascent Path:** At the bottom, select "edit ascent path." This opens up the ascent path editor. We can fine tune the suborbital trajectory with this tool. Make sure "automatic altitude turn" is enabled. Drag the altitude and velocity sliders to the left. This sets the minimum speed before the rocket will start the gravity turn. Early rockets like this have a very high SLT (1.85 at launch in this case,) and can start their gravity turn immediately. Rockets with a lower SLT should have a higher start velocity.
+* **Ascent Path:** At the bottom, select "edit ascent path." This opens up the ascent path editor. We can fine tune the suborbital trajectory with this tool. Make sure "automatic altitude turn" is enabled. Drag the altitude and velocity sliders to the left*. This sets the minimum speed before the rocket will start the gravity turn. Early rockets like this have a very high SLT (1.85 at launch in this case,) and can start their gravity turn immediately. Rockets with a lower SLT should have a higher start velocity.
+
+###### *Due to a [bug](https://github.com/MuMech/MechJeb2/pull/2031) in Mechjeb, you will have to move the velocity to be above 1 m/s, or else it will fail to guide your rocket.
 
 * **Flight Path:** This can be useful in adjusting the final trajectory higher or lower, in a small way. Set to 20 for now. It's more relevant with orbital class rockets.
 
