@@ -3,44 +3,44 @@
 |=====
 |*Body*|*landed*|*flyLow*|*Border*|*flyHigh*|*Border*|*Spclow*|*Border*|*SpcHigh*|*recovery*|*SoI*
 |*The Sun*|N/A|0.75|?|0.75|600km|8.8|15Gm|1.6|?|N/A
-|*Mercury*|40.0|||||9.0|2,500km|5.0|4.5|112,409km
-|*Venus*|20.0|12.0|50km|7.0|145km|5.0|6,000km|4.0|3.0|616,281km
-|*Earth*|N/A|N/A|40km|0.75|140km|0.75|35,786km|1.0|1.0|924,649km
-|Moon|4.0|||||1.5|250km|1.25|2.5|66,167km
-|*Mars*|10.0|7.0|50km|6.0|125km|5.0|3,000km|4.0|3.0|577,254km
-|Deimos|7.0|||||4.0|100km*|4.0|3.0|45km
-|Phobos|7.0|||||4.0|100km*|4.0|3.0|47km
-|*Vesta*|20.0|||||5.0|300km|4.0|3.0|39,277km
-|*Ceres*|20.0|||||5.0|450km|4.0|3.0|76,963km
-|*Jupiter*|40.0|24.0|1,000km|15.0|1,550km|10.0|70,000km|6.0|6.0|48,196,176km
-|Io|30.0|||||15.0|2,000km|8.0|6.0|7,840km
-|Europa|30.0|||||15.0|1,500km|8.0|6.0|9,728km
-|Ganymede|30.0|||||15.0|2,500km|8.0|6.0|24,359km
-|Callisto|30.0|||||15.0|2,500km|8.0|6.0|37,703km
-|*Saturn*|40.0|26.0|1,000km|17.0|2,000km|12.0|60,000km|8.0|8.0|54,475,313km
-|Titan|35.0|26.0|50km|17|600km|15.0|2,500km|10.0|8.0|43,325km
-|Dione|35.0|||||15.0|550km|10.0|8.0|1,955km
-|Enceladus|35.0|||||15.0|250km|10.0|8.0|489km
-|Iapetus|35.0|||||15.0|750km|10.0|8.0|22,505km
-|Mimas|35.0|||||15.0|200km|10.0|8.0|396km
-|Rhea|35.0|||||15.0|750km|10.0|8.0|3,676km
-|Tethys|35.0|||||15.0|550km|10.0|8.0|1,214km
-|*Uranus*|40.0|28.0|1,000km|20|1,400km|18.0|25,000km|13.0|10.0|51,692,514km
-|Ariel|40.0|||||18.0|600km|13.0|10.0|2,210km
-|Miranda|40.0|||||18.0|250km|13.0|10.0|460km
-|Titania|40.0|||||18.0|800km|13.0|10.0|7,533km
-|Umbriel|40.0|||||18.0|600km|13.0|10.0|3,102km
-|Oberon|40.0|||||18.0|800km|13.0|10.0|9,678km
-|*Neptune*|40.0|29.0|1,000km|21.0|1,250km|20.0|25,000km|15.0|11.0|86,636,359km
-|Triton|40.0|29.0|50km|21.0|110km|23.0|1,500km|18.0|11.0|11,964km
-|*Pluto*|50.0|29.0|50km|21.0|110km|30.0|1,200km|25.0|12.0|3,114,586km
-|Charon|50.0|||||30.0|600km|25.0|12.0|8,440km
+|*Mercury*|40.0|||||4.0|2,500km|4.0|40.0|112,409km
+|*Venus*|8.0|12.0|50km|7.0|145km|3.0|6,000km|3.0|15.0|616,281km
+|*Earth*|N/A|N/A|40km|0.6|140km|1|35,786km|1.25|1.0|924,649km
+|Moon|3.0|||||2|250km|1.5|4.0|66,167km
+|*Mars*|1.0|7.0|50km|6.0|125km|3.0|3,000km|3.0|15.0|577,254km
+|Deimos|4.0|||||4.0|100km*|4.0|18.0|45km
+|Phobos|4.0|||||4.0|100km*|4.0|18.0|47km
+|*Vesta*|20.0|||||5.0|300km|4.0|20.0|39,277km
+|*Ceres*|20.0|||||5.0|450km|4.0|20.0|76,963km
+|*Jupiter*|40.0|24.0|1,000km|15.0|1,550km|10.0|70,000km|6.0|25.0|48,196,176km
+|Io|30.0|||||15.0|2,000km|8.0|30.0|7,840km
+|Europa|30.0|||||15.0|1,500km|8.0|30.0|9,728km
+|Ganymede|30.0|||||15.0|2,500km|8.0|30.0|24,359km
+|Callisto|30.0|||||15.0|2,500km|8.0|30.0|37,703km
+|*Saturn*|40.0|26.0|1,000km|17.0|2,000km|12.0|60,000km|8.0|35.0|54,475,313km
+|Titan|35.0|26.0|50km|17.0|600km|15.0|2,500km|10.0|38.0|43,325km
+|Dione|35.0|||||15.0|550km|10.0|30.0|1,955km
+|Enceladus|35.0|||||15.0|250km|10.0|38.0|489km
+|Iapetus|35.0|||||15.0|750km|10.0|38.0|22,505km
+|Mimas|35.0|||||15.0|200km|10.0|38.0|396km
+|Rhea|35.0|||||15.0|750km|10.0|38.0|3,676km
+|Tethys|35.0|||||15.0|550km|10.0|38.0|1,214km
+|*Uranus*|40.0|28.0|1,000km|20.0|1,400km|18.0|25,000km|13.0|40.0|51,692,514km
+|Ariel|40.0|||||18.0|600km|13.0|45.0|2,210km
+|Miranda|40.0|||||18.0|250km|13.0|45.0|460km
+|Titania|40.0|||||18.0|800km|13.0|45.0|7,533km
+|Umbriel|40.0|||||18.0|600km|13.0|45.0|3,102km
+|Oberon|40.0|||||18.0|800km|13.0|45.0|9,678km
+|*Neptune*|40.0|29.0|1,000km|21.0|1,250km|20.0|25,000km|15.0|40.0|86,636,359km
+|Triton|40.0|29.0|50km|21.0|110km|23.0|1,500km|18.0|45.0|11,964km
+|*Pluto*|50.0|29.0|50km|21.0|110km|30.0|1,200km|25.0|50.0|3,114,586km
+|Charon|50.0|||||30.0|600km|25.0|50.0|8,440km
 |=====
 
 *Out of SOI so very difficult to get space high science. (reported to be occasionally possible with (unloaded?) crafts moving near Phobos/Deimos SOI)
 
 
-Sources: https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Science/BodyScienceParams.cfg[BodyScienceParams.cfg] as of RP-0 v2.1.0 for science values, RSS v20.0.0 configs for boundaries, RSS configs for bodies with explicitly defined SoI values, and the https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence[stock] calculation for the rest of the SoI values (https://kopernicuswiki.org/Syntax/Properties[ref.]).
+Sources: https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Science/BodyScienceParams.cfg[BodyScienceParams.cfg] as of RP-1 v4.2.0 for science values, RSS v20.0.0 configs for boundaries, RSS configs for bodies with explicitly defined SoI values, and the https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence[stock] calculation for the rest of the SoI values (https://kopernicuswiki.org/Syntax/Properties[ref.]).
 
 
 |=====
@@ -196,7 +196,7 @@ Sources: https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Science/BodySc
 |Pluto|1|Surface
 |Pluto|2|al-Idrisi Montes
 |Pluto|3|Zheng He Montes
-|Pluto|4|Baré Montes
+|Pluto|4|BarÃ© Montes
 |Pluto|5|Hillary Montes
 |Pluto|6|Norgay Montes
 |Pluto|7|Sputnik Planum
