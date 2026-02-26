@@ -13,11 +13,10 @@ Due to technical reasons, leaders cannot be seen in the Administration building 
 
 | Name | Unlocks After | Effect 1| Effect 2 | Effect 3 | Effect 4 |
 |---|---|---|---|---|---|
-| Vladimir Chelomey| Karman Line contract | -15% Confidence cost for program activation| +5% of launch complex efficiency gain| -7% Reputation from contracts|N/A|
-| Valentin Glushko| Karman Line contract | -15% Funds cost for researcher salaries| +5% Reputation from contracts| +10% Reputation cost to remove an existing leader |N/A|
-| Sergei Korolev| Karman Line contract | -12% Funds for salary costs| +5% Reputation from contracts| -5% Funds from program funding|N/A|
-| Milton Rosen| Karman Line contract | +10% Speed for researching all technologies | +10% Confidence from science| -20% Time from program deadlines| -20% Funds program funds (keeps funds/year constant) |
-| Wernher von Braun | Karman Line contract | +12% Confidence from contracts| +12% Reputation from contracts| +10% Reputation loss from reputation decay|N/A|
+| Vladimir Chelomey| Karman Line contract | +20% Confidence from contracts| +15% Speed of launch complex efficiency gain| -10% to science, power generation, and communication research speed |N/A|
+| Sergei Korolev| Karman Line contract | -10% Funds for salary costs| +5% Reputation from contracts| -8% Science from transmission and vessel recovery|N/A|
+| Milton Rosen| Karman Line contract | +8% Speed for researching all technologies | +10% Confidence from science| -20% Time from program deadlines| -20% Funds program funds (keeps funds/year constant) |
+| Wernher von Braun | Karman Line contract | -10% Funds cost of hiring staff| -15% Funds cost for launch complex construction| -5% Confidence from contracts|N/A|
 | Satish Dhawan| Karman Line contract | +15% Science from transmission| -15% Reputation loss from reputation decay | -8% Funds from program funding|N/A|
 
 ### Chief Designer
@@ -25,13 +24,13 @@ Due to technical reasons, leaders cannot be seen in the Administration building 
 |---|---|---|---|---|
 | Valentin Glushko | Basic Rocketry tech node | +10% to early and orbital rocket engine research speed | +10% to staged rocket engine research speed | -15% to hydrolox engine research speed |
 | Sergei Korolev | Basic Rocketry tech node | +10% Speed of vessel integration, rollout, and recovery | +5% to integration speed of human-rated vehicles | -7% to materials node research speed |
-| Mikhail Yangel | Basic Rocketry tech node | -15% Funds for vessel purchase and rollout | +5% Speed of vessel integration, rollout, and recovery | -5% Speed to all technology research |
+| Mikhail Yangel | Basic Rocketry tech node | -25% Funds for vessel purchase and rollout | +5% Speed of vessel integration, rollout, and recovery | -5% Speed to all technology research |
 | Charlie Bossart | Basic Rocketry tech node | +75% to integration speed of balloon tanks | +10% to hydrolox engines research speed | -10% to integration speed of service module tanks |
-| MaxFaget | Basic Rocketry tech node | +10% to command module research speed | +10% to integration speed of human-rated vehicles | -5% to solid rocket engine research speed |
-| Mary Sherman Morgan | Basic Rocketry tech node | +12% to integration speed of vessels with large quantities of hydrazine-based propellants | -5% Confidente from contracts |N/A|
-| Wernher von Braun | Basic Rocketry tech node | +10% Speed for researching all technologies | +5% to hydrolox engine research speed | -7% Speed of vessel integration, rollout, and recovery |
+| Max Faget | Basic Rocketry tech node | +10% to command module research speed | +10% to integration speed of human-rated vehicles | -5% to solid rocket engine research speed |
+| Mary Sherman Morgan | Basic Rocketry tech node | +12% to integration speed of vessels with large quantities (>10kL) of hydrazine-based propellants | -5% Confidence from contracts |N/A|
+| Wernher von Braun | Basic Rocketry tech node | +15% to RCS research speed | +15% to hydrolox engine research speed | -7% Speed of vessel integration, rollout, and recovery |
 | Arthur Valentine Cleaver | Basic Rocketry tech node | +10% to integration speed of rockets using kerosene or HTP propellants | +5% Speed to vessel integration, rollout and rollback | -10% to integration speed of vessels with more than 500 L of solid propellant |
-| Nambi Narayanan | Basic Rocketry tech node | -12.5% Funds RnD unlock costs | +5% to integration speed of vessels with more than 10,000 L of liquid hydrogen on board | -15% Confidence from contracts |
+| Nambi Narayanan | Basic Rocketry tech node | -13% Funds RnD unlock costs | +5% to integration speed of vessels with more than 10,000 L of liquid hydrogen on board | -15% Confidence from contracts |
 
 ### Flight Director
 
@@ -54,7 +53,7 @@ Due to technical reasons, leaders cannot be seen in the Administration building 
 | Katherine Johnson | Complete any of the "First Scientific Satellite" contracts | +5% to avionics research speed | +40% to integration speed of avionics parts | -5% Confidence rewards from contracts |N/A|
 | Betty Love | Complete the "First Low Space Biological Experimentation" contract or the "Reach a Suborbital Trajectory & Return (uncrewed) contract" | +8% to flight research speed | -13% Funds cost of air launch rollout | -10% to integration speed of cockpits  |N/A|
 | Jack Parsons | Complete the "First Low Space Biological Experimentation" contract or the "Reach a Suborbital Trajectory & Return (uncrewed) contract" | +12% to solid rocket engine research speed | +40% to integration speed of solid rocket engine parts | +15% Reputation of reputation decay |N/A|
-| James Van Allen | Complete any of the "First Scientific Satellite" contracts | +10% to science (the very bottom row in R&D) research speed | +10% Science from transmission and vessel recovery | -7.5% Speed of integration |N/A|
+| James Van Allen | Complete any of the "First Scientific Satellite" contracts | +10% to science (the very bottom row in R&D) research speed | +10% Science from transmission and vessel recovery | -8% Speed of integration |N/A|
 | Theodore von Kármán | Complete the "First Low Space Biological Experimentation" contract or the "Reach a Suborbital Trajectory & Return (uncrewed) contract" | +6% to solid rocket engine research speed | +6% to flight research speed | -5% Speed of VAB integration |N/A|
 | Vikram Sarabhai | Complete any of the "First Scientific Satellite" contracts | +15% Confidence gained from science | +40% to integration speed of instruments and avionics | +15% Funds for tooling |N/A|
 | Qian Xuesen | Complete any of the "First Scientific Satellite" contracts | +15% to integration speed of EDL | +5% Speed of integration | -10% to integration speed of human-rated vehicles | +15% Reputation of reputation decay |
