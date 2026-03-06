@@ -69,7 +69,9 @@ If the executable doesn't work, you can try running the part browser by installi
 
 # 5. Linux
 
-1. Arch-based
+
+
+* Arch-based
   1. Install python: `pacman -S python python-pip`
   2. Download the source code: `git clone git@github.com:KSP-RO/RP-1.git`
   3. Switch directory to: `cd "RP-1/Source/Tech Tree/Parts Browser"`
