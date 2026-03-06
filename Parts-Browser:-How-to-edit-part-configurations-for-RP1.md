@@ -67,8 +67,18 @@ To make the changes "permanent", you'll need to click "Commit Changes to JSON Fi
 # 4. Alternative setup
 If the executable doesn't work, you can try running the part browser by installing Python 3, which you can install from [here](https://www.python.org/downloads/). Make sure that you select "Add Python 3.* to PATH" when running the installer, otherwise you will have to manually add it to PATH in the environment variables. You will then need to install pip by running `Python/Python3*-32/Tools/get-pip.py`. From there, you will also need Flask and slugify, so run `pip install flask` and `pip install slugify`. After that you need to download RP-1 master branch, unzip the whole archive in a separate folder, copy the **full path** to the file called `app.py`, which is located in `RP-1-master/Source/Tech Tree/Parts Browser`. The example of such adress can look like this `C:\Users\username\Desktop\my folder\RP-1-master\Source\Tech Tree\Parts Browser` (where `username` is your windows profile's username, `my folder` is the folder you've created). Next you type in the console `cd <path>` (where `<path>` is the path to the app.py file explained earlier **without brackets**), press enter, then type `app.py` in the console and press enter again, wait for the thing to finish the process. Congrats! Now go to [http://localhost:5000/dashboard](http://localhost:5000/dashboard).
 
+# 5. Linux
 
-# 5. Packaging with `PyInstaller`
+1. Arch-based
+  1. Install python: `pacman -S python python-pip`
+  2. Download the source code: `git clone git@github.com:KSP-RO/RP-1.git`
+  3. Switch directory to: `cd "RP-1/Source/Tech Tree/Parts Browser"`
+  4. [Create python venv](https://wiki.archlinux.org/title/Python/Virtual_environment): `python -m venv python_venv`
+  5. Switch to the venv: `source python_venv/bin/activate`
+  6. Install dependencies: `pip install slugify flask`
+  7. Run app: `python app.py`
+
+# 6. Packaging with `PyInstaller`
 
 For ease of use, the Parts Browser can be packaged with [PyInstaller](https://pyinstaller.org/en/stable/) into a single executable that does not require a local Python installation.
 
