@@ -80,7 +80,7 @@ You can select "toggle open/closed" to open the fairings to get access to the en
 
 ![](https://imgur.com/e51q5Kk.png)
 
-Now that we know the width of the engine plus fairing, we know how wide to make the fuel tank. Match it in size (mine is 1.4m.) Make sure you're using regular steel tanks, not the HP version. Highly Pressurized should say "false." Make sure utilization is maxed. For this style of tank it is 83%. Now add the fuel with the fill button and your engine choice. In the Model 39's case, that means Ethanol75, LqdOxygen, and HTP. Since we have a working engine, we now have some delta v.
+Now that we know the width of the engine plus fairing, we know how wide to make the fuel tank. Match it in size (mine is 1.4m.) Make sure you're using regular steel tanks, not the HP version. Highly Pressurized should say "false." Make sure utilization is maxed. For this style of tank it is 83%. Now add the fuel with the fill button and your engine choice. In the Model 39's case, that means Ethanol75, LqdOxygen, and HTP. In addition, you also need to attach a launch clamp to see delta v, so do that now (not pictured because the tutorial is old). Since we have a working engine, we now have some delta v.
 
 ![](https://imgur.com/zhp5NPl.png)
 
