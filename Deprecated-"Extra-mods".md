@@ -1,4 +1,5 @@
-This is the **deprecated** list of extra mods. It's an archive of RO Instructions Past.
+> [!IMPORTANT]
+> This is the **deprecated** list of extra mods. It's an archive of RO Instructions Past. To see the current page, click [here](https://github.com/KSP-RO/RP-1/wiki/Extra-Mods-to-Consider).
 
 If no link is provided for a mod, it is available via CKAN. Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods. If there's a link, use it; either it's not on CKAN, or CKAN will give you the wrong version.
 
