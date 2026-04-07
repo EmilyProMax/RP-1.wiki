@@ -145,10 +145,8 @@ Accept both contracts. Note that you have a total of 3 contract slots to start w
 
 A very good strategy in your early space program, is to *never build a downrange rocket when a sounding rocket can do the job.* Knowing that, our mission is to go up faster than 50 m/s, and go higher than 100 km. Does this sound like something a sounding rocket can do?
 
-There's more to do with setting up our new space program, but for now, since we have an idea of what kind of rocket we need to build, let's head into the VAB! Additionally, before you make your first rocket, it is highly recommended to enable "Module disabling does not kill throttle (RSS/RO)" in Mechjeb settings. If this setting is not enabled, you may find that your engine cuts out unexpectedly at times.
-
 It will also help you to familiarize yourself with the various toolbar App icons, particularly the ones for Space Center Management (the gear) and for Space Program Management (the RP-1 logo). Much of the management of your space program will be through the windows accessed by these two icons.
 
-You're now ready to begin making rockets, continue to the next chapter of this tutorial found below.
+There's more to do with setting up our new space program, but for now, since we have an idea of what kind of rocket we need to build, let's head into the VAB! You're now ready to begin making rockets, so continue to the next chapter of this tutorial found below.
 
 [Previous Page](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket)
