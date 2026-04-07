@@ -15,7 +15,7 @@ The image below contains the locations of historical and active launch complexes
 
 [List of Cape Canaveral and Merritt Island launch sites](https://en.wikipedia.org/wiki/List_of_Cape_Canaveral_and_Merritt_Island_launch_sites)
 
-![image](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Canaveral.png/800px-Canaveral.png)
+![image](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Canaveral.png/960px-Canaveral.png)
 
 Press the KK button in the VAB. Two windows will pop up. The **Base Manager** window is a breakdown of the site selected in the **Launchsite Selector**. From here you can 1) Open a Base, 2) Close a Base, and set the displayed base as the Launchsite.
 
