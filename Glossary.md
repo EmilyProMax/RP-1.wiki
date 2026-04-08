@@ -6,6 +6,7 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 
 ## RP-1:
 * **SCM**: Space Center Management (The gear icon in the toolbar, previously known as KCT)
+* **EEOS**: Early Earth Observation Satellites program.
 
 ## Rocket Design/VAB:
 
