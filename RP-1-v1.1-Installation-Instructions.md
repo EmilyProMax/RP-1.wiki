@@ -1,4 +1,6 @@
-# Note: This installation guide is extremely old. Please refer to https://github.com/KSP-RO/RP-1/wiki/Installation instead.  
+> [!WARNING]
+> This installation guide is outdated and not meant for the current version of KSP. Please refer to https://github.com/KSP-RO/RP-1/wiki/Installation instead.
+
 If you do not follow these instructions, you will not have a working game. Please read through them, it is not difficult to install properly.
 
 1. Install a new copy of KSP 1.3.1
