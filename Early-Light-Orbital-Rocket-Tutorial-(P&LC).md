@@ -21,7 +21,7 @@ _Figure 2 - The launch complex cost._
 
 _Figure 3 - Payload._
 
-Let's design the rocket from the top down. For the purposes of this tutorial, we will be launching a 260kg mass simulator into a 180x180km 28.5 degree inclination orbit. Feel free to customize your own satellite with whatever you may need to accomplish a particular mission, such as antennas, solar panels, or experiments that don't fit inside the probe core. 
+Let's design the rocket from the top down. For the purposes of this tutorial, we will be launching a 260kg mass simulator into a 180x180km 28.5 degree inclination orbit. This payload must also be your root part. Feel free to customize your own satellite with whatever you may need to accomplish a particular mission, such as antennas, solar panels, or experiments that don't fit inside the probe core. 
 
 ## Decoupler and fairing
 
