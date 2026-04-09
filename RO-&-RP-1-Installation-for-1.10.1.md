@@ -1,4 +1,5 @@
-# Note: This installation guide is outdated. Please refer to https://github.com/KSP-RO/RP-1/wiki/Installation instead.
+> [!WARNING]
+> This installation guide is outdated and not meant for the current version of KSP. Please refer to https://github.com/KSP-RO/RP-1/wiki/Installation instead.
 
 Welcome to the installation instructions for RSS, RO, and RP-1 on KSP 1.10.1.
 
