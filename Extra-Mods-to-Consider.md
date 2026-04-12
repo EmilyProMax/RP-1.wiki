@@ -1,11 +1,13 @@
-This guide skips most mods that are installed by default when you [install RO/RP-1](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.5). If you have not installed RO/RP-1 using that guide, please do so first before returning here.
+This guide skips most mods that are installed by default when you [install RO/RP-1](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5). If you have not installed RO/RP-1 using that guide, please do so first before returning here.
 
 _**The base installation includes everything you need to play RP-1, so please try a career or two using just those mods before branching out (unless you are already familiar with Principia, in which case grab Principia alone as an additional mod).**_
+
+Seriously! If you're looking at the end of the tech tree and wondering why so many tech nodes are empty, it's because **<u>most players never get there</u>**! First-time players usually take about a year to get to the point of landing humans on the moon, and even for the most [experienced speedrunners](https://discord.com/channels/319857228905447436/1409180008899018872/1492971353282969752) it still takes several months. Having part mods you will never use until a year into your playthrough is just wasting your time spent in loading screens.
 
 **NOTES**:
 * Some of these mods may already be in your install if you used the Express Install and downloaded its required/recommended mods, please don't try to download a mod twice!
 * Unless otherwise mentioned, ***install all mods through CKAN***. This will ensure you have the most up-to-date version possible, and that all dependencies are correctly installed.
-  * Some of these mods cannot be installed by CKAN. If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)! Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
+  * Some of these mods cannot be installed by CKAN. If you don't know how to install non-CKAN mods, [***read the simple guide***](https://github.com/KSP-RO/RP-1/wiki/How-To-Install-a-Mod-From-Github)! Remember, when setting up a new install, only add non-CKAN mods after you've installed all CKAN mods.
 
 ### Table of Contents
 
