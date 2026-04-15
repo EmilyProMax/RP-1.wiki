@@ -43,6 +43,9 @@ Carnasa’s Kerbal Gets Real is a new current series (as of July 2020) using a b
 
 Destroyers playthrough of RP-1 is one focused on speed, being one of the fastest at the time of writing (February 2021). Each episode is an edited cinematic roughly 10 minutes long.
 
-## Other Guides:
+## Other Youtube Guides:
 
-### ↱ [Calvin Maclure's FAR/RP-1 plane tutorial](https://youtu.be/tAu4fFCRxtU)
+### ↱ [Calvin Maclure's FAR/RP-1 plane tutorial](https://www.youtube.com/watch?v=tAu4fFCRxtU)
+
+
+### ↱ [Carnasa's PVG Atlas tutorial](https://www.youtube.com/watch?v=VKceHn1ZZSU)
