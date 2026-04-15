@@ -1,8 +1,19 @@
-# This page is still yet to be updated for [Programs and Launch Complexes](https://github.com/KSP-RO/RP-0/wiki/Launch-Complexes-and-Programs-Conversion-Guide). 
 Go there to figure out the differences and learn to play. Rockets from pre-PLC guides will probably work, while advice on the financial side of your space program will probably be wrong.
 
 
 The following page compiles useful Youtube resources for learning RP-1. As the links are to locations external of this wiki, they may break and become outdated. Without further ado:
+
+## PLC Careers:
+
+### ↱ [Raiz Space RP-1 PLC Career](https://www.youtube.com/playlist?list=PL3_9DyRP49hA2MTY38DhleB6ZJPeDdDCf)
+
+In this series, he plays as the ESA. One of the first youtubers to play career mode in the new PLC update for RP-1. There are so far about 90 episodes in the playlist. He has also started another playthrough, where he makes different decisions compared to this one. This is the [JAXA playthrough](https://www.youtube.com/playlist?list=PL3_9DyRP49hD_FRQOxLu9RHGSKUCHGxHg)
+
+### ↱ [CXG2827 RP-1 PLC Career](https://www.youtube.com/playlist?list=PLoNLTWbv9n0pBtevPhhrwKBiLW3wVTaFM)
+
+A Soviet-only career in the 3.14 release of PLC (2024). Played on Moderate difficulty, this is a blend of cinematic shots with regular in-game footage spanning 5-15 minutes per episode. Each episode covers one in-game year, and includes commentary on decision-making as it applies to running programs and managing launch complexes.
+
+## Pre-PLC careers:
 
 ### ↱ [Justin Bright's RP-1 Career](https://www.youtube.com/playlist?list=PLNDuU-8x2SmxAsmDO44ex66Av58qiuZZB)
 
@@ -32,10 +43,6 @@ Carnasa’s Kerbal Gets Real is a new current series (as of July 2020) using a b
 
 Destroyers playthrough of RP-1 is one focused on speed, being one of the fastest at the time of writing (February 2021). Each episode is an edited cinematic roughly 10 minutes long.
 
-### ↱ [Raiz Space RP-1 PLC Career](https://www.youtube.com/playlist?list=PL3_9DyRP49hA2MTY38DhleB6ZJPeDdDCf)
+## Other Guides:
 
-In this series, he plays as the ESA. One of the first youtubers to play career mode in the new PLC update for RP-1. There are so far about 90 episodes in the playlist. He has also started another playthrough, where he makes different decisions compared to this one. This is the [JAXA playthrough](https://www.youtube.com/playlist?list=PL3_9DyRP49hD_FRQOxLu9RHGSKUCHGxHg)
-
-### ↱ [CXG2827 RP-1 PLC Career](https://www.youtube.com/playlist?list=PLoNLTWbv9n0pBtevPhhrwKBiLW3wVTaFM)
-
-A Soviet-only career in the 3.14 release of PLC (2024). Played on Moderate difficulty, this is a blend of cinematic shots with regular in-game footage spanning 5-15 minutes per episode. Each episode covers one in-game year, and includes commentary on decision-making as it applies to running programs and managing launch complexes. 
+### ↱ [Calvin Maclure's FAR/RP-1 plane tutorial](https://youtu.be/tAu4fFCRxtU)
