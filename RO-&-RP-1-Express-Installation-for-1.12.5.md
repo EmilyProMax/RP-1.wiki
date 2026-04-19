@@ -10,6 +10,9 @@
 
 ## §2: Main Installation
 
+> [!IMPORTANT]
+> If you intend to install Sol or RSS-Reborn instead of the officially supported RSS, please follow ballisticfox's [tutorial](https://discord.com/channels/1155248133262024745/1155252072908861601/1489794288224047219) on their [discord server](https://discord.gg/H6JMRyPxpT) to do so. Support for Sol or RSS-Reborn is not present in the [KSP-RO discord server](https://discord.gg/V73jjNd).
+
 <img align="right" width="300" src="https://github.com/user-attachments/assets/9226f213-1b94-4349-9a95-952e7602ae59">
 
 1. Press the "Refresh" button in CKAN.
