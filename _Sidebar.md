@@ -29,6 +29,7 @@
 * **[A Primer on Ascent](./A-Primer-on-Ascent:-Your-Periapsis-and-You)**
 * **[A List of How-To Guides](How-To-Guides#how-to)**
 * **[New Player Advice](new-player-advice)**
+* **[Effective Cost Concepts](effective-cost-concepts)**
 * **[Youtube Career Tutorials](Youtube-Series)**
 * ↱ **[Commercial Satellite Contracts with Skopos (Σκοπός)](https://github.com/mockingbirdnest/Skopos/wiki/Tips-for-RP%E2%80%901-telecommunications-contracts)**
 
