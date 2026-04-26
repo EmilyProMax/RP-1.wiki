@@ -12,7 +12,7 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 
 * **CoL**: Center of Lift (Can be displayed in the VAB).
 * **CoM/CoG**: Center of Mass/Center of Gravity (Can be displayed in the VAB).
-* **EC**: Electric Charge or Effective Cost (cost of rocket displayed in Integration Info window with alt+f12 menu open), depending on context.
+* **EC**: Electric Charge, or [Effective Cost](https://github.com/KSP-RO/RP-1/wiki/Effective-Cost-Concepts) (cost of rocket displayed in Integration Info window with alt+f12 menu open), depending on context.
 * **BP**: Build Points, displayed in Integration Info with alt+f12 menu open. An LC's BP/s determines how fast a craft builds. Derived from Effective Cost.
 * **ECM**: Entry Cost Modifier, affects the unlock cost of parts.
 * **MLI**: Multi-Layer Insulation.
