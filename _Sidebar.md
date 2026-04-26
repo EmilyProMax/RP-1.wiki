@@ -55,7 +55,7 @@
 * **[Principia Videos](Principia-Video-Guides)**
 * ↱ **[kOS Tutorials](http://ksp-kos.github.io/KOS_DOC/tutorials.html)**
 * **[Space High/Low Science Body Information](Science-Body-Information)**
-* **[Glossary](Glossary)**
+* **[Glossary/Acronyms](Glossary)**
 * **[Extra Mods to Consider for experienced players](Extra-Mods-to-Consider)**
 * **[How To Install a Mod From Github](How-To-Install-a-Mod-From-Github)**
 * **[How to Install a Pull Request](How-to-Install-a-Pull-Request)**
