@@ -80,9 +80,7 @@ Sources: https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Science/BodySc
 |Charon|12|Kaguya-Hime Crater
 |Charon|13|Kubrick Mons
 |Charon|14|Vulcan Planum
-|Deimos|1|Lowlands
-|Deimos|2|Craters
-|Deimos|3|Highlands
+|Deimos|1|Deimos
 |Dione|1|Flatlands
 |Dione|2|Northern Polar Region
 |Dione|3|Southern Polar Region
@@ -186,13 +184,7 @@ Sources: https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Science/BodySc
 |Oberon|2|Chasmata
 |Oberon|3|Craters
 |Oberon|4|Hamlet Crater
-|Phobos|1|Lowlands
-|Phobos|2|Minor Craters
-|Phobos|3|Major Craters
-|Phobos|4|Stickney Crater
-|Phobos|5|Grooves
-|Phobos|6|Highlands
-|Phobos|7|Midlands
+|Phobos|1|Phobos
 |Pluto|1|Surface
 |Pluto|2|al-Idrisi Montes
 |Pluto|3|Zheng He Montes
