@@ -5,7 +5,9 @@
    * If you purchased KSP through Steam, update to KSP 1.12.5 if you haven't already, and then uninstall and reinstall KSP.
    * If you purchased KSP through the Private Division/KSP Store, get a new download from there. (may not be possible after they shut down the website)
    * If you purchased KSP through the Epic Games store, update to KSP 1.12.5 if you haven't already, and then uninstall and reinstall KSP.
-3. Move your new RO KSP instance to a separate directory from the one that KSP was installed in originally to prevent it from being uninstalled/changed by Steam/PD/Epic.
+3. Move your new RO/RP-1 KSP instance to a separate directory from the one that KSP was installed in originally to prevent it from being uninstalled/changed by Steam/PD/Epic.
+   * For Steam users on Windows, the instance should be moved out of `C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program`
+   * For Epic Games users on Windows, the instance should be moved out of `C:\Program Files\Epic Games\Kerbal Space Program`
 4. [Download CKAN](https://github.com/KSP-CKAN/CKAN/releases/latest) and [point it at your new KSP 1.12.5 installation](https://github.com/KSP-CKAN/CKAN/wiki/User-guide#Adding-game-folders).
 
 ## §2: Main Installation
