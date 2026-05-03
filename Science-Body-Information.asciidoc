@@ -188,7 +188,7 @@ Sources: https://github.com/KSP-RO/RP-1/blob/master/GameData/RP-1/Science/BodySc
 |Pluto|1|Surface
 |Pluto|2|al-Idrisi Montes
 |Pluto|3|Zheng He Montes
-|Pluto|4|BarÃ© Montes
+|Pluto|4|Baré Montes
 |Pluto|5|Hillary Montes
 |Pluto|6|Norgay Montes
 |Pluto|7|Sputnik Planum
