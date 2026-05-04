@@ -187,7 +187,7 @@ In order to actually perform the burn, follow the following steps:
 > [!NOTE]
 > This process uses Principia, but if you're using stock patched conics, this will be completely different!
 
-1. Make sure the engine and RCS are staged.
+1. Make sure the engine and RCS are staged, and the antenna is extended.
 2. Open the Principia window by clicking its icon in the toolbar.
 3. Click on "Flight plan...".
 4. Click on "Create flight plan".
@@ -195,16 +195,17 @@ In order to actually perform the burn, follow the following steps:
 
 <img alt="Principia flight planner" src="https://github.com/user-attachments/assets/727708f3-8c09-4546-a863-6b5294a0fb62" />
 
-6. Make sure that "Maneuvering frame selection" is set to Earth-Centered Inertial.
-7. Set "Δv tangent" to the TIP Δv readout.
-8. Set "Plan length" to be long enough for the mission (4 days should be long enough)
-9. Switch the "Plotting frame selection" (main Principia window, do NOT change "Maneuvering frame selection") to Moon-Earth Orbit (MEO). The flight plan window should say "Maneuver frame differs from plotting frame".
+6. Toggle on "Show on navball".
+7. Make sure that "Maneuvering frame selection" is set to Earth-Centered Inertial.
+8. Set "Δv tangent" to the TIP Δv readout.
+9. Set "Plan length" to be long enough for the mission (4 days should be long enough)
+10. Switch the "Plotting frame selection" (main Principia window, do NOT change "Maneuvering frame selection") to Moon-Earth Orbit (MEO). The flight plan window should say "Maneuver frame differs from plotting frame".
 
 > [!NOTE]
 > If you're using RSS, it'll be called MEO. If you're using Sol, it'll instead be called LEO (Luna-Earth Orbit). This guide will use MEO, but any screenshots will use LEO.
 
-10. Double-click on the moon to focus on it.
-11. Increase the "t initial" value until the trajectory passes near or into the moon.
+11. Double-click on the moon to focus on it.
+12. Increase the "t initial" value until the trajectory passes near or into the moon.
 
 <img alt="Principia flight plan shows lunar impact" src="https://github.com/user-attachments/assets/c7a7aef8-ffda-45ee-a86b-8881a6517304" />
 
