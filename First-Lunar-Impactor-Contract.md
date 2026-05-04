@@ -116,8 +116,37 @@ This is just barely above the 4 bps bandwidth step, so we can choose to either b
 
 Now, once we're at the moon, we'll be able to transmit our science with worry!
 
-# Trans-Lunar Injection (TLI)
+# Building the Impactor
 
 In order to hit the moon, we'll need to actually be able to get to it first.
 
-Let's start by assuming we're able to get our current craft to low-earth orbit.
+Let's start by assuming we're able to get our current craft to low Earth orbit. It's a good idea to design the impactor, and then later build a launch vehicle that can bring that impactor to orbit.
+
+Looking at a Δv map, we'll find that it roughly takes 3150 m/s of Δv to go from low Earth orbit to a moon transfer. The burn that will do this is called the Trans-Lunar Injection, or TLI.
+
+At this tech level, the best engine for this is the XLR35-RM-1, a config of the XLR11 (the one with the 4 tubes) that is unlocked in the Early Rocketry node. If you have it unlocked, the RD-0105 is better, but this guide will use the XLR11. The AJ10-37 is also unlocked at this tech level, but it has poor reliability, so use it at your own risk.
+
+Let's attach an isogrid modular tank and put the XLR35 on it. We'll resize the tank to hit the required Δv later.
+
+<img width="673" height="1021" alt="The impactor, now with a fuel tank and engine" src="https://github.com/user-attachments/assets/318a7b3f-92d5-433a-821c-e95697a1843d" />
+
+We also want some RCS. Let's put on another isogrid tank (I use a procedural tank because it's smaller, but it doesn't matter too much) and make it tiny (10 mm works). Then, let's attach the RCS thrusters; I'll use the 28/45 non-angled non-elbow version, and attach three of them right next to the engine. Set the RCS config to HTP, then fill the empty tank with it.
+
+<img width="700" height="935" alt="The impactor, now with another fuel tank and RCS" src="https://github.com/user-attachments/assets/c89b80dd-572a-4909-9aa6-225369303b8b" />
+
+Now, let's make the main fuel tank bigger. Remember, we need 3150 Δv to do the TLI, but it's safer to aim for 3200 Δv. I settled on this:
+
+<img width="719" height="1245" alt="Impactor with fixed main fuel tank size" src="https://github.com/user-attachments/assets/b8ca40e5-c088-4e31-ab6f-57f3f85c259b" />
+
+Finally, we need to update the avionics core. Right now, it has no controllable mass, and it's battery is too big. Let's fix that.
+
+This impactor is just short of 3 tons, so let's make the avionics weight limit 3t as well. Also, we can reduce the battery capacity to 20 MJ. We'll fine tune the battery capacity later, but this is a good starting point.
+
+<img width="1174" height="1143" alt="Impactor with updated probe core parameters" src="https://github.com/user-attachments/assets/f1a6f508-e9bb-408a-913a-51554aed45b9" />
+
+That made the impactor a bit lighter, so now our Δv is a lot higher. Let's make the fuel tank smaller again. This leads to the impactor's mass being low, so we can reduce the weight limit further, which reduces how big the tank needs to be... After some fine tuning, we end up with this 2.258t design:
+
+<img width="1437" height="1094" alt="rocket_6" src="https://github.com/user-attachments/assets/efebf149-3548-4249-85f8-e089071bfd76" />
+
+> [!NOTE]
+> This is pretty heavy for a lunar impactor; with later tech you can make an impactor that's a lot lighter than this. This is an example of "cavemanning": doing a mission with a lower tech level than you probably should. Here, cavemanning is used to create a lowest-common-denominator example, but realistically you should probably have a little more engine tech for doing this.
