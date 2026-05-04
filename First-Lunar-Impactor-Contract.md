@@ -255,6 +255,8 @@ At this point, both of the contracts should be marked as complete!
 > [!IMPORTANT]
 > There's a known Sol bug that causes the First Lunar Impactor contract to not complete. If you're confident you should've completed the contract, but it didn't get marked as completed, then press Alt+F12, go into Contracts > Active, and cheat-complete the contract. Don't feel bad, you earned it.
 
-You may notice that the impactor still had about 18.5 MJ of energy when it impacted the moon. We overestimated our energy need by an order of magnitude! Let's go back into the VAB and reduce the battery to just 2 MJ. This gives us a big boost in Δv, and when we shrink down the tank to compensate, we're under 2t! We can set the Near-Earth avionics controllable mass down from 2.5t to 2t, giving us a decent reduction in cost.
+You may notice that the impactor still had a lot of energy left in its battery. In my case, I had about 18.5 MJ of energy when it impacted the moon, and this was in a flight that kept the Near-Earth avionics active for over two hours; depending on how long you stay in orbit, you could be using even less energy. We overestimated our energy need by an order of magnitude!
+
+Let's go back into the VAB and reduce the battery to just 2 MJ. This gives us a big boost in Δv, and when we shrink down the tank to compensate, we're under 2t! We can set the Near-Earth avionics controllable mass down from 2.5t to 2t, giving us a decent reduction in cost.
 
 <img alt="The impactor is now under 2t" src="https://github.com/user-attachments/assets/2236fe58-81dc-4a30-bd5a-c5e94f16281c" />
