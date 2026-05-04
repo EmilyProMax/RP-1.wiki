@@ -150,3 +150,58 @@ That made the impactor a bit lighter, so now our Δv is a lot higher. Let's make
 
 > [!NOTE]
 > This is pretty heavy for a lunar impactor; with later tech you can make an impactor that's a lot lighter than this. This is an example of "cavemanning": doing a mission with a lower tech level than you probably should. Here, cavemanning is used to create a lowest-common-denominator example, but realistically you should probably have a little more engine tech for doing this.
+
+# Testing the Impactor
+
+We can skip the tedious step of actually launching the impactor to orbit, by starting with just the impactor in orbit. However, we can't just put the impactor into a circular orbit and call it a day.
+
+Here, we can use the mod Transfer Intercept Planner (or Lunar Transfer Planner). This will tell us the optimal orbital parameters for a TLI.
+
+> [!NOTE]
+> TIP can be used in the VAB, but it's pretty buggy. I recommend going out of the VAB to get a TIP readout.
+
+Press the + button below the "Required Δv" field, and make sure the button to the left of the + button says "Next Window". Set the flight time to whatever sounds reasonable (this guide will use 3.5 days).
+
+<img width="192" height="784" alt="The TIP window readout" src="https://github.com/user-attachments/assets/fd969d1c-ade8-478b-bd9f-ecc7acdd62fe" />
+
+This tells us that in 15 hours and 27 minutes, we'll have a launch window with a 28.53° inclination (we're launching from the cape) and 358.28° LAN. If we make it to this orbit, then we'll be able to perform a 3138.77 m/s Δv burn somewhere on our orbit, and about 3.5 days after that burn we'll be in the vicinity of the moon.
+
+We can simulate this by plugging the appropriate values into the orbital parameters in the "Start in Orbit" mode of the simulate window.
+
+<img width="310" height="369" alt="The simulator window, with appropriate orbital parameters" src="https://github.com/user-attachments/assets/eaebf0f4-0e9e-4f0f-8da6-caf5d12650a4" />
+
+Let's simulate! If everything worked as intended, the impactor should now be in orbit around the Earth on a roughly similar plane to the moon.
+
+In order to actually perform the burn, follow the following steps:
+
+> [!NOTE]
+> This process uses Principia, but if you're using stock patched conics, this will be completely different!
+
+1. Make sure the engine and RCS are staged.
+2. Open the Principia window by clicking its icon in the toolbar.
+3. Click on "Flight plan...".
+4. Click on "Create flight plan".
+5. Click on "Add maneuver".
+
+<img width="517" height="944" alt="Principia flight planner" src="https://github.com/user-attachments/assets/727708f3-8c09-4546-a863-6b5294a0fb62" />
+
+6. Make sure that "Maneuvering frame selection" is set to Earth-Centered Inertial.
+7. Set "Δv tangent" to the TIP Δv readout.
+8. Set "Plan length" to be long enough for the mission (4 days should be long enough)
+9. Switch the "Plotting frame selection" (main Principia window, do NOT change "Maneuvering frame selection") to Moon-Earth Orbit (MEO). The flight plan window should say "Maneuver frame differs from plotting frame".
+
+> [!NOTE]
+> If you're using RSS, it'll be called MEO. If you're using Sol, it'll instead be called LEO (Luna-Earth Orbit). This guide will use MEO, but any screenshots will use LEO.
+
+10. Double-click on the moon to focus on it.
+11. Increase the "t initial" value until the trajectory passes near or into the moon.
+
+<img width="1773" height="1311" alt="principia_3" src="https://github.com/user-attachments/assets/c7a7aef8-ffda-45ee-a86b-8881a6517304" />
+
+Congratulations! You're now on track to do a lunar impact. All that's left is to do the burn.
+
+MechJeb has a useful tool called "Maneuver Planner" that lets the craft automatically perform a maneuver burn.
+
+<img width="308" height="343" alt="mp_1" src="https://github.com/user-attachments/assets/a5708ab4-6a97-4027-80b9-6e829d9821e2" />
+
+To execute the burn, just press the "Execute next node" button, and MechJeb will do the rest for you. Make sure that "RCS Burn" is TURNED OFF.
