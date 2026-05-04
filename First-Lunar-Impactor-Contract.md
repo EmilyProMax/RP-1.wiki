@@ -10,21 +10,114 @@ _Written for RP-1 v4.3.0.0_
 Upon taking the "Early Lunar Probes" program (unlocked after completing a Light/Heavy Satellites contract) the first two contracts that will be presented to you are "Lunar Flyby (Uncrewed)" and "First Lunar Impactor". However, it is quite easy to complete both of these contracts in the same flight, which is what this guide will do.
 
 <img width="1029" height="659" alt="Contract menu for Lunar Flyby (Uncrewed)" src="https://github.com/user-attachments/assets/f83de6a6-e5bc-41ce-bbe0-7e04acbc3f73" />
-<img width="1029" height="716" alt="contract_impactor" src="https://github.com/user-attachments/assets/ccde40e1-b445-4986-ae76-e82adc2c9f41" />
+<img width="1029" height="716" alt="Contract menu for First Lunar Impactor" src="https://github.com/user-attachments/assets/ccde40e1-b445-4986-ae76-e82adc2c9f41" />
 
 To complete both of these in one flight, we just need to hit the moon with a craft with an antenna that can transmit science back home. All of the other requirements can be satisfied by doing this (a lunar impactor will naturally be over 40 kg, be moving faster than 2450 m/s, etc).
 
 # Tech
 
 I would consider the _bare minimum_ research needed to be this:
-<img width="2242" height="1214" alt="tree" src="https://github.com/user-attachments/assets/2dd93336-e0f4-4c55-bc45-be7b660a380f" />
+<img width="2242" height="1214" alt="The tech tree of the guide" src="https://github.com/user-attachments/assets/2dd93336-e0f4-4c55-bc45-be7b660a380f" />
 
 You can use tech beyond this of course, but this is what this guide will use and should match up with the tech of anyone attempting these contracts.
 
 The most important tech here is "Lunar Range Communications". You will need "Comms Tech Level 1", which is something you must _manually purchase_ to use.
 
-<img width="573" height="369" alt="commtech" src="https://github.com/user-attachments/assets/3115add8-c176-4919-aca5-614e6dd4ee9c" />
+<img width="573" height="369" alt="Hover menu for the comms tech upgrade" src="https://github.com/user-attachments/assets/3115add8-c176-4919-aca5-614e6dd4ee9c" />
 
 Additionally, you must upgrade the Tracking Station once. This will significantly extend your communications range (+14 UHF dBi).
 
-<img width="499" height="275" alt="tracking" src="https://github.com/user-attachments/assets/043ab1c0-f136-4199-9f1b-1d87c62422fa" />
+<img width="499" height="275" alt="Tracking station upgrade menu" src="https://github.com/user-attachments/assets/043ab1c0-f136-4199-9f1b-1d87c62422fa" />
+
+# The Impactor
+
+We'll start by designing the actual impactor first, then extend on it.
+
+First, we'll start with a procedural avionics core. We'll make this a Near-Earth. This guide will mark avionics cores by making them foil. Don't worry about it's stats for now, we'll set them later.
+
+<img width="1227" height="1011" alt="The Near-Earth avionics core" src="https://github.com/user-attachments/assets/4dba1a91-ea88-4eed-804a-82d7689392a2" />
+
+We'll add some experiments to this, which we can do by clicking the "Configure Experiments" button. We want experiments that don't take more than a few hours to run, since experiments that take longer than that will generate almost no science before we hit the moon. This leaves us with these experiments:
+
+<img width="311" height="1169" alt="The list of experiments on our impactor" src="https://github.com/user-attachments/assets/15410360-859d-4a1a-b9eb-3765c3e35f68" />
+
+# Communications (or: RealAntennas for Dummies)
+
+Right click on the avionics core, and open up the "Communications" tab. We're going to add an external antenna to this, and there's no benefit to having multiple antennas on our impactor, so let's remove the built-in antenna from the avionics core.
+
+<img width="281" height="74" alt="The built-in antenna for the impactor is disabled" src="https://github.com/user-attachments/assets/b55a6417-70d1-4c6d-b01b-e4e6c911103e" />
+
+Now, let's add a Communotron 16 to the craft.
+
+<img width="1128" height="564" alt="antenna" src="https://github.com/user-attachments/assets/1ffce745-e609-4736-ab58-846ba29bba3f" />
+
+Up until this point, we got away with not needing to think about antennas and communications, but once you start doing lunar-range missions, antennas become a VERY significant design consideration.
+
+Let's start with the two most important settings on the antenna: the "Transmit Power (dBm)" and "RF Band".
+
+Starting with the latter, the RF band determines what radio frequency the antenna receives/transmits on. Right now we have two bands unlocked: VHF and UHF. They have the following advantages and disadvantages:
+
+* VHF: Lower frequency. It has a lower max bandwidth (13 bps at tech level 1) but less attenuation (the signal drops off with distance slower). Ground stations are worse at transmitting/receiving low-frequency bands like VHF.
+* UHF: Higher frequency. It has a higher max bandwidth (32 bps at tech level 1) but more attenuation (the signal drops off with distance faster). Ground stations are better at transmitting/receiving high-frequency bands like UHF.
+
+Notably, DSN stations (which are what you'll connect to at lunar-range) are SIGNIFICANTLY more receptive to UHF than VHF, enough to offset the increased attenuation, which means that generally speaking, UHF will have better range when phoning home compared to VHF. That's why we'll make this antenna a UHF antenna.
+
+Now onto the Transmit Power. Increasing this will increase the range of the antenna as well as the bandwidth possible at a given range, at the cost of requiring more power to actively transmit. Be careful with this slider, because these effects are _exponential_; increasing dBm by 10 will result in a 3.16x increase in range (inverse-square), but a 10x increase in power draw. At the maximum of 60 dBm, transmission can use kilowatts of power, which will drain even large batteries quickly. We want to set this as low as possible while still getting an acceptable bandwidth.
+
+Now, how do we know how much power we should pump into the antenna? Click on "Antenna Planning".
+
+<img width="811" height="772" alt="The antenna planner window" src="https://github.com/user-attachments/assets/f1eeea38-b100-4d50-8354-51d21dc76f88" />
+
+Here, we can put in a few factors (station tech level, our antenna, ground station, distance) and it'll give us back what bandwidth we'll get in those conditions.
+
+Here, we want the ground station level to be 1, the primary antenna to be the communotron we just placed, the peer to be one of the DSNTrackingStations (should be the "Best Station"), and we want to click on the "moon" button in the remote body presets. It should say "no connection" now, because the
+antenna isn't getting enough power.
+
+> [!NOTE]
+> If you're using Principia, you may want to adjust the distances generated by this. The max distance should be around 406.7 Mm and the min distance 356.4 Mm.
+
+<img width="1109" height="777" alt="Antenna planner with the correct configs, at 30 dBm." src="https://github.com/user-attachments/assets/a2bafb73-4662-40e2-b005-ccda83958fd2" />
+
+Now, we can change the power slider until we get a good bandwidth. For now, let's set it high enough so that it actually connects, which is when all 4 of the numbers are not 0. For me, that's 33 dBm.
+
+<img width="1111" height="775" alt="Antenna planner at 33 dBm." src="https://github.com/user-attachments/assets/7d7acaf1-d82a-4813-b91e-f279161a266e" />
+
+Except, what actually is a good bandwidth?
+
+Each of the experiments on our craft is transmitted, and the amount of bandwidth each experiment needs to transmit is exactly equal to that experiment's Data Rate. For us, those data rates are:
+
+Experiment|Data Rate
+-|-
+Telemetry Analysis|1.5 b/s
+Barometer|1.0 b/s
+Thermometer|1.0 b/s
+Mass Spectrometer|1.1 b/s
+Early TV Camera|1.1 B/s (8.8 b/s)
+**TOTAL**|**13.4 b/s**
+
+This means that in order to transmit all of the experiments on the craft simultaneously, we must have at least 13.4 bps of bandwidth. That's a lot higher than the 1 bps we're currently getting!
+
+Let's increase the power to the antenna until the Tx rate is at least 13.4 bps. We only need the Rx rate to be not 0, so we can ignore it.
+
+For me, getting to the correct bandwidth requires 45 dBm! The bandwidth increases in power-of-2 steps, so this is 16 bps of bandwidth.
+
+<img width="1113" height="776" alt="Antenna planner at 45 dBm" src="https://github.com/user-attachments/assets/f86bd805-4a42-4aad-97bb-871155df6021" />
+
+The listed active power draw is a whopping 411.52 W! We're only going to use about 84% of that bandwidth at most (using less bandwidth than the maximum saves on power), so it won't get that high; we're going to be using "only" 342 W of power...
+
+> [!TIP]
+> Setting the "Active Transmission Time" slider will affect how much power is used for power simulation in the VAB. You can set this to simulate how much power the antenna uses. The Kerbalism windows uses this to give an estimated battery life of your craft.
+
+If we drop the Early TV Camera, our max bandwidth drops down to 4.6 bps. Losing out on science sucks, but it'll cut down the power draw of the antenna down to roughly a third, and we'll get A LOT of science very soon from lunar orbiters, so this is a fair tradeoff.
+
+This is just barely above the 4 bps bandwidth step, so we can choose to either be bandwidth-bottlenecked and transmit science at 87% the speed it is generated, or we can add a little more power to get to 8 bps and have full bandwidth. Going up to 8 bps requires 42 dBm, which at 4.6 bps transmission rate results in 120 W of peak antenna power draw. Going to 4 bps requires 39 dBm, which at max transmission speed is 104 W of peak antenna power draw. I'd say that going up 16 W is worth it for the increased science, so I'll go with 42 dBm on my antenna.
+
+<img width="1114" height="783" alt="Antenna planner at 42 dBm" src="https://github.com/user-attachments/assets/5d7bea70-e171-4fc9-810d-cd3de7fc7f27" />
+
+Now, once we're at the moon, we'll be able to transmit our science with worry!
+
+# Trans-Lunar Injection (TLI)
+
+In order to hit the moon, we'll need to actually be able to get to it first.
+
+Let's start by assuming we're able to get our current craft to low-earth orbit.
