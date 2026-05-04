@@ -25,7 +25,7 @@ The most important tech here is "Lunar Range Communications". You will need "Com
 
 <img alt="Hover menu for the comms tech upgrade" src="https://github.com/user-attachments/assets/3115add8-c176-4919-aca5-614e6dd4ee9c" />
 
-Additionally, you must upgrade the Tracking Station once. This will significantly extend your communications range (+14 UHF dBi).
+Additionally, you must upgrade both the Tracking Station and Mission Control once each. This will significantly extend your communications range (+14 UHF dBi) and, more importantly, unlock patched conics and maneuver nodes, making the planning of the mission actually possible.
 
 <img alt="Tracking station upgrade menu" src="https://github.com/user-attachments/assets/043ab1c0-f136-4199-9f1b-1d87c62422fa" />
 
@@ -156,7 +156,7 @@ In order to fix the fix, we can add a second avionics core, this one a tiny scie
 
 This science core doesn't actually do anything other than make sure the entire craft doesn't shutoff when we disable the Near-Earth avionics. Just like that, we dropped the 119 W power draw.
 
-All of these changes overall made the impactor a bit lighter, so now our Δv is a lot higher. Let's make the fuel tank smaller again. This leads to the impactor's mass being low, so we can reduce the weight limit further, which reduces how big the tank needs to be... After some fine tuning, we end up with this 2.262t design:
+All of these changes overall made the impactor a bit lighter, so now our Δv is a lot higher. Let's make the fuel tank smaller again. This leads to the impactor's mass being low, so we can reduce the weight limit further, which reduces how big the tank needs to be... After some fine tuning, we end up with this design:
 
 <img alt="Final impactor design" src="https://github.com/user-attachments/assets/185198da-cc61-447f-826c-8ec36e6673af" />
 
@@ -255,6 +255,6 @@ At this point, both of the contracts should be marked as complete!
 > [!IMPORTANT]
 > There's a known Sol bug that causes the First Lunar Impactor contract to not complete. If you're confident you should've completed the contract, but it didn't get marked as completed, then press Alt+F12, go into Contracts > Active, and cheat-complete the contract. Don't feel bad, you earned it.
 
-You may notice that the impactor still had about 18.5 MJ of energy when it impacted the moon. We overestimated our energy need by an order of magnitude! Let's go back into the VAB and reduce the battery to just 2 MJ. This gives us a big boost in Δv, and when we shrink down the tank to compensate, we're under 2t! We can set the Near-Earth avionics controllable mass down from 3t to 2t, giving us a decent reduction in cost.
+You may notice that the impactor still had about 18.5 MJ of energy when it impacted the moon. We overestimated our energy need by an order of magnitude! Let's go back into the VAB and reduce the battery to just 2 MJ. This gives us a big boost in Δv, and when we shrink down the tank to compensate, we're under 2t! We can set the Near-Earth avionics controllable mass down from 2.5t to 2t, giving us a decent reduction in cost.
 
 <img alt="The impactor is now under 2t" src="https://github.com/user-attachments/assets/2236fe58-81dc-4a30-bd5a-c5e94f16281c" />
