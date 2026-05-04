@@ -134,9 +134,11 @@ We also want some RCS. Let's put on another isogrid tank (I use a procedural tan
 
 <img alt="The impactor, now with another fuel tank and RCS" src="https://github.com/user-attachments/assets/c89b80dd-572a-4909-9aa6-225369303b8b" />
 
-Now, let's make the main fuel tank bigger. Remember, we need 3150 Δv to do the TLI, but it's safer to aim for 3200 Δv. I settled on this:
+Now, let's make the main fuel tank bigger. Remember, we need 3150 Δv to do the TLI, but it's safer to aim for 3200 Δv. The XLR35 also uses cryogenic fuel! We're going to be in low-Earth orbit for anywhere between a few minutes and an hour and a half, so there may be fuel boiloff! Boiloff is a deep rabbit hole, but in this case we can add about 100 extra Δv to account for it. This leaves us with a target of around 3300 Δv.
 
-<img alt="Impactor with fixed main fuel tank size" src="https://github.com/user-attachments/assets/b8ca40e5-c088-4e31-ab6f-57f3f85c259b" />
+I settled on this:
+
+<img alt="Impactor with fixed main fuel tank size" src="https://github.com/user-attachments/assets/67e229f6-f179-4daa-81a5-379b23ee1ae7" />
 
 Finally, we need to update the avionics core. Right now, it has no controllable mass, and it's battery is too big. Let's fix that.
 
@@ -156,7 +158,7 @@ This science core doesn't actually do anything other than make sure the entire c
 
 All of these changes overall made the impactor a bit lighter, so now our Δv is a lot higher. Let's make the fuel tank smaller again. This leads to the impactor's mass being low, so we can reduce the weight limit further, which reduces how big the tank needs to be... After some fine tuning, we end up with this 2.262t design:
 
-<img alt="Final impactor design" src="https://github.com/user-attachments/assets/943c1c8e-b418-44f2-a65f-105d98d01a0c" />
+<img alt="Final impactor design" src="https://github.com/user-attachments/assets/185198da-cc61-447f-826c-8ec36e6673af" />
 
 > [!NOTE]
 > This is pretty heavy for a lunar impactor; with later tech you can make an impactor that's a lot lighter than this. This is an example of "cavemanning": doing a mission with a lower tech level than you probably should. Here, cavemanning is used to create a lowest-common-denominator example, but realistically you should probably have a little more engine tech for doing this.
@@ -187,7 +189,7 @@ In order to actually perform the burn, follow the following steps:
 > [!NOTE]
 > This process uses Principia, but if you're using stock patched conics, this will be completely different!
 
-1. Make sure the engine and RCS are staged, and the antenna is extended.
+1. Make sure the engine and RCS are staged, RCS is toggled on, and the antenna is extended.
 2. Open the Principia window by clicking its icon in the toolbar.
 3. Click on "Flight plan...".
 4. Click on "Create flight plan".
@@ -207,6 +209,9 @@ In order to actually perform the burn, follow the following steps:
 11. Double-click on the moon to focus on it.
 12. Increase the "t initial" value until the trajectory passes near or into the moon.
 
+> [!IMPORTANT]
+> The probe must impact on the side of the moon facing the Earth in order for science to be transmitted!
+
 <img alt="Principia flight plan shows lunar impact" src="https://github.com/user-attachments/assets/c7a7aef8-ffda-45ee-a86b-8881a6517304" />
 
 Congratulations! You're now on track to do a lunar impact. All that's left is to do the burn.
@@ -216,3 +221,40 @@ MechJeb has a useful tool called "Maneuver Planner" that lets the craft automati
 <img alt="MechJeb Maneuver Planner window" src="https://github.com/user-attachments/assets/a5708ab4-6a97-4027-80b9-6e829d9821e2" />
 
 To execute the burn, just press the "Execute next node" button, and MechJeb will do the rest for you. Make sure that "RCS Burn" is TURNED OFF.
+
+After MechJeb timewarps to the maneuver, aligns you with the node, and completes the burn, you should be on an impact course with the moon, but your trajectory might not be exactly what you planned it to be. Maybe it's not even impacting the moon!
+
+<img alt="The expected and actual trajectories are different" src="https://github.com/user-attachments/assets/2f804e33-d902-4a57-9f33-8a6f110fa554" />
+
+This calls for RCS correction! Do the following:
+
+1. Delete the maneuver you just burned.
+2. Click "Rebase". This resets the flight plan to your vessel's current state.
+3. Click "Add maneuver".
+4. Set "t initial" to about an hour from now.
+5. Click "Active RCS".
+6. Set "Maneuvering frame selection" to ECI.
+7. Adjust the Δv sliders until you get an impact point where you want it. This shouldn't take more than a few Δv to accomplish.
+
+<img alt="Corrected trajectory" src="https://github.com/user-attachments/assets/74dbbd12-f086-4ca5-a5b1-10606cf00059" />
+
+8. In the MechJeb Maneuver Planner window, toggle *on* "RCS Burn" and click "Execute next node".
+
+After this, your trajectory should be what you want.
+
+<img alt="Final trajectory to the moon" src="https://github.com/user-attachments/assets/f050dbf4-5a6a-4e95-9657-fa49fa3843ee" />
+
+Once you are certain about your trajectory and impact point, right click on your Near-Earth avionics core (NOT THE SCIENCE CORE) and click "Disable avionics permanently". Once you do this, you won't be able to ever control the vessel again! As a reminder, we're doing this in order to cut down on power draw; the avionics core is one of our biggest power draws, and we won't have enough charge when we get to the moon if we don't do this!
+
+At this point, we can just sit back and watch the impactor tumble towards the moon. We'll go from Low Space Earth to High Space Earth, then High Space Moon, then finally Low Space Moon; each of these are different experiment situations and will generate science. If our antenna is working right, this should be transmitted directly home and not be stored in the impactor's hard drive (if it has one).
+
+<img alt="Post-impact on the lunar surface" src="https://github.com/user-attachments/assets/74fe3fdf-dba3-40d9-b877-fa6aaeb5508a" />
+
+At this point, both of the contracts should be marked as complete!
+
+> [!IMPORTANT]
+> There's a known Sol bug that causes the First Lunar Impactor contract to not complete. If you're confident you should've completed the contract, but it didn't get marked as completed, then press Alt+F12, go into Contracts > Active, and cheat-complete the contract. Don't feel bad, you earned it.
+
+You may notice that the impactor still had about 18.5 MJ of energy when it impacted the moon. We overestimated our energy need by an order of magnitude! Let's go back into the VAB and reduce the battery to just 2 MJ. This gives us a big boost in Δv, and when we shrink down the tank to compensate, we're under 2t! We can set the Near-Earth avionics controllable mass down from 3t to 2t, giving us a decent reduction in cost.
+
+<img alt="The impactor is now under 2t" src="https://github.com/user-attachments/assets/2236fe58-81dc-4a30-bd5a-c5e94f16281c" />
