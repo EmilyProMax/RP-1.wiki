@@ -49,3 +49,24 @@ Once all of these have been completed, we can now design our lunar impactor.
 We'll start by designing the impactor portion, then later add the rocket that will get the impactor to LEO.
 
 First, place an avionics core. We'll make this a Near-Earth core. We'll adjust the battery capacity and controllable mass later.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/e6727b26-1dfd-43d5-901b-1f3a2ee67d6a" />
+
+Now, let's add a second avionic core on top of this. Make this a Science core. We can get rid of the battery on it. Let's also make it as small as possible. This will make more sense later.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/27b4447a-25d6-489f-aa4d-512c10aba695" />
+
+On top, let's add a "Communotron 16" antenna. This will be the main antenna we will use.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/df9c521a-9b5f-4c64-9870-58e40c886a7d" />
+
+## Configuring the Antenna
+
+RP-1 uses the RealAntennas mod, which makes antennas and communications significantly more complex. This section will serve as a practical example of how to use antennas in a situation where tinkering with antenna settings is mandatory.
+
+First, let's start by explaining each of the settings in the antenna's PAW.
+
+* Transmit Power (dBm): This is the main setting you'll adjust. It controls how much power the antenna uses when transmitting at full bandwidth. Increasing this will increase the antenna's range, but also increases the antenna's active power consumption. We want to set this as low as possible while maintaining an acceptable bandwidth (more information later).
+* Tech Level: This should be 1, and the text should be white and not orange. If the text is orange at 1, then that means you didn't purchase the upgrade in R&D.
+* RD Band: This controls the radio frequency the antenna uses. At low frequency (VHF) we get worse bandwidth, and DSN stations will have reduced range, but smaller ground stations and inter-vessel communications will have better range. At higher frequencies (UHF) we get better bandwidth and longer DSN range, but worse connections with smaller ground stations and inter-vessel communications. We are going to use this antenna to transmit science from the moon, so we want to use UHF.
+* Active Transmission Time: This simulates the percentage of the antenna's max bandwidth you're actually using. For example, at 50%, things like the Kerbalism window's electric charge duration estimate will use only half of the antenna's active power. This has no effect outside the VAB.
