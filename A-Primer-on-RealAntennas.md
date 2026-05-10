@@ -1,6 +1,8 @@
 # A Primer on RealAntennas
 #### Written for RP-1 v4.3.0.0.
 
+See the [RealAntennas Wiki](https://github.com/KSP-RO/RealAntennas/wiki) for more information.
+
 ## General Advice
 
 - Match the band of your peer antenna/station. 
