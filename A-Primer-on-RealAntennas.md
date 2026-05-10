@@ -1,9 +1,7 @@
 # A Primer on RealAntennas
 #### Written for RP-1 v4.3.0.0.
 
-## TL;DR
-
-### General Advice
+## General Advice
 
 - Match the band of your peer antenna/station. 
   - Higher frequencies (S, X) are generally better for dish-to-dish communication at long ranges, since both sides of the connection can benefit from the higher gain of high-frequency dishes.
@@ -22,7 +20,7 @@
 - Every 6dB of extra gain/power gets 2x range for the same data rate.
 - If the range doubles but the gain/power stays the same, the data rate becomes 1/4 of what it was.
 
-### Link Details
+## Link Details
 
 - **For a link to be made, the transmission rate must be non-zero in both directions!**
 - Link strength is determined by the sum of gains minus sum of losses, as compared to the minimum strength needed to overcome noise, plus some margin.
@@ -39,7 +37,7 @@
   - Atmosphere Temp and Body Temp are usually situational, and represent the atmosphere/other celestial bodies introducing noise.
   - Receiver Temp is purely dependent on tech for vessel antennas and Tracking Station level for ground-station antennas.
 
-### Band Choice
+## Band Choice
 
 - Higher frequency bands have the following benefits:
   - High bandwidth, which increases the maximum attainable data rate you can get.
@@ -52,7 +50,7 @@
   - Lower beamwidth for the same dish, so if your intended targets are spread out you can't talk to all of them at once.
   - Higher minimum data rate to connect, which increases the minimum dB you need to get any connection if you don't care about data rate.
 
-### Dishes
+## Dishes
 
 - Beamwidth and gain *both* represent how well the antenna can focus radiated energy. You cannot increase one without decreasing the other.
   - Higher gain means lower beamwidth. Higher beamwidth means lower gain.
