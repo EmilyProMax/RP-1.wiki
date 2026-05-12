@@ -66,7 +66,18 @@ RP-1 uses the RealAntennas mod, which makes antennas and communications signific
 
 First, let's start by explaining each of the settings in the antenna's PAW.
 
-* Transmit Power (dBm): This is the main setting you'll adjust. It controls how much power the antenna uses when transmitting at full bandwidth. Increasing this will increase the antenna's range, but also increases the antenna's active power consumption. We want to set this as low as possible while maintaining an acceptable bandwidth (more information later).
+* Transmit Power (dBm): This is the main setting you'll adjust. It controls how much power the antenna uses when transmitting at full bandwidth. Increasing this will increase the antenna's range, but also increases the antenna's active power consumption. **We want to set this as low as possible while maintaining an acceptable bandwidth.**
 * Tech Level: This should be 1, and the text should be white and not orange. If the text is orange at 1, then that means you didn't purchase the upgrade in R&D.
-* RD Band: This controls the radio frequency the antenna uses. At low frequency (VHF) we get worse bandwidth, and DSN stations will have reduced range, but smaller ground stations and inter-vessel communications will have better range. At higher frequencies (UHF) we get better bandwidth and longer DSN range, but worse connections with smaller ground stations and inter-vessel communications. We are going to use this antenna to transmit science from the moon, so we want to use UHF.
+* RF Band: This controls the radio frequency the antenna uses. At low frequency (VHF) we get worse bandwidth, and DSN stations will have reduced range, but smaller ground stations and inter-vessel communications will have better range. At higher frequencies (UHF) we get better bandwidth and longer DSN range, but worse connections with smaller ground stations and inter-vessel communications. We are going to use this antenna to transmit science from the moon, so we want to use UHF.
 * Active Transmission Time: This simulates the percentage of the antenna's max bandwidth you're actually using. For example, at 50%, things like the Kerbalism window's electric charge duration estimate will use only half of the antenna's active power. This has no effect outside the VAB.
+
+Now, let's open the Antenna Planning window. This is how we'll figure out what our antenna's bandwidth is, and it will be a vital tool for optimizing our antenna. It should look like this:
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/d79b07cf-ac15-4f81-80ea-7e2f17ce0c7d" />
+
+We want to make sure the following settings are set:
+* "Ground Station (Planning) TechLevel" should be set to 1. If it isn't, adjust the slider until it is then click "Apply".
+* "Ground Station Sort Order" should be "RxGain" and "Desc.".
+* Click the Communotron 16 entry in the left list.
+* Click one of the "UHF 50 dBm" stations on the right (it doesn't matter which).
+* Click "Moon" in the "Remote Body Presets" section.
