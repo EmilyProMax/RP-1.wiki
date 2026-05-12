@@ -119,6 +119,7 @@ Various high-quality parts mods that provide unique parts for your RP-1 career.
 * [KMAT](https://github.com/Zange10/KMAT) - A fairly new C-based gravity assist calculator.
 * [KSP MGA Planner](https://krafpy.github.io/KSP-MGA-Planner/) - Online gravity assist calculator, can be slow.
 * [KSPTOT](https://github.com/Arrowstar/ksptot) - Very competent (but large and decently slow) gravity assist calculator, along with other mission planning aspects.
+* [orbital-math.com](https://orbital-math.com/) - Formerly rocketreference.com, this website hosted by Pap1723, a developer of RP-1, contains several calculators for various orbital formulas and scenarios.
 
 ## §6: The Blacklist: Mods to Avoid
 The following is a list of mods, which, despite being commonly recommended for use with RSS/RO/RP-1 (even by CKAN), you may not want to install after all.
