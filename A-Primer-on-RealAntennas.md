@@ -10,7 +10,9 @@ See the [RealAntennas Wiki](https://github.com/KSP-RO/RealAntennas/wiki) for mor
   - Lower frequencies (VHF) are generally better for omni-to-omni communication at short ranges.
   - For omni-to-dish or vice versa, the two factors cancel out and other factors determine the "best" frequency choice.
 - Omni antennas have the same dBi gain for all bands.
-- Dish antennas get better dBi gain for higher frequency bands.
+- Dish antennas get better dBi gain for higher frequency bands, but have decreasing beamwidth.
+  - Beamwidth and gain *both* represent how well the antenna can focus radiated energy. 
+  - You cannot increase one without decreasing the other.
 - The `Power (Active)` field tells you how much power you need to transmit at the maximum possible data rate.
   - If nothing is being transmitted, it draws the idle power (`Power (Idle)`).
   - Otherwise, **it linearly interpolates between the two according to the portion of the maximum possible data rate being used.**
@@ -54,8 +56,6 @@ See the [RealAntennas Wiki](https://github.com/KSP-RO/RealAntennas/wiki) for mor
 
 ## Dishes
 
-- Beamwidth and gain *both* represent how well the antenna can focus radiated energy. You cannot increase one without decreasing the other.
-  - Higher gain means lower beamwidth. Higher beamwidth means lower gain.
 - Dish gain increases with frequency (2x frequency -> +6dBi gain).
 - Dish gain increases with dish radius (2x radius -> +6dBi gain).
 - Dishes have a 3dB cone (half beamwidth from centre) and a 10dB cone (full beamwidth from centre). 
