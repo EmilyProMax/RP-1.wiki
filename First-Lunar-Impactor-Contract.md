@@ -227,7 +227,7 @@ At this point, the actual impactor part of the rocket is complete! Now let's tes
 # Simulating the Impactor
 
 > [!IMPORTANT]
-> If you are using LTP instead of TIP, then skip this section, go to the "[Simulating from the Pad to the Moon](https://github.com/KSP-RO/RP-1/wiki/First-Lunar-Impactor-Contract-(v2)#simulating-from-the-pad-to-the-moon)" section, then afterwards come back here. Without TIP, we have to launch from the launchpad instead of simulating the impactor directly from orbit because we don't know the LAN to launch to otherwise.
+> If you are using LTP instead of TIP, then skip this section, go to the "[Simulating from the Pad to the Moon](https://github.com/KSP-RO/RP-1/wiki/First-Lunar-Impactor-Contract#simulating-from-the-pad-to-the-moon)" section, then afterwards come back here. Without TIP, we have to launch from the launchpad instead of simulating the impactor directly from orbit because we don't know the LAN to launch to otherwise.
 
 Save your design, then exit out of the VAB into the KSC. We can technically do this in the VAB, but from experience it's pretty buggy unless you step out of the VAB first.
 
@@ -316,7 +316,7 @@ With my rocket, the engines take about 3 seconds before liftoff happens, so I wo
 
 Make sure to use MechJeb's ascent guidance instead of trying to fly manually! It might take some tweaking, but it'll give you a more efficient launch profile than anything you'd be able to do manually.
 
-Once you're in orbit, you should be in the exact same situation as the in the section "[Simulating the Impactor](https://github.com/KSP-RO/RP-1/wiki/First-Lunar-Impactor-Contract-(v2)#simulating-the-impactor)" and the steps to do the impact should be the same as from there.
+Once you're in orbit, you should be in the exact same situation as the in the section "[Simulating the Impactor](https://github.com/KSP-RO/RP-1/wiki/First-Lunar-Impactor-Contract#simulating-the-impactor)" and the steps to do the impact should be the same as from there.
 
 # Next Steps
 
