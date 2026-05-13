@@ -227,7 +227,7 @@ At this point, the actual impactor part of the rocket is complete! Now let's tes
 # Simulating the Impactor
 
 > [!IMPORTANT]
-> If you are using LTP instead of TIP, then skip this section, go to the "Build the Rest of the Rocket" section, then afterwards come back here. Without TIP, we have to launch from the launchpad instead of simulating the impactor directly from orbit because we don't know the LAN to launch to otherwise.
+> If you are using LTP instead of TIP, then skip this section, go to the "From the Pad to the Moon" section, then afterwards come back here. Without TIP, we have to launch from the launchpad instead of simulating the impactor directly from orbit because we don't know the LAN to launch to otherwise.
 
 Save your design, then exit out of the VAB into the KSC. We can technically do this in the VAB, but from experience it's pretty buggy unless you step out of the VAB first.
 
@@ -293,3 +293,27 @@ Once we are done adjusting our trajectory, we should now disable our Near-Earth 
 Now, all we need to do is wait for the impactor to reach the moon and impact. While this happens, keep an eye on the battery level and make sure it doesn't get too low.
 
 <img alt="TODO" src="https://github.com/user-attachments/assets/b4cd1996-fe10-4225-9b60-241e96c61197" />
+
+# Build the Rest of the Rocket
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/ace225d1-6eb3-421a-8589-f8e183da7a7c" />
+
+From here, what you should build for your rocket doesn't really matter; it just needs to get the ~1.25t impactor to LEO. In this case, this Luna-1 inspired rocket design can bring the impactor from above to a 200x200 km Earth orbit, from which the impactor can do the rest of the job.
+
+There are some general tips for building this type of rocket:
+
+* Use as few engines and avionics cores as possible. This is because these parts have disproportionately high [effective costs](https://github.com/KSP-RO/RP-1/wiki/effective-cost-concepts) and will make your rocket more expensive to build. Generally, the rocket's weight doesn't have a major impact on its cost.
+* Remove the antenna in the rocket's avionics core. You don't need a connection for MechJeb ascent guidance to work.
+* Reuse tooling whenever possible. If nothing else, always make sure to use the same tank diameter as an existing tooling for that tank type, since that's the bulk of the tooling cost.
+  * With this specific rocket design, the boosters and the core fuel tanks are just different enough that tooling one does not grant diameter tooling for the other, but if you place a dummy tank with a diameter in the middle and tool that, we get diameter tooling for both tank types.
+* You don't need to doll up your rocket like I did here, but there's no reason not to!
+
+# Simulating from the Pad to the Moon
+
+In LTP and TIP, there is a readout for the launch window for the next lunar transfer window. The most important thing to know is that, regardless of if you're using LTP or TIP, you must _begin_ the launch as close to the lunar launch window as possible. It isn't when you need to be in orbit, it's when you need to launch the rocket.
+
+With my rocket, the engines take about 3 seconds before liftoff happens, so I would want to ignite the engines 3 seconds before the launch window, but this varies based on your rocket design.
+
+Make sure to use MechJeb's ascent guidance instead of trying to fly manually! It might take some tweaking, but it'll give you a more efficient launch profile than anything you'd be able to do manually.
+
+Once you're in orbit, you should be in the exact same situation as the in the section "Simulating the Impactor" and the steps to do the impact should be the same as from there.
