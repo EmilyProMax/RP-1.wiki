@@ -7,7 +7,7 @@ See the [RealAntennas Wiki](https://github.com/KSP-RO/RealAntennas/wiki) for mor
 
 - Match the band of your peer antenna/station. 
   - Higher frequencies (S, X) are generally better for dish-to-dish communication at long ranges, since both sides of the connection can benefit from the higher gain of high-frequency dishes.
-  - Lower frequencies (VHF) are generally better for omni-to-omni communication at short ranges.
+  - Lower frequencies (VHF) are generally better for omni-to-omni communication at short ranges, since the path loss is lower for lower frequencies, and the gain is the same.
   - For omni-to-dish or vice versa, the two factors cancel out and other factors determine the "best" frequency choice.
 - Omni antennas have the same dBi gain for all bands.
 - Dish antennas get better dBi gain for higher frequency bands, but have decreasing beamwidth.
