@@ -152,6 +152,8 @@ Thermometer|1.0 bps
 Mass Spectrometer 1|1.1 bps
 **TOTAL**|**4.6 bps**
 
+Don't forget to start each of these experiments!
+
 This is a pretty awkward bandwidth, because rate halving means our only antenna options are 4 bps (slightly too slow) or 8 bps (decently too fast). Let's compare the two:
 
 -|4 bps|8 bps
@@ -171,3 +173,60 @@ Finally, we should disable the antennas in the avionics cores. Every avionics co
 
 ## The Engine
 
+Now, let's add two fuel tanks. For the first, I'll put down a procedural tank because small procedural tanks can be made smaller for the same wet/dry mass compared to a modular tank, and I'll also make this tank isogrid because isogrid tanks are somewhat overpowered compared to conventional and balloon tanks in the current version of RP-1. This tank will also be high-pressure. This tank will store the RCS fuel.
+
+For the second tank, I'll use a modular tank because I think it looks better, and I'll also make it isogrid. We'll store the engine fuel in this tank.
+
+Let's set the diameter of both tanks to match the probe core, but don't touch the tank's length just yet.
+
+Next, let's add our engine. At our current tech level, the best engine for this is the RD-0105. It has a better vacuum Isp than anything else at this tech level. If you're only using US engines, then the Agena engine (XLR81-BA-1 config is my recommendation) should also work, but it is slightly worse than the RD-0105.
+
+> [!TIP]
+> There's an attachment node on the back of the "dinner plate" that you can use to attach the engine flush to the fuel tank.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/4cb8046d-183d-452c-8008-d5e3920b4645" />
+
+Let's fill the non-HP tank with RD-0105 fuel.
+
+## RCS
+
+We'll need RCS blocks to orient the craft in orbit. For this, you'll want to use the HTP fuel type on the blocks, and these blocks to be the smallest ones available (28/45 N class).
+
+There's multiple ways to place the RCS blocks, but I'll elect to have two on the bottom and two on the top, with the top ones rotated 90 degrees from the bottom ones, while all of them are above the gaps in the RD-0105's vernier arms. I'll also make these the five-horn variant.
+
+Fill the HP tank with the RCS HTP fuel, and make the tank as small as possible. Even 10 mm of length is enough.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/af25c13d-ac57-4c6f-99a4-34b00ca9f72d" />
+
+## Fuel Tank
+
+Now, let's finally adjust the length of the main fuel tank.
+
+Accounting for lunar precession and fuel boiloff (RD-0105 uses cryogenic fuel), we need about 3300 m/s of Δv to do the Trans-Lunar Injection (TLI), which is the name of the burn that sends us to the Moon. Let's adjust the fuel tank's length until MechJeb's Δv readout says we have that much Δv.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/6f8fb8d0-ab48-42e9-934e-ac9d041988b8" />
+
+## Avionics
+
+Let's finally adjust the avionics cores, specifically the Near-Earth core.
+
+Right now, our impactor has a mass of 1.440 tons, so let's increase the "Controllable mass" of the avionics to 1.5 tons.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/81405d4c-c8a6-4fd8-b249-c0aec844be82" />
+
+This works, but now our mass is 1.546 tons, and our Δv dropped to 2919 m/s! But instead of increasing the controllable mass or lengthening the fuel tank, let's first try reducing the battery capacity. The current battery size is way too heavy; from experience, we can probably get away with just 2 MJ of energy.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/6b62b9c7-e379-42d0-ac97-18d99cb148fe" />
+
+That alone drops us down to 1.377 t and our Δv is now all the way up to 3576 m/s! Now we should make the fuel tank shorter. When we do this, the mass of the impactor is now 1.246 t, and we can decrease it further (but do try to set it to an already-tooled mass).
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/10afceb4-df9f-47a4-857e-2f80715f552f" />
+
+At this point, the actual impactor part of the rocket is complete! Now let's test it to make sure it works.
+
+# Simulating the Impactor
+
+> [!IMPORTANT]
+> If you are using LTP instead of TIP, then skip this section, go to the "Build the Rest of the Rocket" section, then afterwards come back here. Without TIP, we have to launch from the launchpad instead of simulating the impactor directly from orbit because we don't know the LAN to launch to otherwise.
+
+Save your design, then exit out of the VAB into the KSC.
