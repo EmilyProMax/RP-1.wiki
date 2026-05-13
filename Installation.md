@@ -6,10 +6,9 @@ _Note: All installation instructions use CKAN as a tool to assist in the install
 
 ### Current Installation Guides
 
-There is currently only an Express install guide specifically for KSP 1.12.5; RP-1 Express Install is a one-click install with the standard mods, while the Advanced Installation Guide (See the KSP 1.10 guide, it mostly still applies) is for those who want more control over their install of RP-1, or those who want to play RO without RP-1.
+The 1.12.5 RP-1 Express Install is a one-click install with the standard mods and is the recommended way for all users.
 
-**[KSP v1.12.5 (Latest RP-1) Express Installation Guide](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5)**. This is basically always the best way to install RO and RP-1.
-
+**[KSP v1.12.5 (Latest RP-1) Express Installation Guide](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5)**. This is basically always the best way to install RO and RP-1. Also includes an option to play without the RP-1 career.
  
 ### Deprecated Installation Guides
 **Please note: Support will not be provided for deprecated installs.  While we understand there might be good reasons for staying on an older version of KSP, we simply don't have the resources to support both the current versions and older versions at the same time.**
@@ -24,7 +23,7 @@ There is currently only an Express install guide specifically for KSP 1.12.5; RP
 
 **[KSP v1.6.1 (RO/RP-1 v1.2) Installation Guide](RO-&-RP-1-Installation-for-1.6.1)**: CKAN dependencies are currently broken. As a result, RP-1 for KSP v1.6.1 has been sunsetted. Please use v1.7.3 or later. RP-1 on KSP v1.6.1 is unsupported.
 
-*Kerbal Space Programv1.4.5 & v1.5.1**: There exists no RP-1 release for these versions of KSP.
+*Kerbal Space Program v1.4.5 & v1.5.1**: There exists no RP-1 release for these versions of KSP.
 
 **[KSP v1.3.1 (RO/RP-1 v1.1) Installation Guide](RP-1-v1.1-Installation-Instructions)**: RP-1 v1.1, released May 2019, is the final version of RP-1 to support KSP v1.3.1. No further updates will be released for earlier versions. Development is complete.
 
