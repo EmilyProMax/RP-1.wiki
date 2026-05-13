@@ -317,3 +317,12 @@ With my rocket, the engines take about 3 seconds before liftoff happens, so I wo
 Make sure to use MechJeb's ascent guidance instead of trying to fly manually! It might take some tweaking, but it'll give you a more efficient launch profile than anything you'd be able to do manually.
 
 Once you're in orbit, you should be in the exact same situation as the in the section "Simulating the Impactor" and the steps to do the impact should be the same as from there.
+
+# Next Steps
+
+The logical next step from this point is creating a lunar orbiter. Obviously this guide isn't going into details on how to do a lunar orbiter, but the general premise is very similar. The major differences are:
+* You're obviously not hitting the moon. Instead of aiming for impact, aim for a close flyby, i.e. 100 km perilune.
+* You need to remain guided at the moon (unguided lunar orbiter is pain). This means that the double-avionics trick we used here wouldn't work, and that you should use a Deep-Space core instead of a Near-Earth core.
+* You need to be able to perform a retrograde burn at the perilune, which means you need either a restartable engine or a second orbit-insertion engine. This can just be an SRB, a bee, or if you're feeling frisky a restartable Agena/AJ-10/RL-10.
+* With more experiments, you'll need more antenna power and for _much_ longer. This means that you'll either need to skimp on experiments, have big and costly solar panels, or what I'd consider the best option, research "Digital Communications". This unlocks TL2 antennas, which get 1000x higher bandwidth (yes you read that right) and lets you have a usable antenna with MUCH less power. The downside is that the idle power draw is a lot higher, but the active power is so much lower that it's pretty much always better at lunar range. I'd strongly recommend getting that tech before doing a lunar orbiter.
+* Even with that antenna, you'll still want solar panels. Our impactor design uses a big battery and assumes it lasts long enough for the mission, but for an orbiter this is not feasible; you need power generation. You could technically use RTGs, but it's much cheaper to use solar panels. Make sure you're purchasing solar panel upgrades!
