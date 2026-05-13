@@ -229,4 +229,67 @@ At this point, the actual impactor part of the rocket is complete! Now let's tes
 > [!IMPORTANT]
 > If you are using LTP instead of TIP, then skip this section, go to the "Build the Rest of the Rocket" section, then afterwards come back here. Without TIP, we have to launch from the launchpad instead of simulating the impactor directly from orbit because we don't know the LAN to launch to otherwise.
 
-Save your design, then exit out of the VAB into the KSC.
+Save your design, then exit out of the VAB into the KSC. We can technically do this in the VAB, but from experience it's pretty buggy unless you step out of the VAB first.
+
+In the toolbar, click this icon:
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/5fe2aa9e-0d0e-4191-9af4-a811c42ada0c" />
+
+This will open TIP. It should look like this:
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/9d7e7823-454f-485a-8f4d-49a19132812f" />
+
+Next to the "Next Window" button there should be a "+" button. You should see more readouts.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/9df45b33-2d1f-4336-b2e1-e5bef98da054" />
+
+Finally, let's set the flight time to 3.5 days. Anywhere from 3 to 4 days should be good. The longer the flight, the less Δv you need.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/ed13d00e-65ee-4108-80cd-33f7ff2e8d09" />
+
+There's three readouts here that we care about:
+* The inclination, under the "In." button next to "Next Window". If the button says "Az." instead of "In.", press it.
+* The LAN.
+* The time to next window.
+
+Once we have these noted, let's go into the VAB and simulate the flight. Make sure "Start in orbit" is enabled, "Circular" is enabled, set the "Orbit Altitude (km)" to 200, set the inclination to what you found, the LAN to what you found, and the "Time" to the time you found. It should look something like this:
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/84013f3c-6b14-42d1-8af0-38b656c6b4fc" />
+
+Then click simulate! If everything works, you should be in LEO on a roughly similar orbital plane as the Moon.
+
+## Performing the TLI
+
+Once we are in orbit, we can use the following process to get an impact trajectory.
+
+1. Make sure the engine and RCS are staged, RCS is toggled on, and the antenna is extended.
+2. Open the Principia window by clicking its icon in the toolbar.
+3. Click on "Flight plan...".
+4. Click on "Create flight plan".
+5. Click on "Add maneuver".
+6. Toggle on "Show on navball".
+7. Make sure that "Maneuvering frame selection" is set to Earth-Centered Inertial.
+8. Set "Δv tangent" to the TIP Δv readout.
+9. Set "Plan length" to be long enough for the mission (4 days should be long enough)
+10. Switch the "Plotting frame selection" (main Principia window, do NOT change "Maneuvering frame selection") to Moon-Earth Orbit (MEO). The flight plan window should say "Maneuver frame differs from plotting frame".
+
+> [!NOTE]
+> If you're using RSS, it'll be called MEO. If you're using Sol, it'll instead be called LEO (Luna-Earth Orbit). This guide will use RSS and not Sol, so MEO will be used.
+
+11. Double-click on the Moon to focus on it.
+12. Increase the "t initial" value until the trajectory passes near or into the Moon.
+
+> [!IMPORTANT]
+> The probe must impact on the side of the Moon facing the Earth in order for science to be transmitted!
+
+13. Open the MechJeb "Maneuver Planner" window.
+14. Make sure that "RCS Burn" is disabled.
+15. Press the "Execute next node" and let MechJeb do its thing.
+
+After this, you should be on an impact trajectory with the Moon. However, there's a good chance that your trajectory could be off by a bit, or not even be impacting the moon anymore! If this happens, just wait until you have a connection and use RCS to adjust your trajectory until it is acceptable.
+
+Once we are done adjusting our trajectory, we should now disable our Near-Earth avionics. We can do this by right clicking on it, then under "Avionics" press the "Disable Avionics permanently" button. This will kill the avionics core, making us lose control of the impactor. We do this because it saves A LOT of power. This is also why we have the science core; if we only had the Near-Earth avionics, then our antennas would shut off because the impactor would have no live avionics cores! The science core stops this and lets us keep running the experiments and transmit them back home.
+
+Now, all we need to do is wait for the impactor to reach the moon and impact. While this happens, keep an eye on the battery level and make sure it doesn't get too low.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/b4cd1996-fe10-4225-9b60-241e96c61197" />
