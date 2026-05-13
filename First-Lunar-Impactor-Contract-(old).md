@@ -1,4 +1,5 @@
-# 🚧 PAGE IS UNFINISHED - READ AT YOUR OWN RISK 🚧
+> [!CAUTION]
+> This guide has been rewritten. Please go to [https://github.com/KSP-RO/RP-1/wiki/First-Lunar-Impactor-Contract-(v2)](https://github.com/KSP-RO/RP-1/wiki/First-Lunar-Impactor-Contract-(v2)) for a more accurate guide. This older version will remain for archival.
 
 _Written for RP-1 v4.3.0.0_
 
