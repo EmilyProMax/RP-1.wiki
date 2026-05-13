@@ -80,4 +80,94 @@ We want to make sure the following settings are set:
 * "Ground Station Sort Order" should be "RxGain" and "Desc.".
 * Click the Communotron 16 entry in the left list.
 * Click one of the "UHF 50 dBm" stations on the right (it doesn't matter which).
-* Click "Moon" in the "Remote Body Presets" section.
+* Click "Moon" in the "Remote Body Presets" section to set the Moon's apogee and perigee.
+  * Principia may mangle the preset a little, so you probably want to manually set the "Distance Max" to 405.5 Mm and "Distance Min" to 363.3 Mm, which line up with the Moon's actual apogee and perigee.
+
+After this, the window should look like this:
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/41ca6c3b-c694-4abb-99e8-3db925901ded" />
+
+Note what it says on the bottom: our transmission rates (Tx) are 0 bps and thus we don't have a connection!
+
+> [!NOTE]
+> Both the Tx and Rx must be non-zero for there to be a connection. However, the actual value of the Rx rate does not matter as long as it isn't 0, so we only need to focus on the Tx rate.
+
+If we increase the dBm slider, we'll eventually see the Tx rate increase to 1 bps, and the "no connection" blurb disappears. For me, that happens at 33 dBm.
+
+Know we know how to find our antenna's bandwidth, but what bandwidth should we actually have?
+
+## Experiments
+
+Each transmittable science experiment we bring has a "Data rate". This is the rate at which the experiment produces data, and is also how much bandwidth we need to transmit that experiment.
+
+As for which experiments we want to bring, consider the following: a lunar impactor will typically spend a few hours in High Space around the Moon, but only a few minutes in Low Space (within 250 km) before impacting. Thus, we should only bring experiments that can reasonably complete in these time periods.
+
+At our current tech level, we have the following experiments unlocked:
+* Telemetry Analysis: Comes with the avionics cores, so we don't need to select it. It only takes 5 minutes, so we should run it.
+* Barometer: Only takes 10 minutes, so we should bring it.
+* Thermometer: Also takes 10 minutes, so we should bring it.
+* Radiation Detector 1: Takes 91 days, which is way too long for the mission, so let's skip it.
+* Magnetometer 1: Takes 30 days, which is still way too long, so let's skip it.
+* Mass Spectrometer 1: Takes 2 hours. This is long enough to get good High Space science, but too short for Low Space. For now, we'll bring it.
+* Micrometeorite Detector: Takes 91 days, so let's skip it.
+* Early TV Camera: Takes 40 minutes, which is decently long, but we'll take it for now.
+
+That leaves us with the following experiments:
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/cdeb8415-a7e9-4953-a6e2-2b92db88ed2d" />
+
+...and their data rates:
+
+Experiment|Data Rate
+-|-
+Telemetry Analysis|1.5 bps
+Barometer|1.0 bps
+Thermometer|1.0 bps
+Mass Spectrometer 1|1.1 bps
+Early TV Camera|1.1 Bps (8.8 bps)
+**TOTAL**|**13.4 bps**
+
+This means that we need at least 13.4 bps of antenna bandwidth to transmit the data faster than it is being generated.
+
+With RealAntennas, an antenna's bandwidth decreases in power-of-2 increments (rate-halvings), and TL1 UHF starts at 32 bps bandwidth, which means the lowest bandwidth greater than 13.4 bps is 16 bps; there's no bandwidth in-between the two.
+
+> [!NOTE]
+> The actual max bandwidth of UHF is 31.5 bps, not 32 bps. The antenna debugger window shows the extra decimal point, while the antenna planner doesn't. I'll use 1-2-4-8-16-32 bps for this guide, but know that the actual bandwidths are very slightly less than these.
+
+So, let's set the antenna's bandwidth to 16 bps.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/2722a293-65d2-4004-9aad-7f67c75ca3a2" />
+
+This works, but look at the "Power (Active)" on the antenna. It's all the way up to 411.52 watts! This is a lot of power for just an antenna. The silver lining for this is that the antenna only uses this much power if it's using all 16 bps of its bandwidth, but we're only using 13.4 bps at peak, and a lot of our experiments only run for a few minutes so in reality it'll be a bit lower than that.
+
+The biggest culprit for this is the Early TV Camera, which is using up more than half of our bandwidth. Doing some math, we can find that a full transmission of the Early TV Camera uses 550 kJ of energy (411.52 W * 40 min * [8.8 bit/s / 15.8 bit/s]), which is way too much for what we'll be doing.
+
+If we drop the Early TV Camera, we get the following data rates:
+
+Experiment|Data Rate
+-|-
+Telemetry Analysis|1.5 bps
+Barometer|1.0 bps
+Thermometer|1.0 bps
+Mass Spectrometer 1|1.1 bps
+**TOTAL**|**4.6 bps**
+
+This is a pretty awkward bandwidth, because rate halving means our only antenna options are 4 bps (slightly too slow) or 8 bps (decently too fast). Let's compare the two:
+
+-|4 bps|8 bps
+-|-|-
+Power (dBm)|39 dBm|42 dBm
+Power (active, W)|103.59 W|206.40 W
+Active Transmission Time|117.95% (100%)|58.228%
+Peak Power Draw after ATT (W)|103.59 W|120.18 W
+
+If we go with 4 bps, we'll transmit about 15% less data from Low Space around the moon, but the antenna will use about 14% less power. Whether this tradeoff is worth it is up to you, but I'll go with the 8 bps antenna.
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/84cda8ba-3be9-4eb5-a202-2395cddcd4f2" />
+
+Finally, we should disable the antennas in the avionics cores. Every avionics core has a built-in antenna that's a bit worse than the Communotron 16 we're using, and if we don't disable them they'll eat up mass and cost. We can remove the antennas by going into each avionics core, then under the "Communications" section click the button labeled "Antenna" so that the text next to it should say "Disabled".
+
+<img alt="TODO" src="https://github.com/user-attachments/assets/5fc90f56-19e7-4995-8636-b233e3de6039" />
+
+## The Engine
+
