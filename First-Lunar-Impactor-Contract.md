@@ -298,7 +298,7 @@ Now, all we need to do is wait for the impactor to reach the moon and impact. Wh
 
 <img alt="TODO" src="https://github.com/user-attachments/assets/ace225d1-6eb3-421a-8589-f8e183da7a7c" />
 
-From here, what you should build for your rocket doesn't really matter; it just needs to get the ~1.25t impactor to LEO. In this case, this Luna-1 inspired rocket design can bring the impactor from above to a 200x200 km Earth orbit, from which the impactor can do the rest of the job.
+From here, what you should build for your rocket doesn't really matter; it just needs to get the ~1.25t impactor to LEO. In this case, this Luna-1 inspired rocket design can bring the impactor from above to a 200x200 km Earth orbit, from which the impactor can do the rest of the job. For example, the rocket design from [the Early Light Orbital rocket page](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC)) could be modified to have a payload capacity of 1.25t, which would let it work with our impactor design.
 
 There are some general tips for building this type of rocket:
 
