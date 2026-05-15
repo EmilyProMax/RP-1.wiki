@@ -94,7 +94,7 @@ Note what it says on the bottom: our transmission rates (Tx) are 0 bps and thus 
 
 If we increase the dBm slider, we'll eventually see the Tx rate increase to 1 bps, and the "no connection" blurb disappears. For me, that happens at 33 dBm.
 
-Know we know how to find our antenna's bandwidth, but what bandwidth should we actually have?
+Now we know how to find our antenna's bandwidth, but what bandwidth should we actually have?
 
 ## Experiments
 
