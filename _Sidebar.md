@@ -23,6 +23,7 @@
   * **[Upgrading Sounding Rockets](Upgrading-Sounding-Rockets)**
   * **[3000Km Downrange Milestone](3000Km-Downrange-Milestone)**
   * **[Early Light Orbital Rocket](Early-Light-Orbital-Rocket-Tutorial-(P&LC))**
+  * **[First Lunar Impactor Contract](First-Lunar-Impactor-Contract)**
 * ↱ **[Moving from Kerbin to Earth (False KSP Lessons)](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
 * **[Using Different LCs at the Cape](Using-Different-LCs-at-the-Cape)**
 * **[FAQs](New-FAQs)**
