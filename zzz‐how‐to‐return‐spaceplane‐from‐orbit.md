@@ -1,6 +1,6 @@
 <img width="1752" height="1228" alt="image" src="https://github.com/user-attachments/assets/bcc059ef-1745-415a-9147-5f20d80c35f7" />
 > [!IMPORTANT]
-> This guide will use two mods not included with RP-1 Express Install: Trajectories and Sol. The former will be vital for the landing, the latter is merely visual.
+> This guide will use two mods not included with RP-1 Express Install: [Trajectories](https://github.com/KSP-RO/RP-1/wiki/Extra-Mods-to-Consider#5-quality-of-life-mods) and Sol. The former will be vital for the landing, the latter is merely visual.
 
 # Introduction
 So: you have a spaceplane (in this case the X-20 DynaSoar) in orbit and you want to return to your runway. 
