@@ -6,7 +6,7 @@
 # Introduction
 So: you have a spaceplane (in this case the X-20 DynaSoar) in orbit and you want to return to your runway. 
 
-<img width="875" height="652" alt="image" src="https://github.com/user-attachments/assets/6a5973b0-9f05-439e-a99e-114d899b8929" />
+<img alt="image" src="https://github.com/user-attachments/assets/6a5973b0-9f05-439e-a99e-114d899b8929" />
 Orbit screenshot
 
 <img width="1019" height="954" alt="image" src="https://github.com/user-attachments/assets/acbe257e-a4c7-4280-ad81-c6e96479a5d9" />
