@@ -6,8 +6,7 @@ There's 2 types of Pull Requests that we need to consider.
 
 ## No compilation needed!
 
-For the first type, let's take a look at the [Early Lunar Habitation program](https://github.com/KSP-RO/RP-1/pull/2582) PR for RP-1, currently still in development as of the writing of this page.
-
+For the first type, let's take a look at the [Early Lunar Habitation program](https://github.com/KSP-RO/RP-1/pull/2582) PR for RP-1, merged in [v4.4.0.0](https://github.com/KSP-RO/RP-1/releases/tag/v4.4.0.0).
 Open up the "Files Changed" tab to see what this PR changes.
 
 <img width="850" height="191" alt="image" src="https://github.com/user-attachments/assets/867f1e49-f15e-4cd8-af4e-7cb082c11abe" />
