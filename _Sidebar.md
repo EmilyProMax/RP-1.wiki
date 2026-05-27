@@ -35,16 +35,15 @@
 * ↱ **[Commercial Satellite Contracts with Skopos (Σκοπός)](https://github.com/mockingbirdnest/Skopos/wiki/Tips-for-RP%E2%80%901-telecommunications-contracts)**
 
 ### Learning More
-* **[Conversion Guide for Programs and Launch Complexes](Launch-Complexes-and-Programs-Conversion-Guide)**
 * **[RSS ∆v Maps](RSS-∆v-Maps)**
 * **[The MechJeb PVG Bible](TroubleshootingMechJebPVG)**
 * **[Tech Research Advice](Researching-Technologies)**
 * **[Basics of Avionics](Procedural-Avionics-Basics)**
 * **[Tank Types](Tank-Types)**
-* **[Launch Complex and Programs (RP-1 2.0+)](Launch-Complexes-and-Programs-Conversion-Guide)**
 * **[What is Tooling?](What-is-tooling%3F)**
 * **[A list of all Leaders](Leaders)**
 * **[Uploading your RP‐1 Save to the Career Log](Uploading-your-RP‐1-Save-to-the-Career-Log)**
+* **[Launch Complex and Programs (RP-1 v2.0+)](Launch-Complexes-and-Programs-Conversion-Guide)**
 
 
 ### Additional Articles & Links
