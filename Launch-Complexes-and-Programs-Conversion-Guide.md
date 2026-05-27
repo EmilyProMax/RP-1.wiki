@@ -49,4 +49,4 @@ This page is intended to outline the differences between an old RP-1 career and 
 * You will get an unlock credit for unlocking parts, part upgrades, and tooling based on the amount you've spent paying your scientific team to do the research. (35% of their salaries) This is to simulate that new parts, configurations, and LV design costs are based on the R&D costs to develop them, but you're already paying for R&D. You can see how much unlock credit you have by hovering over your current science when not in any building, clicking on a node on the R&D screen, or the Integration Info window in the editor. You can also see how much unlock credit you're getting over time in the RP-1 Budget menu.
 
 # Get started
-See https://github.com/KSP-RO/RP-1/wiki/New-RP%E2%80%901-Career-Settings for new career setup. Tutorials are gradually being adapted for PLC
+See https://github.com/KSP-RO/RP-1/wiki/New-RP‐1-Career-Settings for new career setup. Tutorials are gradually being adapted for PLC
