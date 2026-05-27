@@ -142,7 +142,7 @@ On this launch the Q-alpha limiter is actually not being activated at all and th
 
 ### Your Delta-V Stats Analysis Must Be Correct
 
-You MUST pay attention to your delta-V stats analysis window. PVG consumes that, analyzes it, and tries to pull off what your actual significant rocket stages look like in order to accurately predict the future. This is a pretty strict Garbage-In-Garbage-Out process, so if your ∆v stats display is off then PVG will be impacted and may be less accurate, may do somewhat wild pitch maneuvers on staging, or may not work at all. When the ∆v stats predict the future accurately then PVG will be accurate and optimal. The causes of ∆v stats being off are many and varied. It may be fundamental rocket design issue (ie. trying to do 1.5 stage) or it may be a VAB mistake (wrong root part), it may be a staging mistake (sep motors in the incorrect stage) or generally just some edge condition of the way MechJeb analyzes the ∆v of stages (which is a remarkably difficult thing to do in KSP). The general rule though is that if the ∆v is off then you need to fix it or PVG will not function correctly.
+You MUST pay attention to your delta-V stats analysis window. PVG consumes that, analyzes it, and tries to pull off what your actual significant rocket stages look like in order to accurately predict the future. This is a pretty strict Garbage-In-Garbage-Out process, so if your ∆v stats display is off then PVG will be impacted and may be less accurate, may do somewhat wild pitch maneuvers on staging, or may not work at all. When the ∆v stats predict the future accurately then PVG will be accurate and optimal. The causes of ∆v stats being off are many and varied. It may be fundamental rocket design issue (ie. trying to do 1.5 stage naively) or it may be a VAB mistake (wrong root part), it may be a staging mistake (sep motors in the incorrect stage) or generally just some edge condition of the way MechJeb analyzes the ∆v of stages (which is a remarkably difficult thing to do in KSP). The general rule though is that if the ∆v is off then you need to fix it or PVG will not function correctly.
 
 ### PVG Must Be Able To Predict The Future And Cannot Read Your Mind
 
@@ -152,14 +152,15 @@ For small changes, the differences may be small, so the jettison of the LES or f
 
 The takeaway from this section is to use autostaging and to mostly constrain yourself to rocket designs which can autostage.
 
-### No Stage And A Half Support
+### No Stage And A Half Support (without workarounds)
 
-This is one of the biggest impacts of the prior two principles. Since MechJeb autostaging does not support 1.5 stage, and you have to manually drop the engines on the way to orbit the ∆v stage analysis will be off, MechJeb has no information and cannot predict when you will drop the stage, so PVG knows nothing about it so the predictions will be off. Your available ∆v on the pad will be below how your rocket will actually perform by over 1,000 m/s and you may not be able to find a solution. It may work if you have an upper stage with additional ∆v that PVG can use in its analysis on the pad, when you stage it will then rearrange and pitch up or down. When you stage, it may confuse the stage tracking of PVG and hitting Reset Guidance may be called for. Some users have reported that using kOS to automate the staging in conjunction with PVG to do guidance works well enough. That is very much getting into off-label usage of PVG.
+This is one of the biggest impacts of the prior two principles. 1.5 stage rockets built the naive way, with one big tank feeding the sustainer engine(s) and the boosters, do not play well with MechJeb. Autostaging does not drop the booster engines until the tank is empty anyway so you have to do so manually on the way to orbit. PVG cannot predict this, leading to suboptimal flight. It may even be unable to find a solution altogether because its analysis underestimates the ∆v of your rocket (typically, by over 1,000 m/s).
 
-The general recommendation is to restrict yourself to the rocket designs that PVG and MechJeb's autostaging is good at. This lacks historical accuracy, but this is a game, and there's limited resources to implement all the pieces necessary to fly every different kind of rocket. Since RO allows airlighting LR-105s the solution is generally to build stacked Atlas rockets. This is actually more efficient, and is how most RO players progress, and is how RP-1 is balanced, and the accepted mechanic for doing playthroughs (and making the American path harder would just make the Russian path even more OP in the early game).
+The general recommendation is to restrict yourself to the rocket designs that PVG and MechJeb's autostaging is good at. You can attach conventional boosters even to balloon tanks, which are too fragile for this in real life.
 
-If you have to ask about 1.5 stage the answer is going to be "No". If you can figure it out for yourself, its still very much off-label and may have sharp edges.
+If you do want to build a PVG-compatible 1.5 stage rocket, you have to give the boosters and the sustainer separate fuel tanks with no crossfeed between them. Carnasa has created [a popular tutorial](https://www.youtube.com/watch?v=VKceHn1ZZSU)  for building an Atlas this way.
 
+Some users have reported that using kOS to automate the staging in conjunction with PVG to do guidance works well enough. That is very much getting into off-label usage of PVG. <!-- How could this possibly work better with PVG than staging manually? -->
 
 ### Do Not Adjust Staging After Liftoff
 
