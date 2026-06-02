@@ -18,6 +18,8 @@ Scroll down and fill out these details to make a new career on the website. Hit 
 
 Scroll up and find your new career's token (the center value). Copy this to your clipboard.
 
+###### Don't share your token with anyone! If you do, they will be able to save careers to your career log.
+
 <img src="https://i.imgur.com/xEmv4ct.png"/>
 
 Finally, open KSP and open the RP-1 menu. Go to the "Career Log" tab. Enter your saved token into the "Token" box, and enter the following string in the "Server URL" box:
