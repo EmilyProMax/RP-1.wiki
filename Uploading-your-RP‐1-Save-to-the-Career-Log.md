@@ -1,6 +1,6 @@
 # Uploading your RP-1 Save to the Career Log
 
-The [RP-1 Career Log Web App](https://rp1careerlog.azurewebsites.net/), known affectionately as the "Spyware" by the community*, is the best place to compare your RP-1 saves with other RP-1 players. The process of uploading your saves is fairly simple.
+The [RP-1 Career Log Web App](https://rp1careerlog.com/), known affectionately as the "Spyware" by the community*, is the best place to compare your RP-1 saves with other RP-1 players. The process of uploading your saves is fairly simple.
 
 ###### *not actually a spyware
 
