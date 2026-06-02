@@ -4,7 +4,7 @@ The [RP-1 Career Log Web App](https://rp1careerlog.com/), known affectionately a
 
 ###### *not actually a spyware
 
-First, head to the website linked above, and [log in](https://rp1careerlog.azurewebsites.net/Identity/Account/Login) with your Github account in the top right corner. If you don't have a Github account, you'll need to make one [here](https://github.com/signup). 
+First, head to the website linked above, and [log in](https://rp1careerlog.com/Identity/Account/Login) with your Github account in the top right corner. If you don't have a Github account, you'll need to make one [here](https://github.com/signup). 
 
 <img src="https://i.imgur.com/ZZoVcsV.png" height="400"/>
 
@@ -21,7 +21,7 @@ Scroll up and find your new career's token (the center value). Copy this to your
 <img src="https://i.imgur.com/xEmv4ct.png"/>
 
 Finally, open KSP and open the RP-1 menu. Go to the "Career Log" tab. Enter your saved token into the "Token" box, and enter the following string in the "Server URL" box:
-`https://rp1careerlog.azurewebsites.net/api/CareerLogs/`
+`https://rp1careerlog.com/api/CareerLogs/`
 
 <img src="https://i.imgur.com/rbr9u4w.png" height="400"/>
 
