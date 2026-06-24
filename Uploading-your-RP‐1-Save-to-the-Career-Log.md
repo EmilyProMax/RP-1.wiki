@@ -31,4 +31,4 @@ Hit "Export to Web", and you're done! Keep in mind that the career log will not 
 
 In the website, you can hit "Logs" to see other people's career logs, or hit "Records" to see the best times that speedrunners have been able to accomplish.
 
-###### Note: If you want to see the exact time that a record was completed in, instead of just the day, do the following: Open up the dev console and switch to the network tab. Then click on the record you want to view, and then click on the corresponding entry in the network tab. Now switch to the responses tab within, and you can see the exact "date" entry for each record log.
+###### Note: If you want to see the exact time that a record was completed in, instead of just the day, do the following: Open up the dev console (`Ctrl + Shift + I` on most browsers) and switch to the network tab. Then click on the record you want to view, and then click on the corresponding entry in the network tab. Now switch to the responses tab within, and you can see the exact "date" entry for each record log.
