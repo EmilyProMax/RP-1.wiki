@@ -1,6 +1,6 @@
 [Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
 
-## Note: The following tutorial uses [ZTheme](https://github.com/zapSNH/ZTheme), a mod that replaces KSP's GUI with a dark theme. It is not included with RP-1 Express Install by default and you will have to install it by yourself if you want it. It is NOT required.
+### Note: The following tutorial uses [ZTheme](https://github.com/zapSNH/ZTheme), a mod that replaces KSP's GUI with a dark theme. It is not included with RP-1 Express Install by default and you will have to install it by yourself if you want it. It is NOT required.
 
 
 # Introduction
@@ -121,6 +121,12 @@ Success! We completed 3,000km downrange with some altitude to spare. The rocket 
 ## 7: The Next Step
 
 The next contracts after this are the 5,000km Downrange Milestone and the First Advanced Biological Suborbital Experiment contract. The first one is just 3,000km with upgraded engines and a little sounding payload, while the latter is even easier; just go really fast with an advanced biological capsule and some sounding payload. These are fairly easy compared to designing your first proper two-staged rocket, so we won't be going over those; just apply the same concepts!
+
+To help you further though, as a general guide, these are the delta-V amounts you should aim for in the various downrange contracts:
+* 3Mm - 6km/s
+* 5Mm - 7km/s
+* 6Mm - 7.5km/s
+* 7.5Mm - 8km/s
 
 So, congrats! You have just made your first step toward orbital rocketry. This is one of the first difficult contracts you will complete, and has hopefully prepared you for actual orbital rockets. The next chapter will cover how to build a proper orbital rocket and launch your first artificial satellite!
 
