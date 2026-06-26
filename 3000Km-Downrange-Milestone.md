@@ -128,6 +128,8 @@ To help you further though, as a general guide, these are the delta-V amounts yo
 * 6Mm - 7.5km/s
 * 7.5Mm - 8km/s
 
+Do bear in mind that these are minimum delta-V values. If your rocket has a low average TWR, you will need more delta-V.
+
 So, congrats! You have just made your first step toward orbital rocketry. This is one of the first difficult contracts you will complete, and has hopefully prepared you for actual orbital rockets. The next chapter will cover how to build a proper orbital rocket and launch your first artificial satellite!
 
 [Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
