@@ -49,7 +49,7 @@ The BP of the craft divided by the BP rate produced by the engineers of the LC g
 
 **Rollout Cost** is based on a plethora of different factors, including LC mass, whether the LC and/or craft are human-rated or not, as well as the difference between EC and purchase cost (again). Reconditioning Cost is one-fifths of the Rollout Cost. It is frankly easiest to just use the given Launch Cost as a reference.
 
-## Cost Breakdown Window [Currently Unreleased]
+## Cost Breakdown Window
 
 <img width="515" height="506" alt="image" src="https://github.com/user-attachments/assets/6843a397-ab4c-493c-b7e2-8461c670ef94" />
 
