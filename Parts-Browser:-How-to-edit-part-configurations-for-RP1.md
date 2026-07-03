@@ -12,7 +12,7 @@ This is what it should look like:
 ![In browser (chrome)](https://github.com/user-attachments/assets/35a84826-7ede-4aa9-b401-ee7c1678223f)
 
 
-If you can't use the .exe, or want to edit the source code for the part browser itself (not configs!), you can read [this section](#alternative-setup).
+If you can't use the .exe, or want to edit the source code for the part browser itself (not configs!), you can read [this section](#4-alternative-setup).
 
 ## 2. Editing configs
 
