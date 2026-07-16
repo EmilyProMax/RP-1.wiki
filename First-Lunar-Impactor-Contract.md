@@ -1,3 +1,4 @@
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial)
 _Written for RP-1 v4.3.0.0_
 
 > [!IMPORTANT]
