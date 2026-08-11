@@ -31,6 +31,7 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 * **TVC**: Thrust vector control. A method of steering a rocket by changing which way the thrust is pointed. The primary methods are either by gimbaling the whole engine to point a different direction, or by using thrust vanes that dip into the exhaust.
 * **Kerolox**: Using kerosene and liquid oxygen as propellants.
 * **Ethalox/alcolox**: Using ethanol and liquid oxygen as propellants.
+* **Hydralox**: Using a hydrazine derivative, most commonly UDMH, and liquid oxygen as propellants. Not to be confused with hydrolox.
 * **Hydrolox**: Using liquid hydrogen and liquid oxygen as propellants.
 * **Hypergolic**: Propellants that will spontaneously combust if mixed.
 * **Ullage**: The empty space in a tank. In microgravity, it's hard to keep the gas opposite the pipes from leading to the engines, which can prevent engines from lighting. Methods of dealing with this problem may also use this, for example "ullage motors".
