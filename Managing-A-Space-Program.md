@@ -7,7 +7,7 @@ The [Programs and Launch Complexes](https://github.com/KSP-RO/RP-1/wiki/Launch-C
 ## Contents
 
 * 1: [Building A Launch Complex](#1-building-a-launch-complex)
-* 2: [KCT And The Budget](#2-kct-and-the-budget)
+* 2: [SCM And The Budget](#2-scm-and-the-budget)
 * 3: [Research](#3-research)
 * 4: [Hiring Staff](#4-hiring-staff)
 * 5: [Tooling And Building Rockets](#5-tooling-and-building-rockets)
@@ -43,11 +43,11 @@ Luckily, it auto populates the fields based on the rocket we have designed, so g
 
 Below this is general financial information about the LC and its construction. You shouldn't have needed to change anything but the name of the LC. When you're happy, click "build." We can't build our Aerobee until we have an LC to build it in, so exit the VAB for now.
 
-## 2: KCT And The Budget
+## 2: SCM And The Budget
 
-Go back to the KSC scene and click the gear icon again to open up the space center management window. Here we can control all of the Kerbal Construction Time (KCT) functions of our space program.
+Go back to the KSC scene and click the gear icon again to open up the space center management window. Here we can control all of the Space Center Management (SCM) functions of our space program.
 
-Everything in RP-1 takes time, from building rockets, to researching new technology. KCT manages this, and you'll be using this window a lot to manage the day to day operations of your space program.
+Everything in RP-1 takes time, from building rockets, to researching new technology. SCM manages this, and you'll be using this window a lot to manage the day to day operations of your space program.
 
 ![](https://imgur.com/FzmUVae.png)
 
@@ -69,7 +69,7 @@ The "work rate" is how fast you want to work on the facility. You can slow down 
 
 * **Plans:** You can save craft files as plans in the VAB, allowing you to add them to the queue from here, saving you the time from having to switch to the VAB just to queue something up.
 
-Click the RP-1 icon on the toolbar, it's right next to the KCT icon. This opens up a window that helps us understand our space program. There's a lot of good data here, but for now I will just cover the budget tab. You can select if you want the displayed numbers to be funds per day, month, or year. Amounts you lose are in ()'s, and gains have +'s in front.
+Click the RP-1 icon on the toolbar, it's right next to the SCM icon. This opens up a window that helps us understand our space program. There's a lot of good data here, but for now I will just cover the budget tab. You can select if you want the displayed numbers to be funds per day, month, or year. Amounts you lose are in ()'s, and gains have +'s in front.
 
 ![](https://imgur.com/QKAk0wZ.png)
 
@@ -87,7 +87,7 @@ Click the RP-1 icon on the toolbar, it's right next to the KCT icon. This opens 
 
 * **Rollout/Airlaunch Prep:** The cost to prepare rockets and aircraft for launch, only paid when actually preparing a given craft for flight.
 
-* **Constructions:** The cost to pay for any facility upgrades. If you want to see some real time changes, go to the construction tab in the KCT window and drag the work rate slider around. That should help you understand what you're changing.
+* **Constructions:** The cost to pay for any facility upgrades. If you want to see some real time changes, go to the construction tab in the SCM window and drag the work rate slider around. That should help you understand what you're changing.
 
 * **Program Budget:** The amount of funding your accepted programs are paying you.
 
@@ -145,7 +145,7 @@ Click on the combined tab. This lists the 2 relevant dates of our space program.
 
 ![](https://imgur.com/nLyJXcf.png)
 
-Depending on the speed of your computer, it might advance time very quickly if you warp. I like to slow it down by going into the KCT options by clicking on the gear icon and dropping the max warp by one click to 1,000,000x, or maybe even further to 100,000x. 
+Depending on the speed of your computer, it might advance time very quickly if you warp. I like to slow it down by going into the SCM options by clicking on the gear icon and dropping the max warp by one click to 1,000,000x, or maybe even further to 100,000x. 
 
 ![](https://imgur.com/O4YsiC4.png)
 
@@ -166,7 +166,7 @@ Now that we have workers, let's give them something to do. Return to the VAB.
 
 ## 5: Tooling And Building Rockets
 
-Take a look at the integration window. Remember it's the KCT gear icon if you need to open it. Now that we have assigned some engineers, this window gives us the time and money cost to build and launch this rocket.
+Take a look at the integration window. Remember it's the SCM gear icon if you need to open it. Now that we have assigned some engineers, this window gives us the time and money cost to build and launch this rocket.
 
 ![](https://imgur.com/eQMRMsC.png)
 
