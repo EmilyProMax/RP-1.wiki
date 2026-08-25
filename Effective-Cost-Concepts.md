@@ -43,6 +43,9 @@ Effective cost translates into **Build Points (BP)** through a [quasi-linear for
 The BP of the craft divided by the BP rate produced by the engineers of the LC gives the total **Integration Time** reported by the window. 
 
 > [!NOTE]
+> As of version 4.6.0.0, the information panel below does not apply, as the Integration Info window now takes into account all of these factors.
+
+> [!NOTE]
 > This integration time takes into account global leader effects on integration speed, but does *not* take into account conditional effects tied to resource amounts (e.g. Nambi Narayanan's +5% to integration speed on rockets with >10kL of LH2), effects that target specific part types (e.g. Douglas Aircraft Company's +300% integration speed to isogrid tanks), or LC efficiency gain. These three factors are the usual cause of any discrepancy between the reported integration time and the actual integration time.
 
 **Rollout Time** is calculated based on the difference between EC and purchase cost, and takes longer the higher that difference is. Likewise, Launch Cost = Rollout Cost + Reconditioning Cost is calculated based on the same difference. 
@@ -55,10 +58,7 @@ The BP of the craft divided by the BP rate produced by the engineers of the LC g
 
 This window shows the part-by-part breakdown of the total effective cost of your current rocket, as well as the effective cost after conditional integration speed effects are applied. You probably want to check the cost for a tooled rocket, since the effective cost of an untooled rocket is significantly higher.
 
-For each part, it shows the individual effective cost contributed by that part. That includes the cost of any resources present inside the part (though those are usually considered separately).
-
-> [!IMPORTANT]
-> The current implementation does not apply global tags to all parts in the part display list, only those that have the global tag. The Gemini L Cabin in the screenshot above is properly receiving the 1.25x global cost multiplier for a human-rated part, but the avionics and engines are not. This is mainly relevant for crewed vehicles, as well as those using nuclear engines.
+For each part, it shows the individual effective cost contributed by that part. That includes the cost of any resources present inside the part (though those are usually considered separately). As of v4.6, global multipliers are applied to all parts.
 
 ## Cost-Saving Tricks
 
