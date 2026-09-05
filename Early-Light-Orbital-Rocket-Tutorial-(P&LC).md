@@ -137,4 +137,4 @@ This evolution is one of the reasons the tutorial uses the this design. There ar
 
 Take the skills and concepts you've learned, fire up your RP-1 career, and go make your own history!
 
-###### Don't worry if you take too long to get to this point. Germany took 84 years (1944-2026) to go from [suborbital](https://en.wikipedia.org/wiki/MW_18014) to [orbital](https://en.wikipedia.org/wiki/Isar_Aerospace#Onward_and_Upward) flights, so as long as you're doing better than that, you're fine!
+###### Don't worry if you take too long to get to this point. Germany took 82 years (1944-2026) to go from [suborbital](https://en.wikipedia.org/wiki/MW_18014) to [orbital](https://en.wikipedia.org/wiki/Isar_Aerospace#Onward_and_Upward) flights, so as long as you're doing better than that, you're fine!
