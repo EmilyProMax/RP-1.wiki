@@ -136,3 +136,5 @@ After you've successfully launched your rocket to orbit and spent a few moments 
 This evolution is one of the reasons the tutorial uses the this design. There are many small tweaks you can make as you progress down the tech tree, so this design is a great starting point. You'll begin to see the utility of changes that were made historically, such as stretching fuel tanks, swapping out engines, adding SRBs to the first stage, and increasing the diameter of the upper stage.
 
 Take the skills and concepts you've learned, fire up your RP-1 career, and go make your own history!
+
+###### Don't worry if you take too long to get to this point. Germany took 84 years (1944-2026) to go from [suborbital](https://en.wikipedia.org/wiki/MW_18014) to [orbital](https://en.wikipedia.org/wiki/Isar_Aerospace#Onward_and_Upward) flights, so as long as you're doing better than that, you're fine!
