@@ -7,6 +7,7 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 ## RP-1:
 * **SCM**: Space Center Management (The gear icon in the toolbar, previously known as KCT)
 * **EEOS**: Early Earth Observation Satellites program.
+* **Caveman**: Referring to an RP-1 craft fulfilling a craft with significantly less tech than was used IRL.
 
 ## Rocket Design/VAB:
 
@@ -52,7 +53,7 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 ## Mods:
 
 * **AA**: Atmosphere Autopilot, the best way to fly planes in RO.
-* **Agathorn**: Creator of the mod Test Flight.
+* **Agathorn**: Creator of the mod Test Flight. Often used as an exclamation of frustation.
 * **AJE**: Advanced Jet Engine
 * **DU**: Data Units. Part of Test Flight, these symbolize how the knowledge you gain from using engines increases reliability of that engine.
 * **EEX**: Editor Extensions Redux
@@ -82,5 +83,6 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 ## Contracts:
 
 * **FO**: First Orbit
+* **FPO**: First Polar Orbit
 * **FSO/FSS**: First Scientific Orbit/First Scientific Satellite, or sometimes Solar instead of Scientific.
 
