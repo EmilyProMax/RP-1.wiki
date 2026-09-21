@@ -7,7 +7,7 @@ The purpose of this document is, mostly, to define the stuff that you can't supe
 ## RP-1:
 * **SCM**: Space Center Management (The gear icon in the toolbar, previously known as KCT)
 * **EEOS**: Early Earth Observation Satellites program.
-* **Caveman**: Referring to an RP-1 craft fulfilling a craft with significantly less tech than was used IRL.
+* **Caveman**: Referring to an RP-1 craft fulfilling a contract with significantly less tech than was used IRL.
 
 ## Rocket Design/VAB:
 
