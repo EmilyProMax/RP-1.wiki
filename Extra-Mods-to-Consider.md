@@ -141,7 +141,7 @@ These folders and files contain the configs for nearly every mod that has compat
 
 ### RO
 
-Note: Just because a mod has configurations with RO, it does not mean it has configurations with RP-1, and vice versa.
+Note: Just because a mod has configurations with RO, it does not mean it has configurations with RP-1.
 
 [RO Dependent Mods](https://github.com/KSP-RO/RealismOverhaul/tree/master/GameData/RealismOverhaul/RO_DependentMods)
 
@@ -150,6 +150,8 @@ Note: Just because a mod has configurations with RO, it does not mean it has con
 [RO Suggested Mods](https://github.com/KSP-RO/RealismOverhaul/tree/master/GameData/RealismOverhaul/RO_SuggestedMods)
 
 ### RP-1
+
+Note: Just because a mod has configurations with RP-1, it does not mean it has configurations with RO.
 
 [Tech Tree Part Browser Data](https://github.com/KSP-RO/RP-1/tree/master/Source/Tech%20Tree/Parts%20Browser/data)
 
