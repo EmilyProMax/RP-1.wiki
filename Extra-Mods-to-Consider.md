@@ -46,6 +46,7 @@ _Note: this mod list is intended as a menu, not a bucket list. Trying to install
 ## §2: Major Gameplay Additions
 * [kOS](https://forum.kerbalspaceprogram.com/index.php?/topic/165628-ksp-112x-kos-v1400-kos-scriptable-autopilot-system/) - A scripting utility for your rockets. Extremely powerful and very useful. Has extensive documentation (linked in the sidebar) and a very helpful Discord server.
 * [RSS Origin](https://github.com/CharonSSS/RSS-Origin/wiki/Installation-Guide) - A set of mods that all modify RSS. The "CelestialsPack" can add hundreds of new celestial bodies to RSS. **Read their Wiki first, as there are a fair amount of warnings that you will need to be informed about before downloading.**
+* [Sol](https://github.com/RSS-Reborn/Sol-Configs/wiki) - A replacement of RSS that has better graphics. Do not install this in the middle of a save, and do not ask for questions regarding it in the RSS/RO server. (ask instead in [ballisticfox's server](https://discord.gg/H6JMRyPxpT))
 * [Test Lite](https://forum.kerbalspaceprogram.com/index.php?/topic/182244-*) - **Not recommended in RP-1 due to balance reasons, but still compatible**. A lightweight **replacement** to the Test Flight mod (<u>must uninstall Test Flight if using Test Lite</u>), best known for its Deterministic Mode that removes the random chance of engines failing and replaces it with them immediately failing at rated burn time plus 5 seconds. Useful if you are frustrated with Test Flight's randomness.
 
 ## §3: Pretty Graphics & Sound Mods
