@@ -2,7 +2,7 @@ This guide skips most mods that are installed by default when you [install RO/RP
 
 _**The base installation includes everything you need to play RP-1, so please try a career or two using just those mods before branching out (unless you are already familiar with Principia, in which case grab Principia alone as an additional mod).**_
 
-Seriously! If you're looking at the end of the tech tree and wondering why so many tech nodes are empty, it's because **<u>most players never get there</u>**! First-time players usually take about a real-life year to get to the point of landing humans on the moon, and even for the most [experienced speedrunners](https://discord.com/channels/319857228905447436/1409180008899018872/1492971353282969752) it still takes several months. Having part mods you will never use until a year into your playthrough is just wasting your time spent in loading screens.
+Seriously! If you're looking at the end of the tech tree and wondering why so many tech nodes are empty, it's because **<u>most players never get there</u>**! First-time players usually take about a real-life year to get to the point of landing humans on the moon, and even for the most [experienced speedrunners](https://discord.com/channels/319857228905447436/1409180008899018872/1492971353282969752) it still takes several months. Having mods you will never use until a year into your playthrough is just wasting your time spent in loading screens.
 
 **NOTES**:
 * Some of these mods may already be in your install if you used the Express Install and downloaded its required/recommended mods, please don't try to download a mod twice!
