@@ -1,6 +1,6 @@
 **THIS TUTORIAL IS WIP AND NEEDS #2944**
 
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/In%E2%80%90Space-Igntion-Milestone)
 
 # Introduction
 The Demonstrate Attitude Control In Space contract will be your space program's first foray into orbital flight, and is a major milestone in your career. Designing this rocket will require knowledge of vacuum attitude control design and is a first step towards designing orbital rockets of your own! The rocket, tech-wise, is slightly more technologically advanced than the previous chapter's sounding rocket, but it's mainly a design challenge. Hopefully you have completed some contracts, passed some time, and gained resources while you're waiting for technology to research; it's never good to have too much idle time. You should almost always be building a rocket or completing a contract or at least gaining science; staff aren't there to twiddle their thumbs, after all! And if you didn't, that's okay too; playing optimally is nice, but having fun is more important.
@@ -40,4 +40,4 @@ The next contracts after this are the In-Space Ignition Milestone and the First 
 
 So, congrats! You have just made your first step toward orbital rocketry. This is one of the first difficult contracts you will complete, and has hopefully prepared you for in-space maneuvers. The next chapter will cover how to build a two stage rocket and perform an unguided in-space burn.
 
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/In%E2%80%90Space-Igntion-Milestone)
