@@ -42,7 +42,7 @@ The express install is sufficient for almost all players. We recommend only inst
 1. When CKAN is done installing, launch KSP.
 2. Your first launch of KSP will take a very long time, and will appear to hang a few times, especially when the progress bar says Loading Expansions. This is normal; a first launch involves creating cached versions of the new planets and various other first time tasks, along with ModuleManager creating a cached copy of all config changes.
 3. If you can't close the parallax warning by clicking, try pressing ESC.
-4. Once you make it to the main menu, go ahead and set up your settings the way you like. Lastly, create a test sandbox save and poke around to make sure that everything is working.
+4. Once you make it to the main menu, go ahead and set up your settings the way you like.
 
 ## §5: Known issues
 **This list contains bugs and issues reported by the community. Feel free to edit this section if you find bugs/issues.**
