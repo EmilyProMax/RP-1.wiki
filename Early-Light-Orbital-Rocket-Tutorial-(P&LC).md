@@ -1,4 +1,4 @@
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/3000Km-Downrange-Milestone) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/First-Lunar-Impactor-Contract)
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/In%E2%80%90Space-Ignition-Milestone) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/First-Lunar-Impactor-Contract)
 
 _Note: This tutorial was written for RP-1 P&LC 3.21, and is based on https://github.com/KSP-RO/RP-1/wiki/Early-Orbital-Rocket-Tutorial_
 
