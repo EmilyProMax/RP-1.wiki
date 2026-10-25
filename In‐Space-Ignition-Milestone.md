@@ -59,14 +59,14 @@ Compared to your previous rocket, this new upper stage is much heavier. In order
 
 <img alt="image" src="https://github.com/user-attachments/assets/4823bcaa-5a27-4d3c-afda-222f4f6a4901" />
 
-The RD-101 has 33% more thrust than the previous RD-100 config and also burns more fuel. You will need to resize the tank to allow it to hold this additional fuel. If you only lengthen the tank, this will require a very tall and expensive LC. Rather than pay for such an expensive LC modification, instead increase the tank diameter to 1.7330 and select the 4:3-Short nose.
+The RD-101 has 33% more thrust than the previous RD-100 config and also burns more fuel. You will need to resize the tank to allow it to hold this additional fuel. If you only lengthen the tank, this will require a very tall and expensive LC. Rather than pay for such an expensive LC modification, instead increase the tank diameter to 1.7330m and select the 4:3-Short nose. Change the tank length to 7m.
 
 <img alt="image" src="https://github.com/user-attachments/assets/fb6d1e3b-ad10-4e01-b008-287b9fce277d" />
 
 
 Notice how the rocket is now nearly 18 tons? This is where you go back to your Near-Earth avionics unit and increase its controllable mass to 18 tons. Be sure to hit the Apply (preserve dimensions) button so it doesn't change shape.
 
-<img alt="image" src="https://github.com/user-attachments/assets/2ccf5b4f-29fa-4f5e-8411-9de76603cf21" />
+<img alt="image" src="https://github.com/user-attachments/assets/bcbe5b07-1b66-45cc-af9b-f519c6bb6ef1" />
 
 ## 4: Running A Sim
 
