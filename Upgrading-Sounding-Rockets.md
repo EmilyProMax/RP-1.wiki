@@ -1,4 +1,4 @@
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/3000Km-Downrange-Milestone)
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/In%E2%80%90Space-Attitude-Control-Milestone)
 
 # Introduction
 
@@ -395,7 +395,7 @@ Note that this contract, as well as the downrange contract, has a cool down time
 
 Be wary of this contract, as it can be deceptively hard at the higher difficulty settings.
 
-This covers all of the typical uses of a sounding rocket in a career. The next chapter will cover upgrading a downrange rocket for more difficult contracts, including building your first *real* two stage rocket, used for the 3000km downrange contract!
+This covers all of the typical uses of a sounding rocket in a career. The next chapter will cover designing a rocket for the In-Space Attitude Control milestone.
 
 
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/3000Km-Downrange-Milestone)
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/In%E2%80%90Space-Attitude-Control-Milestone)
