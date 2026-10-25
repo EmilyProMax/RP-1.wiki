@@ -82,9 +82,9 @@ Once you've completed the attitude control excercises, you should be nearing you
 
 <img alt="image" src="https://github.com/user-attachments/assets/11537564-057c-4bee-b93a-bfe689b135ad" />
 
-If all has gone well, you will reach around 1500 km of downrange distance and you will have completed all requirements of the contract.
+If all has gone well, your final stage will gently roll and experience minimal precession whilst burning its 2500 m/s of Delta-V. You should reach around 1500 km of downrange distance. Achieve this, and you will have completed all requirements of the contract.
 
-<img width="3021" height="1293" alt="image" src="https://github.com/user-attachments/assets/ec63f2ef-687e-4c70-bd59-92cf84b6f785" />
+<img alt="image" src="https://github.com/user-attachments/assets/ec63f2ef-687e-4c70-bd59-92cf84b6f785" />
 
 
 ## 5: Completing The Contract
