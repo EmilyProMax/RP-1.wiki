@@ -21,7 +21,8 @@
   * **[Managing A Space Program](Managing-A-Space-Program)**
   * **[Building A Downrange Rocket](Building-a-Downrange-Rocket)**
   * **[Upgrading Sounding Rockets](Upgrading-Sounding-Rockets)**
-  * **[3000Km Downrange Milestone](3000Km-Downrange-Milestone)**
+  * **[In‐Space Attitude Control Milestone](In‐Space-Attitude-Control-Milestone)**
+  * **[In‐Space Ignition Milestone](In‐Space-Ignition-Milestone)**
   * **[Early Light Orbital Rocket](Early-Light-Orbital-Rocket-Tutorial-(P&LC))**
   * **[First Lunar Impactor Contract](First-Lunar-Impactor-Contract)**
 * ↱ **[Moving from Kerbin to Earth (False KSP Lessons)](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
