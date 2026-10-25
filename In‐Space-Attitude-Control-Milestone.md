@@ -44,7 +44,7 @@ Next we need to achieve attitude control. This is where RCS comes in. Go into th
 <img alt="image" src="https://github.com/user-attachments/assets/bbce4249-1a98-43f8-b6af-d0f7accf90e6" />
 
 We will also pick up a Hollow Interstage from the Coupling category as well as Another Modular Radial Tank from the Fuel Tanks category.
-Attach the Hollow Interstage to the bottom of the avionics unit, enable crossfeed on it, stick four RCS blocks on it with radial symmetry, and stick four Another Modular Tanks inside of it, also with radial symmetry. Configure the RCS Blocks to use Helium, switch the tanks to HP Al Fuselage, and fill them with Helium. Where neccessary use the Move tool (Hotkey 2) to move everything into the right position. The finished interstage should look something like this:
+First, attach the Hollow Interstage to the bottom of the avionics unit, enable crossfeed on it, disable top staging (the button will say 'Enable Top Staging' if it's configured correctly) and enable bottom staging. Second, stick four RCS blocks on it with radial symmetry. Third, stick four Another Modular Tanks inside of it, also with radial symmetry, and resize as appropriate. Finally, configure the RCS Blocks to use Helium, switch the tanks you just placed to HP Al Fuselage, and fill them with Helium. Where neccessary use the Move tool (Hotkey 2) to move everything into the right position. The finished interstage should look something like this:
 
 <img alt="image" src="https://github.com/user-attachments/assets/02c4ac9b-0059-4213-bdb6-a47ddac21754" />
 
