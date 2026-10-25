@@ -6,7 +6,7 @@ The Demonstrate Engine Ignition In Space contract will be your space program's s
 ## Contents
 
 * 1: [Contract Requirements](#1-contract-requirements)
-* 2: [Creating The Upper Stage](#2-creating-the-upper-stages)
+* 2: [Creating The Upper Stages](#2-creating-the-upper-stages)
 * 3: [Creating The Lower Stage](#3-upgrading-the-lower-stage)
 * 4: [Running A Sim](#4-running-a-sim)
 * 5: [Completing The Contract](#5-completing-the-contract)
