@@ -1,5 +1,3 @@
-**THIS TUTORIAL IS WIP**
-
 [Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/In%E2%80%90Space-Attitude-Control-Milestone) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
 
 # Introduction
