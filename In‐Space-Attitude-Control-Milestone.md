@@ -90,7 +90,7 @@ Pay attention to the 20 second timer in the Contracts window. Once it completes,
 
 <img alt="image" src="https://github.com/user-attachments/assets/e0fd8db7-d21b-443a-abe5-15afd14634cd" />
 
-Now all that's left is to look at the Downrange distance readout whilst we wait for it to hit 800km.
+Now all that's left is to look at the Downrange distance readout whilst we wait for it to hit 800km. Bear in mind that the 'Do not expend more than 10 m/s of dV whilst above 100km' parameter will only complete once you fall back down below 100km, provided you have followed this directive.
 
 If everything went as intended, your final downrange distance will be approximately 820 km, as seen in the Mechjeb Ascent Stats window. You can also see that the contract has completed in the Contracts window. You are now ready to build and fly the actual mission.
 
