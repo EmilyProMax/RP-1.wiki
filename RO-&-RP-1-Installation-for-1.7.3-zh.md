@@ -21,7 +21,7 @@
 
 * [准备一份全新安装](#准备一份全新安装)
 * [安装 Realism Overhaul](#安装-realism-overhaul)
-* [安装 Realistic Progression One](#安装-realistic-progression-one)
+* [安装 Realistic Progression One（RP-1）](#安装-realistic-progression-onerp-1)
 * [安装额外 Mod](#安装额外-mod)
 
 **2. [后续步骤](#2后续步骤)**
