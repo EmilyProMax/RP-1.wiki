@@ -272,7 +272,7 @@
 
 * **Altitude Sounding Rocket：** 类似 Karman Line 合同，但现在有载荷要求。相当容易，但我们还需要更多科技。
 
-在这些当中，哪个听起来不错？亚轨道轨迹与返回（Suborbital Trajectory and Return）需要用降落伞升到 140km 以上。这刚好略微超出我们 Aerobee 的能力范围。看起来很多合同都需要另一种火箭，也就是下靶场火箭。在可选合同里，出于教程的考虑，我认为最好从 Downrange Distance LV 开始。你也可以决定多造几枚 Aerobee，或者造胶片回收火箭。前方的路有很多条。
+在这些当中，哪个听起来不错？亚轨道轨迹与返回（Suborbital Trajectory and Return）需要用降落伞升到 140km 以上。这刚好略微超出我们 Aerobee 的能力范围。看起来很多合同都需要另一种火箭，也就是射程火箭。在可选合同里，出于教程的考虑，我认为最好从 Downrange Distance LV 开始。你也可以决定多造几枚 Aerobee，或者造胶片回收火箭。前方的路有很多条。
 
 准备好后，接受你的选择。本教程选择 Downrange Distance LV Development（Intermediate），它需要一枚能把 500 单位（升）SoundingPayload 送到 150km 下靶场的火箭。此外，合同要求火箭在前 50 秒内被完全控制（制导），并且我们必须达到 140km 高度。
 
@@ -280,6 +280,6 @@
 
 在开始造火箭之前先接受你打算完成的合同，这非常有用。这样当你开着合同做模拟时，你就能确定这枚火箭能不能完成它。如果你对某个合同改变了主意，你可以直接取消它而不受惩罚，改选另一个。
 
-在教程的下一章里，我们会讲如何建造一枚下靶场火箭！
+在教程的下一章里，我们会讲如何建造一枚射程火箭！
 
 [上一章](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket) -- [主页面](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [下一章](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)

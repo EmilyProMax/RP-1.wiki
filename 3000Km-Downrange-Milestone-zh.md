@@ -86,7 +86,7 @@
 
 ![](https://i.imgur.com/h8EL8fA.png)
 
-一切就绪！开始模拟吧。你将继续使用 MechJeb 的上升制导（Ascent Guidance），但这次会稍微复杂一些。由于我使用的是 [MechJeb 的开发版](https://github.com/MuMech/MechJeb2?tab=readme-ov-file#development-version-of-mechjeb)，界面看起来有点不同，所以如果你的屏幕略有差异也不用担心，所有重要的东西都还在原来的位置。你可以继续使用之前那些下靶场火箭相同的上升路径。不过，在设置里一定要勾选 Autostaging 下的「Support Hotstaging」。1 秒的提前量能在提供沉底和不过热贮箱之间取得很好的平衡，所以设成 1 秒（提前量指在点燃第二级之前第一级还剩余多少燃烧时间，类似于提前抛掉固体助推器）。
+一切就绪！开始模拟吧。你将继续使用 MechJeb 的上升制导（Ascent Guidance），但这次会稍微复杂一些。由于我使用的是 [MechJeb 的开发版](https://github.com/MuMech/MechJeb2?tab=readme-ov-file#development-version-of-mechjeb)，界面看起来有点不同，所以如果你的屏幕略有差异也不用担心，所有重要的东西都还在原来的位置。你可以继续使用之前那些射程火箭相同的上升路径。不过，在设置里一定要勾选 Autostaging 下的「Support Hotstaging」。1 秒的提前量能在提供沉底和不过热贮箱之间取得很好的平衡，所以设成 1 秒（提前量指在点燃第二级之前第一级还剩余多少燃烧时间，类似于提前抛掉固体助推器）。
 
 ![](https://i.imgur.com/k67ItSI.png)
 

@@ -30,7 +30,7 @@
   * **[新版 RP-1 生涯设置](New-RP%E2%80%901-Career-Settings)** · *待译*
   * **[造一枚探空火箭](Building-a-Sounding-Rocket-zh)**
   * **[经营你的航天计划](Managing-A-Space-Program-zh)**
-  * **[造一枚下靶场火箭](Building-a-Downrange-Rocket-zh)**
+  * **[造一枚射程火箭](Building-a-Downrange-Rocket-zh)**
   * **[探空火箭的升级](Upgrading-Sounding-Rockets-zh)**
   * **[在轨姿态控制里程碑](In%E2%80%90Space-Attitude-Control-Milestone)** · *待译*
   * **[在轨点火里程碑](In%E2%80%90Space-Ignition-Milestone)** · *待译*
