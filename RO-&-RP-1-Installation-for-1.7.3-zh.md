@@ -74,7 +74,7 @@ _注意：如果你想玩 RP-1 这个面向 RSS+RO 的生涯 Mod，请按以下�
 
 
 9. 从 Github 安装 SXTContinued：https://github.com/linuxgurugamer/SXTContinued
-    * 注意：安装完成后，你需要打开新装好的 SXT 文件夹，并双击 `Windows_CopyTextures.bat` 文件。如果你不在 Windows 上，那里应该会有一个 bash 脚本。如果你不确定自己在做什么（或为什么要这么做），请阅读该 Github 仓库中的 README。
+    * 注意：安装完成后，你需要打开新装好的 SXT 文件夹，并双击 Windows_CopyTextures.bat 文件。如果你不在 Windows 上，那里应该会有一个 bash 脚本。如果你不确定自己在做什么（或为什么要这么做），请阅读该 Github 仓库中的 README。
 10. 从 Github 安装 RP-1 发行版：https://github.com/KSP-RO/RP-0/releases/tag/1.4
 11. 启动 KSP，确认一切正常。
 

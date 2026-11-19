@@ -56,7 +56,7 @@
 * **[什么是工装（Tooling）？](What-is-tooling-zh)**
 * **[全部领导者（Leaders）一览](Leaders-zh)**
 * **[把 RP-1 存档上传到生涯日志](Uploading-your-RP%E2%80%901-Save-to-the-Career-Log)** · *待译*
-* **[发射场与项目（RP-1 v2.0+）](Launch-Complexes-and-Programs-Conversion-Guide)** · *待译*
+* **[发射场与项目（RP-1 v2.0+）](Launch-Complexes-and-Programs-Conversion-Guide-zh)**
 
 ### 更多文章与链接
 
