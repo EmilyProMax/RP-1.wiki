@@ -5,7 +5,7 @@
 
 ## Realism Overhaul 里的部件故障
 
-RO（以及 RP-1）把部件可靠性与故障的范围限制在一件事上：发动机。原版 TestFlight 的配置可以让贮箱漏油、天线无法展开，而 RO 只处理发动机点火失败或在燃烧过程中以某种方式出问题。
+RO（以及 RP-1）把部件可靠性与故障的范围限制在一件事上：发动机。原版 TestFlight 的配置可以让储罐漏油、天线无法展开，而 RO 只处理发动机点火失败或在燃烧过程中以某种方式出问题。
 
 目前 RO 配置支持的故障 Mod 有两个：[TestFlight](https://github.com/KSP-RO/TestFlight/) 和 [TestLite](https://github.com/ec429/TestLite)。
 

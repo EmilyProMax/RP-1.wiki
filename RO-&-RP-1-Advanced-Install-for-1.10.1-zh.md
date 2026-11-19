@@ -33,7 +33,7 @@ RSS/RO/RP-1 复杂且脆弱。**请仔细阅读并遵循这份详细指南的每
 * 如果游戏在加载主菜单之前卡死，请给它一些时间。若持续超过几分钟，直接关闭并重新启动即可。
 * 使用 SCANsat v20+ 会造成极端的内存占用，常常超过 32 GB。解决方法是前往 SCANSat/PluginData/Settings.cfg，设置 "VisibleMapsActive = False"。
 * 如果你的安装位于 Linux 上，必须从本地游戏目录启动游戏，否则游戏会加载错误的物理文件（导致程序化机翼在发射台上过热以及其他问题）
-* ROTanks 的 Toroidal 与 Radial 贮箱存在一些[贴图问题](https://github.com/KSP-RO/ROTanks/issues/43)。
+* ROTanks 的 Toroidal 与 Radial 储罐存在一些[贴图问题](https://github.com/KSP-RO/ROTanks/issues/43)。
 * Persistent Thrust 这个 Mod 可能导致某些发动机完全不产生推力。请避免使用。
 * KER 可能导致飞行场景随机崩溃。这通常伴随 `RCS exceeded loop count` 的日志刷屏。
 

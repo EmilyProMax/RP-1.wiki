@@ -32,7 +32,7 @@ Demonstrate Engine Ignition In Space 合同将是你航天项目在开发轨道�
 
 ## 2：创建上面级
 
-创建执行太空点火的那一级很简单。你需要一个科学核心，将其设为 Post-War Avionics、EC 为 300 kJ，一个 HP Al Fuselage Conventional Structure 程序化贮箱，以及一台选好 XASR-2 配置的 Aerobee。与使用氮气增压的 XASR-1 相比，XASR-2 使用氦气增压，是 Aerobee 效率最高的配置。如果你完全按照本教程操作，现在这一级会有 2507 m/s 的 Δv。配置细节见这张截图：
+创建执行太空点火的那一级很简单。你需要一个科学核心，将其设为 Post-War Avionics、EC 为 300 kJ，一个 HP Al Fuselage Conventional Structure 程序化储罐，以及一台选好 XASR-2 配置的 Aerobee。与使用氮气增压的 XASR-1 相比，XASR-2 使用氦气增压，是 Aerobee 效率最高的配置。如果你完全按照本教程操作，现在这一级会有 2507 m/s 的 Δv。配置细节见这张截图：
 
 <img alt="图片" src="https://github.com/user-attachments/assets/c8a8b3fc-ada5-4c97-857e-5ae158aee8ab" />
 
@@ -48,18 +48,18 @@ Demonstrate Engine Ignition In Space 合同将是你航天项目在开发轨道�
 
 <img alt="图片" src="https://github.com/user-attachments/assets/2f678c55-65eb-4a59-897c-2d0ee526574d" />
 
-最后，选中 RCS Blocks，把它们切换为 HTP（High Test Peroxide，高浓度过氧化氢）。暂时拆下第一级，点击藏在级间段里的贮箱上的 Remove All Tanks 按钮，然后为 RCS 加注 HTP+Helium 混合液。由于 HTP 作为反作用控制燃料比氦气、氮气、乃至之后才解锁的一氧化二氮都高效得多，现在只需要一个贮箱的量。如果到目前为止一切顺利，你应该能在 MJ Delta-V Stats 窗口中看到 32 m/s 的 RCS Δv。别忘了把第一级装回去。
+最后，选中 RCS Blocks，把它们切换为 HTP（High Test Peroxide，高浓度过氧化氢）。暂时拆下第一级，点击藏在级间段里的储罐上的 Remove All Tanks 按钮，然后为 RCS 加注 HTP+Helium 混合液。由于 HTP 作为反作用控制燃料比氦气、氮气、乃至之后才解锁的一氧化二氮都高效得多，现在只需要一个储罐的量。如果到目前为止一切顺利，你应该能在 MJ Delta-V Stats 窗口中看到 32 m/s 的 RCS Δv。别忘了把第一级装回去。
 
 <img alt="图片" src="https://github.com/user-attachments/assets/1dfd9361-9990-4ad1-8e57-b85bdac8061a" />
 
 
 ## 3：升级下面级
 
-与之前的火箭相比，这个新上面级重得多。为了把它托到足够高、足够远，你需要更强的第一级。为此你可以在 RD-100 上使用 RD-101 配置。在 Engine Configuration 界面中切换配置，别忘了更换其贮箱中的燃料混合液。
+与之前的火箭相比，这个新上面级重得多。为了把它托到足够高、足够远，你需要更强的第一级。为此你可以在 RD-100 上使用 RD-101 配置。在 Engine Configuration 界面中切换配置，别忘了更换其储罐中的燃料混合液。
 
 <img alt="图片" src="https://github.com/user-attachments/assets/4823bcaa-5a27-4d3c-afda-222f4f6a4901" />
 
-RD-101 的推力比之前的 RD-100 配置高 33%，耗油也更多。你需要调整贮箱尺寸，让它装得下这些额外的燃料。如果只把贮箱加长，就需要一座非常高大且昂贵的发射场。与其为这样昂贵的发射场改装付费，不如把贮箱直径增大到 1.7330m，并选择 4:3-Short 头锥。把贮箱长度改为 7m。
+RD-101 的推力比之前的 RD-100 配置高 33%，耗油也更多。你需要调整储罐尺寸，让它装得下这些额外的燃料。如果只把储罐加长，就需要一座非常高大且昂贵的发射场。与其为这样昂贵的发射场改装付费，不如把储罐直径增大到 1.7330m，并选择 4:3-Short 头锥。把储罐长度改为 7m。
 
 <img alt="图片" src="https://github.com/user-attachments/assets/fb6d1e3b-ad10-4e01-b008-287b9fce277d" />
 

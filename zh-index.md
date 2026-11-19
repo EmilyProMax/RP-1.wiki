@@ -52,7 +52,7 @@
 * **[MechJeb PVG 圣经](TroubleshootingMechJebPVG-zh)**
 * **[科技研究建议](Researching-Technologies-zh)**
 * **[航电基础](Procedural-Avionics-Basics-zh)**
-* **[贮箱类型](Tank-Types-zh)**
+* **[储罐类型](Tank-Types-zh)**
 * **[什么是工装（Tooling）？](What-is-tooling-zh)**
 * **[全部领导者（Leaders）一览](Leaders-zh)**
 * **[把 RP-1 存档上传到生涯日志](Uploading-your-RP%E2%80%901-Save-to-the-Career-Log)** · *待译*

@@ -27,7 +27,7 @@
 | Valentin Glushko | Basic Rocketry 科技节点 | 早期与轨道火箭发动机研究速度 +10% | 分级火箭发动机研究速度 +10% | 氢氧发动机研究速度 -15% |
 | Sergei Korolev | Basic Rocketry 科技节点 | 飞行器集成、推出与回收速度 +10% | 载人飞行器集成速度 +5% | 材料节点研究速度 -7% |
 | Mikhail Yangel | Basic Rocketry 科技节点 | 飞行器购买与推出资金 -25% | 飞行器集成、推出与回收速度 +5% | 所有科技研究速度 -5% |
-| Charlie Bossart | Basic Rocketry 科技节点 | 气球贮箱集成速度 +75% | 氢氧发动机研究速度 +10% | 服务舱贮箱集成速度 -10% |
+| Charlie Bossart | Basic Rocketry 科技节点 | 气球储罐集成速度 +75% | 氢氧发动机研究速度 +10% | 服务舱储罐集成速度 -10% |
 | Max Faget | Basic Rocketry 科技节点 | 指令舱研究速度 +10% | 载人飞行器集成速度 +10% | 固体火箭发动机研究速度 -5% |
 | Mary Sherman Morgan | Basic Rocketry 科技节点 | 装载大量（>10kL）肼类推进剂的飞行器集成速度 +12% | 合同信心 -5% | N/A |
 | Wernher von Braun | Basic Rocketry 科技节点 | RCS 研究速度 +15% | 氢氧发动机研究速度 +15% | 飞行器集成、推出与回收速度 -7% |
@@ -88,6 +88,6 @@
 | Atomic Energy Commission | Early Human Spaceflight Materials Science 科技节点 | 核部件集成速度 +60% | N/A |
 | Bell Aircraft Company | Post-War Materials Science 科技节点 | 空中发射资金 -75% | 挂载/卸载到载机的速度 +300% |
 | McDonnell Aircraft Corporation | Post-War Materials Science 科技节点 | 座舱部件集成速度 +100% | N/A |
-| Douglas Aircraft Company | Post-War Materials Science 科技节点 | 等网格贮箱集成速度 +300% | N/A |
+| Douglas Aircraft Company | Post-War Materials Science 科技节点 | 等网格储罐集成速度 +300% | N/A |
 | JPL | Post-War Materials Science 科技节点 | 航电与仪器研究速度 +40% | N/A |
 | Rocketdyne | Post-War Materials Science 科技节点 | 早期与轨道火箭发动机研究速度 +10% | N/A |

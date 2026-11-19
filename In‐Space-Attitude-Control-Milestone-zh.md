@@ -43,13 +43,13 @@ Demonstrate Attitude Control In Space 合同将是你航天项目首次涉足轨
 
 <img alt="图片" src="https://github.com/user-attachments/assets/bbce4249-1a98-43f8-b6af-d0f7accf90e6" />
 
-我们还需要从「Coupling」类别中取一个 Hollow Interstage，并从「Fuel Tanks」类别中再取一个 Another Modular Radial Tank。首先，把 Hollow Interstage 接到航电单元底部，启用其交叉供给（crossfeed），关闭顶部分级（如果配置正确，按钮会显示「Enable Top Staging」），并启用底部分级。其次，沿径向对称在它上面安装四个 RCS 模块。第三，同样沿径向对称在级间段内部放四个 Another Modular Tank，并按需要调整尺寸。最后，把 RCS Blocks 配置为使用氦气，把你刚放好的贮箱切换为 HP Al Fuselage，并给它们加注氦气。需要时用移动工具（快捷键 2）把各部分移到正确位置。完成后的级间段应该大致像这样：
+我们还需要从「Coupling」类别中取一个 Hollow Interstage，并从「Fuel Tanks」类别中再取一个 Another Modular Radial Tank。首先，把 Hollow Interstage 接到航电单元底部，启用其交叉供给（crossfeed），关闭顶部分级（如果配置正确，按钮会显示「Enable Top Staging」），并启用底部分级。其次，沿径向对称在它上面安装四个 RCS 模块。第三，同样沿径向对称在级间段内部放四个 Another Modular Tank，并按需要调整尺寸。最后，把 RCS Blocks 配置为使用氦气，把你刚放好的储罐切换为 HP Al Fuselage，并给它们加注氦气。需要时用移动工具（快捷键 2）把各部分移到正确位置。完成后的级间段应该大致像这样：
 
 <img alt="图片" src="https://github.com/user-attachments/assets/02c4ac9b-0059-4213-bdb6-a47ddac21754" />
 
 ## 3：创建下面级
 
-创建下面级并不复杂。把一个 Modular Tank 接到级间段底部，给它装上 Shroud (XL) 安装座，把一台 RD-100 装进这个罩壳内，再用移动工具把它上移，直到模型顶部的 HTP 贮箱正好嵌进 Modular Tank 内，而燃烧室仍留在安装座内：
+创建下面级并不复杂。把一个 Modular Tank 接到级间段底部，给它装上 Shroud (XL) 安装座，把一台 RD-100 装进这个罩壳内，再用移动工具把它上移，直到模型顶部的 HTP 储罐正好嵌进 Modular Tank 内，而燃烧室仍留在安装座内：
 
 <img alt="图片" src="https://github.com/user-attachments/assets/8c6144ce-7e30-469e-9c7f-f30b42d74462" />
 

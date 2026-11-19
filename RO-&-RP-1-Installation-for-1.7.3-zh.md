@@ -90,7 +90,7 @@
  14. 安装所有非 CKAN 的 Mod。（不知道怎么从 Github 安装 Mod？[这里教你](https://github.com/KSP-RO/RP-0/wiki/How-To-Install-a-Mod-From-Github)。）
  15. 启动 KSP，确认一切正常。
 
-**注意**：SSTU 在 KSP 1.7.3 中无法工作。你可以用 ROTanks 获得 SSTU 的贮箱，并用 ROEngines 获得其中一部分发动机。（阅读上面的 Mod 列表。）此外，Community Tech Tree 不兼容。RP-1 使用它自己的、基于历史的科技树。这会覆盖 CTT，最好把它排除在外。
+**注意**：SSTU 在 KSP 1.7.3 中无法工作。你可以用 ROTanks 获得 SSTU 的储罐，并用 ROEngines 获得其中一部分发动机。（阅读上面的 Mod 列表。）此外，Community Tech Tree 不兼容。RP-1 使用它自己的、基于历史的科技树。这会覆盖 CTT，最好把它排除在外。
 
 ## §2：后续步骤
 恭喜，你完成了。接下来你应该做这些：

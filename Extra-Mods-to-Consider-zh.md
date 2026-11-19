@@ -112,7 +112,7 @@ _**基础安装已经包含游玩 RP-1 所需的一切，所以在你向外扩�
 * [Trajectories](https://forum.kerbalspaceprogram.com/index.php?/topic/162324-131-181)——一个有用的 Mod，可以预测你在任意天体上的落点，甚至能考虑大气阻力、升力和阻力。与 Principia 基本兼容。
 * Transfer Window Planner Fork——Nazfib 的 TWP 分支，允许你计算从非赤道轨道到其他行星的转移。在 RSS 中进行行星际机动几乎必备。
 * [Transfer Window Planner 2](https://github.com/Nazfib/TransferWindowPlanner2)——Nazfib 对 TWP 的延续，比原版更精确，UI 也是新的。需要 MechJeb 2.15+。
-* [VAB Organizer](https://forum.kerbalspaceprogram.com/topic/226604-1125-vab-organizer-rp-1-configs-v103/)——配合 [RP-1 Configs](https://forum.kerbalspaceprogram.com/topic/226604-1125-vab-organizer-rp-1-configs-v101-the-solid-update/) 使用。在 VAB 部件列表中添加子分类标题（例如发动机类型、原产国、贮箱类型）
+* [VAB Organizer](https://forum.kerbalspaceprogram.com/topic/226604-1125-vab-organizer-rp-1-configs-v103/)——配合 [RP-1 Configs](https://forum.kerbalspaceprogram.com/topic/226604-1125-vab-organizer-rp-1-configs-v101-the-solid-update/) 使用。在 VAB 部件列表中添加子分类标题（例如发动机类型、原产国、储罐类型）
 * [Waypoint Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/194876-112x-waypoint-manager-new-dependency-added/)——在飞行中显示航点并创建自定义航点。对其他天体和地球上的定点着陆至关重要。
 * [WASD Editor Camera Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/121386-112x-wasd-editor-camera-continued-new-dependencies/#comment-2190864)——一种非常不同的 VAB 和 SPH 视角移动方式，但能让制作大型复杂飞行器容易得多。
 * [Wernher Checklist Continued](https://forum.kerbalspaceprogram.com/index.php?/topic/157192-112x-werner-checker-continued-customizable-editor-pre-flight-checklist/)——为 VAB 添加一个检查清单，在发射前检测某些部件（太阳能板、RCS、降落伞、载荷等）是否在你的飞行器上，还添加了一个可在发射台上和飞行中访问的飞行前检查清单。有助于避免因一个失误而取消发射、不得不退回 VAB。
