@@ -22,7 +22,7 @@
 
 KSP 早已在一段时间前就越过了 1.3.1，因此有些 Mod 我们必须加以修改，才能让 RP-1 的一切保持正常运转。这些向后移植对你的游戏正常运行**是必需的**。
 
-1. **_升级某个 Mod 时，请把旧版本的文件夹从你的 GameData 文件夹中删掉。不要覆盖_**
+1. ***升级某个 Mod 时，请把旧版本的文件夹从你的 GameData 文件夹中删掉。不要覆盖***
 2. **如果你重新打开 CKAN，要格外小心**，因为它可能会试图覆盖这些向后移植和补丁。**不要让它得逞**
 3. 安装更新后的 Contract Configurator -> [Contract Configurator 1.27.2 RP-1 版本](https://github.com/pap1723/ContractConfigurator/releases/download/1.27.2/ContractConfigurator.1.3.1.1.27.2.RP1.zip)
 4. 安装更新后的 Real Fuels Backport -> [Real Fuels v.12.7.3](https://github.com/NathanKell/ModularFuelSystem/releases/download/rf-v12.7.3.1-backport/RealFuels_v12.7.3.1.zip)

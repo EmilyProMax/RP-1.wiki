@@ -55,10 +55,10 @@
 
 如果你是在更新或替换某个 Mod，通常需要先删掉同名的旧文件夹，再复制过去。
 
-_注意：不一定总是这样。偶尔 Mod 只需要更新已有文件夹里的单个文件（ROTanks 就是这样更新 /GameData/RealFuels/Plugins/RealFuels.dll 的），因此打包文件夹里只会包含那一个文件。这种情况下，删掉旧文件夹反而会把安装搞坏。最佳实践是：替换之前，先确认两个文件夹的内容看起来大致相似。_
+*注意：不一定总是这样。偶尔 Mod 只需要更新已有文件夹里的单个文件（ROTanks 就是这样更新 /GameData/RealFuels/Plugins/RealFuels.dll 的），因此打包文件夹里只会包含那一个文件。这种情况下，删掉旧文件夹反而会把安装搞坏。最佳实践是：替换之前，先确认两个文件夹的内容看起来大致相似。*
 
 ![](https://i.imgur.com/gHEE0Ir.png)
 
-_注意：跟 GitHub 上的所有事情一样，拿不准就去查该 Mod 的 wiki 或仓库 readme（希望作者写了！）。readme 会在下载的分支/release 文件夹里，文件名是 /README.md；或者在主页向下滚动时以渲染好的格式显示。_
+*注意：跟 GitHub 上的所有事情一样，拿不准就去查该 Mod 的 wiki 或仓库 readme（希望作者写了！）。readme 会在下载的分支/release 文件夹里，文件名是 /README.md；或者在主页向下滚动时以渲染好的格式显示。*
 
 恭喜，就这些！

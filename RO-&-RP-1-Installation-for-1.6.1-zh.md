@@ -42,7 +42,7 @@
 4. 告诉 CKAN 允许兼容的 KSP 版本 1.6、1.5、1.4 和 1.3[（截图）](https://camo.githubusercontent.com/30fe35af11109d24c53925c2b84e887060cca4dc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3331393835373232383930353434373433362f3533353633303639323130313635323530342f756e6b6e6f776e2e706e67)。
 
 ### 安装 Realism Overhaul（RO）
-_注意：**不要**允许 CKAN 安装推荐/建议项。**永远不要**允许 CKAN 安装推荐/建议项。_
+*注意：**不要**允许 CKAN 安装推荐/建议项。**永远不要**允许 CKAN 安装推荐/建议项。*
 
 5. 通过 CKAN 安装真实太阳系（RSS）及其依赖项。 
 6. 通过 CKAN 安装 Realism Overhaul 及其依赖项。 
@@ -51,7 +51,7 @@ _注意：**不要**允许 CKAN 安装推荐/建议项。**永远不要**允许 
 8. 启动 KSP，确认一切正常。
 
 ### 安装 Realistic Progression One（RP-1）
-_注意：如果你想玩 RP-1 这个面向 RSSRO 的生涯 Mod，请按以下步骤操作。否则，如果你想在不装 RP-1 的情况下玩 RO，请跳过步骤 9-11，直接跳到步骤 12。_
+*注意：如果你想玩 RP-1 这个面向 RSSRO 的生涯 Mod，请按以下步骤操作。否则，如果你想在不装 RP-1 的情况下玩 RO，请跳过步骤 9-11，直接跳到步骤 12。*
 
  9. 通过 CKAN 安装 Realistic Progression One（RP-1）及其依赖项。再次强调，**不要**让 CKAN 安装推荐/建议项。
     * 务必选中 Custom Barn Kit - RO Build。
@@ -61,7 +61,7 @@ _注意：如果你想玩 RP-1 这个面向 RSSRO 的生涯 Mod，请按以下�
 ### 安装额外 Mod
 你记下的那些 Mod？CKAN 上的所有额外 Mod？对，我们现在就来安装它们。但首先，请阅读[推荐额外 Mod 列表](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods)，看看有没有中意的。 
 
-_注意：如果你在玩 RP-1，**一定要读 Mod 列表**。从第 1、2、3 节中挑选并安装 Mod 是获得完整 RP-1 体验所必需的。_
+*注意：如果你在玩 RP-1，**一定要读 Mod 列表**。从第 1、2、3 节中挑选并安装 Mod 是获得完整 RP-1 体验所必需的。*
 
  12. 列出所有可以通过 CKAN 安装的 Mod。一定要对照[官方额外 Mod 列表](https://github.com/KSP-RO/RP-0/wiki/Recommended-Extra-Mods)核对，确认它们不是那种应当通过 CKAN 之外的方式安装的 Mod。
  13. 用 CKAN 安装所有兼容 CKAN 的 Mod。

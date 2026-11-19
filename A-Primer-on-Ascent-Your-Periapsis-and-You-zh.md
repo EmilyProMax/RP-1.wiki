@@ -2,7 +2,7 @@
 
 ## 必读背景材料：[False KSP Lessons](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons) 中的误区 1 与误区 5
 
-TL;DR 见[文末](#G-The-TLDR-Edition)。尽管如此，_强烈建议读完本页全部内容。_
+TL;DR 见[文末](#G-The-TLDR-Edition)。尽管如此，*强烈建议读完本页全部内容。*
 
 ## 0. 前言之前
 

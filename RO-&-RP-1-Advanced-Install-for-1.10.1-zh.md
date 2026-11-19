@@ -5,7 +5,7 @@
 
 欢迎阅读 KSP 1.10.1 上 RSS、RO 与 RP-1 的高级安装指南。
 
-RSS/RO/RP-1 复杂且脆弱。__请仔细阅读并遵循这份详细指南的每一个字。__ 如果你想要一份速查指南，请移步[此处](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.10.1)。
+RSS/RO/RP-1 复杂且脆弱。**请仔细阅读并遵循这份详细指南的每一个字。** 如果你想要一份速查指南，请移步[此处](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Installation-for-1.10.1)。
 
 不严格照本指南执行会搞坏东西，并让你非常抓狂。遵循本指南同样是申请支持的前提条件。
 
@@ -27,7 +27,7 @@ RSS/RO/RP-1 复杂且脆弱。__请仔细阅读并遵循这份详细指南的每
 * [获取最新的 Realism Overhaul](#get-the-latest-realism-overhaul)
 
 ## 免责声明：已知问题
-_注：这些是你严格照本指南操作时会遇到的问题。它们基本无害。_
+*注：这些是你严格照本指南操作时会遇到的问题。它们基本无害。*
 
 * EVE 不会在主菜单所显示的地球上空加载云层。这是正常且预期之内的现象。
 * 如果游戏在加载主菜单之前卡死，请给它一些时间。若持续超过几分钟，直接关闭并重新启动即可。
@@ -39,7 +39,7 @@ _注：这些是你严格照本指南操作时会遇到的问题。它们基本�
 
 ## §1：主安装说明
 
-_注：本指南针对 **KSP 1.10.1**。如果你想在其他版本上安装，需要参考另一份指南。_
+*注：本指南针对 **KSP 1.10.1**。如果你想在其他版本上安装，需要参考另一份指南。*
 
 ### 准备安装
 
@@ -56,7 +56,7 @@ _注：本指南针对 **KSP 1.10.1**。如果你想在其他版本上安装，�
     3. 选择名为 `MechJeb2-dev` 的那一项，确认它已加入列表。
 
 ### 主安装
-_注：在选择安装某个建议的 Mod 时请留心。先了解它是做什么的，以及你是否想要这些功能。大多数 Mod 都有论坛页面，其中包含对其功能的简要说明。_
+*注：在选择安装某个建议的 Mod 时请留心。先了解它是做什么的，以及你是否想要这些功能。大多数 Mod 都有论坛页面，其中包含对其功能的简要说明。*
 
 3. 通过 CKAN，如果你只想玩沙盒，选择 **Realism Overhaul**；如果你想玩生涯或沙盒，选择 **Realistic Progression One**。
 4. 点击绿色的「Apply changes」按钮，开始安装所选 Mod 及其依赖项。
@@ -66,22 +66,22 @@ _注：在选择安装某个建议的 Mod 时请留心。先了解它是做什�
 
     * 安装 RealAntennas 时，会提示你选择 KSPBurst 的版本——完整版（即 KSPBurst）或 KSPBurst lite。**请选择完整版**，它能大幅提升性能。
 
-    * Ven's Stock Revamp __或__ ReStock：这两个 Mod 都会改变原版部件的模型。这基本取决于个人偏好。只是不要两个都装，并确保不要移除 Ven's Core 和 Ven's New Parts。
+    * Ven's Stock Revamp **或** ReStock：这两个 Mod 都会改变原版部件的模型。这基本取决于个人偏好。只是不要两个都装，并确保不要移除 Ven's Core 和 Ven's New Parts。
 
-    * TestFlight __或__ TestLite：两者以略有不同的方式实现发动机故障与额定燃烧时间。TestFlight 的更新更近，并且某些新的 RO 功能需要它，但 TestLite 也仍然是不错的选择。
+    * TestFlight **或** TestLite：两者以略有不同的方式实现发动机故障与额定燃烧时间。TestFlight 的更新更近，并且某些新的 RO 功能需要它，但 TestLite 也仍然是不错的选择。
 
-    * RCS Build Aid __或__ RCS Build Aid Continued：两者应该都可以，抛硬币决定吧。原版最近重新开始维护，现在可能（也可能不）比它的衍生版更先进。
+    * RCS Build Aid **或** RCS Build Aid Continued：两者应该都可以，抛硬币决定吧。原版最近重新开始维护，现在可能（也可能不）比它的衍生版更先进。
 
 5. 通过 CKAN，按你想要游玩的分辨率选择**一个**「Real Solar System Textures」。分辨率越高画面越好，但会牺牲性能，并对内存/显卡有更高要求。
 
 6. 启动 KSP 验证游戏能正常运行。新建一个沙盒或生涯模式存档，确认没有明显异常或爆炸。
 
-7. _可选_：安装 Principia。下载链接见本 README 顶部的链接：https://github.com/mockingbirdnest/Principia/blob/master/README.md
+7. *可选*：安装 Principia。下载链接见本 README 顶部的链接：https://github.com/mockingbirdnest/Principia/blob/master/README.md
     * **警告：** Principia 是对 KSP 的彻底改造，从根本上改变了游戏的运作方式。它可能引发一些 bug，而且即便它运行完美，也会让学习 RP-1 机制变得更加困难。如果你既没玩过 RP-1 也没玩过 Principia，安装前请三思。
 
-    * _Principia 是什么，为什么我要在意？_ 如果你是硬核的轨道力学爱好者，并且一直抱怨 KSP 没有正确模拟轨道摄动与拉格朗日点，那么 Principia 就是为你准备的。如果你刚接触 RP-1，或者正挠着头问「拉格朗日点是什么？」，那你大概应该先跳过 Principia，专注于掌握游戏的其他机制。月球周围只有少数轨道是稳定的，在月球周围搭建通信网络也只能维持几个月。更多信息请阅读[这篇概述（侧边栏也有链接）](https://github.com/mockingbirdnest/Principia/wiki/Concepts)。
+    * *Principia 是什么，为什么我要在意？* 如果你是硬核的轨道力学爱好者，并且一直抱怨 KSP 没有正确模拟轨道摄动与拉格朗日点，那么 Principia 就是为你准备的。如果你刚接触 RP-1，或者正挠着头问「拉格朗日点是什么？」，那你大概应该先跳过 Principia，专注于掌握游戏的其他机制。月球周围只有少数轨道是稳定的，在月球周围搭建通信网络也只能维持几个月。更多信息请阅读[这篇概述（侧边栏也有链接）](https://github.com/mockingbirdnest/Principia/wiki/Concepts)。
 
-    * __注意__：Principia 与 Persistent Rotation 冲突，因为 Principia 提供并实现了时间加速期间更真实的旋转模型。
+    * **注意**：Principia 与 Persistent Rotation 冲突，因为 Principia 提供并实现了时间加速期间更真实的旋转模型。
 
 ### 可选的视觉与音效 Mod
 

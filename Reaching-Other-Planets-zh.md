@@ -14,7 +14,7 @@
 
 ## 通信
 
-规划请参考 __[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)__。务必使用可用的最高通信科技等级，条件允许就升级追踪站。不过光有连接还不够：1 bit/s 的连接几乎不可能把像样的实验数据传回来。要确保带宽和发电能力足以真正把实验数据传回地球。
+规划请参考 **[RealAntennas Wiki](https://github.com/DRVeyl/RealAntennas/wiki)**。务必使用可用的最高通信科技等级，条件允许就升级追踪站。不过光有连接还不够：1 bit/s 的连接几乎不可能把像样的实验数据传回来。要确保带宽和发电能力足以真正把实验数据传回地球。
 
 ![obraz](https://user-images.githubusercontent.com/38114978/192980896-b9e3afa8-42fe-4926-8ee8-6322aa268b4b.png)
 

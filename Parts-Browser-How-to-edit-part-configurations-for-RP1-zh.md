@@ -39,7 +39,7 @@
 |RP-1|设置 `RP0conf` 字段的值。此项必须勾选，否则部件会被标记为非 RP1，并可能被移到其他类别（由 Filter Extensions）或完全隐藏（由 `NoNonRP0` 文件夹）。|
 |Category|从下拉菜单中选出 ```AVIONICS, COMMAND, COMMS, EDL, ELECTRONICS, FLIGHT, HYDROLOX, ION, LS, MATERIALS, NTR, NUCLEAR, ORBITAL, POWER, RCS, SCIENCE, SOLID, SPACEPLANES, STAGED, STATIONS``` 之一。在游戏中无效果，但便于在部件浏览器中筛选部件。|
 |Year|部件的现实年份。在游戏中无效果（科技树位置见下文），但便于筛选部件。|
-|Orphan|勾选后会把未配置部件的科技树位置设为 Orphan 节点。所有已放置的部件都应保持_不勾选_。|
+|Orphan|勾选后会把未配置部件的科技树位置设为 Orphan 节点。所有已放置的部件都应保持*不勾选*。|
 |Upgrade|用于表示引擎配置升级，而不是实体部件。仅用于引擎配置（mod = `Engine_Config`），不应针对单个部件更改。|
 |Entry Cost Mods|见下文的 ECM 小节。|
 |Identical Part|见下文的 ECM 小节。|

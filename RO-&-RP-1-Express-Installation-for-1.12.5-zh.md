@@ -20,7 +20,7 @@
 <img align="right" width="300" src="https://github.com/user-attachments/assets/9226f213-1b94-4349-9a95-952e7602ae59">
 
 1. 在 CKAN 中点击「Refresh」按钮。
-2. **在 CKAN 中依次进入「Settings」->「Compatible Game Versions」，并且 _只_ 勾选 1.12。**
+2. **在 CKAN 中依次进入「Settings」->「Compatible Game Versions」，并且 *只* 勾选 1.12。**
 3. 在 CKAN 中搜索并 <u>只</u>选中 **Express Install Realism Overhaul/Realistic Progression 1 (RO/RP-1)**。（确认其中包含 Express；如果你无法点击它，说明你某一步做错了，需要重新阅读这些说明）
 4. 点击绿色的「Apply」按钮，切换到「Changeset」标签页。
 5. 再次点击「Apply」确认。

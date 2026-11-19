@@ -5,9 +5,9 @@
 
 欢迎阅读在 KSP 1.8.1 上安装 RSS、RO 与 RP-1 的说明。
 
-RSS/RO/RP-1 复杂且脆弱。__请仔细阅读并遵循本详细指南的每一个字。__
+RSS/RO/RP-1 复杂且脆弱。**请仔细阅读并遵循本详细指南的每一个字。**
 
-不严格照本指南执行会弄坏东西，让你非常沮丧。与以往的指南不同，这是一份完整的安装指南，不仅安装核心 RO/RP-1，还安装与其配合使用的必需附加 Mod。因此它很 _长_。不要被长度吓到；多出来的文字是为了更好地手把手带你走完整个过程。
+不严格照本指南执行会弄坏东西，让你非常沮丧。与以往的指南不同，这是一份完整的安装指南，不仅安装核心 RO/RP-1，还安装与其配合使用的必需附加 Mod。因此它很 *长*。不要被长度吓到；多出来的文字是为了更好地手把手带你走完整个过程。
 
 本指南也有[视频版，感谢 Carnasa。](https://www.youtube.com/watch?v=6glycvICehU)
 
@@ -34,7 +34,7 @@ RSS/RO/RP-1 复杂且脆弱。__请仔细阅读并遵循本详细指南的每一
 * [获取最新的 Realism Overhaul](#获取最新的-realism-overhaul)
 
 ## 免责声明：已知问题
-_注意：以下是 Neph 边回忆边整理的不完整列表。这些就是你在严格照本指南操作时会遇到的问题。它们大多无害。_
+*注意：以下是 Neph 边回忆边整理的不完整列表。这些就是你在严格照本指南操作时会遇到的问题。它们大多无害。*
 
 * ~~在编辑器侧边栏中，程序化贮箱显示为黑色。~~（随着 Texture Unlimited 1.5.10.25 版本的发布，这已不再是问题。不过该版本的 Texture Unlimited 需要在 CKAN 中显式选择，因为它被官方指定为仅适用于 1.8 之后的版本。但实际上它在 KSP 1.8.1 上也能用）
 * ROTanks 在编辑器侧边栏中缺少顶部。
@@ -48,20 +48,20 @@ _注意：以下是 Neph 边回忆边整理的不完整列表。这些就是你�
 
 ## §1：主要安装说明
 
-_注意：本指南针对 **KSP 1.8.1**。如果你想在其他版本上安装，需要另一份指南。_
+*注意：本指南针对 **KSP 1.8.1**。如果你想在其他版本上安装，需要另一份指南。*
 
 ### 准备安装
 
 1. 安装一份全新的 KSP 1.8.1。不要尝试在旧的已装 Mod 的 KSP 上覆盖安装。
     * **注意**：如果这是 Steam 控制的副本，请重命名或移动游戏目录（位于 `Steam/steamapps/common/`），以免 Steam 找到你装过 Mod 的安装并试图覆盖或改动它。
-2. ~~删除 `Ships` 文件夹及其子目录中的所有 _文件_（包括 `@thumbs` 里的那些），但保留 _文件夹_。~~（当前版本的 CKAN 已不再需要这样做。在安装 FAR 时，它会询问你是否要覆盖飞船文件）
+2. ~~删除 `Ships` 文件夹及其子目录中的所有 *文件*（包括 `@thumbs` 里的那些），但保留 *文件夹*。~~（当前版本的 CKAN 已不再需要这样做。在安装 FAR 时，它会询问你是否要覆盖飞船文件）
 3. 安装 [CKAN](https://github.com/KSP-CKAN/CKAN/releases)，并将其指向你新建的 KSP 1.8.1 安装。
     * 进入左上角的 Settings，点击 "Compatible KSP versions"。确保**只**保留 1.8 版本的勾选。
     * 如果你不知道如何安装或使用 CKAN，请阅读 [CKAN 101](CKAN-101-zh)。
     * **注意**：CKAN 不会覆盖你手动安装/修改过的 Mod 文件夹。除非你已经清楚自己在做什么，否则请确保你的 `GameData` 文件夹中**只**包含 `Squad` 文件夹。
 
 ### 主要安装
-_注意：在选择安装推荐（recommended）或建议（suggested）的 Mod 时要留心。先了解它是做什么的、你是否想要那些功能。大多数 Mod 都有论坛页面，其中包含对其功能的简短说明。_
+*注意：在选择安装推荐（recommended）或建议（suggested）的 Mod 时要留心。先了解它是做什么的、你是否想要那些功能。大多数 Mod 都有论坛页面，其中包含对其功能的简短说明。*
 
 4. 通过 CKAN 选择 "Real Solar System"
 5. 通过 CKAN 选择**一个**你想要的分辨率的 "Real Solar System Textures"。分辨率越高看起来越好，但代价是性能以及更高的内存/显卡要求。
@@ -98,37 +98,37 @@ _注意：在选择安装推荐（recommended）或建议（suggested）的 Mod 
     * ROSolar
     * ROTanks
     * RSS DateTime Formatter
-    * Ven's Stock Revamp _或_ ReStock
+    * Ven's Stock Revamp *或* ReStock
       - （不要两个都装！你本来就会有 Ven's Core 和 Ven's New Parts，那两个装哪个都没问题）
-    * _可选：_ Atmospheric Autopilot
-    * _可选：_ Editor Extensions Redux
-    * _可选：_ Filter Extensions
-    * _可选：_ Kerbal Alarm Clock
-    * _可选：_ Kerbal Renamer
-    * _可选：_ Kerbal Wind（[来自 GitHub](https://github.com/RCrockford/KerbalWind/releases/tag/v1.0)）
-    * _可选：_ KSC Switcher
-    * _可选：_ Precise Maneuver
-    * _可选：_ Procedural Fairings for Everything（从 GitHub 下载 [1.7 版本](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases)）
+    * *可选：* Atmospheric Autopilot
+    * *可选：* Editor Extensions Redux
+    * *可选：* Filter Extensions
+    * *可选：* Kerbal Alarm Clock
+    * *可选：* Kerbal Renamer
+    * *可选：* Kerbal Wind（[来自 GitHub](https://github.com/RCrockford/KerbalWind/releases/tag/v1.0)）
+    * *可选：* KSC Switcher
+    * *可选：* Precise Maneuver
+    * *可选：* Procedural Fairings for Everything（从 GitHub 下载 [1.7 版本](https://github.com/KSP-RO/ProceduralFairings-ForEverything/releases)）
       - 这依赖于上面列出的 Procedural Fairings
-    * _可选：_ RCS Build Aid
-    * _可选：_ Trajectories
-    * _可选：_ WASD Camera Editor（0.7.0.1 版）
+    * *可选：* RCS Build Aid
+    * *可选：* Trajectories
+    * *可选：* WASD Camera Editor（0.7.0.1 版）
 
 6. 安装所选 Mod。暂时忽略建议和推荐。
 7. 阅读[这篇带有偏见的对比](TestLiteVsTestFlight-zh)，决定你更愿意用 TestFlight 还是 TestLite。**不要**两个都装。
     * TestFlight 可以通过 CKAN 安装。
     * TestLite 可以通过 CKAN 安装，也可以从 github 获取：https://github.com/ec429/TestLite/releases
-8. _可选_：安装 Principia。参见本 README 顶部的链接下载：https://github.com/mockingbirdnest/Principia/blob/master/README.md
+8. *可选*：安装 Principia。参见本 README 顶部的链接下载：https://github.com/mockingbirdnest/Principia/blob/master/README.md
     * **警告：**Principia 是对 KSP 的彻底改造，从根本上改变了游戏的运作方式。它可能引入一些 bug，而且即使它运行完美，也会让学习 RP-1 机制变得更加困难。如果你从未同时玩过 RP-1 和 Principia，请三思再三思之后再安装。
-    * _Principia 是什么，我为什么要在意？_ 如果你是硬核轨道力学爱好者，并且一直遗憾 KSP 没有正确模拟轨道摄动和拉格朗日点，那么 Principia 就是为你准备的。如果你刚接触 RP-1，或者正挠头问「什么是拉格朗日点？」，那你大概应该跳过 Principia，专注于掌握游戏的其他所有机制。只有少数绕月轨道是稳定的，在卫星周围建立通信网络也只能维持几个月。阅读[这篇概述（侧边栏也有链接）](https://github.com/mockingbirdnest/Principia/wiki/Concepts)了解更多。
-    * __注意__：Principia 与 Persistent Rotation 冲突，因为 Principia 为时间加速期间的旋转提供并实现了更真实的模型。
+    * *Principia 是什么，我为什么要在意？* 如果你是硬核轨道力学爱好者，并且一直遗憾 KSP 没有正确模拟轨道摄动和拉格朗日点，那么 Principia 就是为你准备的。如果你刚接触 RP-1，或者正挠头问「什么是拉格朗日点？」，那你大概应该跳过 Principia，专注于掌握游戏的其他所有机制。只有少数绕月轨道是稳定的，在卫星周围建立通信网络也只能维持几个月。阅读[这篇概述（侧边栏也有链接）](https://github.com/mockingbirdnest/Principia/wiki/Concepts)了解更多。
+    * **注意**：Principia 与 Persistent Rotation 冲突，因为 Principia 为时间加速期间的旋转提供并实现了更真实的模型。
 
 ### 可选的视觉与音效 Mod
-_注意：对于 EVE/RSSVE/Scatterer 视觉包，即使已有更新版本，也务必安装下面指定的特定版本，因为这些版本被确认可以正常协同工作。_
+*注意：对于 EVE/RSSVE/Scatterer 视觉包，即使已有更新版本，也务必安装下面指定的特定版本，因为这些版本被确认可以正常协同工作。*
 
 * EVE v1.8.0-2，来自 release：https://github.com/WazWaz/EnvironmentalVisualEnhancements/releases （注意 EVE 的说明中提到了配置，忽略那些说明，照本指南做）
 * RSSVE v1.8.1-RC1，来自 release：https://github.com/KSP-RO/RSSVE/releases
-* 在选择要下载的 `.zip` 时，你需要在高清（HR）与低清（LR）之间做出选择。文件夹的内容。（这大概是你唯一一次会_不_删除并替换、而是直接覆盖的情况）
+* 在选择要下载的 `.zip` 时，你需要在高清（HR）与低清（LR）之间做出选择。文件夹的内容。（这大概是你唯一一次会*不*删除并替换、而是直接覆盖的情况）
 * Scatterer v0.0621，来自 release：https://github.com/LGhassen/Scatterer/releases/tag/0.0621c （如果最新版本出现任何问题，请回退到 0.0610）
 
 * Distant Object Enhancement v2.0.0.2，来自 release：https://github.com/TheDarkBadger/DistantObject/releases

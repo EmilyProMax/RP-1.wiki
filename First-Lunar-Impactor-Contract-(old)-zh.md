@@ -3,7 +3,7 @@
 > [!CAUTION]
 > 本指南已重写。请前往 [https://github.com/KSP-RO/RP-1/wiki/First-Lunar-Impactor-Contract](https://github.com/KSP-RO/RP-1/wiki/First-Lunar-Impactor-Contract) 获取更准确的指南。此旧版本将保留作存档之用。
 
-_适用于 RP-1 v4.3.0.0_
+*适用于 RP-1 v4.3.0.0*
 
 > [!IMPORTANT]
 > 本指南将使用 Target Intercept Planner（TIP）和 Principia 这两个 Mod。如果你没有使用这些 Mod，本指南依然会有帮助，但部分步骤可能与你实际会做的不一样。主要是：在 Principia 中获取月球交会的过程与原生拼接圆锥（patched conics）差异显著，并且 TIP 的界面与 Lunar Transfer Planner（LTP）略有不同，但两者足够相似，基本用法是一样的。
@@ -19,12 +19,12 @@ _适用于 RP-1 v4.3.0.0_
 
 # 科技
 
-我认为所需的_最低限度_研究如下：
+我认为所需的*最低限度*研究如下：
 <img alt="本指南所用的科技树" src="https://github.com/user-attachments/assets/2dd93336-e0f4-4c55-bc45-be7b660a380f" />
 
 当然你可以使用比这更高级的科技，但本指南将使用这些，并且应当与任何尝试这些合同的人的科技水平相符。
 
-这里最重要的科技是「Lunar Range Communications」。你需要「Comms Tech Level 1」，这是必须_手动购买_才能使用的。
+这里最重要的科技是「Lunar Range Communications」。你需要「Comms Tech Level 1」，这是必须*手动购买*才能使用的。
 
 <img alt="通信科技升级的悬停菜单" src="https://github.com/user-attachments/assets/3115add8-c176-4919-aca5-614e6dd4ee9c" />
 
@@ -65,7 +65,7 @@ _适用于 RP-1 v4.3.0.0_
 
 值得注意的是，DSN 站（在月球距离上你要连接的就是这些）对 UHF 的接收能力比 VHF 强得多，足以抵消更高的衰减，这意味着一般来说，在「打电话回家」时 UHF 的距离表现更好。这就是为什么我们要把这根天线做成 UHF 天线。
 
-现在说发射功率。提高它会增加天线的距离以及给定距离下可达到的带宽，代价是主动发射时需要更多电力。小心这个滑块，因为这些效应是_指数级_的：dBm 提高 10 会让距离增加 3.16 倍（平方反比），但功耗增加 10 倍。在最大值 60 dBm 时，发射可能消耗数千瓦电力，即使大电池也会很快耗尽。我们希望在仍能获得可接受带宽的前提下把它设得尽可能低。
+现在说发射功率。提高它会增加天线的距离以及给定距离下可达到的带宽，代价是主动发射时需要更多电力。小心这个滑块，因为这些效应是*指数级*的：dBm 提高 10 会让距离增加 3.16 倍（平方反比），但功耗增加 10 倍。在最大值 60 dBm 时，发射可能消耗数千瓦电力，即使大电池也会很快耗尽。我们希望在仍能获得可接受带宽的前提下把它设得尽可能低。
 
 那么，我们怎么知道该往天线里灌多少功率？点击「Antenna Planning」。
 

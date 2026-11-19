@@ -1,6 +1,6 @@
 **[English](RealAntennas-Information)** ｜ **中文** ｜ [中文目录](zh-index)
 
-_请先大致读一遍 [RealAntennas 的 readme](https://github.com/DRVeyl/RealAntennas/blob/master/README.md)。_
+*请先大致读一遍 [RealAntennas 的 readme](https://github.com/DRVeyl/RealAntennas/blob/master/README.md)。*
 
 ## 用户手册
 

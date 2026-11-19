@@ -28,7 +28,7 @@
 
 **6. [黑名单：应避免的 Mod](#6黑名单应避免的-mod)**
 
-_注：这份 Mod 清单是一份供你挑选的菜单，而不是一份必须全部完成的清单。虽然_强烈_推荐安装第 1、2、3 节中的 Mod，但试图同时安装所有东西很可能会造成一团乱麻。_
+*注：这份 Mod 清单是一份供你挑选的菜单，而不是一份必须全部完成的清单。虽然*强烈*推荐安装第 1、2、3 节中的 Mod，但试图同时安装所有东西很可能会造成一团乱麻。*
 
 
 ## §1：Principia
@@ -46,8 +46,8 @@ _注：这份 Mod 清单是一份供你挑选的菜单，而不是一份必须�
 * Oinker's Skybox — 让天空变暗、星星变漂亮。需要 TextureReplacer（不是 TextureReplacerReplaced！）。
 * [Audio Muffler](https://github.com/SerTheGreat/Audio-Muffler-Redux)，*来自 master 分支* — 让你进入真空时音频逐渐淡出。可能非常占用 CPU。
 * Docking Port Sound FX — 为对接添加音效。查看相关帖子以获取替代音效。
-* [Real Chatterer](https://forum.kerbalspaceprogram.com/index.php?/topic/183083-real-chatterer-v05-173-real-clips-for-chatterer-0997/)，_需要手动安装 — 来自论坛_ — 用真实宇航员执行历史任务时的录音，替换 Chatterer Mod 通常播放的坎巴拉语胡话。需要 Athlonic 的 Chatterer，后者应通过 CKAN 安装。
-* [Soundtrack Editor](https://forum.kerbalspaceprogram.com/index.php?/topic/191467-173-18x-soundtrack-editor-forked/) _需要手动安装 — 来自论坛_ — 允许你增删游戏中的音乐，并设置播放列表来决定每首歌何时播放。
+* [Real Chatterer](https://forum.kerbalspaceprogram.com/index.php?/topic/183083-real-chatterer-v05-173-real-clips-for-chatterer-0997/)，*需要手动安装 — 来自论坛* — 用真实宇航员执行历史任务时的录音，替换 Chatterer Mod 通常播放的坎巴拉语胡话。需要 Athlonic 的 Chatterer，后者应通过 CKAN 安装。
+* [Soundtrack Editor](https://forum.kerbalspaceprogram.com/index.php?/topic/191467-173-18x-soundtrack-editor-forked/) *需要手动安装 — 来自论坛* — 允许你增删游戏中的音乐，并设置播放列表来决定每首歌何时播放。
   * [RedStapler 的音乐包 + 播放列表](https://spacedock.info/mod/2075/Red%20Stapler%27s%20Music%20Melomania%20Mod%20(RSMMM)) 包含大量风格契合的曲目和环境音效，开箱即用。务必阅读并遵循安装说明。使用最新版本的 SpaceTux Libraries（依赖），1.8.x 版本与 1.7.3 兼容。
 
 ## §4：其他高质量部件 Mod
