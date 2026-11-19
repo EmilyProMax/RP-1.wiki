@@ -17,18 +17,18 @@
 
 **1. 主要安装步骤**
 
-* [准备一份全新安装](#preparing-a-new-install)
-* [安装 Realism Overhaul](#realism-overhaul-installation)
-* [安装 Realistic Progression One](#realistic-progression-one-installation)
-* [安装额外 Mod](#extra-mod-installation)
+* [准备一份全新安装](#准备一份全新安装)
+* [安装 Realism Overhaul](#安装-realism-overhaulro)
+* [安装 Realistic Progression One](#安装-realistic-progression-onerp-1)
+* [安装额外 Mod](#安装额外-mod)
 
-**2. [后续步骤](#2-next-steps)**
+**2. [后续步骤](#2后续步骤)**
 
 **3. 可选步骤**
 
-* [更新 Realism Overhaul](#update-realism-overhaul)
-* [安装开发中的 RP-1](#install-in-development-rp-1)
-* [隐藏未配置的部件](#hide-unconfigured-parts)
+* [更新 Realism Overhaul](#更新-realism-overhaul)
+* [安装开发中的 RP-1](#安装开发中的-rp-1)
+* [隐藏未配置的部件](#隐藏未配置的部件)
 
 ## §1：主要安装步骤
 
@@ -70,3 +70,32 @@ _注意：如果你在玩 RP-1，**一定要读 Mod 列表**。从第 1、2、3 
  16. 启动 KSP，确认一切正常。
   
 **注意**：SSTU 在 KSP 1.6.1 中无法使用。你可以用 ROTanks 获得 SSTU 的贮箱，并用 ROEngines 获得其中一些引擎。（见上面的 Mod 列表。）另外，Community Tech Tree 不仅与 RP-1 不兼容，而且完全没用，因为 RP-1 使用自己的一套历史科技树。
+
+## §2：后续步骤
+恭喜，你完成了。接下来你应该做这些：
+
+* 可以考虑试试下面的一些可选安装步骤。
+* 如果你在玩 RP-1，请前往[新生涯设置](New-Career-Settings-zh)。
+* 关于你的新安装，可以看看这些[深思熟虑的随想](Proper-Care-and-Feeding-of-Your-Install-zh)。
+* 最后，向上滚动找到 wiki 侧边栏。「**Getting Started**」一节包含了大量帮助与指导信息。建议你先通读 FAQ，然后再依次学习教程和资源。
+
+## §3：可选步骤
+
+### 更新 Realism Overhaul
+如果你想获得 Realism Overhaul 最新的改动，请按以下步骤操作：
+
+ 17. 从你的 GameData 文件夹中删除 RealismOverhaul 文件夹。
+ 18. 从这里下载 RO 的 Master 分支：https://github.com/KSP-RO/RealismOverhaul
+ 19. 在下载的 zip 内进入 GameData 文件夹，把 RealismOverhaul 文件夹复制到你已安装的 GameData 文件夹里。
+
+### 安装开发中的 RP-1
+如果你想试试 RP-1 的开发中版本，请按以下步骤操作：
+
+ 20. 从你的 GameData 文件夹中删除 RP-0 文件夹
+ 21. 从这里下载 RP-1 的 master 分支：https://github.com/KSP-RO/RP-0
+ 22. 在下载的 zip 内进入 GameData 文件夹，把 RP-0 文件夹复制到你已安装的 GameData 文件夹里。
+
+### 隐藏未配置的部件
+如果你想精简 VAB 里的部件列表，请按以下步骤操作：
+
+ 23. 在 GameData 文件夹中创建名为 NoNonRO 和 NoNonRP0 的空文件夹。这会让在生涯模式下未分别为 RO 和 RP-1 配置的部件在 VAB/SPH 中隐藏。未配置的部件在沙盒模式下仍然可见。

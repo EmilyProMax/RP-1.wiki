@@ -7,12 +7,12 @@ Demonstrate Engine Ignition In Space 合同将是你航天项目在开发轨道�
 
 ## 目录
 
-* 1: [合同要求](#1-contract-requirements)
-* 2: [创建上面级](#2-creating-the-upper-stages)
-* 3: [升级下面级](#3-upgrading-the-lower-stage)
-* 4: [运行模拟](#4-running-a-sim)
-* 5: [完成合同](#5-completing-the-contract)
-* 6: [下一步](#6-the-next-step)
+* 1: [合同要求](#1合同要求)
+* 2: [创建上面级](#2创建上面级)
+* 3: [升级下面级](#3升级下面级)
+* 4: [运行模拟](#4运行模拟)
+* 5: [完成合同](#5完成合同)
+* 6: [下一步](#6下一步)
 
 ## 1：合同要求
 
@@ -90,3 +90,12 @@ RD-101 的推力比之前的 RD-100 配置高 33%，耗油也更多。你需要�
 ## 5：完成合同
 
 现在剩下的就是真正把火箭造出来！由于你的新发动机使用新燃料 Ethanol90，而且超出了你 15 吨的发射台重量限制，你需要改装你的发射场。如果你一直跟着教程走，这次改装应耗时七天，花费 1844 资金。在 Integration Info 窗口中选中你的发射场，点击 Modify，然后在弹出的 Modify Launch Complex 窗口中再次点击 Modify。改装完成后，把你的火箭加入该发射场的建造队列，等它建造完成并推出后，就真正执行这次任务！
+
+<img alt="图片" src="https://github.com/user-attachments/assets/14fad04d-8c55-4f2d-be2d-a2a107df1d14" />
+
+
+## 6：下一步
+
+既然你已经知道如何在太空中调整火箭级的朝向并点火，现在该完成 Early Rocket Development 项目了。只有当你还有想为了获取信心而完成的特定可选合同时，才值得让这个项目多保留一段时间。否则你就该走进行政楼：如果你想造只有一台第一级发动机的火箭，就转向 Early Satellites (Light)；如果你想造有多台第一级发动机的火箭，就选 Early Satellites (Heavy)。下一章将介绍如何为 Early Satellites (Light) 项目建造一枚全制导的两级火箭。当然，你也可以运用在这里学到的无制导燃烧理论，设计更轻的东西。
+
+[上一章](https://github.com/KSP-RO/RP-1/wiki/In%E2%80%90Space-Attitude-Control-Milestone) -- [主页面](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [下一章](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
