@@ -2,22 +2,22 @@
 
 恭喜你成功发射了第一枚火箭！现在该开始建造越来越大、越来越大的火箭了。
 
-* [后续合同](#next-contracts)
+* [后续合同](#后续合同)
 
 **1. 建造 V-2**
-* [V-2 基本设计](#v-2-basic-design)
-* [发动机与整流罩](#engine-and-fairing)
-* [近地航电](#near-earth-avionics)
-* [带发动机整流罩的尾翼](#fins-with-an-engine-fairing)
-* [干质心与 RCS Build Aid](#dry-center-of-mass-and-rcs-build-aid)
-* [用 MechJeb 驾驶下靶场火箭](#flying-a-downrange-rocket-with-mechjeb)
-* [诊断飞行](#diagnosing-the-flight)
+* [V-2 基本设计](#v-2-基本设计)
+* [发动机与整流罩](#发动机与整流罩)
+* [近地航电](#近地航电)
+* [带发动机整流罩的尾翼](#带发动机整流罩的尾翼)
+* [干质心与 RCS Build Aid](#干质心与-rcs-build-aid)
+* [用 MechJeb 驾驶下靶场火箭](#用-mechjeb-驾驶下靶场火箭)
+* [诊断飞行](#诊断飞行)
 
 **2. 后续步骤**
-* [首次发射的行动后复盘](#first-launch-after-action-review)
-* [但万一出了岔子呢？](#but-what-if-something-went-wrong)
-* [购买科技节点](#buying-tech-nodes)
-* [接受更多合同](#accepting-more-contracts)
+* [首次发射的行动后复盘](#首次发射的行动后复盘)
+* [但万一出了岔子呢？](#但万一出了岔子呢)
+* [购买科技节点](#购买科技节点)
+* [接受更多合同](#接受更多合同)
 
 ### 后续合同
 
