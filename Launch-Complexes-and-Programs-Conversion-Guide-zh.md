@@ -52,4 +52,3 @@
 
 # 开始上手
 关于新生涯的设置，见 https://github.com/KSP-RO/RP-1/wiki/New-RP‐1-Career-Settings 。教程正在逐步适配 PLC
-

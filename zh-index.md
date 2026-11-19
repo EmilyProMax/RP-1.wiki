@@ -51,7 +51,7 @@
 * **[RSS ∆v 地图](RSS-%E2%88%86v-Maps)** · *待译*
 * **[MechJeb PVG 圣经](TroubleshootingMechJebPVG-zh)**
 * **[科技研究建议](Researching-Technologies-zh)**
-* **[航电基础](Procedural-Avionics-Basics)** · *待译*
+* **[航电基础](Procedural-Avionics-Basics-zh)**
 * **[贮箱类型](Tank-Types-zh)**
 * **[什么是工装（Tooling）？](What-is-tooling-zh)**
 * **[全部领导者（Leaders）一览](Leaders-zh)**
