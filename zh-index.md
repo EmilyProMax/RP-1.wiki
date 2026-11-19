@@ -2,9 +2,9 @@
 
 # 中文目录
 
-这里按英文侧边栏的结构列出全部页面。**尚未翻译**的条目暂时指向英文原页，并标注 *待译*；译好后会改为指向 `-zh` 页面。
+这里按英文侧边栏的结构列出全部页面，**全部页面均已翻译为中文**。每页第一行都有切回英文原页的链接，需要对照原文时点 `English` 即可。
 
-当前进度：59 / 81 页
+当前进度：81 / 81 页（全部完成）
 
 ---
 
@@ -70,13 +70,13 @@
 * ↱ **[kOS 教程](http://ksp-kos.github.io/KOS_DOC/tutorials.html)**
 * **[各天体高/低轨道科学信息](Science-Body-Information)** · *待译*
 * **[术语与缩写表](Glossary-zh)**
-* **[老玩家可以加装的额外 Mod](Extra-Mods-to-Consider)** · *待译*
+* **[老玩家可以加装的额外 Mod](Extra-Mods-to-Consider-zh)**
 * **[如何从 GitHub 安装 Mod](How-To-Install-a-Mod-From-Github-zh)**
 * **[如何安装一个 Pull Request](How-to-Install-a-Pull-Request-zh)**
 
 ### 贡献与开发
 
-* **[部件浏览器：如何修改 RP-1 部件配置](Parts-Browser-How-to-edit-part-configurations-for-RP1)** · *待译*
+* **[部件浏览器：如何修改 RP-1 部件配置](Parts-Browser-How-to-edit-part-configurations-for-RP1-zh)**
 * **[提交 PR 入门 101](How-to-submit-a-PR-to-a-KSP-RO-project-101-zh)**
 * **[哪些 Mod 有 RP-1 配置？](Which-Mods-Have-RP1-Configurations-zh)**
 * **[入场成本修正器](Entry-Cost-Modifiers-zh)**

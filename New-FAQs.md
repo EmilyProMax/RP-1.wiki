@@ -187,7 +187,7 @@ You're looking at the radiation belts that Kerbalism gives you the ability to se
 
 ## §3: Building Sounding Rockets
 ### Why is my tiny rocket so expensive and takes so long to build?
-You probably didn't [tool your parts](What-is-tooling%3F). Also, you need to assign engineers to your launch complexes in order for anything to build. At the start, each LC will have a very low efficiency, but this will improve with time and with materials science tech.
+You probably didn't [tool your parts](What-is-tooling). Also, you need to assign engineers to your launch complexes in order for anything to build. At the start, each LC will have a very low efficiency, but this will improve with time and with materials science tech.
 
 If you've tooled all your parts, you're getting close to maxing out engineers, and the efficiency has reached at least 30% and your rockets still seem like they're taking forever (more than a year is too long), then either you're using horribly inefficient designs or you're trying to do contracts that you don't have the tech for. Check out some real-life rocket designs & take note of which engines they used ([this Wikipedia page is a good start](https://en.wikipedia.org/wiki/List_of_United_States_rockets)) or attempt easier contracts while you await better tech.
 
