@@ -1,8 +1,8 @@
-🌐 **[English](Home-zh)** ｜ [中文首页](Home-zh)
+🌐 **[English](Home)** ｜ [中文首页](Home-zh)
 
 # 中文目录
 
-这里按[英文侧边栏](Home-zh)的结构列出全部页面。**尚未翻译**的条目暂时指向英文原页，并标注 *待译*；译好后会改为指向 `-zh` 页面。
+这里按英文侧边栏的结构列出全部页面。**尚未翻译**的条目暂时指向英文原页，并标注 *待译*；译好后会改为指向 `-zh` 页面。
 
 当前进度：1 / 85 页（`Home-zh` 已完成）
 
@@ -35,7 +35,7 @@
   * **[在轨姿态控制里程碑](In%E2%80%90Space-Attitude-Control-Milestone)** · *待译*
   * **[在轨点火里程碑](In%E2%80%90Space-Ignition-Milestone)** · *待译*
   * **[早期轻型轨道火箭](Early-Light-Orbital-Rocket-Tutorial-(P&LC))** · *待译*
-  * **[首次月球撞击器合同](First-Lunar-Impactor-Contract)** · *待译*
+  * **[首次月球撞击器合同](First-Lunar-Impactor-Contract-zh)**
 * ↱ **[从 Kerbin 搬到地球（那些不像 KSP 的物理课）](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
 * **[在卡纳维拉尔角使用不同发射场](Using-Different-LCs-at-the-Cape-zh)** · *待译*
 * **[常见问题（FAQ）](New-FAQs-zh)** · *待译*
