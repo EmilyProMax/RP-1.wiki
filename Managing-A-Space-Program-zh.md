@@ -1,6 +1,6 @@
 **[English](Managing-A-Space-Program)** ｜ **中文** ｜ [中文目录](zh-index)
 
-[上一章](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket) -- [主页](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [下一章](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)
+[上一章](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket) -- [主页面](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [下一章](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)
 
 # 引言
 
@@ -8,18 +8,18 @@
 
 ## 目录
 
-* 1：[建造发射场](#1-building-a-launch-complex)
-* 2：[SCM 与预算](#2-scm-and-the-budget)
-* 3：[研发](#3-research)
-* 4：[雇佣员工](#4-hiring-staff)
-* 5：[工装与建造火箭](#5-tooling-and-building-rockets)
-* 6：[首次发射](#6-first-launch)
-* 7：[早期合同](#7-early-contracts)
+* 1: [建造发射场](#1-building-a-launch-complex)
+* 2: [SCM 与预算](#2-scm-and-the-budget)
+* 3: [研发](#3-research)
+* 4: [雇佣员工](#4-hiring-staff)
+* 5: [工装与建造火箭](#5-tooling-and-building-rockets)
+* 6: [首次发射](#6-first-launch)
+* 7: [早期合同](#7-early-contracts)
 
 
-## 1：建造发射场
+## 1: 建造发射场
 
-本章以我们在探空火箭一章中建造的 Aerobee 为基础。一旦火箭**完全**符合你的要求，就该为它建造一座发射场了。发射场包含火箭的制造、集成与发射设施。它们的能力是有限度的，这意味着在通往月球的旅途中你会需要很多座 LC。我们把这一步留到火箭设计完成之后，这样就能确切知道需要什么样的 LC。在集成窗口中，选择「New LC」。你可能还想打开工程师报告，看看火箭的质量和尺寸。
+本章以我们在探空火箭一章中建造的空蜂（Aerobee）为基础。一旦火箭**完全**符合你的要求，就该为它建造一座发射场了。发射场包含火箭的制造、集成与发射设施。它们的能力是有限度的，这意味着在通往月球的旅途中你会需要很多座 LC。我们把这一步留到火箭设计完成之后，这样就能确切知道需要什么样的 LC。在集成窗口中，选择「New LC」。你可能还想打开工程师报告，看看火箭的质量和尺寸。
 
 ![](https://imgur.com/D8cwQtj.png)
 
@@ -45,7 +45,7 @@
 
 在此之下是关于该 LC 及其建造的常规财务信息。除了 LC 的名字，你本不需要改动任何东西。满意之后，点击「build」。在我们有一座 LC 可以用来造 Aerobee 之前，它是造不出来的，所以先退出 VAB。
 
-## 2：SCM 与预算
+## 2: SCM 与预算
 
 回到 KSC 场景，再次点击齿轮图标，打开航天中心管理窗口。这里我们可以控制航天项目的全部航天中心管理（Space Center Management，SCM）功能。
 
@@ -102,7 +102,7 @@
 ![](https://imgur.com/4b3YZbN.png)
 
 
-## 3：研发
+## 3: 研发
 
 在分配员工之前，我们先进研发中心，挑点东西开始研究！
 
@@ -129,9 +129,9 @@
 目前我们只负担得起这些，所以退回 KSC 吧。
 
 
-## 4：雇佣员工
+## 4: 雇佣员工
 
-打开员工和预算窗口。如果你点击 research 标签页，你会看到研究的时间线是无限。这是因为没人在做它，那当然要花上永远的时间！让我们派些科学家来做这件事！
+打开员工和预算窗口。如果你点击 research 标签页，你会看到研究的时间线是无限长。这是因为没人在做它，那当然要花上永远的时间！让我们派些科学家来做这件事！
 
 ![](https://imgur.com/rYATSR4.png)
 
@@ -166,7 +166,7 @@
 既然我们有工人了，就给他们找点活干。回到 VAB。
 
 
-## 5：工装与建造火箭
+## 5: 工装与建造火箭
 
 看一眼集成窗口。需要打开它的话，记得那是 SCM 的齿轮图标。既然我们已经分配了一些工程师，这个窗口就会告诉我们建造并发射这枚火箭所需的时间和资金。
 
@@ -223,7 +223,7 @@
 一旦你开始推出流程，你可以再次加速到火箭准备就绪的时候。如果你对这次发射改变了主意，你可以点击原本是推出按钮位置上的倒计时，这会让火箭开始被推回库房。火箭准备好时，你会看到一个绿色发射按钮。按住 ALT 可以调出回滚按钮。如果你的推出在夜间完成，尽管加速到日出，好看看发生了什么。准备好后，按下 launch 进入飞行场景。
 
 
-## 6：首次发射
+## 6: 首次发射
 
 希望你像对待所有发射那样，认真地为这次发射做了模拟！如果做了，那就很简单：完全照你在模拟里的做法再做一遍。打开 MechJeb，确认设置正确。它有个毛病，会忘记或改动设置，所以别以为它会保持不变。
 
@@ -244,7 +244,7 @@
 我们有 7 条新消息（图标在右下角），点击它，把我们完成的所有事情读一遍。注意我们得到的是什么报酬，主要是声望。如果你看看预算，我们的补贴因此增加到了 79.6。记住你可以把鼠标悬停在屏幕顶部的资源计数上，获取更多信息。我们还获得了一些科学点和信心。
 
 
-## 7：早期合同
+## 7: 早期合同
 
 ![](https://imgur.com/XNcgDWJ.png)
 
@@ -276,10 +276,10 @@
 
 准备好后，接受你的选择。本教程选择 Downrange Distance LV Development（Intermediate），它需要一枚能把 500 单位（升）SoundingPayload 送到 150km 下靶场的火箭。此外，合同要求火箭在前 50 秒内被完全控制（制导），并且我们必须达到 140km 高度。
 
-注意，当你接受合同后，其他所有合同都消失了。这是为了防止你用一枚火箭重复吃下好几个合同。等你开始接受更高级的项目时，这一限制会逐渐放宽。不过现在，没有什么能阻止你为了某个合同而提前同时建造不止一枚火箭。眼下教程会让 Aerobee LC 闲置，但你完全可以继续造 Aerobee。记住，工程师闲置时你只需付他们薪水的一小部分。
+注意，当你接受合同后，其他所有合同都消失了。这是为了防止你用一枚火箭重复领取好几份合同的奖励。等你开始接受更高级的项目时，这一限制会逐渐放宽。不过现在，没有什么能阻止你为了某个合同而提前同时建造不止一枚火箭。眼下教程会让 Aerobee LC 闲置，但你完全可以继续造 Aerobee。记住，工程师闲置时你只需付他们薪水的一小部分。
 
 在开始造火箭之前先接受你打算完成的合同，这非常有用。这样当你开着合同做模拟时，你就能确定这枚火箭能不能完成它。如果你对某个合同改变了主意，你可以直接取消它而不受惩罚，改选另一个。
 
 在教程的下一章里，我们会讲如何建造一枚下靶场火箭！
 
-[上一章](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket) -- [主页](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [下一章](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)
+[上一章](https://github.com/KSP-RO/RP-1/wiki/Building-a-Sounding-Rocket) -- [主页面](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [下一章](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket)

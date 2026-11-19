@@ -7,7 +7,7 @@
 建议你通过 CKAN 安装 RP-0。
 * 材质包：除非你在 x64 下运行 KSP，否则无法使用 RSS 的 8192 材质包。请改用 4096 或 2048 的包。不过，你也可以手动下载 8192 包，再把它里面的地球材质之类替换进来——这样做应该可行。
 * 推荐 Mod：请下载 RO 与 RP-0 推荐的所有 Mod（在 CKAN 里是一个单独的标签页）。这样你才能获得完整体验。*注意，部分推荐 Mod 会让游戏变难。更多信息见[这里](http://forum.kerbalspaceprogram.com/threads/99966)，安装前请确认你能接受它们带来的改动！*
-* 程序化部件：务必装上 Procedural Fairings、Procedural Parts 以及一个程序化机翼 Mod（Procedural Wings，或者（更推荐）[B9 Procedural Parts](https://github.com/Rafterman82/B9-Pwings-Fork-Backport/releases/tag/0.1.0)）。
+* 程序化部件：务必装上 Procedural Fairings、Procedural Parts 以及一个程序化机翼 Mod（Procedural Wings，或更推荐的 [B9 Procedural Parts](https://github.com/Rafterman82/B9-Pwings-Fork-Backport/releases/tag/0.1.0)）。
 * 信息类 Mod：强烈建议你装上 MechJeb 或 KER 之一；你需要有办法显示 delta V 数值。RCS Build Aid 也非常有用。
 * 部件包：但要注意，RP-0 并不支持 Realism Overhaul 支持的所有部件包。FASA 的支持还算不错，如果你想要 RP-0 基础部件之外的更多部件，也可以装上它。不过，*只装必需 Mod* 也完全能玩 RP-0，所以不必觉得非加部件包不可。
 * 其他杂项：*注意 RealSolarSystem 可能不会被默认勾选。*务必把它加上，否则你会在坎宾（Kerbin）星系里游戏，RP-0 的合同会失败。
