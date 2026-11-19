@@ -79,3 +79,61 @@ _完全搞不清发生了什么？一切都又陌生又奇怪？请务必先读�
 * Real Antennas：[为什么我的电量掉得这么快？](#real-antennas为什么我的电量掉得这么快)
 * Waypoint Manager：[为什么太阳上有一堆航点？](#waypoint-manager为什么太阳上有一堆航点)
 * EVE：[为什么我的云全是黑的？](#eve为什么我的云全是黑的)
+
+## §1：安装与故障排查
+
+首先：确保你已经_仔细_读过安装指南，并且完全照着做了。快速安装（express install）永远是最好的安装方式。另外还要确认：Mod 列表里那些不走 CKAN 的 Mod，你没有用 CKAN 装过，否则你多半会拿到错误而过时的版本。
+
+另外，不要以为所有东西都装对了——有时 CKAN 会在用户没察觉的情况下回滚安装。大多数情况下，你在工具栏里找不到某个 Mod，原因就是它根本没装上。先检查你的 `GameData` 文件夹。
+
+### 如何向他人求助？
+
+这取决于你需要哪类帮助。如果是技能/知识类问题（比如想知道某件事该怎么做、想知道自己为什么 Δv 不够），请先在本 Wiki 页面里找找，尤其是 Wiki 侧边栏上的链接。在 discord/github 上，你也可以搜索以前的聊天记录/issue，看看有没有人遇到过同样的问题（这很可能）。如果是 bug 或意外报错类问题，请把你的[日志](https://gist.github.com/JonnyOThan/04c2074b56f78e56d115621effee30f9)作为文本文件发出来。如果日志太大，discord/github 放不下，就把它传到 Google Drive 之类的文件托管服务，然后把那个链接发给大家（记得把链接设为可共享）。不建议在 discord 上以 .zip 形式发布文件，因为 .zip 文件下载时偶尔会有危险。
+
+记住，一张能说明你问题的截图，胜过一千字描述，所以请附上截图！务必让截图***显示整个屏幕****，而不只是你认为出问题的地方。
+
+###### **一张图胜过一千字。裁剪过的图大概值 200 字，顶多 500 字* - [GoForPDI](https://discord.com/channels/319857228905447436/485125363253641228/1474820817807212554)
+
+关于 RP-1/RO/RSS 最好的帮助与建议，都在 KSP-RO 的 discord 服务器里，链接在[这里](https://discord.gg/gz2sbBGMK7)，或者本页最下方。
+
+### RP-1 支持哪些 KSP 版本？ 
+RP-1 支持 KSP 1.12.5（如果升不到 1.12.5，1.12.3 也可以）；如果你要安装或开始新的生涯，务必使用这个版本。KSP 1.10.1 及更早版本仍有遗留的旧版本可用，但它们不包含 KSP 后来加入的新功能，并且停在各自的发行版上不再更新。
+
+### 如何正确地从 GitHub 安装 Mod？ 
+好问题。侧边栏里有一整篇文章会教你。链接在[这里](https://github.com/KSP-RO/RP-1/wiki/How-To-Install-a-Mod-From-Github)。
+
+### 我的反光部件发黑且显示异常，是 TexturesUnlimited 坏了吗？
+如果你的 TU/ROTanks 部件看起来像[这样](https://imgur.com/a/wbVoZkV)，那么你需要从主菜单进入图像设置，调高渲染质量。同时确认「reflection refresh mode」没有被设为「Off」。
+
+### 我刚启动游戏，KSC 就[抖动得厉害、样子很奇怪](https://imgur.com/a/jhOYO2W)，该怎么修？
+这是打开一个 KSC 不在卡纳维拉尔角的存档时出现的 bug。两次场景切换就能修复，所以你只要进两趟追踪站（可能得用左下角的侧边栏，因为那些乱掉的建筑大概很难点）。
+
+### 我进不去任何建筑，侧边栏按钮也没用。
+按[安装指南](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5)做。从游戏里移除 SSTU、SSTU Tools 以及任何其他与 SSTU 相关的 Mod。
+
+### 发射火箭时我的火箭消失了、世界变黑、到处都是 NaN。是哪个 Mod 造成的？
+按[安装指南](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5)一字不差地做。
+
+### 程序化固体助推器去哪了？
+没了。我们不再使用它们。它们无法平衡，抱歉。
+
+### 我无法切换 KSC！
+安装 KSC Switcher。如果已经装了，用 F7 清除你的输入锁定。
+
+### 地图视角里看不到任何大陆，或者大陆非常难看清。
+如果你在用 TUFX，地图视角下的环境光遮蔽（Ambient Occlusion）会让陆地非常难看清。解决办法是使用一个在地图视角下不启用环境光遮蔽的配置；内置的 Default-Tracking 配置就是不错的选择。这个设置保存在 persistent.sfs 里，所以每个新生涯都要重新改一遍。
+
+### 为什么主菜单里的地球没有大气层？
+这是正常的，除非你发射任务时大气层也消失了。
+
+### 为什么 Ferram Aerospace Research Continued 在 CKAN 里总是自己重装？
+这是 [FAR 内部的一个奇怪 bug](https://github.com/dkavolis/Ferram-Aerospace-Research/issues/152#issuecomment-2566042211)：你启动 KSP 之后，它喜欢删掉自己文件夹里的某些文件，于是 CKAN 就会抓狂，想重装 FAR 来补回这些文件。解决办法是[在 CKAN 里创建一个勾选了「Ignore missing files」的标签](https://github.com/KSP-CKAN/CKAN/pull/4213)，然后把这个标签指定给 FAR。
+
+### 为什么游戏加载不了，卡在「waiting for Burst compiler」？
+如果你的游戏启动后卡在加载界面，最多等 20 分钟还没加载完（尤其是进度条一点没动），那很可能是加载失败了。如果进度条卡在「waiting for Burst compiler」，那么升级到 [KSPBurst 1.5.5.2](https://github.com/KSPModdingLibs/KSPBurst/releases/tag/v1.5.5.2) 应该能解决问题。如果还不行，退出游戏，找到你的 KSP.log，然后试着把那个文件发到 discord 的支持频道。
+
+### 为什么 CKAN 报 Tweakscale Redistributable 的「Unsatisfied dependency」错误？
+这是 CKAN 处理某种不寻常的依赖用法时的[问题](https://github.com/KSP-CKAN/CKAN/issues/4354)。这种情况下，你只需要在 CKAN 的「Installed」列里取消勾选「TweakScale Redistributable」（`TweakScale-Redist`），在同一列里勾选「TweakScale Rescaled Redistributable」（`TweakScaleRescaled-Redist`），然后点「Apply」。
+
+### 为什么我的显示器画面一顿一顿的？
+这是某些 Linux 发行版上的[问题](https://github.com/KSP-RO/RP-1/issues/2682)，目前报告过的包括 Debian 13、Mint 22 和 Fedora 43。根本原因仍不清楚，唯一的解决办法是换发行版。
