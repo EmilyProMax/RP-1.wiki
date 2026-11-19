@@ -54,7 +54,7 @@
 * **[航电基础](Procedural-Avionics-Basics)** · *待译*
 * **[贮箱类型](Tank-Types-zh)**
 * **[什么是工装（Tooling）？](What-is-tooling-zh)**
-* **[全部领导者（Leaders）一览](Leaders)** · *待译*
+* **[全部领导者（Leaders）一览](Leaders-zh)**
 * **[把 RP-1 存档上传到生涯日志](Uploading-your-RP%E2%80%901-Save-to-the-Career-Log)** · *待译*
 * **[发射场与项目（RP-1 v2.0+）](Launch-Complexes-and-Programs-Conversion-Guide)** · *待译*
 
@@ -77,7 +77,7 @@
 ### 贡献与开发
 
 * **[部件浏览器：如何修改 RP-1 部件配置](Parts-Browser-How-to-edit-part-configurations-for-RP1)** · *待译*
-* **[提交 PR 入门 101](How-to-submit-a-PR-to-a-KSP-RO-project-101)** · *待译*
+* **[提交 PR 入门 101](How-to-submit-a-PR-to-a-KSP-RO-project-101-zh)**
 * **[哪些 Mod 有 RP-1 配置？](Which-Mods-Have-RP1-Configurations-zh)**
 * **[入场成本修正器](Entry-Cost-Modifiers-zh)**
 * ↱ **[航天器/火箭参考资料](https://drive.google.com/drive/folders/12aZ-omlRPEE_42HyiF2TJJ_8-sLAIKYs)**

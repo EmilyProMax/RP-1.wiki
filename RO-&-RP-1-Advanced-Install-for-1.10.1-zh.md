@@ -1,7 +1,7 @@
 **[English](RO-&-RP-1-Advanced-Install-for-1.10.1)** ｜ **中文** ｜ [中文目录](zh-index)
 
 > [!WARNING]
-> 本安装指南已过时，不适用于当前版本的 KSP。请改阅 https://github.com/KSP-RO/RP-1/wiki/Installation 。
+> 本安装指南已过时，不适用于当前版本的 KSP。请改为参阅 https://github.com/KSP-RO/RP-1/wiki/Installation。
 
 欢迎阅读 KSP 1.10.1 上 RSS、RO 与 RP-1 的高级安装指南。
 
@@ -15,10 +15,10 @@ RSS/RO/RP-1 复杂且脆弱。__请仔细阅读并遵循这份详细指南的每
 
 **1. 主安装说明**
 
-* [准备全新安装](#preparing-for-Installation)
+* [准备全新安装](#准备安装)
 * [主安装](#主安装)
 
-**2. [可选的视觉与音效 Mod](#optional-visual--sound-mods)**
+**2. [可选的视觉与音效 Mod](#可选的视觉与音效-mod)**
 
 **3. [后续步骤](#3后续步骤)**
 
@@ -31,7 +31,7 @@ _注：这些是你严格照本指南操作时会遇到的问题。它们基本�
 
 * EVE 不会在主菜单所显示的地球上空加载云层。这是正常且预期之内的现象。
 * 如果游戏在加载主菜单之前卡死，请给它一些时间。若持续超过几分钟，直接关闭并重新启动即可。
-* 使用 SCANsat v20+ 会造成极端的内存占用，常常超过 32 GB。解决方法是在 SCANSat/PluginData/Settings.cfg 中把 "VisibleMapsActive = False"。
+* 使用 SCANsat v20+ 会造成极端的内存占用，常常超过 32 GB。解决方法是前往 SCANSat/PluginData/Settings.cfg，设置 "VisibleMapsActive = False"。
 * 如果你的安装位于 Linux 上，必须从本地游戏目录启动游戏，否则游戏会加载错误的物理文件（导致程序化机翼在发射台上过热以及其他问题）
 * ROTanks 的 Toroidal 与 Radial 贮箱存在一些[贴图问题](https://github.com/KSP-RO/ROTanks/issues/43)。
 * Persistent Thrust 这个 Mod 可能导致某些发动机完全不产生推力。请避免使用。
@@ -70,7 +70,7 @@ _注：在选择安装某个建议的 Mod 时请留心。先了解它是做什�
 
     * TestFlight __或__ TestLite：两者以略有不同的方式实现发动机故障与额定燃烧时间。TestFlight 的更新更近，并且某些新的 RO 功能需要它，但 TestLite 也仍然是不错的选择。
 
-    * RCS Build Aid __或__ RCS Build Aid Continued：两者应该都可以，抛硬币决定吧。原版最近重新开始维护，现在可能（也可能不）比它的衍生版更先进
+    * RCS Build Aid __或__ RCS Build Aid Continued：两者应该都可以，抛硬币决定吧。原版最近重新开始维护，现在可能（也可能不）比它的衍生版更先进。
 
 5. 通过 CKAN，按你想要游玩的分辨率选择**一个**「Real Solar System Textures」。分辨率越高画面越好，但会牺牲性能，并对内存/显卡有更高要求。
 
