@@ -1,3 +1,7 @@
+🌐 **[English](Home)** ｜ **[中文](Home-zh)** ｜ [中文目录](zh-index)
+
+---
+
 ### About RO and RP-1
 
 * **[RP-1 Wiki Home](home)**
