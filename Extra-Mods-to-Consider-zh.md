@@ -106,7 +106,7 @@ _**基础安装已经包含游玩 RP-1 所需的一切，所以在你向外扩�
 * [NavHud](https://forum.kerbalspaceprogram.com/index.php?/topic/167039-112x-navhud-renewed/)——全屏导航球叠加层。在把飞机对准跑道着陆、确认太阳能板朝向正确，以及利用其自带的对齐指示器对接飞行器时都非常有帮助。
 * MechJeb Dev——一个更新幅度很大的 MechJeb 版本，带有新功能；由于仍处于不稳定开发中，通常无法在 CKAN 上获取。可以在 CKAN 中依次进入「Settings」、「CKAN settings」，在「Metadata Repositories」下点击「New」，点击「MechJeb2-dev」，点击「Add」，然后重新加载 CKAN 并搜索「MechJeb2-dev」来获取它。
 * [Precise Maneuver by Morse](https://forum.kerbalspaceprogram.com/index.php?/topic/207261-*/)——提供一个改进的 GUI，用来微调你的机动节点。
-* [TAC Fuel Balancer](https://forum.kerbalspaceprogram.com/topic/186526-112x-tac-fuel-balancer/)——这个 Mod 让你可以轻松在燃料箱之间转移燃料，并在各箱之间平衡燃料。
+* [TAC Fuel Balancer](https://forum.kerbalspaceprogram.com/topic/186526-112x-tac-fuel-balancer/)——这个 Mod 让你可以轻松在燃料储罐之间转移燃料，并在各储罐之间平衡燃料。
 * [Time Control](https://forum.kerbalspaceprogram.com/topic/143763-112-time-control-211/)——机制与 Better Time Warp 类似，但还允许你暂停物理并慢动作播放。
 * [The Janitor's Closet](https://forum.kerbalspaceprogram.com/topic/147463-112x-end-your-parts-list-nightmare-introducing-the-janitors-closet/)——对在 VAB/SPH 中隐藏你不想再使用的部件非常有用。
 * [Trajectories](https://forum.kerbalspaceprogram.com/index.php?/topic/162324-131-181)——一个有用的 Mod，可以预测你在任意天体上的落点，甚至能考虑大气阻力、升力和阻力。与 Principia 基本兼容。
