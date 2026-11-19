@@ -11,21 +11,21 @@
 **1. RP-1 简介**
 * [什么是 RP-1？](#what-is-rp-?)
 * [RP-1 适合我吗？](#is-rp-1-right-for-me)
-* [RP-0 老玩家](#returning-rp-0-players)
+* [RP-0 老玩家](#rp-0-老玩家)
 
 **2. RP-1 的主要特性**
-* [时间](#time)
-* [乘员管理](#crew-management)
-* [KSC 设施升级](#ksc-facility-upgrades)
-* [工装](#tooling)
-* [定制的科技树](#customized-tech-tree)
-* [维护费](#maintenance)
+* [时间](#时间)
+* [乘员管理](#乘员管理)
+* [KSC 设施升级](#ksc-设施升级)
+* [工装](#工装)
+* [定制的科技树](#定制的科技树)
+* [维护费](#维护费)
 * [定制的合同](#customized-contracts)
-* [科学](#science)
-* [发动机变体](#engine-variants)
-* [部件标签](#part-tags)
+* [科学](#科学)
+* [发动机变体](#发动机变体)
+* [部件标签](#部件标签)
 
-**3. [如何开始？](#3-how-do-i-get-started)**
+**3. [如何开始？](#3如何开始)**
 
 ## §1：RP-1 简介
 

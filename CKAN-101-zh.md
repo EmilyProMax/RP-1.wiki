@@ -3,13 +3,13 @@
 不知道 CKAN 是什么？别担心，这里有一份非常非常简短的速成教程。
 
 ### 目录
-* **[CKAN 是做什么的？](#what-does-ckan-do)**
-* **[CKAN 是怎么工作的？](#how-does-ckan-work)**
-* **[如何配置 CKAN？](#how-do-i-set-ckan-up)**
-* **[如何用 CKAN 安装 Mod？](#how-do-i-install-a-mod-from-ckan)**
+* **[CKAN 是做什么的？](#ckan-是做什么的)**
+* **[CKAN 是怎么工作的？](#ckan-是怎么工作的)**
+* **[如何配置 CKAN？](#如何配置-ckan)**
+* **[如何用 CKAN 安装 Mod？](#如何用-ckan-安装-mod)**
 * **[为什么不应该让 CKAN 安装推荐项/建议项？](#why-shouldnt-i-allow-ckan-to-install-recommendationssuggestions)**
-* **[如果复选框位置显示的是 `AD` 怎么办？](#what-if-theres-an-ad-instead-of-a-checkbox)**
-* **[我还有更多问题。](#i-have-more-questions)**
+* **[如果复选框位置显示的是 `AD` 怎么办？](#如果复选框位置显示的是-ad-怎么办)**
+* **[我还有更多问题。](#我还有更多问题)**
 
 
 ### CKAN 是做什么的？
