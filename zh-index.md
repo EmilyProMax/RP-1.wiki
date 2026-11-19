@@ -39,7 +39,7 @@
 * ↱ **[从 Kerbin 搬到地球（那些不像 KSP 的物理课）](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
 * **[在卡纳维拉尔角使用不同发射场](Using-Different-LCs-at-the-Cape-zh)**
 * **[常见问题（FAQ）](New-FAQs-zh)**
-* **[上升段入门：近地点与你](A-Primer-on-Ascent-Your-Periapsis-and-You)** · *待译*
+* **[上升段入门：近地点与你](A-Primer-on-Ascent-Your-Periapsis-and-You-zh)**
 * **[操作指南列表](How-To-Guides-zh)**
 * **[新玩家建议](New-Player-Advice-zh)**
 * **[实际成本概念](Effective-Cost-Concepts-zh)**

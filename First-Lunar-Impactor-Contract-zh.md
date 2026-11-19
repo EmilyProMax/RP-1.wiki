@@ -30,7 +30,7 @@ _为 RP-1 v4.3.0.0 撰写_
 
 <img alt="待补" src="https://github.com/user-attachments/assets/096eaeeb-364b-4c0e-99c7-396e2faefeb7" />
 
-我们必须**手动**购买「Comms Tech Level 1」，我们接下来会用到它。
+我们必须_手动_购买「Comms Tech Level 1」，我们接下来会用到它。
 
 <img alt="待补" src="https://github.com/user-attachments/assets/d4d4a7a5-8cc9-4bbc-a621-873277318994" />
 
@@ -38,7 +38,7 @@ _为 RP-1 v4.3.0.0 撰写_
 
 <img alt="待补" src="https://github.com/user-attachments/assets/72ca2647-27dc-40c9-9ce3-66c42bd9e1cb" />
 
-完成以上这些后，我们前往 KSC。如果你还没有做，请把任务控制中心（Mission Control）和追踪站**都**升级。只有这样才能正常执行轨道机动。追踪站升级还让我们能使用已经购买的「Comms Tech Level 1」升级，并且也能顺便大幅提升通信距离。
+完成以上这些后，我们前往 KSC。如果你还没有做，请把任务控制中心（Mission Control）和追踪站_都_升级。只有这样才能正常执行轨道机动。追踪站升级还让我们能使用已经购买的「Comms Tech Level 1」升级，并且也能顺便大幅提升通信距离。
 
 <img alt="待补" src="https://github.com/user-attachments/assets/b7bf16ed-7265-4692-abe4-eaaac8bcae0e" />
 
@@ -314,7 +314,7 @@ RCS 推力器组的安装方式有很多种，但我会选择底部两个、顶�
 
 # 从发射台模拟到月球
 
-LTP 和 TIP 里都有一个读数，显示下一次月球转移窗口对应的发射窗口。最重要的一点是：无论你用 LTP 还是 TIP，都必须在尽可能接近月球发射窗口的时刻开始发射。它不是你需要进入轨道的时刻，而是你需要发射火箭的时刻。
+LTP 和 TIP 里都有一个读数，显示下一次月球转移窗口对应的发射窗口。最重要的一点是：无论你用 LTP 还是 TIP，都必须在尽可能接近月球发射窗口的时刻_开始_发射。它不是你需要进入轨道的时刻，而是你需要发射火箭的时刻。
 
 用我的火箭，发动机从点火到离台大约需要 3 秒，所以我会想在发射窗口前 3 秒点火，但这会随你的火箭设计而变。
 
