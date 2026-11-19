@@ -42,7 +42,7 @@
 * **[上升段入门：近地点与你](A-Primer-on-Ascent-Your-Periapsis-and-You)** · *待译*
 * **[操作指南列表](How-To-Guides-zh)** · *待译*
 * **[新玩家建议](New-Player-Advice-zh)** · *待译*
-* **[实际成本概念](Effective-Cost-Concepts)** · *待译*
+* **[实际成本概念](Effective-Cost-Concepts-zh)** · *待译*
 * **[YouTube 生涯教程](Youtube-Series-zh)** · *待译*
 * ↱ **[Skopos 商业卫星合同](https://github.com/mockingbirdnest/Skopos/wiki/Tips-for-RP%E2%80%901-telecommunications-contracts)**
 

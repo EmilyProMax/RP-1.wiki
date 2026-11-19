@@ -11,39 +11,39 @@ PVG 的局限在于：它采用的间接法对初值敏感，而且不能用于�
 ### 目录
 **1. 快速上手**
 
-* [设置 MechJeb](#setting-up-mechjeb)
-* [控制项](#controls)
-* [状态显示](#status-display)
+* [设置 MechJeb](#设置-mechjeb)
+* [控制项](#控制项)
+* [状态显示](#状态显示)
 * 基本发射
 
 **2. 俯仰程序调参**
-* [弹道抬得过高的发射](#overlofted-launch)
-* [俯仰过度的发射](#overpitched-launch)
-* [最优发射](#optimal-launch)
+* [弹道抬得过高的发射](#弹道抬得过高的发射)
+* [俯仰过度的发射](#俯仰过度的发射)
+* [最优发射](#最优发射)
 
 **3. 最佳实践**
-* [你的 Delta-V 统计必须正确](#your-delta-v-stats-analysis-must-be-correct)
-* [PVG 必须能预测未来，而它不会读心](#pvg-must-be-able-to-predict-the-future-and-cannot-read-your-mind)
+* [你的 Delta-V 统计必须正确](#你的-delta-v-统计必须正确)
+* [PVG 必须能预测未来，而它不会读心](#pvg-必须能预测未来而它不会读心)
 * [不支持一级半构型](#no-stage-and-a-half-support)
-* [起飞后不要调整分级](#do-not-adjust-staging-after-liftoff)
-* [不要滥用 G 限制器](#do-not-abuse-the-g-limiter)
+* [起飞后不要调整分级](#起飞后不要调整分级)
+* [不要滥用 G 限制器](#不要滥用-g-限制器)
 
 **4. 问题诊断**
-* [垃圾进，垃圾出](#garbage-in-garbage-out)
-* [我的火箭远远越过了远地点：这不是问题](#my-rocket-went-way-over-my-apoapsis-not-a-problem)
-* [我的火箭在向下烧：这不是问题](#my-rocket-is-burning-down-not-a-problem)
-* [燃烧时间过短的助推器过多，导致过早切换到制导](#excessive-short-burning-boosters-causing-transition-to-guidance-too-early)
-* [发动机故障导致已收敛的优化器迭代失败](#converged-optimizer-iteration-failed-due-to-engine-failure)
-* [节流限制器掐死了你的油门](#throttle-limiters-killing-your-throttle)
-* [航电不足](#insufficient-avionics-problems-my-rocket-starts-burning-straight-down)
-* [整流罩自动分级的问题](#issues-with-autostaging-fairings)
+* [垃圾进，垃圾出](#垃圾进垃圾出)
+* [我的火箭远远越过了远地点：这不是问题](#我的火箭远远越过了远地点这不是问题)
+* [我的火箭在向下烧：这不是问题](#我的火箭在向下烧这不是问题)
+* [燃烧时间过短的助推器过多，导致过早切换到制导](#燃烧时间过短的助推器过多导致过早切换到制导)
+* [发动机故障导致已收敛的优化器迭代失败](#发动机故障导致已收敛的优化器迭代失败)
+* [节流限制器掐死了你的油门](#节流限制器掐死了你的油门)
+* [航电不足](#航电不足的问题我的火箭开始垂直向下烧)
+* [整流罩自动分级的问题](#整流罩自动分级的问题)
 * 万向节控制权限不足
 * 短燃烧时间带来的困难
-* [为什么我关闭 PVG 之后油门就断了？](#why-does-my-throttle-cut-off-after-i-disable-pvg)
-* [滑行、目标条件与助推器 ∆v](#coasts-target-conditions-and-booster-v)
-* [分级错误：分离发动机放在了错误的级](#incorrect-staging-sep-motors-in-the-wrong-stage)
+* [为什么我关闭 PVG 之后油门就断了？](#为什么我关闭-pvg-之后油门就断了)
+* [滑行、目标条件与助推器 ∆v](#滑行目标条件与助推器-v)
+* [分级错误：分离发动机放在了错误的级](#分级错误分离发动机放在了错误的级)
 * [发射到目标平面与 Principia：火箭卡在发射台上](#launch-to-plane-and-principia--rocket-sitting-on-pad)
-* [用 Mechjeb 执行 Principia 机动节点](#using-mechjeb-to-execute-principia-maneuver-nodes)
+* [用 Mechjeb 执行 Principia 机动节点](#用-mechjeb-执行-principia-机动节点)
 
 ## §1：快速上手
 
