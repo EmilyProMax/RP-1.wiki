@@ -395,16 +395,9 @@
 
 注意这个合同以及下靶场合同都有冷却计时器，如果你发射太频繁，奖励会受限；如果距上次完成已经过了一段时间，则会给你加成。还要注意，如果你以「difficult」难度完成这些合同，那么下一个合同的*中级*版本现在就会是那个难度，而新的困难版本合同会难上加难。
 
-对这枚合同要保持警惕，因为在高难度设置下它可能难得具有欺骗性。
+对这个合同要保持警惕，因为在高难度设置下它可能难得具有欺骗性。
 
 本章涵盖了生涯中探空火箭的所有典型用途。下一章将讲解为「太空中姿态控制（In-Space Attitude Control）」里程碑设计一枚火箭。
 
 
 [Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Building-a-Downrange-Rocket) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/In%E2%80%90Space-Attitude-Control-Milestone)
-
-
-
-
-
-
-
