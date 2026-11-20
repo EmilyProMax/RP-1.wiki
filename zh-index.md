@@ -68,7 +68,7 @@
 * ↱ **[Principia 概念](https://github.com/mockingbirdnest/Principia/wiki/Concepts)**
 * **[Principia 视频](Principia-Video-Guides-zh)**
 * ↱ **[kOS 教程](http://ksp-kos.github.io/KOS_DOC/tutorials.html)**
-* **[各天体高/低轨道科学信息](Science-Body-Information)** · *待译*
+* **[各天体高/低轨道科学信息](Science-Body-Information-zh)**
 * **[术语与缩写表](Glossary-zh)**
 * **[老玩家可以加装的额外 Mod](Extra-Mods-to-Consider-zh)**
 * **[如何从 GitHub 安装 Mod](How-To-Install-a-Mod-From-Github-zh)**
