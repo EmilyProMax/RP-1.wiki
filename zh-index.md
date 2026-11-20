@@ -16,7 +16,7 @@
 * ↱ **[RP-1 论坛帖](https://forum.kerbalspaceprogram.com/index.php?/topic/190040-161-173-rp-1-realistic-progression-one-v12/)**
 * ↱ **[KSP-RO Discord](https://discord.gg/V73jjNd)**
 * ↱ **[社区截图相册](https://imgur.com/gallery/QUMU6JA)**
-* **[我准备好上 RO/RP-1 了吗？](Am-I-ready-for-RO-RP%E2%80%901)** · *待译*
+* **[我准备好上 RO/RP-1 了吗？](Am-I-ready-for-RO-RP%E2%80%901-zh)**
 
 ### 安装配置
 
@@ -27,14 +27,14 @@
 ### 入门
 
 * **[早期生涯教程](Early-Career-Tutorial-zh)**
-  * **[新版 RP-1 生涯设置](New-RP%E2%80%901-Career-Settings)** · *待译*
+  * **[新版 RP-1 生涯设置](New-RP%E2%80%901-Career-Settings-zh)**
   * **[造一枚探空火箭](Building-a-Sounding-Rocket-zh)**
   * **[经营你的航天计划](Managing-A-Space-Program-zh)**
   * **[造一枚射程火箭](Building-a-Downrange-Rocket-zh)**
   * **[探空火箭的升级](Upgrading-Sounding-Rockets-zh)**
-  * **[在轨姿态控制里程碑](In%E2%80%90Space-Attitude-Control-Milestone)** · *待译*
-  * **[在轨点火里程碑](In%E2%80%90Space-Ignition-Milestone)** · *待译*
-  * **[早期轻型轨道火箭](Early-Light-Orbital-Rocket-Tutorial-(P&LC))** · *待译*
+  * **[在轨姿态控制里程碑](In%E2%80%90Space-Attitude-Control-Milestone-zh)**
+  * **[在轨点火里程碑](In%E2%80%90Space-Ignition-Milestone-zh)**
+  * **[早期轻型轨道火箭](Early-Light-Orbital-Rocket-Tutorial-(P&LC)-zh)**
   * **[首次月球撞击器合同](First-Lunar-Impactor-Contract-zh)**
 * ↱ **[从 Kerbin 搬到地球（那些不像 KSP 的物理课）](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)**
 * **[在卡纳维拉尔角使用不同发射场](Using-Different-LCs-at-the-Cape-zh)**
@@ -48,14 +48,14 @@
 
 ### 深入学习
 
-* **[RSS ∆v 地图](RSS-%E2%88%86v-Maps)** · *待译*
+* **[RSS ∆v 地图](RSS-%E2%88%86v-Maps-zh)**
 * **[MechJeb PVG 圣经](TroubleshootingMechJebPVG-zh)**
 * **[科技研究建议](Researching-Technologies-zh)**
 * **[航电基础](Procedural-Avionics-Basics-zh)**
 * **[储罐类型](Tank-Types-zh)**
 * **[什么是工装（Tooling）？](What-is-tooling-zh)**
 * **[全部领导者（Leaders）一览](Leaders-zh)**
-* **[把 RP-1 存档上传到生涯日志](Uploading-your-RP%E2%80%901-Save-to-the-Career-Log)** · *待译*
+* **[把 RP-1 存档上传到生涯日志](Uploading-your-RP%E2%80%901-Save-to-the-Career-Log-zh)**
 * **[发射场与项目（RP-1 v2.0+）](Launch-Complexes-and-Programs-Conversion-Guide-zh)**
 
 ### 更多文章与链接
